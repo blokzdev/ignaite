@@ -1,0 +1,40 @@
+{
+  "slug": "isaac-lab",
+  "name": "Isaac Lab",
+  "tagline": "GPU-accelerated open-source framework for robot learning in simulation.",
+  "description": "NVIDIA's unified framework for training robot policies with reinforcement learning, imitation learning, and post-training. It supports multiple physics and rendering backends, including Newton and NVIDIA Isaac Sim, with ready-made environments for arms, mobile robots, and humanoids.",
+  "insight": "Originated as the Orbit project before becoming NVIDIA's Isaac Lab; Kit-less Newton workflows run without Isaac Sim.",
+  "category": "robotics",
+  "pricing": "free",
+  "openSource": true,
+  "deployment": "local",
+  "vendor": "NVIDIA",
+  "platforms": ["cli", "api"],
+  "capabilities": [
+    { "id": "sim-to-real", "level": "primary" },
+    { "id": "physics-simulation", "level": "primary" },
+    { "id": "imitation-learning", "level": "secondary" }
+  ],
+  "tags": ["robotics", "reinforcement-learning", "simulation", "gpu", "open-source"],
+  "links": [
+    { "kind": "website", "url": "https://isaac-sim.github.io/IsaacLab/", "primary": true },
+    { "kind": "github", "url": "https://github.com/isaac-sim/IsaacLab" }
+  ],
+  "addedAt": "2026-11-30",
+  "addedSeq": 1039,
+  "lastVerifiedAt": "2026-11-30",
+  "featured": false,
+  "edge": "Runs thousands of parallel GPU environments with swappable physics backends, so policies train far faster than on CPU-bound simulators.",
+  "pros": [
+    "Reinforcement and imitation learning in one stack",
+    "Multiple physics and renderer backends",
+    "Environments for arms, mobile robots, humanoids"
+  ],
+  "cons": [
+    "Needs a capable NVIDIA GPU",
+    "Steep setup and Python learning curve",
+    "Some Isaac Sim components carry proprietary terms"
+  ],
+  "bestFor": ["Robotics researchers", "RL engineers", "Humanoid developers"],
+  "alternatives": ["genesis", "lerobot"]
+}

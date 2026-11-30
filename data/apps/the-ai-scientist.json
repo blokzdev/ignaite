@@ -1,0 +1,36 @@
+{
+  "slug": "the-ai-scientist",
+  "name": "The AI Scientist",
+  "tagline": "Automated pipeline that generates ideas, runs experiments, and writes ML research papers.",
+  "description": "Sakana AI's open-source system for end-to-end automated research. It proposes ideas, writes and executes experiment code, produces figures and a LaTeX paper, and scores the result with an automated LLM reviewer. Starter templates cover NanoGPT, 2D diffusion, and grokking, with support for OpenAI, Anthropic, DeepSeek, and Gemini models.",
+  "insight": "Built with Oxford's Foerster Lab and UBC; its best generated papers were rated Weak Accept by its own automated reviewer.",
+  "category": "science",
+  "pricing": "byo-key",
+  "deployment": "self-host",
+  "vendor": "Sakana AI",
+  "platforms": ["cli"],
+  "capabilities": [{ "id": "autonomous-research", "level": "primary" }],
+  "tags": ["automated-research", "ai-scientist", "paper-generation", "sakana-ai", "research-agent"],
+  "links": [
+    { "kind": "website", "url": "https://sakana.ai/ai-scientist/", "primary": true },
+    { "kind": "github", "url": "https://github.com/SakanaAI/AI-Scientist" }
+  ],
+  "addedAt": "2026-11-30",
+  "addedSeq": 1041,
+  "lastVerifiedAt": "2026-11-30",
+  "featured": false,
+  "edge": "Covers the whole research loop, from idea to reviewed paper, at roughly $15 of API cost per paper.",
+  "pros": [
+    "Full idea-to-paper loop with built-in review",
+    "Works with several frontier and open models",
+    "Public code and experimental results"
+  ],
+  "cons": [
+    "Executes LLM-written code, so sandboxing is required",
+    "Needs Linux and NVIDIA GPUs",
+    "Licence is a responsible-AI variant, not OSI open source",
+    "Output can contain flawed baselines or implementations"
+  ],
+  "bestFor": ["ML researchers", "Automated-science experiments"],
+  "alternatives": ["futurehouse", "asta"]
+}

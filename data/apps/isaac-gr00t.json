@@ -1,0 +1,45 @@
+{
+  "slug": "isaac-gr00t",
+  "name": "Isaac GR00T",
+  "tagline": "Open vision-language-action foundation model for generalist humanoid robots.",
+  "description": "NVIDIA's open VLA model family for humanoid and generalist robot skills. The current N1.7 release builds on a Cosmos-Reason2 vision-language backbone, ships fine-tuning and inference code, and targets deployment on Jetson AGX Thor and RTX GPUs.",
+  "insight": "Pretraining for N1.7 draws on 20K hours of human egocentric video (EgoScale) alongside robot data.",
+  "category": "robotics",
+  "pricing": "free",
+  "openSource": true,
+  "deployment": "local",
+  "vendor": "NVIDIA",
+  "platforms": ["cli", "api"],
+  "modelSupport": {
+    "kind": "self-contained",
+    "models": ["GR00T N1.7"],
+    "notes": "Open model weights under the NVIDIA Open Model License; code under Apache 2.0."
+  },
+  "capabilities": [
+    { "id": "robot-foundation-model", "level": "primary" },
+    { "id": "vision-language-action", "level": "primary" },
+    { "id": "imitation-learning", "level": "secondary" }
+  ],
+  "tags": ["robotics", "humanoid", "vla", "foundation-model", "nvidia"],
+  "links": [
+    { "kind": "website", "url": "https://developer.nvidia.com/isaac/gr00t", "primary": true },
+    { "kind": "github", "url": "https://github.com/NVIDIA/Isaac-GR00T" }
+  ],
+  "addedAt": "2026-11-30",
+  "addedSeq": 1040,
+  "lastVerifiedAt": "2026-11-30",
+  "featured": false,
+  "edge": "One of the few humanoid-focused VLA models with open weights and fine-tuning code, running about 28 Hz on Jetson AGX Thor with TensorRT.",
+  "pros": [
+    "Open weights and training code",
+    "Real-time inference on edge hardware",
+    "Part of the wider Isaac simulation stack"
+  ],
+  "cons": [
+    "Needs a 16 GB+ VRAM GPU",
+    "Backbone is gated on Hugging Face",
+    "Weights use a custom NVIDIA license, not OSI"
+  ],
+  "bestFor": ["Humanoid robotics teams", "Embodied-AI researchers", "Robot fine-tuning"],
+  "alternatives": ["lerobot", "physical-intelligence"]
+}
