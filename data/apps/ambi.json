@@ -1,0 +1,59 @@
+{
+  "slug": "ambi",
+  "name": "Ambi",
+  "tagline": "Always-on ambient AI that listens through your day and surfaces context before you ask.",
+  "description": "Ambi is an ambient intelligence app from Mistlabs that runs on Mac, iPhone, and Apple Watch, transcribing conversations in real time and building a persistent personal memory. Ambient capture is off by default and can be paused at any time; audio is streamed to Soniox for transcription while reasoning is routed to OpenAI, Anthropic, and Google models. Mistlabs launched it out of beta in October 2026 alongside a $26M funding round led by Luminous Ventures.",
+  "insight": "Founded by Peter Mo, a former executive at AI voice-recorder maker Plaud.",
+  "category": "companion",
+  "secondaryCategories": ["productivity"],
+  "pricing": "freemium",
+  "deployment": "cloud",
+  "vendor": "Mistlabs",
+  "platforms": ["ios", "macos"],
+  "modelSupport": {
+    "kind": "multi-model",
+    "models": ["OpenAI", "Anthropic", "Google Gemini"],
+    "notes": "Routes reasoning across OpenAI, Anthropic, and Google; transcription via Soniox."
+  },
+  "capabilities": [
+    { "id": "ambient-life-capture", "level": "primary" },
+    { "id": "speech-to-text", "level": "secondary" },
+    { "id": "meeting-notes", "level": "secondary" },
+    { "id": "summarization", "level": "secondary" }
+  ],
+  "tags": ["ambient-ai", "personal-assistant", "transcription", "memory"],
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://mistlabs.ai",
+      "primary": true
+    }
+  ],
+  "addedAt": "2026-11-30",
+  "addedSeq": 1036,
+  "lastVerifiedAt": "2026-11-30",
+  "accentColor": "#7C5CFF",
+  "edge": "Runs natively on Mac and iPhone with one shared memory that follows you across Apple devices, instead of living in a single meeting-bot tab.",
+  "pros": [
+    "Native Mac and iPhone apps",
+    "Ambient capture off by default",
+    "Real-time transcription via Soniox",
+    "Proactive context, not just Q&A"
+  ],
+  "cons": [
+    "Always-on listening raises privacy questions",
+    "Apple-only at launch, no Android",
+    "Early beta; features still landing",
+    "Depends on third-party AI providers"
+  ],
+  "bestFor": ["Knowledge workers", "Busy professionals", "Apple-device users"],
+  "alternatives": ["bee", "friend", "plaud", "granola"],
+  "references": [
+    {
+      "title": "Former Plaud exec raises $26M for AI app that listens to you in the background",
+      "url": "https://techcrunch.com/2026/10/12/former-plaud-exec-raises-26m-for-ai-app-that-listens-to-you-in-the-background/",
+      "source": "TechCrunch",
+      "kind": "analysis"
+    }
+  ]
+}
