@@ -1,0 +1,64 @@
+{
+  "slug": "genesis-ai",
+  "name": "Genesis AI",
+  "tagline": "Full-stack robotics company building general-purpose foundation models and its own robots.",
+  "description": "Genesis AI is a full-stack robotics company founded in 2024 by Carnegie Mellon researchers, developing GENE, a general-purpose robotics foundation model, together with its own hardware and a simulation stack that extends the training loop. Its flagship robot, Eno, is a humanoid aimed at manufacturing and logistics, with 30-40 units built and a mass-production design finalized. The company runs an in-house data pipeline, including a low-cost data-collection glove, to gather manipulation data at scale.",
+  "insight": "Raised a $500M Series A in Nov 2026 led by Khosla, Premji Invest, and Eclipse with Nvidia backing - roughly 4.8x its 2025 seed.",
+  "category": "robotics",
+  "pricing": "paid",
+  "deployment": "local",
+  "vendor": "Genesis AI",
+  "platforms": ["api"],
+  "modelSupport": {
+    "kind": "self-contained",
+    "models": ["GENE"],
+    "notes": "Proprietary general-purpose robotics foundation model."
+  },
+  "capabilities": [
+    { "id": "robot-foundation-model", "level": "primary" },
+    { "id": "dexterous-manipulation", "level": "secondary" },
+    { "id": "physics-simulation", "level": "secondary" },
+    { "id": "sim-to-real", "level": "secondary" }
+  ],
+  "tags": ["robot-foundation-model", "humanoid", "embodied-ai", "manipulation"],
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://www.genesis.ai",
+      "primary": true
+    }
+  ],
+  "addedAt": "2026-11-30",
+  "addedSeq": 1037,
+  "lastVerifiedAt": "2026-11-30",
+  "accentColor": "#22C55E",
+  "edge": "Vertically integrated: one company builds the GENE foundation model, the simulation stack, the data pipeline, and the Eno robot that runs them.",
+  "pros": [
+    "Vertically integrated: models, sim, data, robots",
+    "Eno design finalized for mass production",
+    "Backed by Khosla, Eclipse, and Nvidia",
+    "Targets manufacturing and logistics first"
+  ],
+  "cons": [
+    "Pre-commercial; deployments begin late 2026",
+    "Access is waitlist-only today",
+    "No public API, SDK, or self-serve product",
+    "Capability claims not yet independently proven"
+  ],
+  "bestFor": ["Robotics manufacturers", "Industrial automation teams", "Embodied-AI researchers"],
+  "alternatives": ["physical-intelligence", "skild-ai", "generalist-ai", "figure-ai"],
+  "references": [
+    {
+      "title": "Genesis AI raises $500 million to deploy electric glove-wearing robots",
+      "url": "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/",
+      "source": "TechCrunch",
+      "kind": "analysis"
+    },
+    {
+      "title": "Genesis AI announces $500M Series A at $3.5B valuation",
+      "url": "https://www.robotics247.com/article/genesis-ai-announces-500m-series-a-at-3.5b-valuation",
+      "source": "Robotics 24/7",
+      "kind": "analysis"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "vizcom",
+  "name": "Vizcom",
+  "tagline": "Turns product-design sketches into full-fidelity renders and 3D concepts.",
+  "description": "Vizcom is an AI design platform for industrial and product designers that renders rough sketches into full-fidelity images in seconds, then lets teams restyle them, generate new views, swap materials, and move concepts toward 3D. It runs in the browser with a shared workspace and real-time collaboration, plus education and enterprise tiers. Design teams at companies including Ford, Dell, and Volkswagen use it.",
+  "insight": "Raised a $20M Series A led by Index Ventures in 2024, after a 2023 seed from Unusual Ventures; founded in 2021.",
+  "category": "design",
+  "pricing": "freemium",
+  "deployment": "cloud",
+  "vendor": "Vizcom",
+  "platforms": ["web"],
+  "modelSupport": {
+    "kind": "single-model",
+    "notes": "Proprietary in-house rendering and generation models."
+  },
+  "capabilities": [
+    { "id": "image-editing", "level": "primary" },
+    { "id": "image-to-3d", "level": "secondary" },
+    { "id": "image-upscaling", "level": "secondary" }
+  ],
+  "tags": ["industrial-design", "rendering", "product-design", "sketch-to-render"],
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://www.vizcom.com",
+      "primary": true
+    }
+  ],
+  "addedAt": "2026-11-30",
+  "addedSeq": 1038,
+  "lastVerifiedAt": "2026-11-30",
+  "accentColor": "#2563EB",
+  "edge": "Purpose-built for product and industrial design: sketch-to-render that preserves the designer's own linework, rather than generic text-to-image.",
+  "pros": [
+    "Free starter plan, no card required",
+    "Generate alternate views and variations",
+    "Material swap and 3D visualization",
+    "Real-time team collaboration",
+    "Education and enterprise tiers"
+  ],
+  "cons": [
+    "Scoped to concept visualization, not CAD",
+    "Renders may need manual refinement",
+    "Paid seats for full team features"
+  ],
+  "bestFor": [
+    "Industrial designers",
+    "Product designers",
+    "Automotive design teams",
+    "Footwear & apparel brands"
+  ],
+  "alternatives": ["kaedim", "spline", "recraft"],
+  "references": [
+    {
+      "title": "Vizcom Secures $20M Series A to Redefine Industrial Design with AI",
+      "url": "https://www.maginative.com/article/vizcom-secures-20m-series-a-to/",
+      "source": "Maginative",
+      "kind": "analysis"
+    }
+  ]
+}
