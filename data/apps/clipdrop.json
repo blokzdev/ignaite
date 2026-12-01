@@ -1,0 +1,49 @@
+{
+  "slug": "clipdrop",
+  "name": "Clipdrop",
+  "tagline": "AI image editing suite for background removal, cleanup, relighting, and upscaling.",
+  "description": "Clipdrop bundles single-purpose AI image tools in the browser: background removal and replacement, object and text cleanup, relighting, uncrop, upscaling, and text-to-image. A free tier allows a daily quota per tool, Pro raises limits to 1,000 a day, and the same tools are exposed through a usage-billed API.",
+  "category": "image-gen",
+  "pricing": "freemium",
+  "deployment": "cloud",
+  "vendor": "Jasper",
+  "platforms": ["web", "api"],
+  "insight": "Stability AI bought Clipdrop in 2023, then sold it to marketing-AI startup Jasper less than a year later, in February 2024.",
+  "tags": ["image-editing", "background-removal", "upscaling", "relight"],
+  "links": [
+    { "kind": "website", "url": "https://clipdrop.co", "primary": true },
+    { "kind": "pricing", "url": "https://clipdrop.co/pricing" }
+  ],
+  "addedAt": "2026-12-01",
+  "addedSeq": 1044,
+  "lastVerifiedAt": "2026-12-01",
+  "edge": "Puts many one-click photo fixes — cleanup, relight, uncrop, upscale — behind one login and one API instead of separate tools.",
+  "pros": [
+    "Usable free daily quota per tool",
+    "Relight and uncrop are rare extras",
+    "Same tools available via API",
+    "No editing skills required"
+  ],
+  "cons": [
+    "Free tier has daily caps",
+    "Single-shot tools, not a layered editor",
+    "Text-to-image is not its strength"
+  ],
+  "bestFor": ["E-commerce sellers", "Marketers", "Developers"],
+  "alternatives": ["photoroom", "bria", "freepik", "adobe-firefly"],
+  "capabilities": [
+    { "id": "background-removal", "level": "primary" },
+    { "id": "image-editing", "level": "primary" },
+    { "id": "image-upscaling", "level": "secondary" },
+    { "id": "text-to-image", "level": "secondary" }
+  ],
+  "references": [
+    {
+      "title": "Jasper Buys Clipdrop From Stability AI to Advance Marketing Copilot",
+      "url": "https://www.maginative.com/article/jasper-buys-clipdrop-from-stability-ai-to-advance-marketing-copilot/",
+      "source": "Maginative",
+      "kind": "analysis"
+    }
+  ],
+  "accentColor": "#6E4BFF"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "hemingway-editor",
+  "name": "Hemingway Editor",
+  "tagline": "Readability editor that highlights dense prose, with AI rewrites in its Plus tier.",
+  "description": "Hemingway Editor color-codes hard-to-read sentences, adverbs, passive voice, and complex phrasing, and grades text by reading level. The free web editor covers readability analysis, a one-time-purchase desktop app works offline, and the paid Hemingway Editor Plus adds AI sentence rewrites, grammar fixes, tone adjustment, and document feedback.",
+  "category": "writing",
+  "pricing": "freemium",
+  "deployment": "cloud",
+  "vendor": "Boondoggle Studio",
+  "platforms": ["web", "macos", "windows"],
+  "insight": "Launched as a free web app in 2013 by brothers Adam and Ben Long, a New York copywriter and a North Carolina marketer.",
+  "tags": ["readability", "editing", "clarity", "proofreading"],
+  "links": [
+    { "kind": "website", "url": "https://hemingwayapp.com", "primary": true },
+    { "kind": "pricing", "url": "https://hemingwayapp.com/hemingway-editor-plus" }
+  ],
+  "addedAt": "2026-12-01",
+  "addedSeq": 1043,
+  "lastVerifiedAt": "2026-12-01",
+  "edge": "Focuses squarely on readability, showing at a glance which sentences are too dense instead of burying you in grammar suggestions.",
+  "pros": [
+    "Free web readability checker",
+    "Clear color-coded highlights",
+    "Offline desktop app, one-time purchase",
+    "AI rewrites metered per sentence"
+  ],
+  "cons": [
+    "Flags intentional style in fiction",
+    "Can flatten a distinctive voice",
+    "AI rewrites need a paid plan",
+    "Desktop app lacks the AI features"
+  ],
+  "bestFor": ["Bloggers", "Business writers", "Journalists"],
+  "alternatives": ["grammarly", "prowritingaid", "wordtune", "languagetool"],
+  "capabilities": [{ "id": "text-editing", "level": "primary" }],
+  "references": [
+    {
+      "title": "Hemingway App Review: Read This Before Using It!",
+      "url": "https://reedsy.com/blog/hemingway-app-review",
+      "source": "Reedsy",
+      "kind": "review"
+    }
+  ],
+  "accentColor": "#E1B34A"
+}

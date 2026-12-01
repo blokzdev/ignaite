@@ -1,0 +1,47 @@
+{
+  "slug": "languagetool",
+  "name": "LanguageTool",
+  "tagline": "Multilingual grammar, spelling, and style checker with AI rephrasing.",
+  "description": "LanguageTool checks grammar, spelling, punctuation, and style across 30+ languages, with AI-powered sentence rephrasing to make text more formal, fluent, or concise. It runs as browser add-ons, desktop apps, and plugins for Google Docs, Word, and LibreOffice, and its open-source core can be run offline or on your own server; Premium adds longer texts, unlimited rephrasing, and a personal style guide.",
+  "category": "writing",
+  "pricing": "freemium",
+  "openSource": true,
+  "deployment": "hybrid",
+  "vendor": "LanguageTool (Learneo)",
+  "platforms": ["web", "browser-extension", "windows", "macos", "ios", "api"],
+  "insight": "Began in 2003 as Daniel Naber's diploma thesis; US-based Learneo, parent of QuillBot, acquired it in April 2023.",
+  "tags": ["grammar", "proofreading", "multilingual", "style-guide"],
+  "links": [
+    { "kind": "website", "url": "https://languagetool.org", "primary": true },
+    { "kind": "pricing", "url": "https://languagetool.org/premium" },
+    { "kind": "github", "url": "https://github.com/languagetool-org/languagetool" }
+  ],
+  "addedAt": "2026-12-01",
+  "addedSeq": 1042,
+  "lastVerifiedAt": "2026-12-01",
+  "edge": "Checks dozens of languages beyond English with one tool, and its LGPL core can be self-hosted so text never leaves your servers.",
+  "pros": [
+    "Strong non-English grammar coverage",
+    "Plugins for Docs, Word, and LibreOffice",
+    "Self-hostable open-source core",
+    "Team style guide and dictionary"
+  ],
+  "cons": [
+    "Free tier caps text length and rephrasing",
+    "Weaker style feedback than some rivals",
+    "No plagiarism checker",
+    "Premium rules limited to a few languages"
+  ],
+  "bestFor": ["Multilingual writers", "Privacy-conscious teams", "Non-native speakers"],
+  "alternatives": ["grammarly", "prowritingaid", "quillbot", "wordtune"],
+  "capabilities": [{ "id": "text-editing", "level": "primary" }],
+  "references": [
+    {
+      "title": "Learneo adds LanguageTool to its stable of AI-powered writing tools",
+      "url": "https://tech.eu/2023/04/05/learneo-adds-languagetool-to-its-stable-of-ai-powered-writing-tools-and-services-in-its-latest-acquisition",
+      "source": "Tech.eu",
+      "kind": "analysis"
+    }
+  ],
+  "accentColor": "#45A8FC"
+}
