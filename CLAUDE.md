@@ -10,6 +10,8 @@ This file is the contract between you (Claude) and this codebase. Read it end-to
 
 > **The portfolio is REMOVED.** The earlier non-AI work (nine Android blockchain explorers + the WebSight OSS seed) was first unpublished, then fully deleted in Chunk V — code, data, and assets (`app/(marketing)/_portfolio/`, `components/apps/*`, `components/home/stats-strip.tsx`, `data/{projects,chains}.ts`, `lib/projects.ts`, `types/project.ts`). **The archive is git history: commit `12c3978`** (the last commit containing the tree). The inbound redirects (`/portfolio/*`, legacy `/apps/<slug>` explorers → `/about`) remain in `next.config.ts`. To revive: restore the paths from that commit, then follow the BACKLOG `[future]` migration note (per-file JSON + zod, mirroring the apps data layer).
 
+> **The user layer (accounts, bookmarks, admin) is SHELVED.** Iteration 12 (Supabase: Google sign-in, bookmarks, `/account`, git→DB content projection) was removed to refocus on directory growth and credibility. **The archive is git history:** Phase 1 (auth + bookmarks + account pages) = commit `01a5c01` (PR #370); Phase 2a (content projection, migration 0003, sync workflow) = the closed, unmerged PR #374 and its branch `claude/markdown-to-database-migration-sn49nt`. The design of record is `docs/architecture-supabase-user-layer.md` in that history. To revive: restore those paths, re-add the two `@supabase/*` deps (§11), and follow the BACKLOG `[future]` note.
+
 > **`/workflow` is dormant.** The 4-stage Claude Code session walkthrough + 12 MDX artifacts were unpublished (Iteration 5, out-of-sequence product-direction change) to keep the homepage directory-focused and the detailed agentic process semi-proprietary. All of it is **retained in the repo** under the Next private folder `app/(marketing)/_workflow/` (underscore = excluded from routing), along with `components/workflow/*`, `components/claude-chat/*`, `content/workflow/*`, `hooks/use-workflow-*`, and `types/workflow.ts`. To republish: rename `_workflow` → `workflow` and re-add the references listed in `BACKLOG.md`. Everywhere below that describes `/workflow` as live should be read through this lens.
 
 Brand line (source of truth: `data/brand.ts`): _An AI-managed directory of AI apps — researched, written, and kept current by Claude Code._
@@ -44,7 +46,6 @@ v2 is the live site (this codebase). The legacy v1 Glitch template is preserved 
 | Package manager  | `pnpm`                                                  | Mandatory (`engine-strict=true`, pinned via `packageManager`)    | 10.x    |
 | Runtime          | Node                                                    | LTS                                                              | ≥20.11  |
 | Deploy           | Vercel                                                  | SSG + a contact **server action** (`contact/actions.ts`)         | n/a     |
-| User layer       | Supabase (`@supabase/supabase-js` + `@supabase/ssr`)    | Accounts (Google), bookmarks, admin; git→DB projected read model | 2.x/0.x |
 | Tests (optional) | Playwright                                              | Smoke tests on hero/workflow                                     | 1.48+   |
 
 Don't add a dependency without confirming with the user (see §11). Don't change a pinned major version without confirmation.
@@ -101,16 +102,6 @@ app/                              # Next App Router
       page.tsx                    #   /contact — dedicated contact page
       actions.ts                  #   server action → Resend  (NOT an /api/* route)
       opengraph-image.tsx
-    sign-in/page.tsx              #   /sign-in — Google OAuth entry (noindex; server-action form, no browser client)
-  (account)/                      # USER LAYER (Iteration 12) — authed route group OUTSIDE (marketing): own shell,
-    layout.tsx                    #   noindex, dynamic (reads cookies) — exempt from the SSG budgets
-    account/page.tsx              #   /account — profile view/edit
-    account/actions.ts            #   'use server': updateProfile, requestAccountDeletion (→ delete-account Edge Fn)
-    account/settings/page.tsx     #   /account/settings — signed-in-as + delete-account danger zone
-    account/bookmarks/page.tsx    #   /account/bookmarks — bookmark rows resolved against Velite content (tombstones)
-  auth/
-    callback/route.ts             # PKCE code exchange (+ Vercel preview x-forwarded-host handling)
-    auth-code-error/page.tsx      # OAuth error landing
   manifest.ts                     # PWA manifest (typed)
   robots.ts                       # robots.txt
   sitemap.ts                      # sitemap.xml (apps + categories + static; workflow dormant, portfolio removed)
@@ -135,11 +126,6 @@ components/
   ui/                             # shadcn primitives present: button, badge, tabs, sheet, dialog, tooltip, separator
   nav/site-nav.tsx                  # desktop nav + mobile trigger that opens the unified console
   command/command-palette-body.tsx  # unified console (also the mobile nav menu): navigate + categories + apps. ⌘K = search-first; mobile Menu trigger = menu-first (no keyboard until you tap search)
-  auth/                           # ── USER LAYER islands (client; call server actions, import NO supabase-js) ──
-    account-menu.tsx              #   nav avatar/sign-in pill — self-hydrates via getSessionSummary() after mount
-    bookmark-provider.tsx         #   one getBookmarkState() round trip; shares a Set via context (marketing layout)
-    bookmark-toggle.tsx           #   optimistic save toggle on tool-card + detail toolbar (z-[2] above stretched link)
-    sign-out-button.tsx
   footer/site-footer.tsx
   hero/
     hero.tsx                      # server shell: text-first copy + dynamic R3F canvas
@@ -173,7 +159,7 @@ components/
     harness-bits.tsx              #   PlanChecklist + DocGraph (the doc architecture table)
   contact/{contact-form, contact-success}.tsx
   detail/                         # /apps/[slug] zone-model shell: masthead, stat strip, dossier rail, toolbar
-                                  #   (back-crumb + bookmark + copy-link), sticky mobile action bar, share model
+                                  #   (back-crumb + copy-link), sticky mobile action bar, share model
   insights/                       # /insights hand-rolled pure-RSC charts (no charting dep)
   brand/                          # code-generated Ignaite mark/wordmark components
   pwa/                            # install prompt + service-worker provider
@@ -219,20 +205,9 @@ lib/
                                   #   facet counts/links, comparisons.ts (/compare cohort), recipe-graph.ts
                                   #   (recipeExecutionOrder), recipe-substitution.ts, recipe-index.ts, sort, license, …
   interleave.ts                   # deterministic sponsored-slot interleave
-  rate-limit.ts                   # in-memory rate limiter (contact + auth writes; upgrade path: Upstash)
+  rate-limit.ts                   # in-memory rate limiter (contact form; upgrade path: Upstash)
   og-image.tsx                    # shared OG image template (Satori)
   seo.ts                          # buildMetadata() + siteUrl
-  supabase/                       # ── USER LAYER (Iteration 12) — server-only in marketing context ──
-    env.ts                        #   graceful accessor: isSupabaseConfigured (never throws → CI/preview build w/o env)
-    server.ts                     #   createServerClient (async cookies) — server actions + (account) pages ONLY;
-                                  #   NEVER imported by a marketing Server Component (breaks SSG — §2a of the design doc)
-    client.ts                     #   createBrowserClient — future reactive islands only; imported NOWHERE on / or /apps/*
-    middleware.ts                 #   updateSession: getClaims refresh + /account/* gate
-    database.types.ts             #   generated from the live project — regenerate after any migration
-  auth/
-    actions.ts                    #   'use server': signInWithGoogle, signOut, setBookmark (idempotent, rate-limited),
-                                  #   getSessionSummary, getBookmarkState — what the client islands hydrate from
-    bookmarks.ts                  #   server-only full-row reads for /account/bookmarks
 
 hooks/
   use-reduced-motion.ts  use-mouse.ts  use-scroll-progress.ts  use-media-query.ts
@@ -247,15 +222,7 @@ public/
   brand/                          # rehosted brand logo + favicons (Ignaite mark is code-gen: components/brand + lib/og-mark)
   app-ads.txt                     # ported from v1 (Play Store ad SDK requirement)
 
-middleware.ts                     # root middleware → updateSession; matcher scoped to /account/*, /auth/*, /sign-in
-                                  #   so the static directory pays ~0 per-request cost
-
-supabase/                         # USER-LAYER backend artifacts (project ref: jildtuofapktmsijgyyb)
-  migrations/0001_user_layer.sql  #   canonical DDL: profiles + bookmarks + admins + RLS + admin lock (applied live)
-  functions/delete-account/       #   Deno Edge Function (deployed): JWT-verified self-serve account deletion
-
 docs/
-  architecture-supabase-user-layer.md   # Iteration 12 design of record (write/read-model split, Phases 1–5)
   directory-playbook.md                 # the recurring content-routine playbook
 
 CLAUDE.md  README.md  Roadmap.md  BACKLOG.md  LICENSE
@@ -541,14 +508,6 @@ RESEND_API_KEY=             # required for the /contact server action
 CONTACT_TO_EMAIL=team@ignaite.app
 CONTACT_FROM_EMAIL=Ignaite <hello@ignaite.app>   # optional; falls back to onboarding@resend.dev
 NEXT_PUBLIC_SITE_URL=http://localhost:3000   # prod: https://ignaite.app
-
-# — Supabase user layer (Iteration 12, Phase 1: auth + bookmarks) —
-NEXT_PUBLIC_SUPABASE_URL=https://<ref>.supabase.co
-NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sb_publishable_…   # client-safe (2026 naming; replaces anon)
-# NO SUPABASE_SECRET_KEY in app env: the only Phase-1 privileged op (account deletion) runs in the
-# `delete-account` Supabase Edge Function, which receives SUPABASE_SERVICE_ROLE_KEY from the platform.
-# The layer degrades gracefully when these are unset (lib/supabase/env.ts) — the static directory is
-# never affected, so CI/preview builds pass without them.
 ```
 
 Vercel project env (production + preview):
@@ -557,8 +516,6 @@ Vercel project env (production + preview):
 - `CONTACT_TO_EMAIL`
 - `CONTACT_FROM_EMAIL` (optional)
 - `NEXT_PUBLIC_SITE_URL` = `https://ignaite.app`
-- `NEXT_PUBLIC_SUPABASE_URL` = `https://<ref>.supabase.co` (Supabase user layer)
-- `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` = `sb_publishable_…` (client-safe)
 
 Never log secret values. Never check secrets into the repo. If you find a leaked secret in history, alert the user and recommend rotation.
 
