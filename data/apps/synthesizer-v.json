@@ -1,0 +1,77 @@
+{
+  "slug": "synthesizer-v",
+  "name": "Synthesizer V",
+  "tagline": "AI singing-voice synthesizer that turns notes and lyrics into editable sung vocals.",
+  "description": "Synthesizer V Studio is Dreamtonics' vocal production software: enter notes and lyrics (or import MIDI) and a neural engine renders a sung performance you can shape with pitch controls, vocal modes, phoneme timing, and AI retakes. Voices are separately sold libraries built from licensed recordings of real singers, and each can sing cross-lingually in English, Japanese, Mandarin, Cantonese, Spanish, and Korean. The editor is a one-time purchase that runs standalone on Windows, macOS, and Linux or as a VST3/AU/AAX/ARA plugin, with trials for the editor and voices.",
+  "insight": "Grew out of Moresampler, a resampler for the freeware UTAU vocal synth written by Dreamtonics founder Kanru Hua.",
+  "category": "music",
+  "secondaryCategories": ["voice"],
+  "pricing": "paid",
+  "deployment": "local",
+  "vendor": "Dreamtonics",
+  "platforms": ["windows", "macos", "linux"],
+  "modelSupport": {
+    "kind": "self-contained",
+    "notes": "Proprietary neural singing engine; voice databases are bought separately and render locally."
+  },
+  "tags": ["singing-synthesis", "vocals", "daw-plugin", "midi", "cross-lingual"],
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://dreamtonics.com/synthesizerv/",
+      "primary": true
+    },
+    {
+      "kind": "docs",
+      "url": "https://sv2.docs.dreamtonics.com/en/"
+    }
+  ],
+  "addedAt": "2026-12-01",
+  "addedSeq": 1051,
+  "lastVerifiedAt": "2026-12-01",
+  "edge": "Renders sung vocals locally rather than in the cloud, with note-level control over pitch, timing, and tone that prompt-to-song generators can't match.",
+  "pros": [
+    "Highly realistic, expressive vocals",
+    "One-time license, no subscription",
+    "Runs as standalone app or DAW plugin",
+    "AI retakes for quick phrasing variations"
+  ],
+  "cons": [
+    "Most voices are sold separately",
+    "Steep learning curve for advanced editing",
+    "French and German still in beta",
+    "Needs notes and lyrics, not a text prompt"
+  ],
+  "bestFor": ["Music producers", "Songwriters", "Game and film composers"],
+  "alternatives": ["ace-studio", "kits-ai"],
+  "references": [
+    {
+      "title": "Dreamtonics Synthesizer V Studio 2 Pro",
+      "url": "https://www.soundonsound.com/reviews/dreamtonics-synthesizer-v-studio-2-pro",
+      "source": "Sound On Sound",
+      "kind": "review"
+    },
+    {
+      "title": "Synthesizer V Studio 2 Pro review: His master's voice",
+      "url": "https://en.audiofanzine.com/virtual-vocalist/dreamtonics/synthesizer-v-studio-2-pro/editorial/reviews/testing-synthesizer-v-studio-2-pro.html",
+      "source": "Audiofanzine",
+      "kind": "review"
+    },
+    {
+      "title": "Dreamtonics releases Synthesizer V Studio 2 Pro",
+      "url": "https://www.kvraudio.com/news/dreamtonics-releases-synthesizer-v-studio-2-pro-63333",
+      "source": "KVR Audio"
+    },
+    {
+      "title": "Synthesizer V",
+      "url": "https://en.wikipedia.org/wiki/Synthesizer_V",
+      "source": "Wikipedia"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "music-generation",
+      "level": "primary"
+    }
+  ]
+}

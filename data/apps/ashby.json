@@ -1,0 +1,77 @@
+{
+  "slug": "ashby",
+  "name": "Ashby",
+  "tagline": "All-in-one recruiting platform — ATS, CRM, scheduling, and analytics with built-in AI.",
+  "description": "Ashby combines an applicant tracking system, candidate CRM and sourcing, interview scheduling, and analytics in one product. Its AI features include application review against recruiter-set criteria, an AI Notetaker, an AI Interviewer add-on for async voice or video screens, natural-language report building, and an assistant that also runs in Slack. Customers include OpenAI, Shopify, Notion, and Ramp; Foundations plans start at $400/month for companies up to 100 employees.",
+  "insight": "Its founders met at PlanGrid, where CEO Benjamin Encz ran recruiting ops and hit ATS limits; Y Combinator W19 alum.",
+  "category": "hr",
+  "pricing": "paid",
+  "deployment": "cloud",
+  "vendor": "Ashby",
+  "platforms": ["web"],
+  "tags": ["ats", "recruiting", "talent-crm", "interview-scheduling", "recruiting-analytics"],
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://www.ashbyhq.com",
+      "primary": true
+    },
+    {
+      "kind": "pricing",
+      "url": "https://www.ashbyhq.com/pricing"
+    }
+  ],
+  "addedAt": "2026-12-01",
+  "addedSeq": 1053,
+  "lastVerifiedAt": "2026-12-01",
+  "edge": "Its analytics are deep enough that Ashby sells them standalone to teams on another ATS, and reviewers rate its reporting ahead of rival ATSs.",
+  "pros": [
+    "ATS, CRM, scheduling, analytics in one tool",
+    "Does not train AI on customer data",
+    "MCP server for Claude and ChatGPT",
+    "Fast-shipping AI feature roadmap"
+  ],
+  "cons": [
+    "No free tier or self-serve trial",
+    "AI Notetaker and Interviewer are paid add-ons",
+    "Heavy customization can intimidate beginners"
+  ],
+  "bestFor": ["Startups", "Scaling tech companies", "In-house recruiting teams"],
+  "alternatives": ["gem", "phenom", "goodtime", "metaview"],
+  "references": [
+    {
+      "title": "Ashby injects recruiting with a dose of AI",
+      "url": "https://techcrunch.com/2024/06/03/ashby-injects-recruiting-with-a-dose-of-ai",
+      "source": "TechCrunch",
+      "kind": "analysis"
+    },
+    {
+      "title": "With OpenAI and Shopify as customers, Ashby raises $50M Series D",
+      "url": "https://news.crunchbase.com/?p=92019",
+      "source": "Crunchbase News",
+      "kind": "analysis"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "resume-screening",
+      "level": "primary"
+    },
+    {
+      "id": "candidate-sourcing",
+      "level": "secondary"
+    },
+    {
+      "id": "calendar-scheduling",
+      "level": "secondary"
+    },
+    {
+      "id": "interview-assistance",
+      "level": "secondary"
+    },
+    {
+      "id": "data-analysis",
+      "level": "secondary"
+    }
+  ]
+}

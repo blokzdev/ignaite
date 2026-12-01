@@ -1,0 +1,80 @@
+{
+  "slug": "gptzero",
+  "name": "GPTZero",
+  "tagline": "AI-text detector with plagiarism checks and writing-process replay for educators and editors.",
+  "description": "GPTZero scores whether a passage was written by a person or an AI model, highlighting flagged sentences with a plain-language explanation of each. Alongside the detector it offers a plagiarism check, a hallucinated-citation checker, grammar and writing feedback, and a writing-replay view that shows how a document was typed. It plugs into Google Docs, Google Classroom, Canvas, and Chrome, and exposes an API; a free tier covers short scans, with paid plans adding higher monthly word limits.",
+  "insight": "Built by Princeton senior Edward Tian over winter break in 2023; Superhuman (formerly Grammarly) agreed to acquire it in June 2026.",
+  "category": "writing",
+  "secondaryCategories": ["education"],
+  "pricing": "freemium",
+  "deployment": "cloud",
+  "vendor": "GPTZero (Superhuman)",
+  "platforms": ["web", "browser-extension", "api"],
+  "modelSupport": {
+    "kind": "self-contained",
+    "notes": "Proprietary detection models; no model picker or BYO key."
+  },
+  "tags": ["ai-detection", "academic-integrity", "plagiarism", "authorship"],
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://gptzero.me",
+      "primary": true
+    },
+    {
+      "kind": "pricing",
+      "url": "https://gptzero.me/pricing"
+    }
+  ],
+  "addedAt": "2026-12-01",
+  "addedSeq": 1050,
+  "lastVerifiedAt": "2026-12-01",
+  "edge": "Goes beyond a single AI score: sentence-level explanations, writing replay, and classroom integrations give teachers evidence to discuss, not just a verdict.",
+  "pros": [
+    "Sentence-level highlighting with explanations",
+    "Writing replay shows how text was typed",
+    "Classroom, Canvas, and Docs integrations",
+    "Free tier and developer API"
+  ],
+  "cons": [
+    "False positives on human writing still occur",
+    "Edited AI text can slip past it",
+    "Short passages give unreliable scores",
+    "Monthly word caps on every plan"
+  ],
+  "bestFor": ["Teachers", "Universities", "Editors and publishers"],
+  "alternatives": ["grammarly", "quillbot", "sapling"],
+  "references": [
+    {
+      "title": "GPTZero review: A feature-packed AI detector with advanced scanning",
+      "url": "https://www.pcworld.com/article/3278225/gptzero-review.html",
+      "source": "PCWorld",
+      "kind": "review"
+    },
+    {
+      "title": "Superhuman, formerly Grammarly, acquires AI detector GPTZero",
+      "url": "https://betakit.com/superhuman-formerly-grammarly-acquires-ai-detector-gptzero/",
+      "source": "BetaKit"
+    },
+    {
+      "title": "GPTZero, a profitable AI detection startup, raises $10M Series A",
+      "url": "https://techcrunch.com/2024/06/13/gptzero-profitable-ai-detection-startup-10m-series-a",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "GPTZero",
+      "url": "https://en.wikipedia.org/wiki/GPTZero",
+      "source": "Wikipedia"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "text-classification",
+      "level": "primary"
+    },
+    {
+      "id": "text-editing",
+      "level": "secondary"
+    }
+  ]
+}

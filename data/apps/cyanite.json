@@ -1,0 +1,86 @@
+{
+  "slug": "cyanite",
+  "name": "Cyanite",
+  "tagline": "AI music tagging and sound-based search for music catalogs.",
+  "description": "Cyanite analyzes audio files to auto-tag genre, mood, instruments, tempo, and lyric themes and to write natural-language track descriptions. Catalog owners then search by reference track (similarity search), by free-text prompt, or conversationally, through a web app, a REST API, or integrations with music CMSs. The company says it has tagged 40M+ songs for 200+ clients, including BMG, Warner Chappell, and Epidemic Sound.",
+  "insight": "Signed BMG in 2022 to auto-tag its ~3M-track catalog, then acquired German sample-search startup aptone in 2023.",
+  "category": "music",
+  "pricing": "freemium",
+  "deployment": "cloud",
+  "vendor": "Cyanite",
+  "platforms": ["web", "api"],
+  "modelSupport": {
+    "kind": "self-contained",
+    "notes": "In-house audio analysis models (no third-party LLM dependency), hosted on EU servers."
+  },
+  "tags": ["music-tagging", "music-search", "sync-licensing", "metadata", "catalog"],
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://cyanite.ai",
+      "primary": true
+    },
+    {
+      "kind": "docs",
+      "url": "https://api-docs.cyanite.ai"
+    },
+    {
+      "kind": "pricing",
+      "url": "https://pricing.cyanite.app"
+    }
+  ],
+  "addedAt": "2026-12-01",
+  "addedSeq": 1052,
+  "lastVerifiedAt": "2026-12-01",
+  "edge": "Reads the audio itself rather than listening data or text metadata, and plugs natively into sync CMSs like Synchtank, Harvest Media, and DISCO.",
+  "pros": [
+    "Tags at 10-second segment granularity",
+    "API usable from any free account",
+    "Similarity search from reference tracks",
+    "EU-hosted, GDPR-compliant servers"
+  ],
+  "cons": [
+    "Free tier limited to 5 songs a month",
+    "Business pricing is quote/calculator based",
+    "No independent accuracy benchmarks"
+  ],
+  "bestFor": [
+    "Music publishers",
+    "Production music libraries",
+    "Sync teams",
+    "Music-tech platforms"
+  ],
+  "references": [
+    {
+      "title": "Germany's Cyanite tunes in with €800,000",
+      "url": "https://tech.eu/2022/08/08/germanys-cyanite-tunes-in-with-eur800000-to-connect-everyone-with-the-right-music-at-the-right-time/",
+      "source": "Tech.eu",
+      "kind": "analysis"
+    },
+    {
+      "title": "Cyanite signs up BMG to use AI tagging across entire catalog",
+      "url": "https://europeanbusinessmagazine.com/cyanite-signs-up-bmg-to-use-ai-tagging-across-entire-catalog/",
+      "source": "European Business Magazine",
+      "kind": "analysis"
+    },
+    {
+      "title": "Music tech startup Cyanite acquires sample management platform aptone",
+      "url": "https://www.musicbusinessworldwide.com/music-tech-startup-cyanite-acquires-ai-powered-sample-management-platform-aptone/",
+      "source": "Music Business Worldwide",
+      "kind": "analysis"
+    },
+    {
+      "title": "Cyanite launches Tagging 2.0 AI music upgrade",
+      "url": "https://www.musicweek.com/digital/read/cyanite-launches-tagging-2-0-ai-music-upgrade/094771",
+      "source": "Music Week",
+      "kind": "analysis"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "recommendation",
+      "level": "primary",
+      "note": "Sound-based similarity search over a catalog"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "litmaps",
+  "name": "Litmaps",
+  "tagline": "Literature discovery that turns citation networks into interactive visual maps.",
+  "description": "Litmaps helps researchers find and track academic literature by mapping how papers cite one another. Start from a seed paper or an imported reference library and its Discover search surfaces the most relevant connected work, plotted on a visual \"Litmap\" where each dot is a paper and lines show citations; maps can be shared with colleagues and advisors. Monitoring alerts flag new papers on a topic, and references move in and out via BibTeX or Zotero sync, drawing on a database of roughly 270 million works.",
+  "insight": "Acquired rival citation-mapping tool ResearchRabbit in May 2025, alongside a US$1M round led by Scholarly Angels.",
+  "category": "research-platform",
+  "pricing": "freemium",
+  "deployment": "cloud",
+  "vendor": "Litmaps",
+  "platforms": ["web"],
+  "modelSupport": {
+    "kind": "model-agnostic",
+    "notes": "Citation-network discovery engine; where LLMs are used, references are checked against its own research database."
+  },
+  "tags": ["literature-review", "citation-mapping", "research", "academia", "discovery"],
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://www.litmaps.com",
+      "primary": true
+    },
+    {
+      "kind": "pricing",
+      "url": "https://www.litmaps.com/pricing"
+    },
+    {
+      "kind": "docs",
+      "url": "https://docs.litmaps.com"
+    }
+  ],
+  "addedAt": "2026-12-01",
+  "addedSeq": 1056,
+  "lastVerifiedAt": "2026-12-01",
+  "edge": "Combines seed-paper citation maps with ongoing new-paper alerts, so a literature map keeps updating as a field moves.",
+  "pros": [
+    "Visual citation maps from seed papers",
+    "Discover search across many inputs",
+    "Automatic alerts for new papers",
+    "BibTeX import/export and Zotero sync",
+    "Shareable maps for advisors and teams"
+  ],
+  "cons": ["Free tier capped at 100 articles", "Not a full-text reading or chat tool", "Web-only"],
+  "bestFor": ["Graduate students", "Academic researchers", "Research labs"],
+  "alternatives": ["researchrabbit", "connected-papers", "elicit", "semantic-scholar"],
+  "references": [
+    {
+      "title": "Litmaps' tech transforms traditional methods for academic discovery",
+      "url": "https://www.auckland.ac.nz/en/news/2025/07/15/litmaps-tech-transforms-traditional-methods-for-academic-discovery.html",
+      "source": "University of Auckland",
+      "kind": "interview"
+    },
+    {
+      "title": "Litmaps acquires ResearchRabbit, raises $1 million for AI",
+      "url": "https://channellife.news/story/litmaps-acquires-researchrabbit-raises-1-million-for-ai",
+      "source": "ChannelLife",
+      "kind": "analysis"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "literature-search",
+      "level": "primary"
+    },
+    {
+      "id": "knowledge-graph",
+      "level": "secondary"
+    },
+    {
+      "id": "recommendation",
+      "level": "secondary"
+    }
+  ]
+}
