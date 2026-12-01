@@ -1,0 +1,59 @@
+{
+  "slug": "raindrop",
+  "name": "Raindrop",
+  "tagline": "Production monitoring that surfaces silent failures in AI agents.",
+  "description": "Traces agent runs in production and flags silent failures — wrong answers, forgotten context, tool loops, frustrated users — grouping them into issues. Teams describe behaviors in plain language as custom Signals, track their rates over time, and get Slack alerts when they spike.",
+  "insight": "Its $15M seed was led by Lightspeed with founders of Replit, Cognition and Notion; a CRV-led Series A took total funding to $50M.",
+  "category": "observability",
+  "pricing": "freemium",
+  "deployment": "cloud",
+  "vendor": "Raindrop",
+  "platforms": ["web", "api"],
+  "modelSupport": {
+    "kind": "model-agnostic"
+  },
+  "accentColor": "#3B82F6",
+  "tags": ["agent-monitoring", "issue-detection", "alerts", "opentelemetry"],
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://www.raindrop.ai",
+      "primary": true
+    },
+    {
+      "kind": "docs",
+      "url": "https://docs.raindrop.ai"
+    }
+  ],
+  "edge": "Built around catching agent misbehavior in live user traffic via natural-language Signals, rather than offline evals or raw trace browsing.",
+  "pros": [
+    "Plain-language custom Signals as metrics",
+    "Slack alerts on signal thresholds",
+    "SDKs for TypeScript, Python, Go, browser",
+    "Accepts OpenTelemetry traces (OTLP/HTTP)",
+    "Free Hobby tier, no credit card"
+  ],
+  "cons": [
+    "Free tier capped at 1,000 events/month",
+    "Pro starts at $299/month plus usage",
+    "No self-hosted option advertised",
+    "Simulations still in early access"
+  ],
+  "bestFor": ["AI product teams", "Agent startups", "Consumer AI apps"],
+  "capabilities": [
+    { "id": "llm-observability", "level": "primary" },
+    { "id": "eval-suite", "level": "secondary" }
+  ],
+  "alternatives": ["langsmith", "langfuse", "braintrust", "arize-phoenix"],
+  "references": [
+    {
+      "title": "Raindrop hits $50m in funding to catch AI agents failing in production",
+      "url": "https://thenextweb.com/news/raindrop-series-a-50m-crv-agent-failures-simulations",
+      "source": "The Next Web",
+      "kind": "analysis"
+    }
+  ],
+  "addedAt": "2026-12-01",
+  "addedSeq": 1046,
+  "lastVerifiedAt": "2026-12-01"
+}
