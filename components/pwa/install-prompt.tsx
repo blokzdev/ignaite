@@ -1,6 +1,6 @@
 "use client";
 import { useEffect } from "react";
-import { AnimatePresence, motion } from "motion/react";
+import { AnimatePresence, motion, type PanInfo } from "motion/react";
 import { Share, X } from "lucide-react";
 import { BrandMark } from "@/components/brand/brand-logo";
 import { Button } from "@/components/ui/button";
@@ -38,14 +38,29 @@ export function InstallPrompt() {
         transition: { type: "spring" as const, stiffness: 380, damping: 32 },
       };
 
+  // Swipe down to dismiss on touch. Reduced motion keeps the plain fade, no drag.
+  const dragProps = reduced
+    ? {}
+    : {
+        drag: "y" as const,
+        dragConstraints: { top: 0, bottom: 0 },
+        dragElastic: { top: 0, bottom: 0.6 },
+        onDragEnd: (_: unknown, info: PanInfo) => {
+          if (info.offset.y > 56 || info.velocity.y > 500) dismiss();
+        },
+      };
+
   return (
     <AnimatePresence>
       {mode && (
         <motion.div
           {...motionProps}
+          {...dragProps}
           role="dialog"
           aria-label={`Install ${brand.name}`}
-          className="fixed bottom-0 left-1/2 z-50 w-full max-w-sm -translate-x-1/2 px-4 pb-[calc(1rem+env(safe-area-inset-bottom))] sm:max-w-md md:right-4 md:left-auto md:translate-x-0"
+          // On mobile app-detail pages the fixed action bar (it sets
+          // html[data-detail-actionbar]) would cover the prompt — lift it clear.
+          className="fixed bottom-0 left-1/2 z-50 w-full max-w-sm -translate-x-1/2 px-4 pb-[calc(1rem+env(safe-area-inset-bottom))] max-sm:in-data-[detail-actionbar=true]:pb-[calc(5.25rem+env(safe-area-inset-bottom))] sm:max-w-md md:right-4 md:left-auto md:translate-x-0"
         >
           <div className="relative flex items-start gap-4 rounded-2xl bg-[var(--color-surface)] p-4 shadow-[0_18px_50px_-12px_rgba(0,0,0,0.7)] ring-1 ring-white/[0.08]">
             <span

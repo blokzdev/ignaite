@@ -1,5 +1,6 @@
 "use client";
 import { useCallback, useEffect, useState } from "react";
+import { INSTALLABLE_EVENT, INSTALLED_KEY, INSTALL_EVENT_KEY } from "@/lib/pwa-install";
 
 // The platform `beforeinstallprompt` event isn't in the DOM lib types yet.
 interface BeforeInstallPromptEvent extends Event {
@@ -12,6 +13,7 @@ export type InstallMode = "install" | "ios" | null;
 
 const DISMISS_KEY = "ignaite:pwa-dismissed";
 const DISMISS_TTL_MS = 30 * 24 * 60 * 60 * 1000; // re-eligible after ~30 days
+const REVEAL_DELAY_MS = 3000;
 
 export function isStandalone(): boolean {
   if (typeof window === "undefined") return false;
@@ -51,14 +53,30 @@ export function useInstallPrompt() {
   const [deferred, setDeferred] = useState<BeforeInstallPromptEvent | null>(null);
 
   useEffect(() => {
-    if (isStandalone() || recentlyDismissed()) return;
+    const w = window as unknown as Record<string, unknown>;
+    if (isStandalone() || recentlyDismissed() || w[INSTALLED_KEY]) return;
 
+    // Reveal after the page settles rather than flashing in with first paint.
+    let revealTimer: ReturnType<typeof setTimeout> | undefined;
+    const capture = (event: BeforeInstallPromptEvent | null) => {
+      if (!event) return;
+      setDeferred(event);
+      if (revealTimer) return;
+      revealTimer = setTimeout(() => setMode((current) => current ?? "install"), REVEAL_DELAY_MS);
+    };
+
+    // The early-capture script in the root layout usually wins the race and
+    // stashes the event before hydration (see lib/pwa-install.ts).
+    capture((w[INSTALL_EVENT_KEY] as BeforeInstallPromptEvent | null | undefined) ?? null);
+
+    const onInstallable = () =>
+      capture((w[INSTALL_EVENT_KEY] as BeforeInstallPromptEvent | null | undefined) ?? null);
+
+    // Fallback if the inline script didn't run: suppress Chrome's native
+    // mini-infobar so our bottom banner is the only install affordance.
     const onBeforeInstall = (event: Event) => {
-      // Suppress Chrome's native mini-infobar so our bottom banner is the only
-      // install affordance the user sees.
       event.preventDefault();
-      setDeferred(event as BeforeInstallPromptEvent);
-      setMode("install");
+      capture(event as BeforeInstallPromptEvent);
     };
 
     const onInstalled = () => {
@@ -68,10 +86,12 @@ export function useInstallPrompt() {
       } catch {
         /* storage may be unavailable (private mode) — non-fatal */
       }
+      if (revealTimer) clearTimeout(revealTimer);
       setMode(null);
       setDeferred(null);
     };
 
+    window.addEventListener(INSTALLABLE_EVENT, onInstallable);
     window.addEventListener("beforeinstallprompt", onBeforeInstall);
     window.addEventListener("appinstalled", onInstalled);
 
@@ -83,9 +103,11 @@ export function useInstallPrompt() {
     }
 
     return () => {
+      window.removeEventListener(INSTALLABLE_EVENT, onInstallable);
       window.removeEventListener("beforeinstallprompt", onBeforeInstall);
       window.removeEventListener("appinstalled", onInstalled);
       if (iosTimer) clearTimeout(iosTimer);
+      if (revealTimer) clearTimeout(revealTimer);
     };
   }, []);
 
@@ -94,6 +116,7 @@ export function useInstallPrompt() {
     await deferred.prompt();
     await deferred.userChoice;
     // Whatever the outcome, the event is single-use — clear the banner.
+    (window as unknown as Record<string, unknown>)[INSTALL_EVENT_KEY] = null;
     setDeferred(null);
     setMode(null);
   }, [deferred]);

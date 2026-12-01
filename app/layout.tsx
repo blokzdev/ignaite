@@ -10,6 +10,7 @@ import { ReducedMotionProvider } from "@/components/effects/reduced-motion-provi
 import { PwaProvider } from "@/components/pwa/pwa-provider";
 import { JsonLd } from "@/components/seo/json-ld";
 import { brand } from "@/data/brand";
+import { INSTALL_CAPTURE_SCRIPT } from "@/lib/pwa-install";
 import { buildMetadata, siteUrl } from "@/lib/seo";
 import "./globals.css";
 
@@ -44,6 +45,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       data-motion="full"
       suppressHydrationWarning
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: INSTALL_CAPTURE_SCRIPT }} />
+      </head>
       <body className="font-sans antialiased">
         <a
           href="#main"
