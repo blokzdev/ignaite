@@ -1,0 +1,54 @@
+{
+  "slug": "remini",
+  "name": "Remini",
+  "tagline": "AI photo and video enhancer for restoring blurry and old images.",
+  "description": "A consumer app that sharpens blurry, low-resolution, and old photos and videos with AI enhancement, alongside AI-generated portrait and avatar packs. Free to try with usage limits and watermarks, with weekly Lite and Pro subscriptions unlocking more.",
+  "insight": "Bending Spoons' first-ever acquisition, bought from a Chinese developer in 2021; downloads hit 23M in a single month in mid-2023.",
+  "category": "image-gen",
+  "pricing": "freemium",
+  "deployment": "cloud",
+  "vendor": "Bending Spoons",
+  "platforms": ["ios", "android", "web"],
+  "modelSupport": {
+    "kind": "single-model",
+    "notes": "Proprietary enhancement models run on Bending Spoons infrastructure."
+  },
+  "accentColor": "#8B5CF6",
+  "tags": ["photo-enhancement", "restoration", "mobile", "avatars"],
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://remini.ai",
+      "primary": true
+    }
+  ],
+  "edge": "One-tap face-focused enhancement on mobile that rescues old and blurry personal photos without any editing skill.",
+  "pros": [
+    "One-tap enhancement, no skills needed",
+    "Restores old and blurry photos",
+    "Enhances video as well as photos",
+    "Available on iOS, Android, and web"
+  ],
+  "cons": [
+    "Free tier has limits and watermarks",
+    "Weekly subscriptions add up quickly",
+    "Can over-smooth or alter faces"
+  ],
+  "bestFor": ["Casual mobile users", "Family photo archivists", "Social media creators"],
+  "capabilities": [
+    { "id": "image-upscaling", "level": "primary" },
+    { "id": "avatar-generation", "level": "secondary" }
+  ],
+  "alternatives": ["topaz-labs", "magnific", "photoroom"],
+  "references": [
+    {
+      "title": "The Company Squeezing Money From Apps You Used to Love",
+      "url": "https://appfigures.com/resources/insights/the-company-squeezing-money-from-apps-you-used-to-love",
+      "source": "Appfigures",
+      "kind": "analysis"
+    }
+  ],
+  "addedAt": "2026-12-01",
+  "addedSeq": 1047,
+  "lastVerifiedAt": "2026-12-01"
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "anyword",
+  "name": "Anyword",
+  "tagline": "AI copywriting platform that scores marketing copy before it ships.",
+  "description": "Generates ad, email, landing-page, and social copy and attaches a Predictive Scoring estimate to each variant, so marketers can pick the likeliest performer before launch. Brand-voice profiles keep output on-message, and higher tiers train custom models on a company's own performance data.",
+  "insight": "Began in 2013 as Keywee, a publisher audience-targeting startup, and rebranded as Anyword in 2021 after pivoting to AI copy.",
+  "category": "marketing",
+  "pricing": "paid",
+  "deployment": "cloud",
+  "vendor": "Keywee Inc.",
+  "platforms": ["web", "browser-extension", "api"],
+  "modelSupport": {
+    "kind": "multi-model",
+    "notes": "Vendor does not name underlying LLMs; Business/Enterprise add custom-built and private models."
+  },
+  "accentColor": "#5B3CF5",
+  "tags": ["copywriting", "predictive-scoring", "brand-voice", "ads"],
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://anyword.com",
+      "primary": true
+    },
+    {
+      "kind": "pricing",
+      "url": "https://anyword.com/pricing"
+    }
+  ],
+  "edge": "Ranks generated copy variants with a predicted performance score, which most AI copywriters lack — useful for picking ad and email winners pre-launch.",
+  "pros": [
+    "Predictive Scoring on every variant",
+    "Brand-voice profiles",
+    "Chrome extension on all plans",
+    "Can learn from your ad performance data"
+  ],
+  "cons": [
+    "No free plan, only a 7-day trial",
+    "Scores are estimates, not guarantees",
+    "API and custom integrations are enterprise-tier",
+    "Monthly prediction caps on lower plans"
+  ],
+  "bestFor": ["Performance marketers", "Growth teams", "Marketing agencies"],
+  "capabilities": [
+    { "id": "ad-creative-generation", "level": "primary" },
+    { "id": "long-form-writing", "level": "secondary" }
+  ],
+  "alternatives": ["jasper", "copy-ai", "writesonic", "typeface"],
+  "references": [
+    {
+      "title": "Anyword Review: A Data-Backed Take on AI Copywriting",
+      "url": "https://www.rivalflow.com/blog/anyword-review-data-backed-ai-copywriting-tool",
+      "source": "RivalFlow",
+      "kind": "review"
+    }
+  ],
+  "addedAt": "2026-12-01",
+  "addedSeq": 1049,
+  "lastVerifiedAt": "2026-12-01"
+}

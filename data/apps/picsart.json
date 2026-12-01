@@ -1,0 +1,68 @@
+{
+  "slug": "picsart",
+  "name": "Picsart",
+  "tagline": "AI photo and video editor with multi-model image and video generation.",
+  "description": "A creative editing platform that pairs classic photo and video editing — background and object removal, one-tap enhancement, upscaling, reframing — with image, video, music, and voice generation from third-party models like Seedream, Kling, Flux, and ElevenLabs. Also ships creative AI agents, a developer API, and an MCP integration.",
+  "insight": "Founded in Yerevan, Armenia in 2011; became a unicorn in 2021 after a $130M Series C led by SoftBank Vision Fund 2.",
+  "category": "image-gen",
+  "secondaryCategories": ["design"],
+  "pricing": "freemium",
+  "deployment": "cloud",
+  "vendor": "Picsart",
+  "platforms": ["web", "ios", "android", "windows", "api"],
+  "modelSupport": {
+    "kind": "multi-model",
+    "models": ["Seedream", "Flux", "Kling", "Ideogram", "Recraft"],
+    "notes": "Aggregates third-party image, video, music, and voice models alongside its own editing tools."
+  },
+  "accentColor": "#C209C1",
+  "tags": ["photo-editing", "video-editing", "mobile", "multi-model", "creators"],
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://picsart.com",
+      "primary": true
+    },
+    {
+      "kind": "pricing",
+      "url": "https://picsart.com/pricing"
+    },
+    {
+      "kind": "docs",
+      "url": "https://picsart.io"
+    }
+  ],
+  "edge": "Puts many leading image and video generation models inside a full mobile-first editor, so generation and retouching happen in one app.",
+  "pros": [
+    "Many frontier gen models in one app",
+    "Full editor on mobile, web, and Windows",
+    "Background and object removal built in",
+    "Developer API and MCP integration"
+  ],
+  "cons": [
+    "Best AI features gated behind Pro/Ultra",
+    "Credit-based limits on generation",
+    "Busy interface for simple edits"
+  ],
+  "bestFor": ["Social media creators", "Small businesses", "Mobile-first editors"],
+  "capabilities": [
+    { "id": "image-editing", "level": "primary" },
+    { "id": "text-to-image", "level": "primary" },
+    { "id": "background-removal", "level": "secondary" },
+    { "id": "image-upscaling", "level": "secondary" },
+    { "id": "text-to-video", "level": "secondary" },
+    { "id": "video-editing", "level": "secondary" }
+  ],
+  "alternatives": ["canva", "adobe-express", "freepik", "photoroom"],
+  "references": [
+    {
+      "title": "Picsart",
+      "url": "https://en.wikipedia.org/wiki/Picsart",
+      "source": "Wikipedia",
+      "kind": "guide"
+    }
+  ],
+  "addedAt": "2026-12-01",
+  "addedSeq": 1048,
+  "lastVerifiedAt": "2026-12-01"
+}
