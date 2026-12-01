@@ -1,0 +1,46 @@
+{
+  "slug": "matterport",
+  "name": "Matterport",
+  "tagline": "3D digital twins of real properties, with AI defurnishing and listing descriptions.",
+  "description": "Matterport turns scans from a phone, 360 camera, or its Pro cameras into navigable 3D digital twins of homes and buildings. Its AI Property Intelligence labels rooms and pulls dimensions from the model, defurnish removes furniture from captured spaces, and generated listing descriptions draw on the 3D data. Plans run from free to enterprise, used across property marketing, facilities, and construction.",
+  "category": "real-estate",
+  "pricing": "freemium",
+  "deployment": "cloud",
+  "vendor": "CoStar Group",
+  "platforms": ["web", "ios", "android"],
+  "insight": "CoStar Group, owner of Homes.com and LoopNet, closed its acquisition of Matterport in February 2025.",
+  "tags": ["digital-twin", "3d-tours", "property-marketing", "computer-vision"],
+  "links": [{ "kind": "website", "url": "https://matterport.com", "primary": true }],
+  "addedAt": "2026-12-01",
+  "addedSeq": 1045,
+  "lastVerifiedAt": "2026-12-01",
+  "edge": "Its AI works on a full 3D capture of the property rather than flat photos, so room labels, measurements, and copy come from real geometry.",
+  "pros": [
+    "Captures with an ordinary smartphone",
+    "Auto room labels and dimensions",
+    "AI defurnish for empty-room views",
+    "Free plan to get started"
+  ],
+  "cons": [
+    "Best results need pricier capture gear",
+    "Active-space limits on lower plans",
+    "AI feature access varies by plan"
+  ],
+  "bestFor": ["Real estate agents", "Property managers", "AEC teams"],
+  "alternatives": ["collov-ai", "restb-ai"],
+  "references": [
+    {
+      "title": "CoStar closes purchase of Matterport",
+      "url": "https://housingwire.com/articles/costar-closes-purchase-of-matterport",
+      "source": "HousingWire",
+      "kind": "analysis"
+    },
+    {
+      "title": "Matterport introduces AI tools for property photos and descriptions",
+      "url": "https://housingwire.com/articles/matterport-ai-defurnish-photos-property-descriptions",
+      "source": "HousingWire",
+      "kind": "analysis"
+    }
+  ],
+  "accentColor": "#FF3158"
+}
