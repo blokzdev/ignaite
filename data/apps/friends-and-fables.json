@@ -1,0 +1,74 @@
+{
+  "slug": "friends-and-fables",
+  "name": "Friends & Fables",
+  "tagline": "AI game master for D&D 5e-inspired tabletop RPG campaigns with friends.",
+  "description": "Friends & Fables is a generative tabletop roleplaying platform where an AI game master named Franz runs campaigns inspired by Dungeons & Dragons 5th Edition. Parties of up to six play together with turn-based combat on battlemaps, dice rolls, and long-term campaign memory, while Franz narrates with text-to-speech and generates images of characters, locations, and items. Creators can build their own worlds with map makers, character generators, lore, and hand-made quests, or play public worlds from the community.",
+  "insight": "Began in March 2023 as Franz, an AI game-master Discord bot built by two indie developers, before becoming a standalone platform.",
+  "category": "gaming",
+  "pricing": "freemium",
+  "deployment": "cloud",
+  "vendor": "Friends & Fables",
+  "platforms": ["web"],
+  "modelSupport": {
+    "kind": "multi-model",
+    "notes": "Franz orchestrates multiple specialized LLMs; the underlying models aren't publicly named."
+  },
+  "tags": ["rpg", "dungeons-and-dragons", "game-master", "multiplayer", "storytelling"],
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://fables.gg",
+      "primary": true
+    },
+    {
+      "kind": "pricing",
+      "url": "https://fables.gg/pricing"
+    }
+  ],
+  "addedAt": "2026-12-01",
+  "addedSeq": 1055,
+  "lastVerifiedAt": "2026-12-01",
+  "edge": "Pairs an AI narrator with real 5e-style mechanics — battlemaps, initiative, and dice rolls — where most AI story apps are freeform text.",
+  "pros": [
+    "Multiplayer parties of up to six",
+    "Tactical turn-based combat on battlemaps",
+    "World-building tools and community worlds",
+    "Narrated voiceover and image generation",
+    "Free tier with daily turns"
+  ],
+  "cons": [
+    "Only supports D&D-like rule systems",
+    "Memory can slip in long campaigns",
+    "Interface has a learning curve",
+    "Free tier capped at 25 turns a day"
+  ],
+  "bestFor": [
+    "Tabletop RPG players",
+    "Groups without a human DM",
+    "Solo D&D fans",
+    "Worldbuilders"
+  ],
+  "alternatives": ["ai-dungeon", "hidden-door", "novelai", "character-ai"],
+  "references": [
+    {
+      "title": "Friends & Fables Review",
+      "url": "https://dreamgen.com/blog/articles/friends-and-fables-review",
+      "source": "DreamGen",
+      "kind": "review"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "roleplay-characters",
+      "level": "primary"
+    },
+    {
+      "id": "text-to-speech",
+      "level": "secondary"
+    },
+    {
+      "id": "text-to-image",
+      "level": "secondary"
+    }
+  ]
+}

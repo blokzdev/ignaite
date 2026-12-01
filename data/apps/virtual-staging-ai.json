@@ -1,0 +1,86 @@
+{
+  "slug": "virtual-staging-ai",
+  "name": "Virtual Staging AI",
+  "tagline": "One-click AI virtual staging that furnishes or empties real estate listing photos.",
+  "description": "Virtual Staging AI adds furniture to photos of empty rooms, or removes existing furniture, for real estate listings. Users pick a room type and one of 50+ design styles, get a staged image in roughly 10–15 seconds, and can re-render without limit. Plans start at $16/month for six photos, and API access comes with the Enterprise plan.",
+  "insight": "Started by two Harvard students in 2023 and acquired by Zillow Group in October 2024; the standalone site kept running.",
+  "category": "real-estate",
+  "pricing": "paid",
+  "deployment": "cloud",
+  "vendor": "Zillow Group",
+  "platforms": ["web", "api"],
+  "modelSupport": {
+    "kind": "self-contained",
+    "notes": "Proprietary staging model that reads room geometry (floor, walls, doors, windows) before placing furniture."
+  },
+  "tags": ["virtual-staging", "real-estate", "listing-photos", "interior-design"],
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://www.virtualstagingai.app",
+      "primary": true
+    },
+    {
+      "kind": "pricing",
+      "url": "https://www.virtualstagingai.app/prices"
+    },
+    {
+      "kind": "docs",
+      "url": "https://virtual-staging-ai.gitbook.io/docs/"
+    }
+  ],
+  "addedAt": "2026-12-01",
+  "addedSeq": 1054,
+  "lastVerifiedAt": "2026-12-01",
+  "edge": "Keeps the room's layout intact by mapping its structure first, avoiding the phantom doors and windows general image generators add to listings.",
+  "pros": [
+    "Unlimited re-renders on every plan",
+    "Furniture removal included",
+    "No watermark on paid plans",
+    "Low per-photo cost on higher tiers"
+  ],
+  "cons": [
+    "No ongoing free tier, just a one-image trial",
+    "API limited to the Enterprise plan",
+    "Monthly photo caps per plan",
+    "Some renders showed skewed perspective"
+  ],
+  "bestFor": ["Real estate agents", "Real estate photographers", "Brokerages"],
+  "alternatives": ["collov-ai", "saleswise"],
+  "references": [
+    {
+      "title": "Virtual Staging AI helps Realtors digitally furnish rooms within seconds",
+      "url": "https://techcrunch.com/2024/02/23/virtual-staging-ai-helps-realtors-digitally-furnish-rooms-within-seconds",
+      "source": "TechCrunch",
+      "kind": "analysis"
+    },
+    {
+      "title": "Virtual Staging AI ensures you'll never market an empty room again",
+      "url": "https://www.inman.com/2023/05/19/virtual-staging-ai-ensures-youll-never-market-an-empty-room-again-tech-review/",
+      "source": "Inman",
+      "kind": "review"
+    },
+    {
+      "title": "Zillow Group acquires VSAI, a virtual staging tool",
+      "url": "https://www.geekwire.com/2024/zillow-group-acquires-vsai-a-virtual-staging-tool-that-adds-furniture-to-real-estate-listings/",
+      "source": "GeekWire",
+      "kind": "analysis"
+    },
+    {
+      "title": "Super App stronger, Zillow acquires Virtual Staging AI",
+      "url": "https://inman.com/2024/10/09/super-app-stronger-zillow-acquires-virtual-staging-ai",
+      "source": "Inman",
+      "kind": "analysis"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "virtual-staging",
+      "level": "primary"
+    },
+    {
+      "id": "image-editing",
+      "level": "secondary"
+    }
+  ]
+}
