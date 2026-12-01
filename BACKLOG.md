@@ -44,35 +44,6 @@ Things that would make the site feel more "us" before the world sees it.
 
 Anything in this section is explicitly safe to defer to after v2 goes live.
 
-### Platform: accounts, user layer & admin (Iteration 12)
-
-> Design of record: `docs/architecture-supabase-user-layer.md`. Git stays the source of truth;
-> Supabase adds the user-native layer + a derived read model. These **[user]** items gate Phase 1
-> (auth + bookmarks) implementation — hand them back and Phase 1 ships end-to-end.
-
-- [x] **[user]** ~~Sign off on the dependency add: `@supabase/supabase-js` + `@supabase/ssr`~~ — done
-      in #370 (~59 KB gz combined, server-side only; verified absent from `/` and `/apps/*` chunks).
-- [x] **[user]** ~~Create a Supabase project~~ — done: project `ignaite` (ref `jildtuofapktmsijgyyb`)
-      in Blokz Team, us-east-1, $0/mo. URL + publishable key wired; no secret key needed in the app
-      (the delete-account Edge Function uses the platform-injected service-role key).
-- [ ] **[user] [verify]** Confirm the project's JWT signing key is **asymmetric** (RS256/ES256) so
-      middleware `getClaims()` verifies locally (network-free). Projects created after 2025-10-01
-      default to this; older ones migrate under Auth → JWT Keys. Symmetric still works (one verify
-      round-trip per protected request) — migrate before launch.
-- [ ] **[user]** Create a Google Cloud OAuth **Web** client. Authorized redirect URI = **Supabase's**
-      `https://<ref>.supabase.co/auth/v1/callback` (NOT the app's `/auth/callback` — the #1 "login does
-      nothing" bug). Paste Client ID + Secret into Supabase → Auth → Providers → Google; set Site URL +
-      the redirect allow-list (incl. the `*-<team>.vercel.app/auth/callback` preview wildcard); publish
-      the consent screen.
-- [ ] **[user]** Add the three Supabase env vars to `.env.local` + Vercel (prod + preview) — editing
-      `.env*` is a §11 action. `SUPABASE_SECRET_KEY` is server-only, never `NEXT_PUBLIC_`.
-- [ ] **[user]** After first sign-in, run the one-line `admins` seed for `ganesh575@gmail.com` (UID from
-      `auth.users`) so the admin lock resolves.
-- [ ] **[verify]** Phase-2 CSP: only if a **browser** Supabase client is ever introduced, extend
-      `next.config.ts` `connect-src` with `https://<ref>.supabase.co` (+ `wss://…` for realtime) or
-      auth/data calls fail **silently**. Phase 1 is server→Supabase only, so CSP stays untouched.
-- [ ] **[user] [future]** Phase 5: Stripe account + credits-vs-one-off pricing decision + price points.
-
 ### Directory expansion — Comparisons / Recipes / Insights (Iteration 11)
 
 > The approved program plan reframes the directory into a verified graph (Comparisons · Recipes ·
@@ -353,6 +324,13 @@ to-text`/`summarization`/`document-qa`/`eval-suite` (axes already covered by exi
 
 ### Future scope (post-v2)
 
+- [ ] **[future]** Revive the **user layer** (Iteration 12, shelved 2026-12) only if accounts become a
+      growth lever. Restore Phase 1 from commit `01a5c01` (`app/(account)/`, `app/(marketing)/sign-in/`,
+      `app/auth/`, `components/auth/`, `lib/supabase/`, `lib/auth/`, `middleware.ts`, `supabase/`, the
+      design doc + the wire-ins in nav/tool-card/detail-toolbar/command palette), re-add
+      `@supabase/supabase-js` + `@supabase/ssr` (§11), and Phase 2a from the closed PR #374 branch.
+      Activation still needs a Google OAuth client, the Supabase env vars on Vercel, and the `admins` seed.
+
 - [ ] **[future]** Seed one real `oss-repo` entry in `data/projects.ts` once the first Blokz OSS repo is published. The OSS card variant already ships exercised via the "coming-soon" placeholder.
 - [ ] **[future]** Add the first iOS title to `data/projects.ts` once it ships. The workflow page currently surfaces iOS as an aspirational platform tab.
 - [ ] **[future]** Per-page OG image generator on `/workflow/artifacts/[slug]` (dormant — inherits the parent route's OG). _(The `/apps/[slug]` half is done — see Resolved.)_
@@ -365,6 +343,12 @@ to-text`/`summarization`/`document-qa`/`eval-suite` (axes already covered by exi
 ---
 
 ## Resolved (rolling archive)
+
+Iteration 12 — User layer (shelved 2026-12; dropped, not done)
+
+- [x] **[user]** ~~Google OAuth Web client, Supabase env vars on Vercel, `admins` seed, JWT asymmetric-key
+      check, Phase-2 CSP `connect-src`, Phase-5 Stripe decision~~ — **dropped**: the user layer was
+      removed from `main` and PR #374 closed unmerged. Revival path under Future scope.
 
 Iteration 10 — Performance + SEO (Chunk V)
 
