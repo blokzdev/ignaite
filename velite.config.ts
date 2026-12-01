@@ -4,6 +4,9 @@ import { defineCollection, defineConfig } from "velite";
 import { appSchema } from "./lib/apps-schema";
 import { sponsoredSchema } from "./lib/sponsored-schema";
 import { recipeSchema } from "./lib/recipes-schema";
+import { STALE_AFTER_DAYS, isCategorySpecPending, isStale, specCoverage } from "./lib/specs/derive";
+import { SPEC_ATTRIBUTES, SPEC_COVERAGE_GATE, isSpecAttributeId } from "./lib/specs/registry";
+import { APP_CATEGORIES } from "./types/app";
 
 // One JSON file per listing under data/apps/*.json, validated against the zod
 // schema (the source of truth). Velite generates the typed, aggregated data
@@ -336,6 +339,37 @@ export default defineConfig({
           `/audit-directory. (advisory — not blocking)`,
       );
     }
+    // SOFT ADVISORY — spec-data coverage + freshness (never throws; the per-file
+    // schema already hard-fails bad facts). One line so CI logs stay readable:
+    // per modelled category, how many member listings (primary + secondary)
+    // carry sourced pricing, and how many sources are past the stale threshold.
+    // /fill-specs picks the lowest-coverage category from this; /audit-directory
+    // re-verifies the stale sources oldest-first.
+    const today = new Date().toISOString().slice(0, 10);
+    const coverage = APP_CATEGORIES.filter((c) => !isCategorySpecPending(c))
+      .map((c) => {
+        const members = activeApps.filter(
+          (a) => a.category === c || (a.secondaryCategories ?? []).includes(c),
+        );
+        const covered = members.filter((a) => specCoverage(a, c) >= SPEC_COVERAGE_GATE);
+        return `${c} ${covered.length}/${members.length}`;
+      })
+      .join(", ");
+    const staleSources = activeApps.flatMap((a) =>
+      (a.sources ?? []).filter((s) => isStale(s.asOf, today)).map((s) => `${a.slug}:${s.id}`),
+    );
+    const deprecatedUse = activeApps.flatMap((a) =>
+      Object.keys(a.specs ?? {})
+        .filter((id) => isSpecAttributeId(id) && SPEC_ATTRIBUTES[id].deprecated)
+        .map((id) => `${a.slug}:${id}`),
+    );
+    console.warn(
+      `[velite] spec coverage (≥${SPEC_COVERAGE_GATE * 100}% of facts): ${coverage}. ` +
+        `Stale sources (>${STALE_AFTER_DAYS}d): ${staleSources.length}` +
+        (staleSources.length ? ` — ${staleSources.slice(0, 10).join(", ")}` : "") +
+        (deprecatedUse.length ? `. Deprecated spec ids in use: ${deprecatedUse.join(", ")}` : "") +
+        `. (advisory — not blocking)`,
+    );
     // After the full collection is written, derive a SLIM search index for the
     // client command palette so it ships only the 5 fields it renders — not all
     // ~125 full records. The palette imports `@/.velite/apps-search.json`.
