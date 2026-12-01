@@ -289,6 +289,33 @@ path: BACKLOG → Future scope.
 
 ---
 
+## Iteration 13 — Spec data, Compare & search visibility 🟦 in progress
+
+**Why (2026-12):** Google barely indexed the site, AI Overviews didn't cite it, and "ignaite" was
+autocorrected to "ignite". 74% of the sitemap was ~3.2k thin, templated `/compare/a-vs-b` pages;
+titles missed search intent; the homepage shipped 2.7 MB of HTML. The fix: standardized, **sourced,
+dated** spec data per listing, powering comparison surfaces worth indexing, plus SEO plumbing and a
+public methodology.
+
+- **A1 — Spec-data foundation**: `sources` / `plans` / `specs` on the schema (per-file validation
+  against `lib/specs/registry.ts`: attribute allowed for the listing's categories, value type/option,
+  `src` resolves, no future `asOf`, `plans` agrees with `pricing`), registry modelled for the pilot
+  (assistant, IDE, voice) + core/business groups + SEO phrasing for all 43 categories, derive helpers
+  (price band, dated pricing sentence, coverage, freshness), a coverage/staleness build advisory, and
+  the `/fill-specs` campaign routine (evidence-quote verification).
+- **A2 — SEO plumbing + payload**: card projection (homepage/category payload), intent titles and
+  descriptions, a sitemap index with typed child sitemaps, entity JSON-LD (site-name `alternateName`,
+  disambiguation), `/methodology`, IndexNow.
+- **B — Pilot data**: assistant, IDE, voice filled via `/fill-specs`.
+- **C — Compare**: one `/compare` tool (server-rendered from `?apps=`), ~150 curated "X vs Y" pages
+  as pre-filled states of it (retired pairs 308 into the tool), category spec tables with rule-labelled
+  picks + data FAQ, app pricing/spec blocks.
+- **D/E — Scale**: attribute sets for the remaining 40 categories, then per-category fills.
+- **F — Long tail**: gated `/apps/<slug>/alternatives`, an AI App Pricing Index on `/insights`,
+  llms/feed enrichment, routine updates.
+
+---
+
 ## Iteration 5 — Directory-grade UI/UX refinement (Chunks F → M) ✅ complete
 
 **Goal**: make ignaite.app look and feel like a polished directory product on every screen

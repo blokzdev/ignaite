@@ -457,4 +457,9 @@ export type {
   AppScreenshot,
   ChangeEntry,
   Reference,
+  SpecSource,
+  AppPlans,
+  SpecFact,
+  PriceCurrency,
+  PriceUnit,
 } from "@/lib/apps-schema";

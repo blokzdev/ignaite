@@ -37,6 +37,12 @@ import {
   type ModelSupportKind,
   type ReferenceKind,
 } from "../types/app";
+import {
+  SPEC_ATTRIBUTES,
+  allowedAttributeIds,
+  isSpecAttributeId,
+  type SpecAttribute,
+} from "./specs/registry";
 
 /** z.enum needs a mutable, non-empty literal tuple; our enum constants are
  *  readonly arrays of the right literal type, so spread + assert. */
@@ -111,6 +117,105 @@ export const referenceSchema = z.object({
   source: z.string().max(40, "reference source must be ≤40 chars").optional(),
   kind: z.enum(literals<ReferenceKind>(REFERENCE_KINDS)).optional(),
 });
+
+// ── Spec data: provenance-first, standardized, comparable facts ─────────────
+// `sources` are the pages facts were read from (vendor pricing/docs/trust
+// pages, or a reputable third party when the vendor is silent) — distinct from
+// `references` (independent coverage). Each fact in `plans`/`specs` points at
+// one via `src`, so a re-verification is per-source: re-fetch, re-check every
+// fact citing it, bump that source's `asOf`. Omit > fabricate: an unsourced
+// fact is never written; absence renders "Not published".
+const SOURCE_ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+export const sourceSchema = z.object({
+  /** Short local id the facts cite, e.g. "pricing", "docs", "trust". */
+  id: z.string().regex(SOURCE_ID, "source id must be kebab-case").max(24),
+  url: z.string().url().startsWith("https://", "source url must be https"),
+  /** ISO date the page was fetched and the citing facts verified against it. */
+  asOf: z.string().regex(ISO_DATE, "source asOf must be an ISO date (YYYY-MM-DD)"),
+});
+
+export const PRICE_CURRENCIES = [
+  "USD",
+  "EUR",
+  "GBP",
+  "CAD",
+  "AUD",
+  "INR",
+  "JPY",
+  "CNY",
+  "KRW",
+  "SGD",
+  "CHF",
+  "SEK",
+  "BRL",
+] as const;
+/** Billing unit of the starting price. `user-*` = per seat. */
+export const PRICE_UNITS = ["user-month", "month", "user-year", "year", "one-time"] as const;
+export const PLAN_MODELS = [
+  "seat",
+  "usage",
+  "flat",
+  "credits",
+  "one-time",
+  "enterprise-quote",
+] as const;
+
+export const plansSchema = z
+  .object({
+    /** A permanent free plan (not a time-limited trial — that's `trialDays`). */
+    freeTier: z
+      .object({
+        available: z.boolean(),
+        note: z.string().max(80, "freeTier note must be ≤80 chars").optional(),
+      })
+      .optional(),
+    /** The cheapest SELF-SERVE paid plan's list price, as published (US,
+     *  logged-out view). Monthly-billed price when offered; if the plan is
+     *  annual-only, record that billing. Absent for free-only/quote-only. */
+    startingPrice: z
+      .object({
+        amount: z.number().positive().max(100_000),
+        currency: z.enum(PRICE_CURRENCIES),
+        per: z.enum(PRICE_UNITS),
+        billing: z.enum(["monthly", "annual"]).optional(),
+        /** The plan's name, e.g. "Pro". */
+        note: z.string().max(80, "startingPrice note must be ≤80 chars").optional(),
+      })
+      .optional(),
+    /** How you pay — every model the vendor offers. */
+    models: z.array(z.enum(PLAN_MODELS)).min(1).optional(),
+    trialDays: z.number().int().min(1).max(365).optional(),
+    /** No self-serve purchase: paid access is contact-sales only. */
+    enterpriseOnly: z.boolean().optional(),
+    /** The `sources[].id` this pricing was read from. */
+    src: z.string().regex(SOURCE_ID),
+  })
+  .refine((p) => !(p.enterpriseOnly && p.startingPrice), {
+    message: "plans: enterpriseOnly can't also have a self-serve startingPrice",
+    path: ["startingPrice"],
+  })
+  .refine((p) => !p.models || new Set(p.models).size === p.models.length, {
+    message: "plans.models must be unique",
+    path: ["models"],
+  });
+
+export const specFactSchema = z.object({
+  /** The value — its type is checked against the attribute in lib/specs/registry.ts. */
+  v: z.union([
+    z.boolean(),
+    z.number(),
+    z.string().min(1).max(40),
+    z.array(z.string().min(1).max(40)),
+  ]),
+  /** The `sources[].id` the fact was read from. */
+  src: z.string().regex(SOURCE_ID),
+  /** Optional ≤80-char qualifier, e.g. "Enterprise plan only". */
+  note: z.string().max(80, "spec note must be ≤80 chars").optional(),
+});
+
+/** Today (UTC) plus one day of slack, so an author ahead of UTC isn't rejected. */
+const latestAllowedDate = () => new Date(Date.now() + 86_400_000).toISOString().slice(0, 10);
 
 export const appSchema = z
   .object({
@@ -250,6 +355,13 @@ export const appSchema = z
     /** Third-party authoritative coverage (independent of the vendor) — real,
      *  verified URLs only; never fabricate. Max 4. */
     references: z.array(referenceSchema).max(4, "at most 4 references").optional(),
+    // ── Spec data (see sourceSchema above + lib/specs/registry.ts) ──────────
+    /** Pages the `plans`/`specs` facts were read from. Max 8. */
+    sources: z.array(sourceSchema).max(8, "at most 8 sources").optional(),
+    /** Detailed, sourced pricing. `pricing` stays the coarse cost tier. */
+    plans: plansSchema.optional(),
+    /** Standardized comparable facts, keyed by registry attribute id. */
+    specs: z.record(z.string(), specFactSchema).optional(),
   })
   .refine((a) => a.links.filter((l) => l.primary).length === 1, {
     message: "links must contain exactly one entry with `primary: true`",
@@ -268,7 +380,117 @@ export const appSchema = z
       message: "secondaryCategories must be unique and must not include the primary category",
       path: ["secondaryCategories"],
     },
-  );
+  )
+  // Spec-data integrity — all of it is checkable within ONE file, so it lives
+  // here (precise per-file velite errors) rather than in complete().
+  .superRefine((a, ctx) => {
+    const sources = a.sources ?? [];
+    const sourceIds = new Set(sources.map((s) => s.id));
+    if (sourceIds.size !== sources.length) {
+      ctx.addIssue({ code: "custom", path: ["sources"], message: "source ids must be unique" });
+    }
+    const maxDate = latestAllowedDate();
+    sources.forEach((s, i) => {
+      if (s.asOf > maxDate) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["sources", i, "asOf"],
+          message: `source "${s.id}" asOf ${s.asOf} is in the future`,
+        });
+      }
+    });
+    const requireSource = (src: string, path: (string | number)[]) => {
+      if (!sourceIds.has(src)) {
+        ctx.addIssue({
+          code: "custom",
+          path,
+          message: `src "${src}" doesn't match any sources[].id`,
+        });
+      }
+    };
+
+    // Plans ↔ the coarse `pricing` tier must tell the same story.
+    const p = a.plans;
+    if (p) {
+      requireSource(p.src, ["plans", "src"]);
+      const free = p.freeTier?.available;
+      if (a.pricing === "paid" && free === true) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["plans", "freeTier"],
+          message:
+            'pricing "paid" contradicts a permanent free tier (use "freemium", or trialDays for a trial)',
+        });
+      }
+      if ((a.pricing === "freemium" || a.pricing === "free") && free === false) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["plans", "freeTier"],
+          message: `pricing "${a.pricing}" contradicts freeTier.available=false`,
+        });
+      }
+      if (a.pricing === "free" && p.startingPrice) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["plans", "startingPrice"],
+          message: 'pricing "free" contradicts a paid startingPrice (use "freemium")',
+        });
+      }
+    }
+
+    // Specs: known attribute, allowed for this listing's categories, right type.
+    const specs = a.specs ?? {};
+    const allowed = allowedAttributeIds([a.category, ...(a.secondaryCategories ?? [])]);
+    for (const [id, fact] of Object.entries(specs)) {
+      const path = ["specs", id];
+      requireSource(fact.src, [...path, "src"]);
+      if (!isSpecAttributeId(id)) {
+        ctx.addIssue({
+          code: "custom",
+          path,
+          message: `unknown spec attribute "${id}" (see lib/specs/registry.ts)`,
+        });
+        continue;
+      }
+      if (!allowed.has(id)) {
+        ctx.addIssue({
+          code: "custom",
+          path,
+          message: `spec "${id}" isn't compared in this listing's categories (${[a.category, ...(a.secondaryCategories ?? [])].join(", ")})`,
+        });
+        continue;
+      }
+      const typeError = specValueError(SPEC_ATTRIBUTES[id], fact.v);
+      if (typeError) ctx.addIssue({ code: "custom", path: [...path, "v"], message: typeError });
+    }
+  });
+
+/** Why a value doesn't fit its registry attribute, or null when it does. */
+function specValueError(attribute: SpecAttribute, v: unknown): string | null {
+  const optionValues = attribute.options?.map((o) => o.value);
+  switch (attribute.type) {
+    case "bool":
+      return typeof v === "boolean" ? null : `"${attribute.id}" must be true/false`;
+    case "number":
+      return typeof v === "number" && Number.isFinite(v) && v >= 0
+        ? null
+        : `"${attribute.id}" must be a non-negative number${attribute.unit ? ` (${attribute.unit})` : ""}`;
+    case "enum":
+      return typeof v === "string" && optionValues?.includes(v)
+        ? null
+        : `"${attribute.id}" must be one of: ${optionValues?.join(", ")}`;
+    case "list": {
+      if (!Array.isArray(v) || v.length === 0 || v.length > 12) {
+        return `"${attribute.id}" must be a list of 1–12 values`;
+      }
+      if (new Set(v).size !== v.length) return `"${attribute.id}" values must be unique`;
+      const bad = optionValues ? v.filter((x) => !optionValues.includes(x)) : [];
+      return bad.length
+        ? `"${attribute.id}" has unknown value(s): ${bad.join(", ")} (allowed: ${optionValues!.join(", ")})`
+        : null;
+    }
+  }
+}
 
 export type App = z.infer<typeof appSchema>;
 export type AppLink = z.infer<typeof linkSchema>;
@@ -277,3 +499,8 @@ export type AppCapabilityEntry = z.infer<typeof capabilitySchema>;
 export type AppScreenshot = z.infer<typeof screenshotSchema>;
 export type ChangeEntry = z.infer<typeof changeEntrySchema>;
 export type Reference = z.infer<typeof referenceSchema>;
+export type SpecSource = z.infer<typeof sourceSchema>;
+export type AppPlans = z.infer<typeof plansSchema>;
+export type SpecFact = z.infer<typeof specFactSchema>;
+export type PriceCurrency = (typeof PRICE_CURRENCIES)[number];
+export type PriceUnit = (typeof PRICE_UNITS)[number];
