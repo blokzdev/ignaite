@@ -130,7 +130,13 @@ export function SiteFooter() {
 
         <div className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-white/[0.06] pt-6 md:mt-10 md:pt-8">
           <p className="font-mono text-[10px] tracking-[0.08em] text-[var(--color-ink-dim)] uppercase">
-            © {new Date().getFullYear()} {brand.legalName}
+            © {new Date().getFullYear()} {brand.legalName} ·{" "}
+            <Link
+              href="/methodology"
+              className="rounded transition-colors hover:text-[var(--color-ink)] focus-visible:ring-2 focus-visible:ring-[var(--color-accent-hot)] focus-visible:outline-none"
+            >
+              Methodology
+            </Link>
           </p>
           <Link
             href="/about#how-we-work"

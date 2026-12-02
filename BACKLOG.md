@@ -27,6 +27,13 @@ These gate a clean v2 launch. Everything else can ship without.
 - [ ] **[future]** Rebrand cutover leftovers — the operator is now **Ignaite Labs** and the dormant `/workflow` Blokz references were rebranded in the Ignaite Labs pass. Remaining when `/portfolio` is revived: rebrand `data/projects.ts` (portfolio) and the `next.config.ts` legacy slugs `blokz-oss`/`blokz-ai-incoming`. Internal event/storage keys `blokz:*` are non-user-facing and can stay; the `blokz.dev` inbound redirect is a real structural domain and stays.
 - [ ] **[verify]** Confirm `public/app-ads.txt` is still required by Play Store ad SDKs (preserved verbatim from the legacy site).
 
+### Search visibility (Iteration 13) — user actions
+
+- [ ] **[user]** Verify **Google Search Console** as a **Domain property** (DNS TXT record at the registrar — covers apex + `www`), then submit `https://www.ignaite.app/sitemap.xml` (the sitemap index; Search Console then reports coverage per child: pages / categories / apps / compare / recipes). Record a baseline of indexed pages + impressions before the Compare work ships.
+- [ ] **[user]** Verify **Bing Webmaster Tools** via "Import from Google Search Console" (one click once GSC is verified). Bing results feed ChatGPT search and Copilot. After verification, run a one-off full IndexNow submission: `node scripts/indexnow.mjs --all` (later deploys ping automatically via `.github/workflows/indexnow.yml`).
+- [ ] **[user]** Brand-entity profiles named exactly **"Ignaite"** — the main lever against Google autocorrecting the name to "ignite": a LinkedIn company page, a Product Hunt launch, Crunchbase, and an X/GitHub org. Add each URL to `data/brand.ts` `entityProfiles` (Organization `sameAs`) once it exists.
+- [ ] **[user]** Delete the leftover Supabase env vars in Vercel (the user layer was removed in #406); optionally delete the paused Supabase project.
+
 ## Pre-launch polish (optional, can ship without)
 
 Things that would make the site feel more "us" before the world sees it.
@@ -43,6 +50,13 @@ Things that would make the site feel more "us" before the world sees it.
 ## Post-launch enhancements
 
 Anything in this section is explicitly safe to defer to after v2 goes live.
+
+### Spec data, Compare & search visibility (Iteration 13)
+
+- [ ] **[verify]** **8-week checkpoint** after the Compare work ships: per typed sitemap, GSC/Bing indexed vs submitted and impressions by page template (category / app / compare / alternatives). Decide the next wave of curated "X vs Y" pages from the data.
+- [ ] **[polish]** **Prune** curated "X vs Y" pages with zero impressions after ~4 months (redirect them into `/compare?apps=a,b` like the retired pairs).
+- [ ] **[polish]** `/about` hero heading still SSRs with `opacity: 0` word spans (`components/hero/hero-copy.tsx`) — text extraction is fixed (real spaces), but a no-JS visitor sees an empty heading until hydration. Consider a CSS-only entrance so the SSR state is visible.
+- [ ] **[future]** **Price history** — `/audit-directory` appends a `changelog` "updated" entry on every price change; chart it on app pages ("Cursor Pro: $20 → $25, Mar 2027") and feed it into the Pricing Index on `/insights`.
 
 ### Directory expansion — Comparisons / Recipes / Insights (Iteration 11)
 

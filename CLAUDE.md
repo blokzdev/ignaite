@@ -98,13 +98,15 @@ app/                              # Next App Router
       artifacts/[product]/[type]/page.tsx
                                   #   was /workflow/artifacts/<product>/<type> — MDX artifact viewer (SSG, 12)
       opengraph-image.tsx
+    methodology/page.tsx          #   /methodology — sources, verification, freshness, pick rules, sponsorship, corrections
     contact/
       page.tsx                    #   /contact — dedicated contact page
       actions.ts                  #   server action → Resend  (NOT an /api/* route)
       opengraph-image.tsx
   manifest.ts                     # PWA manifest (typed)
   robots.ts                       # robots.txt
-  sitemap.ts                      # sitemap.xml (apps + categories + static; workflow dormant, portfolio removed)
+  sitemap.xml/route.ts            # sitemap INDEX (hand-rolled — Next 15 emits no index) → sitemaps/[type]/route.ts children
+  sitemaps/[type]/route.ts        #   (pages · categories · apps · compare · recipes), built by lib/sitemaps.ts; real content lastmod only
   opengraph-image.tsx             # root OG image (per-route can override)
   icon.tsx / apple-icon.tsx       # dynamic favicons via next/og
   globals.css                     # Tailwind v4 @theme block + base/utility layers
@@ -205,12 +207,16 @@ lib/
   nav.ts                          # isActiveNav() route matching
   og-mark.ts                      # code-generated Ignaite mark for OG/favicons
   tools/                          # directory engine helpers: category/capability labels+aliases+families, filters,
-                                  #   facet counts/links, comparisons.ts (/compare cohort), recipe-graph.ts
+                                  #   facet counts/links, card-app.ts (CardApp projection — the ONLY shape client
+                                  #   browse code receives; full App records never ship to the client) + directory-data.ts
+                                  #   (the shared client import of .velite/apps-card.json), comparisons.ts (/compare cohort), recipe-graph.ts
                                   #   (recipeExecutionOrder), recipe-substitution.ts, recipe-index.ts, sort, license, …
   interleave.ts                   # deterministic sponsored-slot interleave
   rate-limit.ts                   # in-memory rate limiter (contact form; upgrade path: Upstash)
   og-image.tsx                    # shared OG image template (Satori)
-  seo.ts                          # buildMetadata() + siteUrl
+  seo.ts                          # buildMetadata() (absoluteTitle, 155-char description clamp) + brandTitle() + siteUrl
+  seo-titles.ts                   # intent-shaped titles/descriptions per page type ("Best AI Code Editors & IDEs (Dec 2026)…")
+  sitemaps.ts                     # typed child sitemaps + index renderer
 
 hooks/
   use-reduced-motion.ts  use-mouse.ts  use-scroll-progress.ts  use-media-query.ts
@@ -227,6 +233,10 @@ public/
 
 docs/
   directory-playbook.md                 # the recurring content-routine playbook
+
+scripts/
+  indexnow.mjs                    # IndexNow ping (changed URLs → Bing et al.); run by .github/workflows/indexnow.yml
+                                  #   after each production deploy; `--all` for a one-off full submission. Key: public/<hex>.txt
 
 CLAUDE.md  README.md  Roadmap.md  BACKLOG.md  LICENSE
 .nvmrc  .npmrc  next.config.ts  tsconfig.json  eslint.config.mjs  prettier.config.mjs

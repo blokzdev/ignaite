@@ -9,12 +9,20 @@ import { ToolsBrowser } from "@/components/tools/tools-browser";
 import { brand } from "@/data/brand";
 import { apps as allApps } from "@/.velite";
 import { buildMetadata, siteUrl } from "@/lib/seo";
+import { homeDescription, homeTitle } from "@/lib/seo-titles";
 import { BATCH_SIZE, recentApps } from "@/lib/tools/filter-apps";
 
+// Counts are computed from the live data at build time (the description used to
+// hardcode "400+ tools", which went stale as the directory grew).
+const liveApps = allApps.filter((a) => (a.status ?? "active") === "active");
+const liveCategories = new Set(
+  liveApps.flatMap((a) => [a.category, ...(a.secondaryCategories ?? [])]),
+).size;
+
 export const metadata: Metadata = buildMetadata({
-  title: "AI Apps Directory",
-  description:
-    "An AI-managed directory of the AI apps worth knowing — 400+ tools across 40+ categories, kept current by Claude Code and searchable by category, pricing, license, deployment, and platform.",
+  title: homeTitle(liveApps.length),
+  absoluteTitle: true,
+  description: homeDescription(liveApps.length, liveCategories),
   path: "/",
   // `/` lives in the (marketing) route group, so it doesn't pick up the root
   // app/opengraph-image.tsx by inheritance once it exports its own openGraph.
@@ -102,7 +110,7 @@ export default function HomePage() {
             </>
           }
         >
-          <ToolsBrowser apps={allApps} />
+          <ToolsBrowser />
         </Suspense>
       </div>
 

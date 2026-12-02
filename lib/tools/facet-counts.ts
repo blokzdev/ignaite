@@ -3,12 +3,12 @@ import {
   APP_DEPLOYMENTS,
   APP_PLATFORMS,
   APP_PRICING,
-  type App,
   type AppCategory,
   type AppDeployment,
   type AppPlatform,
   type AppPricing,
 } from "@/types/app";
+import type { CardApp } from "@/lib/tools/card-app";
 import { LICENSE_SIGNALS, type LicenseSignal } from "@/lib/tools/license";
 import { STATUS_FILTERS, type StatusFilter } from "@/hooks/use-directory-filters";
 import { countMatches, type DirectoryFilter } from "@/lib/tools/filter-apps";
@@ -45,7 +45,7 @@ function tally<K extends string>(keys: ReadonlyArray<K>, fn: (k: K) => number): 
  * selecting it would actually show. ~52 count passes over ~180 apps per call —
  * trivial; callers memoize on the filter fields.
  */
-export function facetCounts(apps: ReadonlyArray<App>, filter: DirectoryFilter): FacetCounts {
+export function facetCounts(apps: ReadonlyArray<CardApp>, filter: DirectoryFilter): FacetCounts {
   const count = (patch: Partial<DirectoryFilter>) => countMatches(apps, { ...filter, ...patch });
   return {
     category: tally(APP_CATEGORIES, (c) => count({ category: [c] })),

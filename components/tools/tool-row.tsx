@@ -1,13 +1,13 @@
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
-import type { App } from "@/types/app";
+import type { CardApp } from "@/lib/tools/card-app";
 import { CATEGORY_LABEL } from "@/lib/tools/category-labels";
 import { appCategories } from "@/lib/tools/category-membership";
 import { PRICING_LABEL } from "@/lib/tools/app-labels";
 import { cn } from "@/lib/utils";
 
 interface Props {
-  app: App;
+  app: CardApp;
 }
 
 // The condensed list-view row — the dense counterpart to <ToolCard>. The whole

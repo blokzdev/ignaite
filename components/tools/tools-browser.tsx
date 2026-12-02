@@ -1,8 +1,10 @@
 "use client";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { createSerializer, useQueryStates } from "nuqs";
-import type { App, AppCategory } from "@/types/app";
-import { sponsored as sponsoredPool } from "@/.velite";
+import type { AppCategory } from "@/types/app";
+import { directoryApps as apps } from "@/lib/tools/directory-data";
+import type { Sponsored } from "@/.velite";
+import sponsoredJson from "@/.velite/sponsored.json";
 import { interleave } from "@/lib/interleave";
 import { clearFilters } from "@/lib/tools/clear-filters";
 import {
@@ -24,10 +26,6 @@ import { RevealToolGrid } from "./reveal-tool-grid";
 import { FeaturedCarousel } from "./featured-carousel";
 import { DirectoryEmpty } from "./directory-empty";
 
-interface Props {
-  apps: ReadonlyArray<App>;
-}
-
 // Serializes the current filter state back into its canonical "?…" query string
 // (defaults omitted, same encoding the parsers read) for the per-tab session
 // memory that powers the detail page's back-to-results crumb.
@@ -37,9 +35,26 @@ const serializeDirectoryQuery = createSerializer(directoryFilterParsers);
 // The gap sequence is seeded + deterministic (see lib/interleave), so SSR and
 // client agree and slots don't reshuffle as more batches load. Widen the gap to
 // dial the pitch down; raise `seed` to reshuffle the spacing.
+// Imported from the JSON module directly (not the `@/.velite` index) so the
+// client never pulls the index's other collections into its chunk.
+const sponsoredPool = sponsoredJson as unknown as ReadonlyArray<Sponsored>;
+
 const SPONSORED_INTERVAL = { min: 10, max: 15, seed: 1 } as const;
 
-export function ToolsBrowser({ apps }: Readonly<Props>) {
+// Empty-state recovery data — the featured picks and the most-populated
+// categories give a no-match visitor a one-tap way back into results. The
+// dataset is a module constant, so these are computed once per page load.
+const featuredPicks = apps.filter((a) => a.featured).slice(0, 3);
+const suggestedCategories = (() => {
+  const counts = new Map<AppCategory, number>();
+  for (const a of apps) counts.set(a.category, (counts.get(a.category) ?? 0) + 1);
+  return [...counts.entries()]
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 6)
+    .map(([value]) => ({ value, label: CATEGORY_LABEL[value] }));
+})();
+
+export function ToolsBrowser() {
   const [filter, setFilter] = useQueryStates(directoryFilterParsers, directoryFilterOptions);
 
   // Remember this tab's current query so a detail page's "Directory" crumb can
@@ -69,7 +84,6 @@ export function ToolsBrowser({ apps }: Readonly<Props>) {
     () => filterApps(apps, filter),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [
-      apps,
       filter.category,
       filter.pricing,
       filter.deployment,
@@ -98,7 +112,6 @@ export function ToolsBrowser({ apps }: Readonly<Props>) {
     () => (hidingArchived ? countMatches(apps, { ...filter, status: "archived" }) : 0),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [
-      apps,
       hidingArchived,
       filter.category,
       filter.pricing,
@@ -110,17 +123,6 @@ export function ToolsBrowser({ apps }: Readonly<Props>) {
   );
   const showArchived = () => void setFilter({ status: "all" });
 
-  // Empty-state recovery data — the featured picks and the most-populated
-  // categories give a no-match visitor a one-tap way back into results.
-  const featuredPicks = useMemo(() => apps.filter((a) => a.featured).slice(0, 3), [apps]);
-  const suggestedCategories = useMemo(() => {
-    const counts = new Map<AppCategory, number>();
-    for (const a of apps) counts.set(a.category, (counts.get(a.category) ?? 0) + 1);
-    return [...counts.entries()]
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, 6)
-      .map(([value]) => ({ value, label: CATEGORY_LABEL[value] }));
-  }, [apps]);
   // Picking a category is a fresh start: reset the rest of the query so the
   // chosen category is guaranteed to surface results.
   const pickCategory = (category: AppCategory) =>

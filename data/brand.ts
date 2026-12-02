@@ -12,6 +12,13 @@ export const brand = {
     titleAccent: "managed by AI.",
     sub: "Every listing researched, written, and kept current by Claude Code — with a one-line fact worth knowing on each.",
   },
+  /** Entity disambiguation (Organization JSON-LD + /about): the name is often
+   *  autocorrected to "ignite", so state plainly what Ignaite is. */
+  disambiguation:
+    "Ignaite (spelled ignite + AI) at ignaite.app is an AI-managed directory of AI apps, operated by Ignaite Labs.",
+  /** Brand-named public profiles for Organization `sameAs`. Only profiles that
+   *  carry the Ignaite name belong here. */
+  entityProfiles: ["https://x.com/ignaitelabs", "https://github.com/blokzdev/ignaite"],
   logo: {
     src: "/icon",
     alt: "Ignaite logo",
