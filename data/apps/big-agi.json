@@ -70,5 +70,72 @@
       "id": "code-execution",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://big-agi.com/",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "repo",
+      "url": "https://github.com/enricoros/big-AGI",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "privacy",
+      "url": "https://big-agi.com/privacy",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free hosted tier + MIT open source; bring your own API keys"
+    },
+    "startingPrice": {
+      "amount": 10.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro, monthly ($9/mo billed $108/yr); AI usage billed by your providers"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "models": {
+      "v": ["GPT", "Claude", "Gemini", "DeepSeek", "Grok", "Llama", "Mistral", "Qwen"],
+      "src": "pricing",
+      "note": "Via your own provider keys; 800+ models"
+    },
+    "web-search": {
+      "v": true,
+      "src": "repo",
+      "note": "For supported models"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "pricing"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "repo"
+    },
+    "voice-mode": {
+      "v": true,
+      "src": "repo",
+      "note": "Voice calls with personas"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "pricing",
+      "note": "Personas"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy",
+      "note": "Big-AGI itself; your AI providers' terms apply"
+    }
+  }
 }

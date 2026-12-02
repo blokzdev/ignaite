@@ -57,5 +57,77 @@
       "id": "automation-trigger",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://poke.com/pricing",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "home",
+      "url": "https://poke.com/",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "docs",
+      "url": "https://poke.com/docs",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "api",
+      "url": "https://poke.com/docs/api",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "releases",
+      "url": "https://poke.com/docs/release-notes",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "privacy",
+      "url": "https://poke.com/privacy",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free forever; no credit card required"
+    },
+    "startingPrice": {
+      "amount": 19,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro"
+    },
+    "models": ["flat", "credits", "usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "send messages/instructions to your Poke via REST"
+    },
+    "web-search": {
+      "v": true,
+      "src": "docs"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "releases",
+      "note": "images shared in chat (e.g. spreadsheet screenshots)"
+    },
+    "memory": {
+      "v": true,
+      "src": "home"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "privacy",
+      "note": "excluded when the user selects Maximum Privacy"
+    }
+  }
 }

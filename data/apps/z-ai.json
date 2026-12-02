@@ -61,5 +61,77 @@
       "id": "agentic-coding",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://docs.z.ai/guides/overview/pricing",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "chat",
+      "url": "https://chat.z.ai/",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "overview",
+      "url": "https://docs.z.ai/guides/overview/overview",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "glm-5-4",
+      "url": "https://docs.z.ai/guides/llm/glm-5.4",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "web-search",
+      "url": "https://docs.z.ai/guides/tools/web-search",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free chat; free API models (GLM-4.7-Flash, GLM-4.5-Flash)"
+    },
+    "startingPrice": {
+      "amount": 18,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "GLM Coding Plan Lite"
+    },
+    "models": ["usage", "flat", "seat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "glm-5-4",
+      "note": "OpenAI-compatible Chat Completion API + SDKs"
+    },
+    "models": {
+      "v": ["GLM"],
+      "src": "chat"
+    },
+    "context-window": {
+      "v": 1000000,
+      "src": "overview",
+      "note": "GLM-5.4 / GLM-5.3-Flash"
+    },
+    "web-search": {
+      "v": true,
+      "src": "web-search"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "glm-5-4",
+      "note": "Image/file/video input via GLM-5.4"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "pricing",
+      "note": "GLM-Image / CogView-4 via API"
+    }
+  }
 }

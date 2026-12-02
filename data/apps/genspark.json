@@ -65,5 +65,100 @@
       "id": "web-research-agent",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.genspark.ai/helpcenter/membership-plans",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "team",
+      "url": "https://www.genspark.ai/helpcenter/team-enterprise-plans",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "ai-chat",
+      "url": "https://www.genspark.ai/helpcenter/ai-chat",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "ai-image",
+      "url": "https://www.genspark.ai/helpcenter/ai-image",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "voice",
+      "url": "https://www.genspark.ai/helpcenter/realtime-voice",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "custom-agent",
+      "url": "https://www.genspark.ai/helpcenter/custom-super-agent",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "secondbrain",
+      "url": "https://www.genspark.ai/helpcenter/secondbrain",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 24.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Plus"
+    },
+    "models": ["flat", "credits", "seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "paid-plans",
+      "src": "team",
+      "note": "SAML SSO on self-serve Team ($40/seat/mo) and Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "team"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "team",
+      "note": "BAA as a negotiated Enterprise compliance addendum"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "team",
+      "note": "DPA on Enterprise contracts"
+    },
+    "web-search": {
+      "v": true,
+      "src": "ai-chat"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "ai-chat"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "ai-image"
+    },
+    "voice-mode": {
+      "v": true,
+      "src": "voice",
+      "note": "Realtime Voice with Super Agent"
+    },
+    "memory": {
+      "v": true,
+      "src": "secondbrain",
+      "note": "SecondBrain (AI Chat itself has no memory)"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "custom-agent"
+    }
+  }
 }

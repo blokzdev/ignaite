@@ -57,5 +57,44 @@
       "id": "translation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "repo",
+      "url": "https://github.com/CherryHQ/cherry-studio",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Community Edition free and open source (AGPL-3.0)"
+    },
+    "models": ["enterprise-quote"],
+    "src": "repo"
+  },
+  "specs": {
+    "models": {
+      "v": ["GPT", "Claude", "Gemini"],
+      "src": "repo",
+      "note": "Via your own provider keys; local models via Ollama/LM Studio"
+    },
+    "web-search": {
+      "v": true,
+      "src": "repo"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "repo"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "repo",
+      "note": "With supported image models"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "repo"
+    }
+  }
 }

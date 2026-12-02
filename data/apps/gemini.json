@@ -59,5 +59,125 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-08-07"
+  "featuredAt": "2026-08-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://gemini.google/subscriptions/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "long-context",
+      "url": "https://gemini.google/overview/long-context/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "live",
+      "url": "https://gemini.google/overview/gemini-live/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "personal",
+      "url": "https://gemini.google/overview/personal-intelligence/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "deep-research",
+      "url": "https://gemini.google/overview/deep-research/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "productivity",
+      "url": "https://gemini.google/overview/productivity/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "privacy",
+      "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "hipaa",
+      "url": "https://docs.cloud.google.com/docs/security/compliance/hipaa?hl=en",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "soc2",
+      "url": "https://cloud.google.com/security/compliance/soc-2",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true
+    },
+    "startingPrice": {
+      "amount": 4.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Google AI Plus"
+    },
+    "models": ["flat", "seat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "Gemini Developer API via Google AI Studio"
+    },
+    "models": {
+      "v": ["Gemini"],
+      "src": "pricing"
+    },
+    "context-window": {
+      "v": 1000000,
+      "src": "long-context",
+      "note": "Google AI Pro"
+    },
+    "web-search": {
+      "v": true,
+      "src": "deep-research"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "pricing"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "pricing",
+      "note": "Nano Banana image generation and editing"
+    },
+    "voice-mode": {
+      "v": true,
+      "src": "live",
+      "note": "Gemini Live"
+    },
+    "memory": {
+      "v": true,
+      "src": "personal",
+      "note": "Personal Intelligence: past chats + saved preferences"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "productivity",
+      "note": "Gems, migrating to custom skills"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "privacy",
+      "note": "Personal accounts; Gemini History training toggle"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "hipaa",
+      "note": "Workspace accounts under the Google Cloud BAA"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "soc2",
+      "note": "Gemini app in Workspace SOC 2 Type II scope"
+    }
+  }
 }

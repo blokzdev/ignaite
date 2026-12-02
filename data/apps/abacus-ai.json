@@ -77,5 +77,83 @@
       "id": "data-analysis",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "faq",
+      "url": "https://chatllm.abacus.ai/faq",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "billing",
+      "url": "https://abacus.ai/help/chatllm-ai-super-assistant/faqs/billing",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "security",
+      "url": "https://abacus.ai/security",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "docs",
+      "url": "https://abacus.ai/help",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 10,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "ChatLLM Basic ($7 first-month promo; Pro is $20)"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "src": "billing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Python SDK + RouteLLM OpenAI-compatible API"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "security"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini", "Grok", "Qwen", "DeepSeek", "Kimi", "GLM"],
+      "src": "faq",
+      "note": "Claude = Sonnet/Opus/Fable; 20+ more models"
+    },
+    "web-search": {
+      "v": true,
+      "src": "faq"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "faq"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "faq"
+    },
+    "voice-mode": {
+      "v": true,
+      "src": "faq",
+      "note": "In the iOS and Android apps"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "faq"
+    }
+  }
 }

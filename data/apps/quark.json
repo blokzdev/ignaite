@@ -64,5 +64,53 @@
       "id": "code-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.quark.cn/",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "releases",
+      "url": "https://www.quark.cn/documents/quark-updates/release-notes",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "web-qa",
+      "url": "https://www.quark.cn/documents/help/web-qa",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "privacy",
+      "url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20230727184418287/20230727184418287.html",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "specs": {
+    "models": {
+      "v": ["Qwen"],
+      "src": "releases",
+      "note": "built-in model upgraded to Qwen 3.8 Max (Aug 2026)"
+    },
+    "web-search": {
+      "v": true,
+      "src": "web-qa"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "home",
+      "note": "KBot reads uploaded materials; AI reads images/PDF screenshots"
+    },
+    "voice-mode": {
+      "v": true,
+      "src": "home",
+      "note": "KBot real-time voice conversation"
+    },
+    "trains-on-data": {
+      "v": "yes",
+      "src": "privacy",
+      "note": "de-identified data; Quark PC privacy policy (effective 2025-01-01)"
+    }
+  }
 }

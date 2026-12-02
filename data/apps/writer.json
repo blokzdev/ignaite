@@ -66,5 +66,104 @@
       "id": "long-form-writing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://writer.com/plans/",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "trust",
+      "url": "https://writer.com/trust/",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "agent",
+      "url": "https://support.writer.com/articles/4248774283-what-can-writer-agent-do-your-complete-guide",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "models",
+      "url": "https://dev.writer.com/home/models",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "api-pricing",
+      "url": "https://dev.writer.com/home/pricing",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "docs",
+      "url": "https://dev.writer.com/home/introduction",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": false,
+      "note": "14-day free trial of Starter only"
+    },
+    "models": ["seat", "usage", "credits", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA on Enterprise plan"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing"
+    },
+    "models": {
+      "v": ["Palmyra", "Claude", "GPT", "Gemini", "DeepSeek", "Kimi", "GLM"],
+      "src": "api-pricing",
+      "note": "Palmyra default; third-party models admin-enabled from WRITER catalog"
+    },
+    "context-window": {
+      "v": 1000000,
+      "src": "models",
+      "note": "Palmyra X6, default WRITER Agent model"
+    },
+    "web-search": {
+      "v": true,
+      "src": "agent"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "agent"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "agent"
+    },
+    "memory": {
+      "v": true,
+      "src": "agent"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "pricing",
+      "note": "Agent Builder on Enterprise; Playbooks on Starter"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "trust"
+    }
+  }
 }

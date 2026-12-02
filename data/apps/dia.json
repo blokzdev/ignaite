@@ -54,5 +54,73 @@
       "id": "document-qa",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.diabrowser.com/plans",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "security",
+      "url": "https://www.diabrowser.com/security",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "install",
+      "url": "https://www.diabrowser.com/download/thanks",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "changelog",
+      "url": "https://www.diabrowser.com/changelog",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan is the browser with no AI features"
+    },
+    "startingPrice": {
+      "amount": 10,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Better Answers"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "security",
+      "note": "The Browser Company, CY2025 examination"
+    },
+    "hipaa": {
+      "v": false,
+      "src": "security",
+      "note": "Explicitly no BAA"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "security",
+      "note": "Providers barred; Dia uses content data by default, toggle off"
+    },
+    "memory": {
+      "v": true,
+      "src": "install"
+    },
+    "web-search": {
+      "v": true,
+      "src": "changelog"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "changelog",
+      "note": "PDFs, Office files, images in Chat"
+    }
+  }
 }

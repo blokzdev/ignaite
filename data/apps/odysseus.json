@@ -70,5 +70,45 @@
       "summary": "Relicensed MIT to AGPL-3.0-or-later and repo transferred to odysseus-dev/odysseus; fixed dead project-site link to the new canonical host.",
       "source": "https://github.com/odysseus-dev/odysseus/blob/main/LICENSE"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://odysseus-dev.github.io/odysseus/",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "setup",
+      "url": "https://raw.githubusercontent.com/odysseus-dev/odysseus/dev/website/setup.md",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "free, open source (AGPL-3.0), self-hosted; bring your own models"
+    },
+    "src": "home"
+  },
+  "specs": {
+    "web-search": {
+      "v": true,
+      "src": "home",
+      "note": "Deep Research mode searches and cites sources"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "setup",
+      "note": "doc attachments; images go to vision-capable models"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "home",
+      "note": "Image Gallery; needs a configured image backend"
+    },
+    "memory": {
+      "v": true,
+      "src": "home"
+    }
+  }
 }

@@ -77,5 +77,61 @@
       "id": "agent-memory",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.perplexity.ai/hub/pricing",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "getting-started",
+      "url": "https://www.perplexity.ai/help-center/en/articles/11172798-getting-started-with-comet",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://www.perplexity.ai/help-center/en/articles/12781449-comet-for-enterprise",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "enterprise-pro",
+      "url": "https://www.perplexity.ai/help-center/en/articles/10352973-what-is-enterprise-pro",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "data",
+      "url": "https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Comet browser is free for everyone"
+    },
+    "models": ["flat", "seat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "web-search": {
+      "v": true,
+      "src": "getting-started"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "enterprise",
+      "note": "With a Perplexity Enterprise account"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "enterprise-pro",
+      "note": "Perplexity Enterprise Pro ($40/seat/mo) and up"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "data",
+      "note": "Free/Pro/Max on by default (AI Data Retention); Enterprise never"
+    }
+  }
 }
