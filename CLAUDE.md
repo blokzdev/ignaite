@@ -88,8 +88,10 @@ app/                              # Next App Router
       [slug]/opengraph-image.tsx  #   per-app OG
     category/[slug]/page.tsx      #   /category/<slug> — 43 SSG category landing pages (pure RSC)
     categories/page.tsx           #   /categories — cluster-grouped category index hub
-    compare/                      #   /compare hub + /compare/<a>-vs-<b> — ~3.1k SSG head-to-heads over the curated
-                                  #     `alternatives` graph (Chunk X; Set-validated, dynamicParams=false, 0 B route JS)
+    compare/                      #   /compare — the Compare TOOL (server-rendered from ?apps=a,b,c, 2–4 apps; noindex for
+                                  #     selections, canonical /compare; 2 apps forming a curated pair → redirect to its page) +
+                                  #     /compare/<a>-vs-<b> — SSG head-to-heads over the curated `alternatives` graph (the same
+                                  #     tool pre-filled). Rows: lib/compare/compare-model.ts; UI: components/compare/*
     insights/page.tsx             #   /insights — build-time data-viz over the corpus (lib/stats.ts, pure RSC, no chart dep)
     recipes/                      #   /recipes hub + /recipes/<slug> — multi-app workflow walkthroughs (Chunks AD/AE/AG;
                                   #     SSG pure RSC, HowTo JSON-LD, per-step "Swap this step" substitution rail)

@@ -152,6 +152,9 @@ function overviewGroup(apps: ReadonlyArray<App>): CompareGroup {
     const f = a.plans?.freeTier;
     if (f)
       return { text: f.available ? "Yes" : "No", note: f.note, source: sourced(a, a.plans?.src) };
+    // Sourced pricing exists but research couldn't confirm a free plan (often
+    // because the coarse tier has drifted) — don't fall back to the tier's guess.
+    if (a.plans) return { text: "Not published", missing: true };
     if (a.pricing === "free" || a.pricing === "freemium") return { text: "Yes" };
     if (a.pricing === "byo-key") return { text: "Free (bring your own key)" };
     return { text: "Not published", missing: true };
