@@ -1,0 +1,28 @@
+name: IndexNow
+
+# After each successful PRODUCTION deploy (Vercel reports deployments to
+# GitHub), ping IndexNow with the URLs that commit changed so Bing recrawls them
+# promptly. See scripts/indexnow.mjs. No secrets: the IndexNow key is public by
+# design (public/<key>.txt).
+on:
+  deployment_status:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    if: github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.deployment.sha }}
+          fetch-depth: 2
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+
+      - name: Ping IndexNow
+        run: node scripts/indexnow.mjs --head ${{ github.event.deployment.sha }}

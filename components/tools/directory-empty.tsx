@@ -1,7 +1,8 @@
 "use client";
 import Link from "next/link";
 import { ArrowUpRight, SearchX } from "lucide-react";
-import type { App, AppCategory } from "@/types/app";
+import type { AppCategory } from "@/types/app";
+import type { CardApp } from "@/lib/tools/card-app";
 import { cn } from "@/lib/utils";
 import { Skeleton } from "@/components/ui/skeleton";
 
@@ -16,7 +17,7 @@ interface Props {
   /** Picks a category as a fresh starting point (resets the rest of the query). */
   onPickCategory: (category: AppCategory) => void;
   categories: ReadonlyArray<CategorySuggestion>;
-  featured: ReadonlyArray<App>;
+  featured: ReadonlyArray<CardApp>;
   /** Archived apps matching the current query/filters but hidden by the live
    *  (active) default — surfaced as the primary recovery when > 0. */
   archivedCount?: number;

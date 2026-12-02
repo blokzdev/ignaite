@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import type { App } from "@/types/app";
+import type { CardApp } from "@/lib/tools/card-app";
 import { CATEGORY_LABEL } from "@/lib/tools/category-labels";
 import { licenseSignal } from "@/lib/tools/license";
 import { LINK_ICON, PRICING_LABEL } from "@/lib/tools/app-labels";
@@ -10,7 +10,7 @@ import { CardProsCons } from "./card-pros-cons";
 const NEUTRAL_RING = "ring-white/[0.08]";
 
 interface Props {
-  app: App;
+  app: CardApp;
 }
 
 export function ToolCard({ app }: Readonly<Props>) {

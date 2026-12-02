@@ -7,10 +7,13 @@ import { GlowOrb } from "@/components/effects/glow-orb";
 import { JsonLd } from "@/components/seo/json-ld";
 import { ToolGrid } from "@/components/tools/tool-grid";
 import { CategoryListing } from "@/components/tools/category-listing";
+import { toCardApp } from "@/lib/tools/card-app";
 import { buildMetadata, siteUrl } from "@/lib/seo";
 import { CATEGORY_LABEL } from "@/lib/tools/category-labels";
 import { CATEGORY_DESCRIPTION } from "@/lib/tools/category-meta";
-import { activeCategoryApps } from "@/lib/tools/category-stats";
+import { activeCategoryApps, categoryLastVerified } from "@/lib/tools/category-stats";
+import { categoryDescription, categoryPlural, categoryTitle } from "@/lib/seo-titles";
+import { monthYear } from "@/lib/specs/derive";
 import { categoryHref, facetHref } from "@/lib/tools/facet-links";
 import { APP_CATEGORIES, type AppCategory } from "@/types/app";
 
@@ -38,9 +41,12 @@ const isCategory = (s: string): s is AppCategory =>
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   if (!isCategory(slug)) return buildMetadata({ title: "Not found", path: categoryHref(slug) });
+  const count = activeCategoryApps(slug).length;
+  const verified = categoryLastVerified(slug)?.toISOString().slice(0, 10) ?? null;
   return buildMetadata({
-    title: `${CATEGORY_LABEL[slug]} — AI Apps`,
-    description: CATEGORY_DESCRIPTION[slug],
+    title: categoryTitle(slug, count, verified),
+    absoluteTitle: true,
+    description: categoryDescription(slug, count),
     path: categoryHref(slug),
     // Route group pages don't inherit the root og card once they export their
     // own openGraph — point at the generated root OG route explicitly (same
@@ -56,6 +62,7 @@ export default async function CategoryPage({ params }: PageProps) {
   const label = CATEGORY_LABEL[slug];
   const apps = activeCategoryApps(slug);
   if (apps.length === 0) notFound();
+  const verifiedAt = categoryLastVerified(slug)?.toISOString().slice(0, 10) ?? null;
 
   return (
     <div className="relative overflow-clip px-6 pt-40 pb-32 sm:pt-44">
@@ -95,7 +102,7 @@ export default async function CategoryPage({ params }: PageProps) {
 
         <div className="max-w-3xl">
           <h1 className="text-display text-4xl tracking-[-0.02em] text-[var(--color-ink)] sm:text-5xl">
-            {label} <span className="text-[var(--color-accent)]">AI apps</span>
+            Best <span className="text-[var(--color-accent)]">{categoryPlural(slug)}</span>
           </h1>
           <p className="mt-4 max-w-[68ch] text-base leading-relaxed text-[var(--color-ink-soft)] sm:text-lg">
             {CATEGORY_DESCRIPTION[slug]}
@@ -103,6 +110,13 @@ export default async function CategoryPage({ params }: PageProps) {
           <p className="mt-3 font-mono text-[11px] tracking-[0.08em] text-[var(--color-ink-dim)] uppercase">
             {apps.length} {apps.length === 1 ? "app" : "apps"} · researched &amp; kept current by
             Claude Code
+            {verifiedAt && <> · last verified {monthYear(verifiedAt)}</>} ·{" "}
+            <Link
+              href="/methodology"
+              className="underline decoration-white/20 underline-offset-4 transition-colors hover:text-[var(--color-ink)] focus-visible:ring-2 focus-visible:ring-[var(--color-accent-hot)] focus-visible:outline-none"
+            >
+              How we verify
+            </Link>
           </p>
           <Link
             href={facetHref("category", slug)}
@@ -117,7 +131,7 @@ export default async function CategoryPage({ params }: PageProps) {
             island hydrates over it to add the grid/list toggle + staggered reveal. */}
         <div className="mt-12">
           <Suspense fallback={<ToolGrid items={apps} />}>
-            <CategoryListing apps={apps} />
+            <CategoryListing apps={apps.map(toCardApp)} />
           </Suspense>
         </div>
       </div>
@@ -126,7 +140,7 @@ export default async function CategoryPage({ params }: PageProps) {
         data={{
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: `${label} AI Apps — Ignaite`,
+          name: `Best ${categoryPlural(slug)}`,
           url: `${siteUrl}${categoryHref(slug)}`,
           description: CATEGORY_DESCRIPTION[slug],
           isPartOf: { "@type": "WebSite", name: "Ignaite", url: siteUrl },

@@ -120,6 +120,9 @@ const nextConfig: NextConfig = {
         destination: "/about",
         permanent: false,
       },
+      // /projects/* was the v1 portfolio path; Bing still has a stale
+      // /projects/ignaite.app indexed (404). Same non-permanent target as /portfolio.
+      { source: "/projects/:path*", destination: "/about", permanent: false },
       { source: "/portfolio/:path*", destination: "/about", permanent: false },
       { source: "/portfolio", destination: "/about", permanent: false },
       // /workflow is dormant (unpublished, retained under app/(marketing)/_workflow).

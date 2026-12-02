@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useLayoutEffect, useRef } from "react";
-import type { App } from "@/types/app";
+import type { CardApp } from "@/lib/tools/card-app";
 import type { SponsoredSlot } from "@/types/sponsored";
 import { useReducedMotion } from "@/hooks/use-reduced-motion";
 import type { ViewMode } from "@/hooks/use-view-mode";
@@ -9,7 +9,7 @@ import { ToolCard } from "./tool-card";
 import { ToolRow } from "./tool-row";
 import { SponsoredCard } from "./sponsored-card";
 
-type Item = App | SponsoredSlot;
+type Item = CardApp | SponsoredSlot;
 const isSponsored = (item: Item): item is SponsoredSlot => "sponsored" in item;
 const keyOf = (item: Item, i: number): string =>
   isSponsored(item) ? `sp:${item.id}:${i}` : item.slug;

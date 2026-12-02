@@ -1,5 +1,5 @@
 "use client";
-import type { App } from "@/types/app";
+import type { CardApp } from "@/lib/tools/card-app";
 import { useViewMode } from "@/hooks/use-view-mode";
 import { RevealToolGrid } from "./reveal-tool-grid";
 import { ViewToggle } from "./view-toggle";
@@ -9,7 +9,7 @@ import { ViewToggle } from "./view-toggle";
 // stays crawlable — and this hydrates over it to add the grid/list toggle and the
 // scroll-staggered reveal. No mount-windowing: the same full array renders, so
 // the hydration swap doesn't shrink the page (and SEO matches the fallback).
-export function CategoryListing({ apps }: Readonly<{ apps: ReadonlyArray<App> }>) {
+export function CategoryListing({ apps }: Readonly<{ apps: ReadonlyArray<CardApp> }>) {
   const [view, setView] = useViewMode();
   return (
     <>

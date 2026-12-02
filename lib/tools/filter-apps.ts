@@ -1,4 +1,4 @@
-import type { App } from "@/types/app";
+import type { CardApp } from "@/lib/tools/card-app";
 import type { DirectoryFilters } from "@/hooks/use-directory-filters";
 import { licenseSignal } from "@/lib/tools/license";
 import { appCategories } from "@/lib/tools/category-membership";
@@ -19,7 +19,7 @@ export const BATCH_SIZE = 24;
 // tools-browser's useMemo so the grid (which renders the list) and the header
 // console (which only needs the count) score every app the same way — the live
 // "{filtered} of {total}" can never disagree with the grid.
-export function matchesApp(a: App, filter: DirectoryFilter): boolean {
+export function matchesApp(a: CardApp, filter: DirectoryFilter): boolean {
   const query = filter.q?.trim().toLowerCase() ?? "";
   const statusMode = filter.status ?? "active";
 
@@ -71,7 +71,7 @@ export function matchesApp(a: App, filter: DirectoryFilter): boolean {
 // order a cohort — the seq can, and velite guarantees it agrees with the
 // dates). Slug fallback only for safety: seqs are unique by the build guard.
 function compareApps(sortMode: SortMode) {
-  return (a: App, b: App): number => {
+  return (a: CardApp, b: CardApp): number => {
     if (sortMode === "az" || sortMode === "za") {
       const c = a.name.localeCompare(b.name);
       return sortMode === "za" ? -c : c;
@@ -86,13 +86,16 @@ function compareApps(sortMode: SortMode) {
 
 /** Filter + sort the directory. `apps.filter` returns a fresh array, so the
  *  in-place sort never mutates the caller's source list. */
-export function filterApps(apps: ReadonlyArray<App>, filter: DirectoryFilter): App[] {
+export function filterApps<T extends CardApp>(
+  apps: ReadonlyArray<T>,
+  filter: DirectoryFilter,
+): T[] {
   const result = apps.filter((a) => matchesApp(a, filter));
   return result.sort(compareApps(filter.sort ?? DEFAULT_SORT));
 }
 
 /** Count-only pass (skips the sort) for the header console's live total. */
-export function countMatches(apps: ReadonlyArray<App>, filter: DirectoryFilter): number {
+export function countMatches(apps: ReadonlyArray<CardApp>, filter: DirectoryFilter): number {
   let n = 0;
   for (const a of apps) if (matchesApp(a, filter)) n++;
   return n;
@@ -102,7 +105,7 @@ export function countMatches(apps: ReadonlyArray<App>, filter: DirectoryFilter):
  *  same recency order as the "Recent" sort; archived listings are excluded so the
  *  rail only ever surfaces live, freshly-added apps (kept current by the weekly
  *  discover-apps routine). */
-export function recentApps(apps: ReadonlyArray<App>, limit: number): App[] {
+export function recentApps<T extends CardApp>(apps: ReadonlyArray<T>, limit: number): T[] {
   return apps
     .filter((a) => (a.status ?? "active") === "active")
     .sort(compareApps("newest"))

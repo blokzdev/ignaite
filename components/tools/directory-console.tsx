@@ -1,7 +1,7 @@
 "use client";
 import { ArrowDown, ArrowDownUp, ArrowUp, Search, SlidersHorizontal, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { apps } from "@/.velite";
+import { directoryApps as apps } from "@/lib/tools/directory-data";
 import { cn } from "@/lib/utils";
 import { useMediaQuery } from "@/hooks/use-media-query";
 import { useReducedMotion } from "@/hooks/use-reduced-motion";

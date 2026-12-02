@@ -68,19 +68,20 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           data={{
             "@context": "https://schema.org",
             "@type": "Organization",
-            name: brand.legalName,
-            alternateName: brand.name,
+            "@id": `${siteUrl}/#organization`,
+            // The entity people search for is "Ignaite" (not the legal name), and
+            // the spelling is easily "corrected" to "ignite" — so lead with the
+            // brand, carry the legal name separately, and say what it is.
+            name: brand.name,
+            legalName: brand.legalName,
+            alternateName: [brand.legalName, brand.domain],
+            disambiguatingDescription: brand.disambiguation,
             url: siteUrl,
             description: brand.positioning,
             logo: `${siteUrl}/apple-icon`,
-            sameAs: [
-              brand.social.github,
-              brand.social.linkedin,
-              brand.social.twitter,
-              brand.social.telegram,
-              brand.social.gdev,
-              brand.social.playStore,
-            ],
+            // Only profiles that carry the Ignaite name — personal/legacy-named
+            // profiles dilute the entity. Add new brand profiles in data/brand.ts.
+            sameAs: brand.entityProfiles,
             contactPoint: {
               "@type": "ContactPoint",
               email: brand.social.email,
@@ -94,10 +95,13 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           data={{
             "@context": "https://schema.org",
             "@type": "WebSite",
+            "@id": `${siteUrl}/#website`,
             name: brand.name,
+            // Google's site-name system reads `alternateName` for variants.
+            alternateName: [brand.domain, "Ignaite AI Apps Directory"],
             url: siteUrl,
             description: brand.tagline,
-            publisher: { "@type": "Organization", name: brand.legalName },
+            publisher: { "@id": `${siteUrl}/#organization` },
             potentialAction: {
               "@type": "SearchAction",
               target: {

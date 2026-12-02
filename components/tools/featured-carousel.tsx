@@ -1,7 +1,7 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import type { App } from "@/types/app";
+import type { CardApp } from "@/lib/tools/card-app";
 import { cn } from "@/lib/utils";
 import { recentApps } from "@/lib/tools/filter-apps";
 import { useReducedMotion } from "@/hooks/use-reduced-motion";
@@ -11,7 +11,7 @@ import { ToolRow } from "./tool-row";
 import type { ViewMode } from "@/hooks/use-view-mode";
 
 interface Props {
-  apps: ReadonlyArray<App>;
+  apps: ReadonlyArray<CardApp>;
   /** In list view the rail condenses to compact rows (no horizontal carousel). */
   view?: ViewMode;
 }
@@ -55,10 +55,10 @@ export function FeaturedCarousel({ apps, view = "grid" }: Readonly<Props>) {
   // (behind the homepage's Suspense CSR boundary), so the lazy initializers never
   // run on the server → no hydration mismatch from Math.random(), and
   // useMediaQuery's server snapshot is never observed.
-  const [shuffledFeatured] = useState<ReadonlyArray<App>>(() =>
+  const [shuffledFeatured] = useState<ReadonlyArray<CardApp>>(() =>
     shuffle(apps.filter((a) => a.featured)),
   );
-  const [shuffledRecent] = useState<ReadonlyArray<App>>(() =>
+  const [shuffledRecent] = useState<ReadonlyArray<CardApp>>(() =>
     shuffle(recentApps(apps, RECENT_WINDOW)),
   );
   const [mode, setMode] = useState<RailMode>(() =>

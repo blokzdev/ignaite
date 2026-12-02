@@ -1,4 +1,5 @@
 "use client";
+import { Fragment } from "react";
 import { motion } from "motion/react";
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
@@ -39,11 +40,12 @@ export function HeroCopy() {
           }}
         >
           {titleWords.map((word, i) => (
-            <Word key={i} reduced={reduced}>
-              {word}
-            </Word>
+            <Fragment key={i}>
+              {i > 0 && " "}
+              <Word reduced={reduced}>{word}</Word>
+            </Fragment>
           ))}
-        </motion.span>
+        </motion.span>{" "}
         <motion.span
           className="text-display block text-[var(--color-accent)]"
           initial="hidden"
@@ -56,9 +58,10 @@ export function HeroCopy() {
           }}
         >
           {accentWords.map((word, i) => (
-            <Word key={i} reduced={reduced}>
-              {word}
-            </Word>
+            <Fragment key={i}>
+              {i > 0 && " "}
+              <Word reduced={reduced}>{word}</Word>
+            </Fragment>
           ))}
         </motion.span>
       </h1>
@@ -100,10 +103,13 @@ export function HeroCopy() {
   );
 }
 
+// Words are separated by real space text nodes (not margins) so the heading's
+// text content reads "The AI apps directory, managed by AI." to crawlers and
+// screen readers instead of running the words together.
 function Word({ children, reduced }: { children: string; reduced: boolean }) {
   return (
     <motion.span
-      className="mr-[0.25em] inline-block"
+      className="inline-block"
       variants={{
         hidden: { opacity: 0, y: reduced ? 0 : 24, filter: reduced ? "blur(0px)" : "blur(8px)" },
         visible: { opacity: 1, y: 0, filter: "blur(0px)" },

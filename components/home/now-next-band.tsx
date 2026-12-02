@@ -1,6 +1,10 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { GlowOrb } from "@/components/effects/glow-orb";
+import { apps } from "@/.velite";
+
+// Live count (it used to hardcode "~125", long outdated).
+const liveCount = apps.filter((a) => (a.status ?? "active") === "active").length;
 
 export function NowNextBand() {
   return (
@@ -20,8 +24,14 @@ export function NowNextBand() {
             <span className="text-display text-[var(--color-ink)]">An AI-managed directory.</span>
           </h2>
           <p className="text-base text-[var(--color-ink-dim)]">
-            ~125 AI apps, agents, and tooling — every listing researched, written, and given a
-            one-line insight by Claude Code. Curated by an agent, reviewed by humans.
+            {liveCount.toLocaleString("en-US")} AI apps, agents, and tooling — every listing
+            researched, written, and given a one-line insight by Claude Code. Curated by an agent,
+            reviewed by humans.
+          </p>
+          <p className="text-sm text-[var(--color-ink-dim)]">
+            The name is <span className="text-[var(--color-ink)]">ignite + AI</span>:{" "}
+            <span className="text-[var(--color-ink)]">Ignaite</span>, at ignaite.app, operated by
+            Ignaite Labs.
           </p>
         </div>
 

@@ -29,6 +29,12 @@ export function AccuracyNote({ appName }: Readonly<{ appName: string }>) {
           className="text-[var(--color-accent)] underline decoration-[var(--color-accent)]/40 underline-offset-4 transition-opacity hover:opacity-75 focus-visible:ring-2 focus-visible:ring-[var(--color-accent-hot)] focus-visible:outline-none"
         >
           Let us know.
+        </Link>{" "}
+        <Link
+          href="/methodology"
+          className="text-[var(--color-ink-dim)] underline decoration-white/20 underline-offset-4 transition-colors hover:text-[var(--color-ink)] focus-visible:ring-2 focus-visible:ring-[var(--color-accent-hot)] focus-visible:outline-none"
+        >
+          How we verify
         </Link>
       </p>
     </aside>

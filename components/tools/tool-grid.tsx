@@ -1,9 +1,9 @@
-import type { App } from "@/types/app";
+import type { CardApp } from "@/lib/tools/card-app";
 import type { SponsoredSlot } from "@/types/sponsored";
 import { ToolCard } from "./tool-card";
 import { SponsoredCard } from "./sponsored-card";
 
-type Item = App | SponsoredSlot;
+type Item = CardApp | SponsoredSlot;
 const isSponsored = (item: Item): item is SponsoredSlot => "sponsored" in item;
 
 interface Props {

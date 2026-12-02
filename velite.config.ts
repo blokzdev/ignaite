@@ -7,6 +7,7 @@ import { recipeSchema } from "./lib/recipes-schema";
 import { STALE_AFTER_DAYS, isCategorySpecPending, isStale, specCoverage } from "./lib/specs/derive";
 import { SPEC_ATTRIBUTES, SPEC_COVERAGE_GATE, isSpecAttributeId } from "./lib/specs/registry";
 import { APP_CATEGORIES } from "./types/app";
+import { toCardApp } from "./lib/tools/card-app";
 
 // One JSON file per listing under data/apps/*.json, validated against the zod
 // schema (the source of truth). Velite generates the typed, aggregated data
@@ -386,6 +387,9 @@ export default defineConfig({
     const dir = join(process.cwd(), ".velite");
     mkdirSync(dir, { recursive: true });
     writeFileSync(join(dir, "apps-search.json"), JSON.stringify(slim));
+    // Card projection for the client directory (lib/tools/directory-data.ts):
+    // only the fields browse surfaces read — not the full records.
+    writeFileSync(join(dir, "apps-card.json"), JSON.stringify(apps.map(toCardApp)));
     // Recipes slim index for the client command palette — only the fields the
     // palette renders/searches, so lib/recipes + the full corpus never reach the
     // client. (Recipe detail/SEO read the full @/.velite at build; the palette
