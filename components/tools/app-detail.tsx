@@ -12,6 +12,7 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { Capabilities } from "@/components/tools/capabilities";
 import { RecipesRail } from "@/components/tools/recipes-rail";
 import { RelatedRail } from "@/components/tools/related-rail";
+import { CompareWith } from "@/components/compare/compare-with";
 import { ShowMore } from "@/components/tools/show-more";
 import { ToolCard } from "@/components/tools/tool-card";
 import { alternativeApps, relatedApps } from "@/lib/apps";
@@ -259,6 +260,13 @@ export function AppDetail({ app }: Readonly<Props>): ReactElement {
           <DossierRail app={app} accent={accent} />
         </div>
       </div>
+
+      {/* Compare-with chips — the listing's curated alternatives (or, without
+          any, its closest same-category peers) as one-tap head-to-heads. */}
+      <CompareWith
+        app={app}
+        others={(alternatives.length > 0 ? alternatives : railApps).slice(0, 4)}
+      />
 
       {/* Alternatives / Related — full-width below the zones. */}
       {railApps.length > 0 && (

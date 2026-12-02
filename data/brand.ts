@@ -37,6 +37,7 @@ export const brand = {
   },
   nav: [
     { href: "/", label: "Directory" },
+    { href: "/compare", label: "Compare" },
     { href: "/about", label: "About" },
     { href: "/contact", label: "Contact" },
   ],

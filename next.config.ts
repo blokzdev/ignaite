@@ -76,6 +76,11 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
+  // Always render <title>/<meta> in <head>, never streamed into <body>. Next 15.2+
+  // streams metadata on dynamic pages (only /compare is dynamic) unless the UA
+  // matches this list; crawlers that don't run JS (GPTBot, ClaudeBot, Lighthouse)
+  // would otherwise see no head metadata. Static pages are unaffected.
+  htmlLimitedBots: /.*/,
   images: {
     formats: ["image/avif", "image/webp"],
     // No remotePatterns: every live image is self-hosted/code-generated. The

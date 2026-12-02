@@ -91,7 +91,19 @@ export function filterApps<T extends CardApp>(
   filter: DirectoryFilter,
 ): T[] {
   const result = apps.filter((a) => matchesApp(a, filter));
-  return result.sort(compareApps(filter.sort ?? DEFAULT_SORT));
+  const order = compareApps(filter.sort ?? DEFAULT_SORT);
+  const query = filter.q?.trim().toLowerCase();
+  // With a search query, name matches lead (exact > prefix > contains) — so
+  // "elevenlabs" puts ElevenLabs first rather than a newer listing that merely
+  // mentions it — and the chosen sort orders apps within each tier.
+  if (query) {
+    const tier = (a: CardApp) => {
+      const name = a.name.toLowerCase();
+      return name === query ? 0 : name.startsWith(query) ? 1 : name.includes(query) ? 2 : 3;
+    };
+    return result.sort((a, b) => tier(a) - tier(b) || order(a, b));
+  }
+  return result.sort(order);
 }
 
 /** Count-only pass (skips the sort) for the header console's live total. */

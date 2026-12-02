@@ -121,3 +121,36 @@ export function crossCategoryPairs(): ReadonlyArray<ComparisonPair> {
 export function comparisonCount(): number {
   return PAIRS.size;
 }
+
+// ── Demand ranking ────────────────────────────────────────────────────────────
+// How often an app is named as someone else's alternative is the best demand
+// proxy we have in-corpus (the most-compared tools are the ones people search
+// "X vs Y" for). A pair's score is both apps' in-degree, plus a bonus when each
+// lists the other (a mutual, editorially-confirmed head-to-head).
+const IN_DEGREE: ReadonlyMap<string, number> = (() => {
+  const deg = new Map<string, number>();
+  for (const app of apps) {
+    if (!isActive(app)) continue;
+    for (const alt of app.alternatives ?? []) deg.set(alt, (deg.get(alt) ?? 0) + 1);
+  }
+  return deg;
+})();
+
+const isMutual = (p: ComparisonPair) =>
+  (p.a.alternatives ?? []).includes(p.b.slug) && (p.b.alternatives ?? []).includes(p.a.slug);
+
+export function pairDemandScore(p: ComparisonPair): number {
+  return (IN_DEGREE.get(p.a.slug) ?? 0) + (IN_DEGREE.get(p.b.slug) ?? 0) + (isMutual(p) ? 10 : 0);
+}
+
+/** The most in-demand curated pairs, highest score first. */
+export function popularPairs(limit: number): ReadonlyArray<ComparisonPair> {
+  return [...PAIRS.values()]
+    .sort((x, y) => pairDemandScore(y) - pairDemandScore(x) || x.slug.localeCompare(y.slug))
+    .slice(0, limit);
+}
+
+/** The curated pair for two slugs, in either order (undefined if not curated). */
+export function curatedPair(slugA: string, slugB: string): ComparisonPair | undefined {
+  return PAIRS.get(comparisonSlug(slugA, slugB));
+}
