@@ -47,5 +47,53 @@
       "id": "speech-to-text",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://aquavoice.com/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "api",
+      "url": "https://aquavoice.com/api",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "2,000 words + first 3 Notetaker meetings"
+    },
+    "startingPrice": {
+      "amount": 12,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro ($10/mo billed annually)"
+    },
+    "models": ["flat", "seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Dictation + Avalon transcription API"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "Business plan ($24/seat/mo; 2-seat min); SAML + SCIM"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA self-signed in app on Max and Business"
+    }
+  }
 }

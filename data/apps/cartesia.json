@@ -64,5 +64,104 @@
       "id": "voice-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.cartesia.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "sonic",
+      "url": "https://www.cartesia.ai/sonic",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "voices",
+      "url": "https://www.cartesia.ai/voices",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-controls",
+      "url": "https://docs.cartesia.ai/build-with-cartesia/capability-guides/volume-speed-emotion.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-realtime",
+      "url": "https://docs.cartesia.ai/get-started/realtime-text-to-speech-quickstart.md",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 20K credits/month, non-commercial"
+    },
+    "startingPrice": {
+      "amount": 5,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro"
+    },
+    "models": ["flat", "credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sonic"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "docs-realtime"
+    },
+    "latency-ms": {
+      "v": 90,
+      "src": "sonic",
+      "note": "Sonic: first audio in under 90ms"
+    },
+    "languages": {
+      "v": 44,
+      "src": "sonic"
+    },
+    "voice-library": {
+      "v": 800,
+      "src": "voices",
+      "note": "800+ voices"
+    },
+    "voice-cloning": {
+      "v": "professional",
+      "src": "pricing",
+      "note": "Pro voice cloning from Startup ($49/mo); instant from Pro"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "docs-controls",
+      "note": "Speed/volume/emotion + SSML tags"
+    },
+    "commercial-free": {
+      "v": false,
+      "src": "sonic",
+      "note": "Commercial license starts at Pro"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAAs on Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPAs on Enterprise"
+    }
+  }
 }

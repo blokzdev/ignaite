@@ -80,5 +80,103 @@
       "id": "voice-cloning",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://inworld.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "security",
+      "url": "https://inworld.ai/security",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "models",
+      "url": "https://docs.inworld.ai/tts/tts-models",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "websocket",
+      "url": "https://docs.inworld.ai/tts/synthesize-speech-websocket",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "steering",
+      "url": "https://docs.inworld.ai/tts/capabilities/steering",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "On-Demand: $0 pay-as-you-go, up to 70 min TTS included"
+    },
+    "startingPrice": {
+      "amount": 25,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Creator ($25 in monthly credits)"
+    },
+    "models": ["flat", "credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "API access on every plan, incl. On-Demand"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "security",
+      "note": "SAML SSO + SCIM on Enterprise plans"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "BAA on Enterprise or as a Growth-plan add-on"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security",
+      "note": "DPA on Enterprise plans"
+    },
+    "languages": {
+      "v": 200,
+      "src": "models",
+      "note": "'200+ languages and locales'; docs also list 470 incl. 376 best-effort"
+    },
+    "voice-cloning": {
+      "v": "professional",
+      "src": "pricing",
+      "note": "2 professional clones on On-Demand (PVC is Beta); instant cloning too"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "websocket",
+      "note": "WebSocket + HTTP streaming synthesis"
+    },
+    "latency-ms": {
+      "v": 20,
+      "src": "models",
+      "note": "TTS-2 Flash, P90 server-side TTFB (excludes network)"
+    },
+    "commercial-free": {
+      "v": true,
+      "src": "pricing",
+      "note": "Commercial license listed on the $0 On-Demand plan"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "steering",
+      "note": "Natural-language steering tags (TTS-2); rate/temperature controls"
+    }
+  }
 }

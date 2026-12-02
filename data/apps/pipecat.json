@@ -71,5 +71,67 @@
       "id": "app-deployment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "readme",
+      "url": "https://raw.githubusercontent.com/pipecat-ai/pipecat/main/README.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "cloud-pricing",
+      "url": "https://www.daily.co/pricing/pipecat-cloud/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "security",
+      "url": "https://www.daily.co/security/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "gdpr",
+      "url": "https://www.daily.co/security/gdpr-compliance",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "BSD-2-Clause open-source framework; Pipecat Cloud hosting is usage-billed"
+    },
+    "models": ["usage", "enterprise-quote"],
+    "src": "cloud-pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "readme",
+      "note": "Open-source Python framework + client SDKs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "cloud-pricing",
+      "note": "Pipecat Cloud Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security",
+      "note": "Daily (Pipecat Cloud operator) company attestation"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "Daily signs BAAs"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "gdpr",
+      "note": "Daily DPA, signable on request"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "readme",
+      "note": "WebSocket/WebRTC transports"
+    }
+  }
 }

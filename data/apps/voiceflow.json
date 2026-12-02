@@ -76,5 +76,64 @@
       "id": "rag-pipeline",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "billing-docs",
+      "url": "https://www.voiceflow.com/docs/documentation/account-management/billing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "voice-api",
+      "url": "https://www.voiceflow.com/docs/api-reference/agent-runtime/voice",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "soc2",
+      "url": "https://www.voiceflow.com/compliance/soc-2",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "hipaa",
+      "url": "https://www.voiceflow.com/compliance/hipaa",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "gdpr",
+      "url": "https://www.voiceflow.com/compliance/gdpr",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "models": ["flat", "seat", "credits", "enterprise-quote"],
+    "src": "billing-docs"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "voice-api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "billing-docs"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "soc2"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "hipaa",
+      "note": "HIPAA deployments; BAA terms arranged with security team"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "gdpr"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "voice-api",
+      "note": "Socket.IO streaming voice client API"
+    }
+  }
 }

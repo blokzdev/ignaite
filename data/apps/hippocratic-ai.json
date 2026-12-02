@@ -49,5 +49,17 @@
       "id": "calendar-scheduling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.hippocraticai.com",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "models": ["credits", "enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "home"
+  }
 }

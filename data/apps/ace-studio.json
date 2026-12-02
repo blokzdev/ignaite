@@ -74,5 +74,60 @@
       "id": "audio-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://acestudio.ai/pricing/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "cloning",
+      "url": "https://acestudio.ai/custom-voice/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "vocal-synth",
+      "url": "https://acestudio.ai/ai-singing-voice-generator/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "verify-voice-library",
+      "url": "https://acestudio.ai/pricing/",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 20.73,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Artist (rent-to-own); list price, billed yearly"
+    },
+    "models": ["flat", "credits", "one-time", "seat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "languages": {
+      "v": 8,
+      "src": "vocal-synth",
+      "note": "Singing-voice (Vocal Synth) languages"
+    },
+    "voice-library": {
+      "v": 160,
+      "src": "verify-voice-library",
+      "note": "160+ royalty-free pre-made AI voices (pricing page)"
+    },
+    "voice-cloning": {
+      "v": "professional",
+      "src": "cloning",
+      "note": "Trained singing-voice model; 1 slot on Artist plan"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "vocal-synth",
+      "note": "Pitch curves, phoneme editing, vibrato, emotion controls"
+    }
+  }
 }

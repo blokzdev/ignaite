@@ -78,5 +78,44 @@
       "id": "audio-mastering",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.kits.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "api",
+      "url": "https://www.kits.ai/api",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 15 conversion min/mo, no downloads or voice slots"
+    },
+    "startingPrice": {
+      "amount": 10,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter"
+    },
+    "models": ["flat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Voice conversion, blending and vocal-separation endpoints"
+    },
+    "voice-cloning": {
+      "v": "professional",
+      "src": "pricing",
+      "note": "Professional voice cloning from the $10 Starter plan"
+    }
+  }
 }

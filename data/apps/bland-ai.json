@@ -84,5 +84,74 @@
       "asOf": "2026-06-16",
       "source": "https://pulse2.com/bland-raises-50-million-series-c-and-surpasses-100-million-in-total-funding-to-expand-voice-ai-platform/"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.bland.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "speech",
+      "url": "https://www.bland.ai/speech",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "voices-docs",
+      "url": "https://docs.bland.ai/tts/voices.md",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "speech"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "speech"
+    },
+    "latency-ms": {
+      "v": 199,
+      "src": "speech",
+      "note": "Bland Speech v3, streaming /v1/speak"
+    },
+    "voice-cloning": {
+      "v": "professional",
+      "src": "speech",
+      "note": "Pro clone (30+ min audio) unlocks after loading $5 credit"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "speech",
+      "note": "Bracket performance tags e.g. [laughs]"
+    },
+    "languages": {
+      "v": 17,
+      "src": "voices-docs",
+      "note": "Bland Speech engines 17+; agent platform claims 40+"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML 2.0 / OIDC"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA on Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing"
+    }
+  }
 }

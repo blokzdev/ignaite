@@ -55,5 +55,85 @@
       "id": "text-to-speech",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.wellsaid.io/ai-voice-pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "home",
+      "url": "https://www.wellsaid.io/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "security",
+      "url": "https://www.wellsaid.io/features/features-security",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.wellsaid.io/dpa",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.wellsaidlabs.com/reference/getting-started-with-your-api",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-faq",
+      "url": "https://docs.wellsaidlabs.com/docs/frequently-asked-questions.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-models",
+      "url": "https://docs.wellsaidlabs.com/reference/model-selection-with-the-api.md",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "security",
+      "note": "SSO supported; every plan is sales-scoped (no self-serve tiers)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "languages": {
+      "v": 18,
+      "src": "home",
+      "note": "18 listed under 'Languages'; vendor also says 55+ languages and accents"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "docs-faq",
+      "note": "HTTP streaming TTS endpoint (/tts/stream)"
+    },
+    "voice-library": {
+      "v": 300,
+      "src": "pricing"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "docs-models",
+      "note": "AI Director pitch/tempo/loudness tags; limited SSML say-as"
+    }
+  }
 }

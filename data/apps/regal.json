@@ -68,5 +68,63 @@
       "id": "agent-orchestration",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.regal.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://www.regal.ai/enterprise",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "healthcare",
+      "url": "https://www.regal.ai/homepage/ai-agents-for-healthcare",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "home",
+      "url": "https://www.regal.ai",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-voice",
+      "url": "https://developer.regal.ai/docs/voice-settings.md",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "healthcare",
+      "note": "Regal Voice API + webhooks"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "enterprise",
+      "note": "All access is via enterprise contract"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "healthcare"
+    },
+    "languages": {
+      "v": 30,
+      "src": "home",
+      "note": "Vendor says \"over 30 languages\""
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "docs-voice",
+      "note": "Speed, temperature (tone/emotion) and volume controls"
+    }
+  }
 }

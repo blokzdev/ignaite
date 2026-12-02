@@ -73,5 +73,54 @@
       "id": "speech-to-text",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.pyannote.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.pyannote.ai/privacy-policy",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 19,
+      "currency": "EUR",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Developer (includes €19 usage credit/month)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "trialDays": 30,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAAs for enterprise users"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy",
+      "note": "DPA included in the General Terms"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "pricing",
+      "note": "Live-1 streaming diarization (speech input, not TTS)"
+    }
+  }
 }

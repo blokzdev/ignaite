@@ -70,5 +70,61 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-09-07"
+  "featuredAt": "2026-09-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://deepgram.com/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "tts",
+      "url": "https://deepgram.com/product/text-to-speech",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "compliance",
+      "url": "https://developers.deepgram.com/docs/data-privacy-compliance",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs",
+      "url": "https://developers.deepgram.com/docs/streaming-text-to-speech",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "compliance"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA for Enterprise customers"
+    },
+    "languages": {
+      "v": 11,
+      "src": "tts",
+      "note": "Flux TTS: English + 10; 40+ more with your own text normalization"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "docs",
+      "note": "Aura streaming TTS WebSocket; streaming STT too"
+    },
+    "latency-ms": {
+      "v": 80,
+      "src": "tts",
+      "note": "Flux TTS, 'as low as'"
+    }
+  }
 }

@@ -62,5 +62,77 @@
       "id": "tool-calling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://vapi.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "faq",
+      "url": "https://docs.vapi.ai/faq",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "sdk-docs",
+      "url": "https://docs.vapi.ai/quickstart/web",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "ws-docs",
+      "url": "https://docs.vapi.ai/calls/websocket-transport",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "voices",
+      "url": "https://docs.vapi.ai/providers/voice/vapi-voices",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 29,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Core success package (pre-paid; minutes billed separately)"
+    },
+    "models": ["usage", "flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdk-docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Premier (direct sales only)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "faq"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "HIPAA add-on with BAA, $2,000/month"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing"
+    },
+    "languages": {
+      "v": 40,
+      "src": "voices",
+      "note": "Vapi Voices V2 (40+); third-party voices vary"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "ws-docs",
+      "note": "bidirectional WebSocket audio transport"
+    }
+  }
 }

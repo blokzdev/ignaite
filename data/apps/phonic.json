@@ -55,5 +55,66 @@
       "id": "llm-observability",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://phonic.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "home",
+      "url": "https://phonic.ai",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.phonic.ai/docs/get-started/overview",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-languages",
+      "url": "https://docs.phonic.ai/docs/build/agents/supported_languages.md",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "API + TypeScript/Python SDKs + CLI"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "docs"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA on Enterprise plan"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPAs on Enterprise plan"
+    },
+    "languages": {
+      "v": 51,
+      "src": "docs-languages"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "home",
+      "note": "WebSocket / LiveKit realtime speech-to-speech"
+    },
+    "latency-ms": {
+      "v": 600,
+      "src": "home",
+      "note": "Speech-to-speech response latency (voice in to voice out)"
+    }
+  }
 }

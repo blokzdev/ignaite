@@ -70,5 +70,82 @@
       "id": "avatar-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.wondercraft.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "terms",
+      "url": "https://support.wondercraft.ai/articles/3391606129-terms-of-service",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://www.wondercraft.ai/enterprise",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.wondercraft.ai/introduction.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "help-pvc",
+      "url": "https://support.wondercraft.ai/articles/6940519442-create-or-import-a-professional-voice-cloning-pvc",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "help-voice-controls",
+      "url": "https://support.wondercraft.ai/articles/8617705264-advanced-ai-voice-performance-controls",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "150 credits"
+    },
+    "startingPrice": {
+      "amount": 25,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Creator"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "API access requires a paid plan"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA assurances on Enterprise"
+    },
+    "voice-cloning": {
+      "v": "professional",
+      "src": "help-pvc",
+      "note": "PVC import (built in ElevenLabs) on Pro/Enterprise; native clone otherwise"
+    },
+    "commercial-free": {
+      "v": false,
+      "src": "terms"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "help-voice-controls",
+      "note": "Inline audio-tag prompts + Director Mode"
+    }
+  }
 }

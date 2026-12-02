@@ -77,5 +77,84 @@
       "id": "speech-translation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.speechmatics.com/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.speechmatics.com/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "realtime-docs",
+      "url": "https://docs.speechmatics.com/speech-to-text/realtime/quickstart",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "tts",
+      "url": "https://www.speechmatics.com/text-to-speech",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "tts-docs",
+      "url": "https://docs.speechmatics.com/text-to-speech/quickstart",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Enterprise only, as a paid add-on ($280/mo)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "Sub-BAA available via Trust Center"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing"
+    },
+    "languages": {
+      "v": 1,
+      "src": "tts",
+      "note": "TTS speaks English only (UK + US); STT covers 55+"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "realtime-docs",
+      "note": "WebSocket real-time STT"
+    },
+    "latency-ms": {
+      "v": 150,
+      "src": "tts",
+      "note": "sub-150ms headline; FAQ says first chunk <200ms"
+    },
+    "voice-library": {
+      "v": 4,
+      "src": "tts-docs"
+    },
+    "expressive-control": {
+      "v": false,
+      "src": "tts",
+      "note": "no speed/pitch/emphasis control yet"
+    }
+  }
 }

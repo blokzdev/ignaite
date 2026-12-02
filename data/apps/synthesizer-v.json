@@ -73,5 +73,44 @@
       "id": "music-generation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "store",
+      "url": "https://store.dreamtonics.com/product/synthesizer-v-studio-2-pro/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "product",
+      "url": "https://dreamtonics.com/synthesizerv/",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 99,
+      "currency": "USD",
+      "per": "one-time",
+      "note": "Synthesizer V Studio 2 Pro perpetual license (excl. tax)"
+    },
+    "models": ["one-time"],
+    "trialDays": 14,
+    "src": "store"
+  },
+  "specs": {
+    "languages": {
+      "v": 10,
+      "src": "product",
+      "note": "lyric languages incl. cross-lingual synthesis"
+    },
+    "voice-library": {
+      "v": 100,
+      "src": "product",
+      "note": "100+ purchasable singer voices"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "product"
+    }
+  }
 }

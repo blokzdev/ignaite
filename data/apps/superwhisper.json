@@ -54,5 +54,57 @@
       "id": "text-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://superwhisper.com/docs/billing/plans",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://superwhisper.com/for-enterprise",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "trust",
+      "url": "https://trust.superwhisper.com/",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: unlimited Whisper models, 100+ languages"
+    },
+    "startingPrice": {
+      "amount": 8.49,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro Monthly"
+    },
+    "models": ["flat", "one-time", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "enterprise",
+      "note": "SAML 2.0 SSO + SCIM on Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "enterprise",
+      "note": "BAA available on request"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "trust"
+    }
+  }
 }
