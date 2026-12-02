@@ -356,8 +356,8 @@ export const appSchema = z
      *  verified URLs only; never fabricate. Max 4. */
     references: z.array(referenceSchema).max(4, "at most 4 references").optional(),
     // ── Spec data (see sourceSchema above + lib/specs/registry.ts) ──────────
-    /** Pages the `plans`/`specs` facts were read from. Max 8. */
-    sources: z.array(sourceSchema).max(8, "at most 8 sources").optional(),
+    /** Pages the `plans`/`specs` facts were read from. Max 12. */
+    sources: z.array(sourceSchema).max(12, "at most 12 sources").optional(),
     /** Detailed, sourced pricing. `pricing` stays the coarse cost tier. */
     plans: plansSchema.optional(),
     /** Standardized comparable facts, keyed by registry attribute id. */

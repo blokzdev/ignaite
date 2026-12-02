@@ -72,5 +72,63 @@
       "id": "workflow-orchestration",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://goose-docs.ai/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "providers",
+      "url": "https://goose-docs.ai/docs/getting-started/providers",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs",
+      "url": "https://goose-docs.ai/docs/mcp/developer-mcp",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "verify-byok",
+      "url": "https://goose-docs.ai/docs/getting-started/providers",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Apache-2.0 open source; you pay your model provider"
+    },
+    "src": "home"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "home",
+      "note": "embed via Agent Client Protocol / oi-kit SDK"
+    },
+    "form-factor": {
+      "v": ["terminal"],
+      "src": "home",
+      "note": "also native desktop app; ACP server for Zed/JetBrains/VS Code"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "docs"
+    },
+    "models": {
+      "v": ["Claude", "GPT", "Gemini", "Llama", "Mistral", "DeepSeek", "Qwen"],
+      "src": "providers"
+    },
+    "byok": {
+      "v": true,
+      "src": "verify-byok",
+      "note": "Quick Setup with your own provider API key (OpenAI, Anthropic, Google, ...)"
+    },
+    "local-models": {
+      "v": true,
+      "src": "home"
+    }
+  }
 }

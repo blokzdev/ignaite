@@ -75,5 +75,91 @@
       "id": "terminal-cli-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.jetbrains.com/junie/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "pricing",
+      "url": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-models",
+      "url": "https://junie.jetbrains.com/docs/junie-plugin-models.html",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "trust",
+      "url": "https://www.jetbrains.com/business/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.jetbrains.com/legal/dpa/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.jetbrains.com/legal/docs/terms/product_data_collection_faq/",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "AI Free (3 credits/30 days) + free Junie Lite model"
+    },
+    "startingPrice": {
+      "amount": 10,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "JetBrains AI Pro (individual)"
+    },
+    "models": ["flat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "trust",
+      "note": "JetBrains company-wide"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "form-factor": {
+      "v": ["jetbrains-plugin", "terminal"],
+      "src": "home",
+      "note": "runs in JetBrains Air inside IDEs; also GitHub/GitLab CI"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "home"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini", "Grok"],
+      "src": "docs-models",
+      "note": "via OpenAI, Anthropic, Google, xAI"
+    },
+    "byok": {
+      "v": true,
+      "src": "home"
+    },
+    "local-models": {
+      "v": true,
+      "src": "home",
+      "note": "Junie Local"
+    },
+    "trains-on-data": {
+      "v": "paid-no",
+      "src": "privacy",
+      "note": "on by default only for free non-commercial IDE licenses"
+    }
+  }
 }

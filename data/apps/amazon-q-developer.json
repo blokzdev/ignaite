@@ -76,5 +76,72 @@
       "id": "terminal-cli-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://aws.amazon.com/q/developer/pricing/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "product",
+      "url": "https://aws.amazon.com/q/developer/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "training",
+      "url": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/service-improvement.html",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "gdpr",
+      "url": "https://aws.amazon.com/compliance/gdpr-center/",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Perpetual Free Tier with monthly limits (50 agentic requests/month)"
+    },
+    "startingPrice": {
+      "amount": 19,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro Tier"
+    },
+    "models": ["seat", "usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "form-factor": {
+      "v": ["vscode-extension", "jetbrains-plugin", "terminal"],
+      "src": "product",
+      "note": "Also Visual Studio and Eclipse (preview) plugins"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "product"
+    },
+    "models": {
+      "v": ["Claude"],
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "Pro tier via AWS IAM Identity Center"
+    },
+    "trains-on-data": {
+      "v": "paid-no",
+      "src": "training",
+      "note": "Free tier content may be used (opt-out available); Pro is excluded"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "gdpr",
+      "note": "AWS-wide GDPR DPA (AWS Service Terms)"
+    }
+  }
 }

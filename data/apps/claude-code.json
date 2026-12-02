@@ -82,5 +82,116 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://claude.com/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "overview",
+      "url": "https://code.claude.com/docs/en/overview.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "data",
+      "url": "https://code.claude.com/docs/en/data-usage.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "legal",
+      "url": "https://code.claude.com/docs/en/legal-and-compliance.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "model",
+      "url": "https://code.claude.com/docs/en/model-config.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "sdk",
+      "url": "https://code.claude.com/docs/en/agent-sdk/overview.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "certs",
+      "url": "https://support.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.anthropic.com/legal/data-processing-addendum",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "sso",
+      "url": "https://support.claude.com/en/articles/13132885-set-up-single-sign-on-sso",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Claude Pro ($17/mo billed annually)"
+    },
+    "models": ["flat", "seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "form-factor": {
+      "v": ["terminal", "vscode-extension", "jetbrains-plugin", "web"],
+      "src": "overview",
+      "note": "Also a desktop app"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "overview"
+    },
+    "models": {
+      "v": ["Claude"],
+      "src": "model"
+    },
+    "byok": {
+      "v": true,
+      "src": "legal",
+      "note": "Own Anthropic API key or Bedrock / Google Cloud / Foundry credentials"
+    },
+    "privacy-mode": {
+      "v": true,
+      "src": "data",
+      "note": "Zero Data Retention for qualified Claude for Enterprise orgs"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "data",
+      "note": "Free/Pro/Max/Ultra setting; Team, Enterprise and API: no training"
+    },
+    "api": {
+      "v": true,
+      "src": "sdk",
+      "note": "Claude Agent SDK (Python, TypeScript)"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "sso",
+      "note": "Team and Enterprise only, not Pro/Max/Ultra"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "certs"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "legal",
+      "note": "BAA covers Claude Code in HIPAA config or with ZDR"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    }
+  }
 }

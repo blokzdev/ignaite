@@ -64,5 +64,66 @@
       "id": "ai-security-scanning",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.dyad.sh/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "models-docs",
+      "url": "https://www.dyad.sh/docs/guides/ai-models",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.dyad.sh/docs/policies/privacy-policy",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Dyad Free: bring your own API key"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Dyad Pro (200 AI credits/month)"
+    },
+    "models": ["flat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "form-factor": {
+      "v": ["editor"],
+      "src": "pricing",
+      "note": "Local desktop app builder (macOS/Windows)"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "pricing"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini"],
+      "src": "models-docs",
+      "note": "Plus OpenRouter and custom OpenAI-compatible providers"
+    },
+    "byok": {
+      "v": true,
+      "src": "pricing"
+    },
+    "local-models": {
+      "v": true,
+      "src": "models-docs"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy",
+      "note": "Some provider models flagged in UI may allow provider training"
+    }
+  }
 }

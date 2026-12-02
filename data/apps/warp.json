@@ -77,5 +77,111 @@
       "id": "code-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.warp.dev/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "agents",
+      "url": "https://docs.warp.dev/agents/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "cli",
+      "url": "https://docs.warp.dev/agents/cli/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "codebase",
+      "url": "https://docs.warp.dev/agents/capabilities/codebase-context/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "endpoint",
+      "url": "https://docs.warp.dev/agents/inference/custom-inference-endpoint/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "sso",
+      "url": "https://docs.warp.dev/enterprise/security-and-compliance/sso/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "faq",
+      "url": "https://docs.warp.dev/support-and-community/plans-and-billing/pricing-faqs/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "llms",
+      "url": "https://docs.warp.dev/llms.txt",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: terminal + Warp Agent CLI, pay-as-you-go/BYO AI"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Build ($18/mo annual); Business $50/user/mo"
+    },
+    "models": ["flat", "seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "llms",
+      "note": "Oz Agent / Warp Platform API (OpenAPI)"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "sso",
+      "note": "SAML SSO from Business ($50/user/mo); not on Build/Max"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "faq"
+    },
+    "form-factor": {
+      "v": ["terminal"],
+      "src": "cli",
+      "note": "Warp Terminal app + Warp Agent CLI for any terminal"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "agents"
+    },
+    "models": {
+      "v": ["Claude", "GPT", "Gemini", "GLM", "Kimi", "DeepSeek", "Grok"],
+      "src": "pricing",
+      "note": "Grok via SuperGrok connection"
+    },
+    "byok": {
+      "v": true,
+      "src": "pricing",
+      "note": "individuals/orgs ≤10 employees on Free/Build; larger orgs need Business+"
+    },
+    "local-models": {
+      "v": true,
+      "src": "endpoint",
+      "note": "via public tunnel (e.g. ngrok); requests route through Warp servers"
+    },
+    "codebase-indexing": {
+      "v": true,
+      "src": "codebase"
+    },
+    "privacy-mode": {
+      "v": true,
+      "src": "faq",
+      "note": "provider zero-data-retention on all plans, with model exceptions"
+    }
+  }
 }

@@ -78,5 +78,91 @@
       "id": "code-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "billing",
+      "url": "https://docs.trae.ai/ide/new-plans-and-billing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "models",
+      "url": "https://docs.trae.ai/ide/models",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "privacy",
+      "url": "https://docs.trae.ai/ide/privacy-mode",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "agent",
+      "url": "https://docs.trae.ai/ide/agent-overview",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "overview",
+      "url": "https://docs.trae.ai/ide/what-is-trae",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://www.trae.ai/enterprise",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "enterprise-docs",
+      "url": "https://docs.trae.ai/enterprise/trae-enterprise-overview",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: Auto mode only, limited usage"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro ($200/yr annual); $8 Lite not sold in the US"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "billing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "enterprise-docs",
+      "note": "TRAE Enterprise Teams plan"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "enterprise"
+    },
+    "form-factor": {
+      "v": ["editor", "web", "vscode-extension", "jetbrains-plugin"],
+      "src": "overview",
+      "note": "extensions = TRAE Plugin"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "agent"
+    },
+    "models": {
+      "v": ["GPT", "Grok", "Gemini", "Kimi"],
+      "src": "models",
+      "note": "US built-in list; non-US adds DeepSeek, GLM, MiniMax, Seed"
+    },
+    "byok": {
+      "v": true,
+      "src": "models"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "privacy",
+      "note": "Privacy mode opts out; Enterprise: never trained"
+    }
+  }
 }

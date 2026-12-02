@@ -74,5 +74,85 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-09-21"
+  "featuredAt": "2026-09-21",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://ampcode.com/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "security",
+      "url": "https://ampcode.com/security",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "manual",
+      "url": "https://ampcode.com/manual",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "tools",
+      "url": "https://ampcode.com/docs/tools",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "sdk",
+      "url": "https://ampcode.com/docs/sdk",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Hobby: no monthly fee; pay-as-you-go orbs/credits or your own keys"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Individual (Megawatt)"
+    },
+    "models": ["flat", "usage", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "form-factor": {
+      "v": ["terminal", "web"],
+      "src": "manual",
+      "note": "Web threads run in cloud 'orbs'; CLI connects to VS Code, Zed, Neovim"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "tools"
+    },
+    "models": {
+      "v": ["Claude", "GPT", "GLM"],
+      "src": "manual"
+    },
+    "byok": {
+      "v": true,
+      "src": "pricing"
+    },
+    "api": {
+      "v": true,
+      "src": "sdk",
+      "note": "TypeScript and Python SDK"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "Workspace needs at least one member on a paid tier"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "security",
+      "note": "Opt-in only; can never be enabled on Enterprise"
+    }
+  }
 }

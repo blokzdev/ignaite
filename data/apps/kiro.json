@@ -88,5 +88,86 @@
       "id": "tool-calling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://kiro.dev/pricing/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "privacy",
+      "url": "https://kiro.dev/docs/privacy-and-security/data-protection/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "compliance",
+      "url": "https://kiro.dev/docs/privacy-and-security/compliance-validation/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "tools",
+      "url": "https://kiro.dev/docs/tools.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "code-intel",
+      "url": "https://kiro.dev/docs/tools/code-intelligence.md",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Kiro Free: 50 credits/month"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Kiro Pro (1,000 credits)"
+    },
+    "models": ["seat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Teams/Enterprise via IAM Identity Center or external IdP"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "compliance",
+      "note": "In scope of the AWS SOC 2 Type II report"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "compliance",
+      "note": "IDE and CLI are HIPAA-eligible AWS services (AWS BAA)"
+    },
+    "form-factor": {
+      "v": ["editor", "vscode-extension", "terminal", "web"],
+      "src": "pricing"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "tools"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Grok", "Kimi", "DeepSeek", "MiniMax", "GLM", "Qwen"],
+      "src": "pricing"
+    },
+    "codebase-indexing": {
+      "v": true,
+      "src": "code-intel",
+      "note": "LSP symbol index (CLI) plus #codebase retrieval"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "privacy",
+      "note": "Free/individual opt-out; enterprise content not used"
+    }
+  }
 }

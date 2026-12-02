@@ -67,5 +67,91 @@
       "id": "code-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://antigravity.google/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "plans-doc",
+      "url": "https://antigravity.google/docs/plans",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "start",
+      "url": "https://antigravity.google/docs/getting-started",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "sdk",
+      "url": "https://antigravity.google/docs/sdk/overview",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "local",
+      "url": "https://antigravity.google/docs/sdk/local-models",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "terms",
+      "url": "https://antigravity.google/terms",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Individuals $0 with baseline weekly agent quota"
+    },
+    "startingPrice": {
+      "amount": 19.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Google AI Pro subscription (raises Antigravity limits)"
+    },
+    "models": ["flat", "seat", "usage", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "form-factor": {
+      "v": ["editor", "vscode-extension", "jetbrains-plugin", "terminal"],
+      "src": "start",
+      "note": "Standalone Antigravity IDE, editor extensions, CLI; plus a desktop app"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "start"
+    },
+    "models": {
+      "v": ["Gemini", "Claude"],
+      "src": "pricing"
+    },
+    "byok": {
+      "v": false,
+      "src": "plans-doc",
+      "note": "BYOK/BYO-endpoint for extra rate limits is not supported"
+    },
+    "local-models": {
+      "v": true,
+      "src": "local",
+      "note": "Via the Antigravity SDK (LiteRT, Ollama, LM Studio, vLLM)"
+    },
+    "codebase-indexing": {
+      "v": true,
+      "src": "start"
+    },
+    "api": {
+      "v": true,
+      "src": "sdk",
+      "note": "Python SDK"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "terms",
+      "note": "Consumer terms; Workspace/Gemini Enterprise users follow admin terms"
+    }
+  }
 }

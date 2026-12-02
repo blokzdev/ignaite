@@ -77,5 +77,100 @@
       "id": "code-documentation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://docs.qoder.com/account/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "team-pricing",
+      "url": "https://docs.qoder.com/account/enterprise/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "trust",
+      "url": "https://docs.qoder.com/account/teams/get-started",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "sdk",
+      "url": "https://docs.qoder.com/cli/sdk/overview",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "cli",
+      "url": "https://docs.qoder.com/cli/overview",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "indexing",
+      "url": "https://docs.qoder.com/user-guide/indexing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "byok",
+      "url": "https://docs.qoder.com/qoder/custom-models",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "models",
+      "url": "https://docs.qoder.com/qoder/model-selector",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: basic models with daily/monthly limits, BYOK"
+    },
+    "startingPrice": {
+      "amount": 10,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Lite (1,000 credits/month)"
+    },
+    "models": ["flat", "seat", "credits"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdk",
+      "note": "Qoder Agent SDK (TypeScript, Python, Java)"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "team-pricing",
+      "note": "Teams ($40/seat/mo) and Enterprise; not individual plans"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "form-factor": {
+      "v": ["editor", "jetbrains-plugin", "terminal"],
+      "src": "pricing",
+      "note": "Also Qoder desktop and mobile apps"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "cli"
+    },
+    "models": {
+      "v": ["Qwen", "DeepSeek", "GLM", "Kimi", "MiniMax"],
+      "src": "models"
+    },
+    "byok": {
+      "v": true,
+      "src": "byok"
+    },
+    "codebase-indexing": {
+      "v": true,
+      "src": "indexing"
+    }
+  }
 }

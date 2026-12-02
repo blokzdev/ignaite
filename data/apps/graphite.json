@@ -70,5 +70,76 @@
       "id": "ide-integration",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://graphite.com/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-security",
+      "url": "https://graphite.com/docs/privacy-and-security",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-ai-privacy",
+      "url": "https://graphite.com/docs/ai-privacy-and-security",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-indexing",
+      "url": "https://graphite.com/docs/code-indexing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-agents",
+      "url": "https://graphite.com/docs/agents",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Hobby (personal repos)"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "annual",
+      "note": "Starter (monthly-billed rate not shown)"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "trialDays": 30,
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "docs-security"
+    },
+    "form-factor": {
+      "v": ["web", "terminal", "vscode-extension"],
+      "src": "pricing"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "docs-agents",
+      "note": "Cursor Cloud Agents; requires paid Cursor plan"
+    },
+    "codebase-indexing": {
+      "v": true,
+      "src": "docs-indexing",
+      "note": "opt-in"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "docs-ai-privacy"
+    }
+  }
 }

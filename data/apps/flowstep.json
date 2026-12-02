@@ -44,5 +44,49 @@
       "id": "code-generation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://flowstep.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "privacy",
+      "url": "https://flowstep.ai/privacy-policy",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "security",
+      "url": "https://docs.flowstep.ai/security",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan with daily/monthly message limits; no exports"
+    },
+    "startingPrice": {
+      "amount": 15,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Starter (80 messages/mo)"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "trialDays": 3,
+    "src": "pricing"
+  },
+  "specs": {
+    "form-factor": {
+      "v": ["web"],
+      "src": "security",
+      "note": "Browser-based design canvas; also an MCP server"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy"
+    }
+  }
 }

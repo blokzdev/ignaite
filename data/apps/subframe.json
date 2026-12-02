@@ -65,5 +65,62 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.subframe.com/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "sso",
+      "url": "https://docs.subframe.com/admin/sso/okta",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "faq",
+      "url": "https://docs.subframe.com/faq",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 1 project, limited AI credits"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro (per Admin/Editor seat)"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "sso",
+      "note": "Custom plan"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "faq"
+    },
+    "form-factor": {
+      "v": ["editor", "web"],
+      "src": "pricing",
+      "note": "desktop app (macOS/Windows) + web app; agent coding is desktop-only"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "pricing"
+    },
+    "models": {
+      "v": ["Claude", "GPT"],
+      "src": "pricing",
+      "note": "via connected Claude Code / Codex subscription or Subframe credits"
+    }
+  }
 }

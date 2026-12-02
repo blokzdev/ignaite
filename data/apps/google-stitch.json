@@ -58,5 +58,33 @@
       "id": "code-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-ai-ui-design/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "devblog",
+      "url": "https://developers.googleblog.com/en/stitch-a-new-way-to-design-uis/",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "blog",
+      "note": "Stitch MCP server + @google/stitch-sdk"
+    },
+    "models": {
+      "v": ["Gemini"],
+      "src": "devblog"
+    },
+    "form-factor": {
+      "v": ["web"],
+      "src": "devblog",
+      "note": "web app"
+    }
+  }
 }

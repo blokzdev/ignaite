@@ -64,5 +64,89 @@
       "id": "code-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "license",
+      "url": "https://raw.githubusercontent.com/Aider-AI/aider/main/LICENSE.txt",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "home",
+      "url": "https://aider.chat/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "llms",
+      "url": "https://aider.chat/docs/llms.html",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "repomap",
+      "url": "https://aider.chat/docs/repomap.html",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "browser",
+      "url": "https://aider.chat/docs/usage/browser.html",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "apikeys",
+      "url": "https://aider.chat/docs/config/api-keys.html",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "ollama",
+      "url": "https://aider.chat/docs/llms/ollama.html",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "scripting",
+      "url": "https://aider.chat/docs/scripting.html",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Apache-2.0 open source; you pay your own LLM provider"
+    },
+    "src": "license"
+  },
+  "specs": {
+    "form-factor": {
+      "v": ["terminal", "web"],
+      "src": "browser",
+      "note": "Terminal CLI plus an experimental local browser UI (--browser)"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "home",
+      "note": "Edits repo files, auto-runs lint/tests and fixes failures"
+    },
+    "models": {
+      "v": ["Claude", "GPT", "Gemini", "DeepSeek"],
+      "src": "llms",
+      "note": "Connects to most LLMs; these are the documented best models"
+    },
+    "byok": {
+      "v": true,
+      "src": "apikeys"
+    },
+    "local-models": {
+      "v": true,
+      "src": "ollama"
+    },
+    "codebase-indexing": {
+      "v": true,
+      "src": "repomap",
+      "note": "Repo map of the whole git repository"
+    },
+    "api": {
+      "v": false,
+      "src": "scripting",
+      "note": "Python scripting API is unofficial and undocumented"
+    }
+  }
 }

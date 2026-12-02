@@ -71,5 +71,53 @@
       "id": "app-builder",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.onlook.com/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "codex",
+      "url": "https://www.onlook.com/codex",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.onlook.com/privacy-policy",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free desktop app (Mac, Windows, Linux)"
+    },
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "For Teams plan (custom pricing only)"
+    },
+    "form-factor": {
+      "v": ["editor"],
+      "src": "pricing",
+      "note": "Desktop visual editor for code"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "codex",
+      "note": "Via built-in Claude Code / Codex agents"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy",
+      "note": "Except content you explicitly submit as feedback"
+    }
+  }
 }
