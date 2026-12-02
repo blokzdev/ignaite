@@ -1,6 +1,6 @@
 "use client";
 import { usePathname, useRouter } from "next/navigation";
-import { ChevronRight, Info, LayoutGrid, Mail, Route, Tag } from "lucide-react";
+import { ChevronRight, GitCompareArrows, Info, LayoutGrid, Mail, Route, Tag } from "lucide-react";
 import { useState, type ComponentType } from "react";
 import {
   CommandDialog,
@@ -31,6 +31,7 @@ const PAGES: ReadonlyArray<{
   icon: ComponentType<{ className?: string }>;
 }> = [
   { label: "Directory", href: "/", icon: LayoutGrid },
+  { label: "Compare", href: "/compare", icon: GitCompareArrows },
   { label: "Recipes", href: "/recipes", icon: Route },
   { label: "About", href: "/about", icon: Info },
   { label: "Contact", href: "/contact", icon: Mail },
@@ -102,7 +103,7 @@ export function CommandPaletteBody({ open, onOpenChange, autoFocusInput }: Reado
       {mode === "menu" ? (
         <MenuView key="menu" pathname={pathname} onNavigate={go} />
       ) : (
-        <SearchView key="search" pathname={pathname} onNavigate={go} />
+        <SearchView key="search" pathname={pathname} onNavigate={go} query={query} />
       )}
     </CommandDialog>
   );
@@ -199,15 +200,66 @@ function MenuView({
   );
 }
 
+// ── "X vs Y" queries ──────────────────────────────────────────────────────────
+// Resolve each side of "a vs b [vs c …]" to its best-matching listing name
+// (exact > prefix > substring). Returns null unless 2–4 distinct apps resolve.
+type IndexApp = (typeof appsIndex)[number];
+function bestMatch(term: string): IndexApp | undefined {
+  const q = term.trim().toLowerCase();
+  if (q.length < 2) return undefined;
+  let best: IndexApp | undefined;
+  let bestScore = Infinity;
+  for (const app of appsIndex) {
+    const name = app.name.toLowerCase();
+    const score = name === q ? 0 : name.startsWith(q) ? 1 : name.includes(q) ? 2 : Infinity;
+    if (score < bestScore || (score === bestScore && best && app.name.length < best.name.length)) {
+      best = app;
+      bestScore = score;
+    }
+  }
+  return bestScore === Infinity ? undefined : best;
+}
+
+function parseVersus(query: string): IndexApp[] | null {
+  const parts = query.split(/\s+(?:vs\.?|versus)\s+/i);
+  if (parts.length < 2 || parts.length > 4) return null;
+  const apps = parts.map(bestMatch);
+  if (apps.some((a) => !a)) return null;
+  const unique = [...new Map(apps.map((a) => [a!.slug, a!])).values()];
+  return unique.length === apps.length ? unique : null;
+}
+
 // ── Search state ──────────────────────────────────────────────────────────────
 // The full, tight categorized index (cmdk filters on the controlled query).
 function SearchView({
   pathname,
   onNavigate,
-}: Readonly<{ pathname: string; onNavigate: (href: string) => void }>) {
+  query,
+}: Readonly<{ pathname: string; onNavigate: (href: string) => void; query: string }>) {
+  const versus = parseVersus(query);
   return (
     <CommandList className="animate-[overlay-in_120ms_ease-out] overscroll-contain">
       <CommandEmpty>No results.</CommandEmpty>
+
+      {/* "cursor vs zed" → a one-step jump into the Compare tool (which forwards
+          to the curated head-to-head page when one exists). */}
+      {versus ? (
+        <CommandGroup heading="Compare">
+          <CommandItem
+            forceMount
+            value={`compare ${query}`}
+            onSelect={() => onNavigate(`/compare?apps=${versus.map((a) => a.slug).join(",")}`)}
+          >
+            <GitCompareArrows aria-hidden className="h-4 w-4 text-[var(--color-accent)]" />
+            <span className="truncate text-[var(--color-ink)]">
+              {versus.map((a) => a.name).join(" vs ")}
+            </span>
+            <span className="ml-auto shrink-0 pl-3 font-mono text-[10px] tracking-[0.08em] text-[var(--color-ink-dim)] uppercase">
+              Compare
+            </span>
+          </CommandItem>
+        </CommandGroup>
+      ) : null}
 
       {/* Apps lead the search view — when you're typing, apps are the target.
           Navigate + Categories sink to the bottom since the menu state already

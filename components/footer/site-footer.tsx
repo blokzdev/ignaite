@@ -119,6 +119,14 @@ export function SiteFooter() {
             ))}
             <li>
               <Link
+                href="/compare"
+                className="rounded font-mono text-[11px] tracking-[0.04em] text-[var(--color-ink-dim)] transition-colors hover:text-[var(--color-ink)] focus-visible:ring-2 focus-visible:ring-[var(--color-accent-hot)] focus-visible:outline-none"
+              >
+                Compare apps
+              </Link>
+            </li>
+            <li>
+              <Link
                 href="/categories"
                 className="rounded font-mono text-[11px] tracking-[0.04em] text-[var(--color-accent)] transition-colors hover:text-[var(--color-ink)] focus-visible:ring-2 focus-visible:ring-[var(--color-accent-hot)] focus-visible:outline-none"
               >

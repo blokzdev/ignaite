@@ -1,27 +1,20 @@
 import type { Metadata } from "next";
-import type { ReactNode } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, Check, Minus } from "lucide-react";
 import { GlowOrb } from "@/components/effects/glow-orb";
 import { JsonLd } from "@/components/seo/json-ld";
-import { CapabilityChip } from "@/components/tools/capability-chip";
+import { ComparePicker } from "@/components/compare/compare-picker";
+import { CompareTable } from "@/components/compare/compare-table";
 import { ComparisonVerdict } from "@/components/tools/comparison-verdict";
 import { buildMetadata, siteUrl } from "@/lib/seo";
-import {
-  DEPLOYMENT_LABEL,
-  MODEL_KIND_LABEL,
-  PLATFORM_LABEL,
-  PRICING_LABEL,
-} from "@/lib/tools/app-labels";
+import { alternativeApps } from "@/lib/apps";
+import { COMPARE_MAX, buildCompareGroups, compareHref } from "@/lib/compare/compare-model";
 import { CATEGORY_LABEL } from "@/lib/tools/category-labels";
 import { categoryHref } from "@/lib/tools/facet-links";
-import { LICENSE_LABEL, licenseSignal } from "@/lib/tools/license";
 import { comparisonHref, comparisonPairs, getComparison } from "@/lib/tools/comparisons";
-import { computeCapabilityOverlap } from "@/lib/tools/capability-overlap";
-import { groupCapabilitiesByFamily } from "@/lib/tools/capability-families";
 import { buildComparisonVerdict } from "@/lib/tools/verdict";
-import type { App, AppCapability } from "@/types/app";
+import type { App } from "@/types/app";
 
 interface PageProps {
   params: Promise<{ pair: string }>;
@@ -57,98 +50,6 @@ const latestVerified = (a: App, b: App): string | null => {
   const dates = [a.lastVerifiedAt, b.lastVerifiedAt].filter((d): d is string => !!d);
   return dates.length ? dates.sort().at(-1)! : null;
 };
-
-interface Row {
-  label: string;
-  a: ReactNode;
-  b: ReactNode;
-  /** Raw comparable values — when they differ, the row is emphasized. */
-  differs: boolean;
-}
-
-function buildRows(a: App, b: App): Row[] {
-  const platformList = (x: App) => x.platforms.map((p) => PLATFORM_LABEL[p]).join(", ");
-  const deployment = (x: App) => (x.deployment ? DEPLOYMENT_LABEL[x.deployment] : "—");
-  const model = (x: App) => (x.modelSupport ? MODEL_KIND_LABEL[x.modelSupport.kind] : "—");
-  const categoryCell = (x: App) => (
-    <Link
-      href={categoryHref(x.category)}
-      className="rounded text-[var(--color-ink)] underline-offset-4 hover:text-[var(--color-accent)] hover:underline focus-visible:ring-2 focus-visible:ring-[var(--color-accent-hot)] focus-visible:outline-none"
-    >
-      {CATEGORY_LABEL[x.category]}
-    </Link>
-  );
-  // Capability overlap powers the last row: each cell lists that app's leaves in
-  // canonical family order, leaves shared by BOTH marked (Check + heavier ring).
-  const overlap = computeCapabilityOverlap(a, b);
-  const sharedSet = new Set<AppCapability>(overlap.shared);
-  const capabilitiesCell = (x: App) => {
-    const ids = groupCapabilitiesByFamily((x.capabilities ?? []).map((c) => c.id)).flatMap(
-      (g) => g.ids,
-    );
-    if (ids.length === 0) return "—";
-    return (
-      <ul className="flex flex-wrap gap-1.5">
-        {ids.map((id) => (
-          <li key={id}>
-            <CapabilityChip id={id} shared={sharedSet.has(id)} />
-          </li>
-        ))}
-      </ul>
-    );
-  };
-  const rows: Row[] = [
-    {
-      label: "Category",
-      a: categoryCell(a),
-      b: categoryCell(b),
-      differs: a.category !== b.category,
-    },
-    {
-      label: "Pricing",
-      a: PRICING_LABEL[a.pricing],
-      b: PRICING_LABEL[b.pricing],
-      differs: a.pricing !== b.pricing,
-    },
-    {
-      label: "License",
-      a: LICENSE_LABEL[licenseSignal(a)],
-      b: LICENSE_LABEL[licenseSignal(b)],
-      differs: licenseSignal(a) !== licenseSignal(b),
-    },
-    {
-      label: "Deployment",
-      a: deployment(a),
-      b: deployment(b),
-      differs: deployment(a) !== deployment(b),
-    },
-    {
-      label: "Platforms",
-      a: platformList(a),
-      b: platformList(b),
-      differs: platformList(a) !== platformList(b),
-    },
-    { label: "Model support", a: model(a), b: model(b), differs: model(a) !== model(b) },
-    {
-      label: "Vendor",
-      a: a.vendor ?? "—",
-      b: b.vendor ?? "—",
-      differs: (a.vendor ?? "") !== (b.vendor ?? ""),
-    },
-  ];
-  // Omit the row entirely when neither app has capabilities recorded (no empty
-  // "Capabilities · — · —"); when one side is empty, it shows "—".
-  const bothEmpty = (a.capabilities?.length ?? 0) === 0 && (b.capabilities?.length ?? 0) === 0;
-  if (!bothEmpty) {
-    rows.push({
-      label: "Capabilities",
-      a: capabilitiesCell(a),
-      b: capabilitiesCell(b),
-      differs: overlap.aOnly.length > 0 || overlap.bOnly.length > 0,
-    });
-  }
-  return rows;
-}
 
 function AppColumn({ app }: { app: App }) {
   return (
@@ -217,7 +118,6 @@ export default async function ComparePage({ params }: PageProps) {
   if (!cmp) notFound();
 
   const { a, b } = cmp;
-  const rows = buildRows(a, b);
   const sameCat = a.category === b.category;
   const verified = latestVerified(a, b);
   const hasBrief = !!(
@@ -287,66 +187,27 @@ export default async function ComparePage({ params }: PageProps) {
         </div>
 
         <section className="mt-12" aria-labelledby="spec-heading">
-          <h2
-            id="spec-heading"
-            className="text-eyebrow mb-4 font-mono text-[11px] tracking-[0.12em] text-[var(--color-ink-dim)] uppercase"
-          >
-            At a glance
-          </h2>
-          <div className="overflow-x-auto rounded-2xl ring-1 ring-white/[0.08]">
-            <table className="w-full border-collapse text-left text-sm">
-              <caption className="sr-only">
-                Feature comparison of {a.name} and {b.name}
-              </caption>
-              <thead>
-                <tr className="border-b border-white/[0.08]">
-                  <th
-                    scope="col"
-                    className="p-4 font-mono text-[11px] tracking-[0.08em] text-[var(--color-ink-dim)] uppercase"
-                  >
-                    Attribute
-                  </th>
-                  <th scope="col" className="p-4 text-[var(--color-ink)]">
-                    {a.name}
-                  </th>
-                  <th scope="col" className="p-4 text-[var(--color-ink)]">
-                    {b.name}
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                {rows.map((row) => (
-                  <tr key={row.label} className="border-b border-white/[0.05] last:border-0">
-                    <th
-                      scope="row"
-                      className="p-4 align-top font-mono text-[11px] tracking-[0.08em] text-[var(--color-ink-dim)] uppercase"
-                    >
-                      {row.label}
-                      {row.differs ? <span className="sr-only"> (differs)</span> : null}
-                    </th>
-                    <td
-                      className={
-                        row.differs
-                          ? "p-4 align-top text-[var(--color-ink)]"
-                          : "p-4 align-top text-[var(--color-ink-soft)]"
-                      }
-                    >
-                      {row.a}
-                    </td>
-                    <td
-                      className={
-                        row.differs
-                          ? "p-4 align-top text-[var(--color-ink)]"
-                          : "p-4 align-top text-[var(--color-ink-soft)]"
-                      }
-                    >
-                      {row.b}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+          <div className="mb-4 flex flex-wrap items-end justify-between gap-4">
+            <h2
+              id="spec-heading"
+              className="text-eyebrow font-mono text-[11px] tracking-[0.12em] text-[var(--color-ink-dim)] uppercase"
+            >
+              Side by side
+            </h2>
+            <ComparePicker
+              selected={[a.slug, b.slug]}
+              suggestions={[...alternativeApps(a), ...alternativeApps(b)]
+                .filter((x) => x.slug !== a.slug && x.slug !== b.slug)
+                .slice(0, 8)
+                .map((x) => ({ slug: x.slug, name: x.name, category: x.category }))}
+              max={COMPARE_MAX}
+            />
           </div>
+          <CompareTable
+            apps={[a, b]}
+            groups={buildCompareGroups([a, b])}
+            removeHref={(slug) => compareHref([a.slug, b.slug].filter((s) => s !== slug))}
+          />
         </section>
 
         {hasBrief ? (
