@@ -79,5 +79,77 @@
       "id": "text-to-speech",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://async.com/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "voice-api",
+      "url": "https://async.com/async-voice-api",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "tts",
+      "url": "https://async.com/text-to-speech",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "cloning",
+      "url": "https://async.com/voice-cloning",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 10 AI credits (lifetime), 15 min TTS lifetime"
+    },
+    "startingPrice": {
+      "amount": 19.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Essentials ($11.99/mo billed yearly)"
+    },
+    "models": ["flat", "seat", "credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "voice-api",
+      "note": "Async Voice API (TTS)"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "voice-api"
+    },
+    "latency-ms": {
+      "v": 166,
+      "src": "voice-api",
+      "note": "Median TTFB, Async Flash API"
+    },
+    "languages": {
+      "v": 15,
+      "src": "tts"
+    },
+    "voice-library": {
+      "v": 1000,
+      "src": "tts",
+      "note": "1000+ AI voices"
+    },
+    "voice-cloning": {
+      "v": "instant",
+      "src": "cloning",
+      "note": "3-second sample"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "voice-api",
+      "note": "<break> tags, speed & stability, pauses/emphasis"
+    }
+  }
 }

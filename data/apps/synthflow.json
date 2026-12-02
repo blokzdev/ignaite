@@ -63,5 +63,81 @@
       "id": "crm-automation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://synthflow.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "facts",
+      "url": "https://synthflow.ai/facts",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.synthflow.ai/getting-started-with-your-api",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "voice-docs",
+      "url": "https://docs.synthflow.ai/voice-configuration",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "ws-docs",
+      "url": "https://docs.synthflow.ai/ws-media-integration",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "facts"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA for customers using the HIPAA Setting"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA in the enterprise agreement"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "ws-docs",
+      "note": "bidirectional WebSocket audio streaming"
+    },
+    "latency-ms": {
+      "v": 200,
+      "src": "voice-docs",
+      "note": "Synthflow TTS, sub-200ms time-to-first-audio"
+    },
+    "voice-library": {
+      "v": 200,
+      "src": "voice-docs",
+      "note": "Synthflow TTS catalog"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "voice-docs",
+      "note": "ElevenLabs v3 audio tags; stability/style controls"
+    }
+  }
 }

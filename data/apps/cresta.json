@@ -51,5 +51,38 @@
       "id": "conversation-intelligence",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "hipaa-blog",
+      "url": "https://cresta.com/blog/crestas-commitment-to-hipaa",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "ai-agent",
+      "url": "https://cresta.com/ai-agent",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "hipaa-blog",
+      "note": "stated in Cresta's Feb 2022 HIPAA announcement"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "hipaa-blog"
+    },
+    "languages": {
+      "v": 30,
+      "src": "ai-agent",
+      "note": "30+ languages (AI Agent voices)"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "ai-agent",
+      "note": "tempo, pitch and emotion tuning for AI agent voices"
+    }
+  }
 }

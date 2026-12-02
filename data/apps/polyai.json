@@ -71,5 +71,83 @@
       "id": "app-builder",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://poly.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "home",
+      "url": "https://poly.ai",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-home",
+      "url": "https://docs.poly.ai/home.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-index",
+      "url": "https://docs.poly.ai/llms.txt",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-voice",
+      "url": "https://docs.poly.ai/voice-channel/advanced/call-settings.md",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 49,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Essentials (250 min incl., then 30c/min)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs-home",
+      "note": "REST APIs, ADK and Dialog-RSN-1 model API"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA on Enterprise"
+    },
+    "languages": {
+      "v": 24,
+      "src": "docs-home",
+      "note": "Vendor says \"24+ languages\"; TTS coverage is provider-dependent"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "docs-index",
+      "note": "Dialog-RSN-1 realtime WebSocket API"
+    },
+    "latency-ms": {
+      "v": 300,
+      "src": "pricing",
+      "note": "Dialog-RSN-1 \"under 300ms\" median first-token, voice-to-voice"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "docs-voice",
+      "note": "IPA/SSML pronunciation rules (<break>, <prosody>)"
+    }
+  }
 }

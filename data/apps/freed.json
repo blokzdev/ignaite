@@ -62,5 +62,44 @@
       "id": "clinical-decision-support",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing-help",
+      "url": "https://help.getfreed.ai/en/articles/9242518-freed-pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "security",
+      "url": "https://www.getfreed.ai/security",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 39,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Starter (1 clinician, 40 notes/mo)"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing-help"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing-help",
+      "note": "Groups plan (contact sales)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security"
+    }
+  }
 }

@@ -62,5 +62,80 @@
       "id": "voice-cloning",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "terms",
+      "url": "https://www.neuphonic.com/legal/terms-of-service",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "api",
+      "url": "https://www.neuphonic.com/solutions/api",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-languages",
+      "url": "https://docs.neuphonic.com/build-group/languages",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-cloning",
+      "url": "https://docs.neuphonic.com/build-group/voice-cloning",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-tts",
+      "url": "https://docs.neuphonic.com/build-group/text-to-speech",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "model",
+      "url": "https://www.neuphonic.com/models/neutts-max",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free version; non-commercial use only"
+    },
+    "src": "terms"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Cloud TTS API (NeuTTS-Max) with Python/JS SDKs"
+    },
+    "languages": {
+      "v": 44,
+      "src": "docs-languages",
+      "note": "NeuTTS-Max cloud API"
+    },
+    "voice-cloning": {
+      "v": "instant",
+      "src": "docs-cloning",
+      "note": "3-10 s reference sample"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "docs-tts",
+      "note": "SSE + WebSocket streaming"
+    },
+    "latency-ms": {
+      "v": 83,
+      "src": "model",
+      "note": "Median time-to-speech in vendor's own benchmark (London to EU)"
+    },
+    "commercial-free": {
+      "v": false,
+      "src": "terms"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "docs-tts",
+      "note": "Inline pause/phoneme tags + SSML <break>"
+    }
+  }
 }

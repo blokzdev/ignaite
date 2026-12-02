@@ -60,5 +60,86 @@
       "id": "tool-calling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.retellai.com/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "home",
+      "url": "https://www.retellai.com/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "compliance",
+      "url": "https://docs.retellai.com/general/compliance",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "voice-clone",
+      "url": "https://docs.retellai.com/build/voice",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "expressive",
+      "url": "https://docs.retellai.com/build/expressive-mode",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "web-call",
+      "url": "https://docs.retellai.com/deploy/native-web-call",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Custom SSO on Enterprise plan"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "compliance"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "compliance",
+      "note": "Self-signable BAA, no extra fee"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "compliance",
+      "note": "Self-signable DPA incl. EU SCCs"
+    },
+    "voice-cloning": {
+      "v": "instant",
+      "src": "voice-clone",
+      "note": "Clone from an uploaded clip (platform or provider voices)"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "web-call",
+      "note": "WebRTC web/mobile calls via Web SDK"
+    },
+    "latency-ms": {
+      "v": 600,
+      "src": "home",
+      "note": "Agent response time (voice-to-voice), not TTS TTFA"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "expressive",
+      "note": "Expressive Mode emotion/effect tags (platform voices)"
+    }
+  }
 }

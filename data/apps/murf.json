@@ -70,5 +70,122 @@
       "id": "dubbing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://murf.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "api",
+      "url": "https://murf.ai/api",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "home",
+      "url": "https://murf.ai/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "security",
+      "url": "https://murf.ai/security",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "legal",
+      "url": "https://murf.ai/legal",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "hipaa",
+      "url": "https://murf.ai/legal/hipaa-compliance",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "cloning",
+      "url": "https://murf.ai/api/docs/voices-styles/instant-voice-cloning",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "websocket",
+      "url": "https://murf.ai/api/docs/text-to-speech/web-sockets",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 10 min voice generation, no downloads, no commercial rights"
+    },
+    "startingPrice": {
+      "amount": 29,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Studio Creator ($19/mo billed annually)"
+    },
+    "models": ["flat", "usage", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "Separate API offering (Falcon/Gen2 TTS, STT, voice changer)"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "hipaa",
+      "note": "BAA for Business or Enterprise subscriptions"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "legal",
+      "note": "Published Data Protection Agreement"
+    },
+    "languages": {
+      "v": 35,
+      "src": "home",
+      "note": "35+ (Falcon API); Studio lists 30+ languages & accents"
+    },
+    "voice-cloning": {
+      "v": "instant",
+      "src": "cloning",
+      "note": "Instant cloning on Free/PAYG (API); professional is Enterprise-only"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "websocket",
+      "note": "WebSocket streaming (Falcon)"
+    },
+    "latency-ms": {
+      "v": 55,
+      "src": "api",
+      "note": "Falcon model latency; vendor states TTFA sub-130 ms"
+    },
+    "voice-library": {
+      "v": 200,
+      "src": "pricing",
+      "note": "200+ voices (Studio); API lists 150+"
+    },
+    "commercial-free": {
+      "v": false,
+      "src": "pricing",
+      "note": "Free plan: 'No Commercial Rights'"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "api",
+      "note": "Pitch, speed, prosody controls; 15+ voice styles"
+    }
+  }
 }

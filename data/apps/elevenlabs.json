@@ -75,5 +75,109 @@
       "id": "sound-effects",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://elevenlabs.io/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "models",
+      "url": "https://elevenlabs.io/docs/overview/models",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "sso",
+      "url": "https://elevenlabs.io/docs/overview/administration/workspaces/sso",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "dpa",
+      "url": "https://elevenlabs.io/dpa",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "tts",
+      "url": "https://elevenlabs.io/text-to-speech",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "websocket",
+      "url": "https://elevenlabs.io/docs/api-reference/text-to-speech/v-1-text-to-speech-voice-id-stream-input",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "10k credits per month"
+    },
+    "startingPrice": {
+      "amount": 6,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "models"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "sso"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "tts"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "tts",
+      "note": "BAA for Enterprise customers"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "languages": {
+      "v": 90,
+      "src": "models",
+      "note": "90+ (Eleven v4)"
+    },
+    "voice-cloning": {
+      "v": "professional",
+      "src": "pricing",
+      "note": "Professional Voice Cloning from Creator; instant from Starter"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "websocket"
+    },
+    "latency-ms": {
+      "v": 100,
+      "src": "models",
+      "note": "median, excl. app & network latency (Flash v2.5 / v4 Turbo)"
+    },
+    "voice-library": {
+      "v": 17000,
+      "src": "tts",
+      "note": "17,000+ (same page also says over 20,000)"
+    },
+    "commercial-free": {
+      "v": false,
+      "src": "tts",
+      "note": "free plan is non-commercial, attribution required"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "models",
+      "note": "audio tags (v3/v4)"
+    }
+  }
 }

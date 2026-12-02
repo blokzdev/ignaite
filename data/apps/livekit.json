@@ -78,5 +78,88 @@
       "id": "app-deployment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://livekit.com/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.livekit.io/intro/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-index",
+      "url": "https://docs.livekit.io/llms.txt",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "custom-voices",
+      "url": "https://docs.livekit.io/agents/models/tts/custom-voices/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "expressive",
+      "url": "https://docs.livekit.io/agents/models/tts/expressive/",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Build: $0/mo, 1,000 agent session minutes"
+    },
+    "startingPrice": {
+      "amount": 50,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Ship (starting at)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Server APIs + client/server SDKs; open-source server"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing",
+      "note": "SOC 2 Type II report access on Scale and Enterprise"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "Signed BAA from the Scale plan ($500/mo)"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "Standard DPA on all plans"
+    },
+    "voice-cloning": {
+      "v": "instant",
+      "src": "custom-voices",
+      "note": "Clone from a short clip on paid plans (20 voices on Ship)"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "docs-index",
+      "note": "WebRTC realtime transport"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "expressive",
+      "note": "Expressive mode: emotion, pacing, non-verbal sounds"
+    }
+  }
 }

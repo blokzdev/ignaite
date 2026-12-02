@@ -76,5 +76,93 @@
       "id": "content-moderation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.assemblyai.com/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "tts",
+      "url": "https://www.assemblyai.com/products/text-to-speech",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "security",
+      "url": "https://www.assemblyai.com/security",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "baa",
+      "url": "https://www.assemblyai.com/docs/faq/can-you-sign-a-baa.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.assemblyai.com/docs/faq/can-i-sign-a-dpa-agreement-with-assemblyai.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "sso",
+      "url": "https://www.assemblyai.com/docs/sso.md",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free tier: up to 185 h pre-recorded / 333 h streaming STT"
+    },
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "sso",
+      "note": "PAYG and Contract plans; $199/mo per connection add-on"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "baa",
+      "note": "Self-serve BAA on paid accounts"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "languages": {
+      "v": 6,
+      "src": "tts",
+      "note": "TTS-1 speech output; STT covers 99 languages"
+    },
+    "voice-cloning": {
+      "v": "instant",
+      "src": "pricing"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "pricing",
+      "note": "Streaming TTS (WebSocket/HTTP) and Realtime STT"
+    },
+    "latency-ms": {
+      "v": 90,
+      "src": "pricing",
+      "note": "TTS-1, ~90 ms time to first audio"
+    },
+    "voice-library": {
+      "v": 4000,
+      "src": "pricing",
+      "note": "4,000+ TTS voices"
+    }
+  }
 }
