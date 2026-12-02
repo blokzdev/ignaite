@@ -7,6 +7,16 @@ import { GlowOrb } from "@/components/effects/glow-orb";
 import { JsonLd } from "@/components/seo/json-ld";
 import { ToolGrid } from "@/components/tools/tool-grid";
 import { CategoryListing } from "@/components/tools/category-listing";
+import { CategoryFaq } from "@/components/tools/category-faq";
+import { CategoryPicks } from "@/components/tools/category-picks";
+import { CategorySpecTable } from "@/components/tools/category-spec-table";
+import {
+  buildCategoryFaq,
+  buildCategoryPicks,
+  buildCategoryTable,
+  categoryPricesAsOf,
+  isComparedCategory,
+} from "@/lib/specs/category-model";
 import { toCardApp } from "@/lib/tools/card-app";
 import { buildMetadata, siteUrl } from "@/lib/seo";
 import { CATEGORY_LABEL } from "@/lib/tools/category-labels";
@@ -35,18 +45,25 @@ export function generateStaticParams() {
   return APP_CATEGORIES.filter((c) => activeCategoryApps(c).length > 0).map((slug) => ({ slug }));
 }
 
+const newest = (a: string | null, b: string | null) => (a && b ? (a > b ? a : b) : (a ?? b));
+
 const isCategory = (s: string): s is AppCategory =>
   (APP_CATEGORIES as readonly string[]).includes(s);
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   if (!isCategory(slug)) return buildMetadata({ title: "Not found", path: categoryHref(slug) });
-  const count = activeCategoryApps(slug).length;
-  const verified = categoryLastVerified(slug)?.toISOString().slice(0, 10) ?? null;
+  const apps = activeCategoryApps(slug);
+  const count = apps.length;
+  const compared = isComparedCategory(slug, apps);
+  const verified = newest(
+    categoryLastVerified(slug)?.toISOString().slice(0, 10) ?? null,
+    compared ? categoryPricesAsOf(apps) : null,
+  );
   return buildMetadata({
-    title: categoryTitle(slug, count, verified),
+    title: categoryTitle(slug, count, verified, compared),
     absoluteTitle: true,
-    description: categoryDescription(slug, count),
+    description: categoryDescription(slug, count, compared),
     path: categoryHref(slug),
     // Route group pages don't inherit the root og card once they export their
     // own openGraph — point at the generated root OG route explicitly (same
@@ -62,7 +79,14 @@ export default async function CategoryPage({ params }: PageProps) {
   const label = CATEGORY_LABEL[slug];
   const apps = activeCategoryApps(slug);
   if (apps.length === 0) notFound();
+  // Modelled categories with enough sourced data become a real comparison:
+  // picks + a spec table lead, the card grid follows as the browse view.
+  const compared = isComparedCategory(slug, apps);
+  const table = compared ? buildCategoryTable(slug, apps) : null;
+  const picks = compared ? buildCategoryPicks(slug, apps) : [];
+  const faq = compared ? buildCategoryFaq(slug, apps) : [];
   const verifiedAt = categoryLastVerified(slug)?.toISOString().slice(0, 10) ?? null;
+  const pricesAsOf = table?.pricesAsOf ?? null;
 
   return (
     <div className="relative overflow-clip px-6 pt-40 pb-32 sm:pt-44">
@@ -110,7 +134,12 @@ export default async function CategoryPage({ params }: PageProps) {
           <p className="mt-3 font-mono text-[11px] tracking-[0.08em] text-[var(--color-ink-dim)] uppercase">
             {apps.length} {apps.length === 1 ? "app" : "apps"} · researched &amp; kept current by
             Claude Code
-            {verifiedAt && <> · last verified {monthYear(verifiedAt)}</>} ·{" "}
+            {pricesAsOf ? (
+              <> · prices verified {monthYear(pricesAsOf)}</>
+            ) : (
+              verifiedAt && <> · last verified {monthYear(verifiedAt)}</>
+            )}{" "}
+            ·{" "}
             <Link
               href="/methodology"
               className="underline decoration-white/20 underline-offset-4 transition-colors hover:text-[var(--color-ink)] focus-visible:ring-2 focus-visible:ring-[var(--color-accent-hot)] focus-visible:outline-none"
@@ -127,13 +156,39 @@ export default async function CategoryPage({ params }: PageProps) {
           </Link>
         </div>
 
+        <CategoryPicks picks={picks} />
+
+        {table && (
+          <section aria-labelledby="table-heading" className="mt-14">
+            <h2
+              id="table-heading"
+              className="text-display text-2xl tracking-[-0.02em] text-[var(--color-ink)]"
+            >
+              {apps.length} {categoryPlural(slug)} compared
+            </h2>
+            <div className="mt-5">
+              <CategorySpecTable
+                table={table}
+                caption={`${apps.length} ${categoryPlural(slug)} compared by price and features`}
+              />
+            </div>
+          </section>
+        )}
+
+        {table && (
+          <h2 className="text-display mt-16 text-2xl tracking-[-0.02em] text-[var(--color-ink)]">
+            Browse all {apps.length}
+          </h2>
+        )}
         {/* SSR fallback renders the full grid (every app crawlable); the client
             island hydrates over it to add the grid/list toggle + staggered reveal. */}
-        <div className="mt-12">
+        <div className={table ? "mt-6" : "mt-12"}>
           <Suspense fallback={<ToolGrid items={apps} />}>
             <CategoryListing apps={apps.map(toCardApp)} />
           </Suspense>
         </div>
+
+        <CategoryFaq entries={faq} />
       </div>
 
       <JsonLd

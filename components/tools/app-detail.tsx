@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Archive, ArrowUpRight, BookOpen, Lightbulb, Minus, Plus, Target } from "lucide-react";
 import type { ReactElement, ReactNode } from "react";
 import { AccuracyNote } from "@/components/tools/accuracy-note";
+import { AppFacts } from "@/components/tools/app-facts";
 import { AppDetailShell } from "@/components/detail/app-detail-shell";
 import { DetailActionBar } from "@/components/detail/detail-action-bar";
 import { DetailToolbar } from "@/components/detail/detail-toolbar";
@@ -18,6 +19,7 @@ import { ToolCard } from "@/components/tools/tool-card";
 import { alternativeApps, relatedApps } from "@/lib/apps";
 import { cn } from "@/lib/utils";
 import { siteUrl } from "@/lib/seo";
+import { offersJsonLd } from "@/lib/specs/present";
 import { buildAppJson, buildAppMarkdown } from "@/lib/tools/app-export";
 import { categoryHref } from "@/lib/tools/facet-links";
 import { CATEGORY_LABEL } from "@/lib/tools/category-labels";
@@ -137,6 +139,10 @@ export function AppDetail({ app }: Readonly<Props>): ReactElement {
               )}
             </div>
           )}
+
+          {/* Sourced pricing + specs — dated, cited facts (renders nothing until
+              /fill-specs has covered this listing's category). */}
+          <AppFacts app={app} />
 
           {/* Capabilities — the task fingerprint (what it does), grouped by family,
               with primary ("built for") vs secondary ("can also do") levels (AF-2). */}
@@ -312,20 +318,11 @@ export function AppDetail({ app }: Readonly<Props>): ReactElement {
               .filter((d): d is string => Boolean(d))
               .sort()
               .at(-1) ?? app.lastVerifiedAt,
-          // Offers map COST tiers only (openSource is a license signal, not a
-          // price): free/freemium have a true $0 entry point; paid/byo-key get
-          // NO offers block — omitting beats fabricating a price.
-          offers:
-            app.pricing === "free"
-              ? { "@type": "Offer", price: "0", priceCurrency: "USD" }
-              : app.pricing === "freemium"
-                ? {
-                    "@type": "Offer",
-                    price: "0",
-                    priceCurrency: "USD",
-                    description: "Free tier; paid plans available",
-                  }
-                : undefined,
+          // Offers: the sourced plans (real price + currency + unit) when present,
+          // else the coarse tier's honest $0 entry point for free/freemium.
+          // paid/byo-key without sourced plans get NO offers — omitting beats
+          // fabricating a price.
+          offers: offersJsonLd(app),
         }}
       />
       <JsonLd
