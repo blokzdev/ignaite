@@ -128,12 +128,13 @@ function Cell({ cell, emphasize }: Readonly<{ cell: CompareCell; emphasize: bool
           target="_blank"
           rel="noreferrer noopener nofollow"
           className={cn(
-            "mt-1 block font-mono text-[10px] tracking-[0.06em] uppercase underline decoration-white/15 underline-offset-2 transition-colors hover:text-[var(--color-ink)]",
+            "mt-1 block w-fit font-mono text-[10px] tracking-[0.06em] uppercase underline decoration-white/15 underline-offset-2 transition-colors hover:text-[var(--color-ink)] focus-visible:ring-2 focus-visible:ring-[var(--color-accent-hot)] focus-visible:outline-none",
             cell.source.stale ? "text-[var(--color-warn)]" : "text-[var(--color-ink-dim)]",
           )}
         >
           Source · {monthYear(cell.source.asOf)}
           {cell.source.stale ? " · may be outdated" : ""}
+          <span className="sr-only"> (opens the vendor page)</span>
         </a>
       ) : null}
     </td>
