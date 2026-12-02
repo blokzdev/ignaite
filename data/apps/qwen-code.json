@@ -74,5 +74,59 @@
       "id": "code-review",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "readme",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "privacy",
+      "url": "https://github.com/QwenLM/qwen-code/blob/main/docs/users/support/tos-privacy.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "auth",
+      "url": "https://github.com/QwenLM/qwen-code/blob/main/docs/users/configuration/auth.md",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Apache-2.0 open-source CLI; bring your own API key or local model"
+    },
+    "src": "readme"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "readme",
+      "note": "TypeScript, Python and Java SDKs + headless mode"
+    },
+    "form-factor": {
+      "v": ["terminal", "vscode-extension", "jetbrains-plugin", "web"],
+      "src": "readme",
+      "note": "JetBrains via ACP; Web UI is experimental (qwen serve)"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "readme"
+    },
+    "models": {
+      "v": ["Qwen", "GPT", "Claude", "Gemini", "DeepSeek", "Grok", "MiniMax", "GLM", "Kimi"],
+      "src": "auth",
+      "note": "via provider APIs / API keys"
+    },
+    "byok": {
+      "v": true,
+      "src": "privacy"
+    },
+    "local-models": {
+      "v": true,
+      "src": "readme",
+      "note": "Ollama / vLLM"
+    }
+  }
 }

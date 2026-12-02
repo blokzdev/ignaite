@@ -58,5 +58,93 @@
       "id": "ide-integration",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://replit.com/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "starter",
+      "url": "https://docs.replit.com/billing/plans",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://docs.replit.com/billing/plans/replit-enterprise",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "models",
+      "url": "https://docs.replit.com/features/agent/model-selector",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "training",
+      "url": "https://docs.replit.com/legal-and-security-info/model-improvement",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "security",
+      "url": "https://docs.replit.com/teams/information-security/overview",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "dpa",
+      "url": "https://replit.com/dpa",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "account",
+      "url": "https://docs.replit.com/legal-and-security-info/deleting-your-data",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Core ($18/mo billed annually)"
+    },
+    "models": ["flat", "credits", "usage", "enterprise-quote"],
+    "trialDays": 3,
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa",
+      "note": "DPA attaches to Pro/Enterprise agreements"
+    },
+    "form-factor": {
+      "v": ["web"],
+      "src": "account",
+      "note": "browser app (plus mobile app)"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "starter"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Kimi"],
+      "src": "models",
+      "note": "manual selection in Power/Max mode on Core/Pro"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "training",
+      "note": "opt-out on Pro only; Core has no opt-out; Enterprise never used"
+    }
+  }
 }

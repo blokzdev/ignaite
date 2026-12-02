@@ -80,5 +80,32 @@
       "id": "web-research-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "repo",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "ide",
+      "url": "https://geminicli.com/docs/ide-integration",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "specs": {
+    "form-factor": {
+      "v": ["terminal", "vscode-extension", "jetbrains-plugin"],
+      "src": "ide",
+      "note": "VS Code companion extension; JetBrains/Zed via ACP registry"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "repo"
+    },
+    "models": {
+      "v": ["Gemini"],
+      "src": "repo"
+    }
+  }
 }

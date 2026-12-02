@@ -66,5 +66,66 @@
       "id": "terminal-cli-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs-faq",
+      "url": "https://jules.google/docs/faq",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-limits",
+      "url": "https://jules.google/docs/usage-limits",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "pricing",
+      "url": "https://gemini.google/subscriptions/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "api",
+      "url": "https://jules.google/docs/api/reference",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "cli",
+      "url": "https://jules.google/docs/cli/reference",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Jules (15 tasks/day, 3 concurrent)"
+    },
+    "startingPrice": {
+      "amount": 19.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Google AI Pro (includes Jules in Pro)"
+    },
+    "models": ["flat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "alpha"
+    },
+    "form-factor": {
+      "v": ["web", "terminal"],
+      "src": "cli"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "docs-faq"
+    },
+    "models": {
+      "v": ["Gemini"],
+      "src": "docs-limits"
+    }
+  }
 }

@@ -78,5 +78,99 @@
       "id": "agent-orchestration",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://kilo.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "trust",
+      "url": "https://kilo.ai/security-and-compliance",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-gateway",
+      "url": "https://kilo.ai/docs/gateway",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-cloud",
+      "url": "https://kilo.ai/docs/code-with-ai/platforms/cloud-agent",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-indexing",
+      "url": "https://kilo.ai/docs/customize/context/codebase-indexing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-providers",
+      "url": "https://kilo.ai/docs/ai-providers",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free & Open Source; inference billed separately"
+    },
+    "startingPrice": {
+      "amount": 15,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Teams"
+    },
+    "models": ["seat", "usage", "credits", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs-gateway",
+      "note": "Kilo AI Gateway (OpenAI-compatible)"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "trust"
+    },
+    "form-factor": {
+      "v": ["vscode-extension", "jetbrains-plugin", "terminal", "web"],
+      "src": "pricing",
+      "note": "also Kilo Desktop and mobile"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "docs-cloud"
+    },
+    "models": {
+      "v": ["Claude", "GPT", "Gemini", "Mistral", "DeepSeek", "Grok", "Qwen"],
+      "src": "docs-providers"
+    },
+    "byok": {
+      "v": true,
+      "src": "pricing"
+    },
+    "local-models": {
+      "v": true,
+      "src": "pricing"
+    },
+    "codebase-indexing": {
+      "v": true,
+      "src": "docs-indexing",
+      "note": "off by default"
+    },
+    "privacy-mode": {
+      "v": true,
+      "src": "trust",
+      "note": "no data retention on paid plans"
+    }
+  }
 }

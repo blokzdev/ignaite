@@ -66,5 +66,92 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-08-07"
+  "featuredAt": "2026-08-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://zed.dev/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "agent",
+      "url": "https://zed.dev/docs/ai/zed-agent",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "local",
+      "url": "https://zed.dev/docs/ai/use-a-local-model",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "privacy",
+      "url": "https://zed.dev/docs/ai/privacy-and-security",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "business-privacy",
+      "url": "https://zed.dev/docs/business/privacy",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "privacy-policy",
+      "url": "https://zed.dev/privacy-policy",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Personal: editor free forever; AI via own keys/external agents"
+    },
+    "startingPrice": {
+      "amount": 10,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro"
+    },
+    "models": ["flat", "seat", "usage"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "form-factor": {
+      "v": ["editor"],
+      "src": "pricing"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "agent"
+    },
+    "models": {
+      "v": ["Claude", "GPT", "Gemini", "DeepSeek", "Mistral", "Grok"],
+      "src": "business-privacy",
+      "note": "Claude/GPT/Gemini hosted; DeepSeek/Mistral/Grok via own keys"
+    },
+    "byok": {
+      "v": true,
+      "src": "pricing"
+    },
+    "local-models": {
+      "v": true,
+      "src": "local",
+      "note": "llama.cpp, Ollama, LM Studio, local OpenAI-compatible servers"
+    },
+    "privacy-mode": {
+      "v": true,
+      "src": "privacy",
+      "note": "No prompt/code retention by default; ZDR for hosted models (some exceptions)"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "business-privacy",
+      "note": "Training data sharing is opt-in only (Free/Pro); disabled on Business"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy-policy",
+      "note": "DPA available upon request"
+    }
+  }
 }

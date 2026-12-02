@@ -60,5 +60,109 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-07-07"
+  "featuredAt": "2026-07-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://devin.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "security",
+      "url": "https://docs.devin.ai/admin/security",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "sso",
+      "url": "https://docs.devin.ai/enterprise/security-access/sso/guide",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "dpa",
+      "url": "https://cognition.com/legal/data-processing-statement",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.devin.ai/api-reference/overview",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "desktop-faq",
+      "url": "https://docs.devin.ai/desktop/devin-desktop-faq",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "cli-models",
+      "url": "https://docs.devin.ai/cli/models",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "desktop-devin",
+      "url": "https://docs.devin.ai/desktop/devin",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "context",
+      "url": "https://docs.devin.ai/desktop/context-awareness/windsurf-overview",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "sso",
+      "note": "SAML/OIDC on Teams ($80/mo) and Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "form-factor": {
+      "v": ["editor", "terminal", "web", "jetbrains-plugin"],
+      "src": "desktop-faq",
+      "note": "Devin Desktop (ex-Windsurf), CLI, web app; JetBrains via ACP"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "desktop-devin"
+    },
+    "models": {
+      "v": ["Claude", "GPT", "Gemini", "Grok", "SWE", "DeepSeek", "Kimi", "GLM"],
+      "src": "cli-models"
+    },
+    "codebase-indexing": {
+      "v": true,
+      "src": "context"
+    },
+    "privacy-mode": {
+      "v": true,
+      "src": "security",
+      "note": "'Disable training' enables ZDR with providers (paid plans)"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "security",
+      "note": "Opt-out only on paid plans; never on Enterprise without consent"
+    }
+  }
 }

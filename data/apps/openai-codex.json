@@ -71,5 +71,106 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://learn.chatgpt.com/docs/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "cli",
+      "url": "https://learn.chatgpt.com/docs/codex/cli",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "sdk",
+      "url": "https://learn.chatgpt.com/docs/codex-sdk",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "config",
+      "url": "https://learn.chatgpt.com/docs/config-file/config-advanced",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "security",
+      "url": "https://openai.com/security-and-privacy/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "enterprise-privacy",
+      "url": "https://openai.com/enterprise-privacy/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "privacy",
+      "url": "https://openai.com/policies/how-your-data-is-used-to-improve-model-performance/",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "CLI is open-source (Apache-2.0); ChatGPT Free includes Codex in the desktop app…"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "ChatGPT Plus (cheapest plan that lists Codex in the CLI)"
+    },
+    "models": ["flat", "seat", "credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdk",
+      "note": "Codex SDK (TypeScript/Python) + app server"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "Business plan and up (SAML SSO)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security",
+      "note": "OpenAI API and ChatGPT business products"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "enterprise-privacy",
+      "note": "For ChatGPT Business, Enterprise and API use"
+    },
+    "form-factor": {
+      "v": ["terminal", "vscode-extension", "web"],
+      "src": "pricing"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "cli"
+    },
+    "models": {
+      "v": ["GPT"],
+      "src": "pricing"
+    },
+    "byok": {
+      "v": true,
+      "src": "pricing",
+      "note": "OpenAI API key billed at API pricing"
+    },
+    "local-models": {
+      "v": true,
+      "src": "config",
+      "note": "--oss with Ollama or LM Studio"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "privacy",
+      "note": "Individual plans train by default; Business/Enterprise/API do not"
+    }
+  }
 }

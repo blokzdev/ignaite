@@ -84,5 +84,90 @@
       "id": "ide-integration",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://opencode.ai/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "pricing",
+      "url": "https://opencode.ai/console/go",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "sso",
+      "url": "https://opencode.ai/docs/console/sso/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "tools",
+      "url": "https://opencode.ai/docs/tools/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "trust",
+      "url": "https://trust.opencode.ai",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free models, no account needed; open-source agent"
+    },
+    "startingPrice": {
+      "amount": 10,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "OpenCode Go"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "home",
+      "note": "@opencode/sdk and network client"
+    },
+    "sso": {
+      "v": "all-plans",
+      "src": "sso",
+      "note": "OIDC/SAML included with every Console workspace"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "trust",
+      "note": "DPA listed in trust center (NDA access)"
+    },
+    "form-factor": {
+      "v": ["terminal", "web"],
+      "src": "home",
+      "note": "Also desktop and mobile apps"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "tools"
+    },
+    "models": {
+      "v": ["Claude", "GPT", "Gemini", "Grok", "DeepSeek", "Qwen", "Kimi", "GLM"],
+      "src": "pricing"
+    },
+    "byok": {
+      "v": true,
+      "src": "home"
+    },
+    "local-models": {
+      "v": true,
+      "src": "home",
+      "note": "Ollama, LM Studio, vLLM local discovery"
+    }
+  }
 }

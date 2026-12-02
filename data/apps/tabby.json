@@ -57,5 +57,73 @@
       "id": "document-qa",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "readme",
+      "url": "https://github.com/TabbyML/tabby",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs",
+      "url": "https://tabby.tabbyml.com/docs/welcome/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "context",
+      "url": "https://tabby.tabbyml.com/docs/administration/context/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "models",
+      "url": "https://tabby.tabbyml.com/docs/models/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "openai",
+      "url": "https://tabby.tabbyml.com/docs/references/models-http-api/openai/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "vscode",
+      "url": "https://tabby.tabbyml.com/docs/extensions/installation/vscode/",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "free, open-source, self-hosted"
+    },
+    "src": "docs"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "readme",
+      "note": "OpenAPI interface on the Tabby server"
+    },
+    "form-factor": {
+      "v": ["vscode-extension", "jetbrains-plugin"],
+      "src": "vscode",
+      "note": "also Vim; self-hosted server"
+    },
+    "models": {
+      "v": ["StarCoder", "Llama", "DeepSeek", "Gemma", "Qwen", "Mistral", "Yi", "GPT", "Claude"],
+      "src": "models",
+      "note": "registry models + HTTP API providers"
+    },
+    "byok": {
+      "v": true,
+      "src": "openai"
+    },
+    "local-models": {
+      "v": true,
+      "src": "readme"
+    },
+    "codebase-indexing": {
+      "v": true,
+      "src": "context"
+    }
+  }
 }

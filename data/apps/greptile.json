@@ -70,5 +70,69 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.greptile.com/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "security",
+      "url": "https://www.greptile.com/security",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.greptile.com/security/dpa",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-indexing",
+      "url": "https://www.greptile.com/docs/how-greptile-works/graph-based-codebase-context",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-cli",
+      "url": "https://www.greptile.com/docs/code-review/greptile-cli",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "models": ["credits", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "form-factor": {
+      "v": ["web", "terminal"],
+      "src": "docs-cli"
+    },
+    "byok": {
+      "v": true,
+      "src": "security",
+      "note": "self-hosted (Enterprise) deployments only"
+    },
+    "codebase-indexing": {
+      "v": true,
+      "src": "docs-indexing"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "security",
+      "note": "de-identified data; org admin can opt out"
+    }
+  }
 }

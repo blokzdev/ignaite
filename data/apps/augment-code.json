@@ -82,5 +82,90 @@
       "id": "code-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.augmentcode.com/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "security",
+      "url": "https://www.augmentcode.com/security",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "cli",
+      "url": "https://docs.augmentcode.com/cli/overview.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "indexing",
+      "url": "https://docs.augmentcode.com/setup-augment/workspace-indexing.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "models",
+      "url": "https://docs.augmentcode.com/models/available-models.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "sdk",
+      "url": "https://docs.augmentcode.com/cli/sdk.md",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Standard (flat, up to 50 seats, $20 usage included)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "form-factor": {
+      "v": ["vscode-extension", "jetbrains-plugin", "terminal"],
+      "src": "cli",
+      "note": "Auggie CLI; also Cosmos cloud agents"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "cli"
+    },
+    "models": {
+      "v": ["Claude", "GPT", "Gemini", "DeepSeek", "GLM", "Grok", "Kimi"],
+      "src": "models"
+    },
+    "codebase-indexing": {
+      "v": true,
+      "src": "indexing",
+      "note": "Context Engine indexes the workspace in Augment's cloud"
+    },
+    "api": {
+      "v": true,
+      "src": "sdk",
+      "note": "Auggie SDK (TypeScript, Python)"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "security",
+      "note": "All plans are paid; paid plans exclude AI training"
+    }
+  }
 }

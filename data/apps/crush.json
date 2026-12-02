@@ -57,5 +57,49 @@
       "id": "code-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "repo",
+      "url": "https://github.com/charmbracelet/crush",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "license",
+      "url": "https://github.com/charmbracelet/crush/blob/main/LICENSE.md",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Source-available (FSL-1.1-MIT); bring your own provider key"
+    },
+    "src": "license"
+  },
+  "specs": {
+    "form-factor": {
+      "v": ["terminal"],
+      "src": "repo"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "repo",
+      "note": "Built-in view/edit/bash tools, permission-gated"
+    },
+    "models": {
+      "v": ["Claude", "GPT", "Gemini"],
+      "src": "repo",
+      "note": "Any OpenAI/Anthropic-compatible provider"
+    },
+    "byok": {
+      "v": true,
+      "src": "repo"
+    },
+    "local-models": {
+      "v": true,
+      "src": "repo",
+      "note": "Ollama, LM Studio, llama.cpp providers"
+    }
+  }
 }

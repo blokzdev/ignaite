@@ -77,5 +77,114 @@
       "id": "terminal-cli-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://docs.github.com/en/copilot/get-started/plans",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.github.com/en/copilot/get-started/where-to-use-github-copilot",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-ide",
+      "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-in-ides",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-models",
+      "url": "https://docs.github.com/en/copilot/reference/ai-models/supported-models",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-byok",
+      "url": "https://docs.github.com/en/copilot/concepts/models/bring-your-own-key",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-indexing",
+      "url": "https://docs.github.com/en/copilot/concepts/prompting-and-context/repository-indexing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "trust",
+      "url": "https://github.blog/changelog/2024-12-06-the-latest-github-and-github-copilot-soc-reports-are-now-available/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "privacy",
+      "url": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "data-policy",
+      "url": "https://github.blog/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Copilot Free (2,000 completions/month, auto model selection)"
+    },
+    "startingPrice": {
+      "amount": 10,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Copilot Pro"
+    },
+    "models": ["flat", "seat", "usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Copilot SDK"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust",
+      "note": "Copilot Business & Enterprise in GitHub SOC 2 Type II scope"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy"
+    },
+    "form-factor": {
+      "v": ["vscode-extension", "jetbrains-plugin", "terminal", "web"],
+      "src": "docs",
+      "note": "also Visual Studio, Eclipse, Xcode, Copilot app, Mobile"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "docs-ide"
+    },
+    "models": {
+      "v": ["Claude", "GPT", "Gemini", "Grok", "MAI"],
+      "src": "docs-models"
+    },
+    "byok": {
+      "v": true,
+      "src": "docs-byok"
+    },
+    "local-models": {
+      "v": true,
+      "src": "docs-byok",
+      "note": "via user-configured BYOK to a local model server"
+    },
+    "codebase-indexing": {
+      "v": true,
+      "src": "docs-indexing"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "data-policy",
+      "note": "Free/Pro/Pro+ by default; Business/Enterprise excluded"
+    }
+  }
 }

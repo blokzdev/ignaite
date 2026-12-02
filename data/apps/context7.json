@@ -50,5 +50,73 @@
       "summary": "Pricing moved from free to freemium — now a $0 free tier (1,000 API calls/mo) plus a $10/seat/mo Pro plan and custom Enterprise (SSO, self-hosting).",
       "source": "https://context7.com/plans"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://context7.com/plans",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "llms",
+      "url": "https://context7.com/llms.txt",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "cli",
+      "url": "https://context7.com/docs/clients/cli.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "compliance",
+      "url": "https://context7.com/docs/security/compliance-and-reporting.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "upstash-privacy",
+      "url": "https://upstash.com/trust/privacy",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Public libraries, 1,000 API calls/month"
+    },
+    "startingPrice": {
+      "amount": 10,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro"
+    },
+    "models": ["seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "llms",
+      "note": "REST API, hosted MCP server, ctx7 CLI"
+    },
+    "form-factor": {
+      "v": ["terminal"],
+      "src": "cli",
+      "note": "ctx7 CLI; primarily a hosted MCP server for other agents"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "compliance",
+      "note": "Via Upstash, which operates Context7"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "upstash-privacy",
+      "note": "Upstash DPA (Context7 is an Upstash project)"
+    }
+  }
 }

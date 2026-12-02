@@ -77,5 +77,100 @@
       "id": "browser-automation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://factory.com/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "compliance",
+      "url": "https://docs.factory.com/enterprise/compliance-audit-and-monitoring",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "dpa",
+      "url": "https://factory.com/data-processing-agreement",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "sdk",
+      "url": "https://docs.factory.com/sdk/python",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "ide",
+      "url": "https://docs.factory.com/ide-integrations",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "security-docs",
+      "url": "https://docs.factory.com/enterprise/security",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "byok",
+      "url": "https://docs.factory.com/model-independence/byok",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro"
+    },
+    "models": ["flat", "seat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdk",
+      "note": "Droid SDKs (Python/TypeScript) + public REST APIs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Business tier (contact sales) and up; not on self-serve Teams"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "compliance"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "form-factor": {
+      "v": ["terminal", "vscode-extension", "jetbrains-plugin", "web"],
+      "src": "ide",
+      "note": "JetBrains via ACP registry; also desktop app"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "security-docs"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini"],
+      "src": "pricing",
+      "note": "Plus open-weight models"
+    },
+    "byok": {
+      "v": true,
+      "src": "byok"
+    },
+    "local-models": {
+      "v": true,
+      "src": "byok"
+    },
+    "privacy-mode": {
+      "v": true,
+      "src": "pricing",
+      "note": "ZDR on Business/Enterprise (sales-led)"
+    }
+  }
 }
