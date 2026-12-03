@@ -78,5 +78,128 @@
       "id": "knowledge-graph",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://onyx.app/pricing",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.onyx.app/developers/overview",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "security-faq",
+      "url": "https://docs.onyx.app/security/architecture/faq",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "sso",
+      "url": "https://docs.onyx.app/deployment/authentication/sso_providers",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "compliance",
+      "url": "https://docs.onyx.app/security/onyx_cloud/compliance",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "models",
+      "url": "https://docs.onyx.app/admins/ai_models/overview",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "websearch",
+      "url": "https://docs.onyx.app/overview/core_features/web_search",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "chat",
+      "url": "https://docs.onyx.app/overview/core_features/chat",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "imagegen",
+      "url": "https://docs.onyx.app/overview/core_features/image_generation",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "voice",
+      "url": "https://docs.onyx.app/overview/core_features/voice_mode",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "agents",
+      "url": "https://docs.onyx.app/overview/core_features/agents",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Community Edition is free and open source (MIT), self-hosted"
+    },
+    "startingPrice": {
+      "amount": 25,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Business ($20/user/mo billed annually)"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "all-plans",
+      "src": "sso",
+      "note": "OIDC/SAML in every edition; pricing page lists SSO under Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "compliance"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini", "Llama", "Qwen", "DeepSeek"],
+      "src": "models",
+      "note": "BYO provider; admin chooses models shown"
+    },
+    "web-search": {
+      "v": true,
+      "src": "websearch",
+      "note": "admin must connect a search engine"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "chat"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "imagegen",
+      "note": "admin must connect an image provider"
+    },
+    "voice-mode": {
+      "v": true,
+      "src": "voice",
+      "note": "admin must connect STT/TTS providers"
+    },
+    "memory": {
+      "v": true,
+      "src": "chat"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "agents"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "security-faq"
+    }
+  }
 }

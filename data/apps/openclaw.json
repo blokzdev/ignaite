@@ -69,5 +69,92 @@
       "id": "tool-calling",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "repo",
+      "url": "https://raw.githubusercontent.com/openclaw/openclaw/main/README.md",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "features",
+      "url": "https://docs.openclaw.ai/concepts/features",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.openclaw.ai/gateway/openai-http-api",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "websearch",
+      "url": "https://docs.openclaw.ai/tools/web",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "imagegen",
+      "url": "https://docs.openclaw.ai/tools/image-generation",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "talk",
+      "url": "https://docs.openclaw.ai/nodes/talk",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "memory",
+      "url": "https://docs.openclaw.ai/concepts/memory",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "agents",
+      "url": "https://docs.openclaw.ai/concepts/agents-and-templates",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "free, open source (MIT); no paid tier or hosted service; BYO model keys"
+    },
+    "src": "repo"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "OpenAI-compatible endpoint on the local Gateway (off by default)"
+    },
+    "models": {
+      "v": ["Claude", "GPT", "Gemini", "Grok", "Kimi", "GLM"],
+      "src": "features",
+      "note": "BYO provider keys; also Ollama/vLLM/any OpenAI-compatible endpoint"
+    },
+    "web-search": {
+      "v": true,
+      "src": "websearch"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "features"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "imagegen",
+      "note": "via configured provider (OpenAI, Google, fal, ComfyUI...)"
+    },
+    "voice-mode": {
+      "v": true,
+      "src": "talk",
+      "note": "Talk mode on macOS/iOS/Android/browser"
+    },
+    "memory": {
+      "v": true,
+      "src": "memory"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "agents"
+    }
+  }
 }

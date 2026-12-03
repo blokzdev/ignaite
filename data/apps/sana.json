@@ -78,5 +78,91 @@
       "id": "data-analysis",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://sanalabs.com/products/sana/pricing",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "tiers",
+      "url": "https://support.sana.ai/en/articles/157324-sana-agents-free-team-civic-and-enterprise-tiers",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "privacy",
+      "url": "https://support.sana.ai/en/articles/374688-data-handling-and-privacy-at-sana-agents",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "chat",
+      "url": "https://support.sana.ai/en/articles/359044-chat",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "web-search",
+      "url": "https://support.sana.ai/en/articles/183170-web-search-in-sana",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "agents",
+      "url": "https://support.sana.ai/en/articles/238009-agents-in-sana-agents",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "voice",
+      "url": "https://support.sana.ai/en/articles/475927-sana-ios-app-voice-chat",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "privacy"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing"
+    },
+    "models": {
+      "v": ["GPT", "Claude"],
+      "src": "tiers",
+      "note": "Enterprise adds further LLMs (unnamed)"
+    },
+    "web-search": {
+      "v": true,
+      "src": "web-search"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "chat"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "chat"
+    },
+    "voice-mode": {
+      "v": true,
+      "src": "voice",
+      "note": "Voice Chat in the iOS app"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "agents"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy"
+    }
+  }
 }

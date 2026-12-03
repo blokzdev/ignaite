@@ -58,5 +58,75 @@
       "id": "document-qa",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "plans",
+      "url": "https://www.microsoft.com/en-us/copilot/solutions/individuals",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "app-update",
+      "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "privacy-controls",
+      "url": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/privacy-controls",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "models-blog",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/more-models-one-copilot/4559035",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "voice",
+      "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-voice-features-in-microsoft-365-copilot",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Chat, image creation and file uploads free within capacity limits"
+    },
+    "startingPrice": {
+      "amount": 9.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Microsoft 365 Personal (Copilot with higher usage than free)"
+    },
+    "models": ["flat"],
+    "src": "plans"
+  },
+  "specs": {
+    "models": {
+      "v": ["GPT", "Claude"],
+      "src": "models-blog",
+      "note": "Model choice varies by plan and region"
+    },
+    "web-search": {
+      "v": true,
+      "src": "privacy-controls"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "app-update"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "app-update"
+    },
+    "voice-mode": {
+      "v": true,
+      "src": "voice",
+      "note": "Copilot Voice; usage limits vary by plan"
+    },
+    "memory": {
+      "v": true,
+      "src": "privacy-controls"
+    }
+  }
 }

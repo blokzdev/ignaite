@@ -49,5 +49,66 @@
       "id": "summarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "app",
+      "url": "https://api-docs.deepseek.com/news/news250115",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "v4",
+      "url": "https://api-docs.deepseek.com/news/news260424",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "terms",
+      "url": "https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Web + app chat free; API billed per token"
+    },
+    "models": ["usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "OpenAI- and Anthropic-format API"
+    },
+    "models": {
+      "v": ["DeepSeek"],
+      "src": "v4",
+      "note": "V4 Pro/Flash via Expert/Instant mode"
+    },
+    "context-window": {
+      "v": 1000000,
+      "src": "v4",
+      "note": "1M default across official services incl. chat"
+    },
+    "web-search": {
+      "v": true,
+      "src": "app"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "app",
+      "note": "File upload & text extraction"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "terms",
+      "note": "Toggle: Improve the model for everyone"
+    }
+  }
 }

@@ -70,5 +70,77 @@
       "id": "agentic-coding",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "capability",
+      "url": "https://www.kimi.com/en/help/others/capability",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "datausage",
+      "url": "https://www.kimi.com/en/help/others/data-usage",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "memory",
+      "url": "https://www.kimi.com/en/help/features/memory-space",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "mpricing",
+      "url": "https://www.kimi.com/en/help/membership/membership-pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "platform",
+      "url": "https://platform.kimi.ai/",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan (limited projects/credits)"
+    },
+    "models": ["flat", "seat", "usage"],
+    "src": "mpricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "platform"
+    },
+    "models": {
+      "v": ["Kimi"],
+      "src": "capability"
+    },
+    "context-window": {
+      "v": 1000000,
+      "src": "capability",
+      "note": "K3 on the highest membership tier; K2.6 ~128K"
+    },
+    "web-search": {
+      "v": true,
+      "src": "capability"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "capability"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "capability",
+      "note": "via first-party creative design plugins"
+    },
+    "memory": {
+      "v": true,
+      "src": "memory"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "datausage",
+      "note": "opt-out by support request; Kimi Business data excluded"
+    }
+  }
 }

@@ -63,5 +63,118 @@
       "id": "web-research-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://claude.com/pricing",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "certs",
+      "url": "https://support.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "sso",
+      "url": "https://support.claude.com/en/articles/13132885-set-up-single-sign-on-sso",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.anthropic.com/legal/data-processing-addendum",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "training",
+      "url": "https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "uploads",
+      "url": "https://support.claude.com/en/articles/8241126-upload-files-to-claude",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "projects",
+      "url": "https://support.claude.com/en/articles/9517075-what-are-projects",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: limited usage; web search, memory, Artifacts"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro ($17/mo billed annually)"
+    },
+    "models": ["flat", "seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "Claude Platform API"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "sso",
+      "note": "Team and Enterprise; not Pro/Max/Ultra"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "certs"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "certs",
+      "note": "HIPAA-ready Enterprise plans"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "models": {
+      "v": ["Claude"],
+      "src": "pricing",
+      "note": "Fable, Opus, Sonnet, Haiku"
+    },
+    "context-window": {
+      "v": 1000000,
+      "src": "pricing",
+      "note": "Up to 1M; varies by model"
+    },
+    "web-search": {
+      "v": true,
+      "src": "pricing"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "uploads"
+    },
+    "voice-mode": {
+      "v": true,
+      "src": "pricing"
+    },
+    "memory": {
+      "v": true,
+      "src": "pricing"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "projects",
+      "note": "Projects with instructions + knowledge base"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "training",
+      "note": "Consumer setting; Team/Enterprise none by default"
+    }
+  }
 }

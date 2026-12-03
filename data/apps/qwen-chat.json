@@ -76,5 +76,53 @@
       "id": "summarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "app",
+      "url": "https://apps.apple.com/hn/app/qwen-alibaba-ai-assistant/id6757738627?l=en-GB",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "chat",
+      "url": "https://chat.qwen.ai/",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "api",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/what-is-model-studio",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "free to start; optional Lite/Plus/Pro credit plans (see flags)"
+    },
+    "src": "app"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Qwen models via Alibaba Cloud Model Studio (separate service)"
+    },
+    "models": {
+      "v": ["Qwen"],
+      "src": "chat"
+    },
+    "web-search": {
+      "v": true,
+      "src": "app"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "app",
+      "note": "photos and long documents"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "app"
+    }
+  }
 }

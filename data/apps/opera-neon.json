@@ -67,5 +67,63 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.operaneon.com/subscription",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "faq",
+      "url": "https://www.operaneon.com/faq",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.operaneon.com/legal/privacy",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "research",
+      "url": "https://www.operaneon.com/news/opera-neon-deep-research-agent-odra-available",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 19.9,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Standard"
+    },
+    "models": ["flat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "models": {
+      "v": ["Gemini", "Grok", "GPT", "Claude", "DeepSeek", "GLM", "Qwen"],
+      "src": "faq",
+      "note": "model selector in Neon Chat (Standard plan)"
+    },
+    "web-search": {
+      "v": true,
+      "src": "research",
+      "note": "Research agents (Deep / One-Minute / Local)"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "faq",
+      "note": "Standard plan"
+    },
+    "memory": {
+      "v": true,
+      "src": "faq"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy"
+    }
+  }
 }

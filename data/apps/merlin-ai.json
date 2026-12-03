@@ -68,5 +68,37 @@
       "id": "text-to-image",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "play-store",
+      "url": "https://play.google.com/store/apps/details?id=com.foyer.merlin&hl=en_US",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "chrome-store",
+      "url": "https://chromewebstore.google.com/detail/merlin-ai/camppjleccjaphfdbohjdohecfnoikec?hl=en",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "specs": {
+    "models": {
+      "v": ["GPT", "Claude", "Gemini", "Grok", "DeepSeek", "Llama"],
+      "src": "play-store",
+      "note": "Per Foyer's own app-store description"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "chrome-store"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "play-store"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "chrome-store",
+      "note": "Projects: custom bots on your own knowledge"
+    }
+  }
 }
