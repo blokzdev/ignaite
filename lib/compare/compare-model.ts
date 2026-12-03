@@ -237,6 +237,8 @@ function specGroups(apps: ReadonlyArray<App>): CompareGroup[] {
     const cells = apps.map<CompareCell>((a, i) => {
       if (!allowed[i].has(id)) return { text: "n/a", na: true };
       const fact = a.specs?.[id];
+      // No license fact on a closed-source listing → it's proprietary, not unknown.
+      if (!fact && id === "license" && a.openSource === false) return { text: "Proprietary" };
       if (!fact) return { text: "Not published", missing: true };
       return {
         text: formatSpecValue(attribute, fact.v),

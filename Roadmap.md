@@ -310,7 +310,11 @@ public methodology.
 - **C — Compare**: one `/compare` tool (server-rendered from `?apps=`), ~150 curated "X vs Y" pages
   as pre-filled states of it (retired pairs 308 into the tool), category spec tables with rule-labelled
   picks + data FAQ, app pricing/spec blocks.
-- **D/E — Scale**: attribute sets for the remaining 40 categories, then per-category fills.
+- **D — Registry ×40** ✅: 105 new attributes across the remaining 40 categories, designed by four
+  research agents (each spot-checking 3+ real vendor pages per category), merged (shared ids such as
+  `deployment-options`, `mcp-server`, `languages`, `iso-27001`) and put through an adversarial review
+  (14 must / 35 should fixes applied). Every category is now modelled.
+- **E — Scale**: per-category `/fill-specs` runs, one PR each.
 - **F — Long tail**: gated `/apps/<slug>/alternatives`, an AI App Pricing Index on `/insights`,
   llms/feed enrichment, routine updates.
 
