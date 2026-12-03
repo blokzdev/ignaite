@@ -54,5 +54,88 @@
       "id": "text-to-speech",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://rime.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "security",
+      "url": "https://rime.ai/security",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "terms",
+      "url": "https://rime.ai/terms",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "$50 of usage every month, no card"
+    },
+    "startingPrice": {
+      "amount": 100,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Scale ($100 credit/mo, 20% off rates); Flex is pay-per-minute"
+    },
+    "models": ["usage", "flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "HTTP, WebSocket and gRPC"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "pricing",
+      "note": "WebSocket streaming on every plan"
+    },
+    "latency-ms": {
+      "v": 30,
+      "src": "pricing",
+      "note": "Coda v2 P50 TTFA, server-side excl. network"
+    },
+    "languages": {
+      "v": 10,
+      "src": "pricing",
+      "note": "Coda v2 production-ready languages (listed)"
+    },
+    "voice-library": {
+      "v": 313,
+      "src": "pricing",
+      "note": "Coda v2 curated roster (Mist v3: 78)"
+    },
+    "voice-cloning": {
+      "v": "none",
+      "src": "pricing",
+      "note": "Custom voice cloning is Enterprise-only"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "pricing",
+      "note": "Speed, custom pause and pronunciation controls"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA on Enterprise plan"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "terms",
+      "note": "DPA incorporated into the Terms"
+    }
+  }
 }

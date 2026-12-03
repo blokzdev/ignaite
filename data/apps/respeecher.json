@@ -66,5 +66,75 @@
       "id": "dubbing",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.respeecher.com/marketplace/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "api",
+      "url": "https://www.respeecher.com/real-time-tts-api",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs",
+      "url": "https://space.respeecher.com/docs/choosing-an-api",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "marketplace",
+      "url": "https://www.respeecher.com/marketplace",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 18,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "TTS only (Marketplace; 50% off 1st month)"
+    },
+    "models": ["credits", "flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Space API (realtime TTS) + Marketplace API"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "docs",
+      "note": "Space API streams over SSE and WebSocket"
+    },
+    "latency-ms": {
+      "v": 200,
+      "src": "api",
+      "note": "Space API: streaming in 'less than 200ms'"
+    },
+    "voice-library": {
+      "v": 40,
+      "src": "marketplace",
+      "note": "40+ Marketplace voices"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "marketplace",
+      "note": "100+ narration styles (subset of voices)"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Custom SSO on Enterprise plan"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA terms on Enterprise plan"
+    }
+  }
 }

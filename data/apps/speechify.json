@@ -80,5 +80,98 @@
       "id": "summarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://speechify.com/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "api-pricing",
+      "url": "https://speechify.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "latency",
+      "url": "https://docs.speechify.ai/build/guides/text-to-speech/latency",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "trust",
+      "url": "https://speechify.ai/trust",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Reader Free: 10 basic voices, up to 1.5x speed"
+    },
+    "startingPrice": {
+      "amount": 29,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Reader Premium ($139 billed yearly)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-pricing",
+      "note": "SpeechifyAI developer API (Simba models)"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "latency",
+      "note": "WebSocket input stream + HTTP streaming"
+    },
+    "latency-ms": {
+      "v": 47,
+      "src": "latency",
+      "note": "Simba 3.2 median first audible audio, US East client"
+    },
+    "languages": {
+      "v": 60,
+      "src": "pricing",
+      "note": "Reader Premium 60+; API Simba 3.5 = 48"
+    },
+    "voice-library": {
+      "v": 400,
+      "src": "pricing",
+      "note": "Reader Premium 400+ voices"
+    },
+    "voice-cloning": {
+      "v": "instant",
+      "src": "api-pricing",
+      "note": "API paid plans; 10-30 s sample + consent recording"
+    },
+    "commercial-free": {
+      "v": true,
+      "src": "api-pricing",
+      "note": "API Free plan (500K chars/mo) allows commercial use"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "api-pricing",
+      "note": "SSML on every API plan"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "api-pricing",
+      "note": "API Enterprise / Custom"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "api-pricing",
+      "note": "Custom DPA on API Enterprise"
+    }
+  }
 }

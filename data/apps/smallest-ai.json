@@ -63,5 +63,89 @@
       "id": "voice-agent",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://smallest.ai/pricing/models",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "pricing-agents",
+      "url": "https://smallest.ai/pricing/agents",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.smallest.ai/models/text-to-speech/overview",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "model-card",
+      "url": "https://docs.smallest.ai/model-cards/text-to-speech/lightning-v-3-1-pro",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "library",
+      "url": "https://smallest.ai/voice-library",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "trust",
+      "url": "https://security.smallest.ai/?tab=overview",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "dpa",
+      "url": "https://smallest.ai/data-processing-addendum",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing-agents"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "docs",
+      "note": "WebSocket and SSE streaming"
+    },
+    "latency-ms": {
+      "v": 100,
+      "src": "pricing",
+      "note": "'Sub 100ms' TTFA claim; docs cite ~200 ms TTFB for v3.1 Pro"
+    },
+    "languages": {
+      "v": 31,
+      "src": "model-card",
+      "note": "Lightning v3.1 Pro; pricing page says 14+"
+    },
+    "voice-library": {
+      "v": 244,
+      "src": "library",
+      "note": "Voice Library page count (title says 1,000+)"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "trust",
+      "note": "Under a BAA; ZDR add-on $1000/mo on PAYG"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    }
+  }
 }

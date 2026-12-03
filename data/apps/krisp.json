@@ -66,5 +66,75 @@
   ],
   "accentColor": "#8B5CF6",
   "featured": false,
-  "featuredAt": "2026-09-21"
+  "featuredAt": "2026-09-21",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://krisp.ai/pricing/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "security",
+      "url": "https://krisp.ai/security/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "privacy",
+      "url": "https://krisp.ai/privacy-policy/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "translation-api",
+      "url": "https://krisp.ai/developers/voice-translation-api/",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 16,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Core ($8/user/mo billed annually)"
+    },
+    "models": ["seat", "usage", "flat", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "Voice Isolation + Voice Translation APIs, self-serve"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SSO/SCIM from Advanced ($30/user/mo); not on Core"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "BAA on Enterprise (teams with 100+ seats)"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy",
+      "note": "DPA on request"
+    },
+    "languages": {
+      "v": 61,
+      "src": "translation-api",
+      "note": "Voice Translation (speech-to-speech), any-to-any"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "translation-api",
+      "note": "WebSocket streaming Voice Translation API"
+    }
+  }
 }

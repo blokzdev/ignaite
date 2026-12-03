@@ -80,5 +80,58 @@
       "id": "multi-model-access",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "billing",
+      "url": "https://docs.cognigy.com/ai/administer/billing.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.cognigy.com/api-reference/about.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "sso-docs",
+      "url": "https://docs.cognigy.com/ai/administer/installation/single-sign-on-saml2.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "trust",
+      "url": "https://trust.cognigy.com/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.cognigy.com/hubfs/Quotes/Cognigy_DPA_SaaS_20220117.pdf",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["usage", "enterprise-quote"],
+    "src": "billing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "Cognigy REST API + rest-api-client npm"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "sso-docs",
+      "note": "SAML 2.0; all access is via license agreement"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa",
+      "note": "Published SaaS DPA (Jan 2022 version)"
+    }
+  }
 }

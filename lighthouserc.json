@@ -11,7 +11,9 @@
         "http://localhost:3000/category/agent",
         "http://localhost:3000/contact",
         "http://localhost:3000/apps/claude-code",
-        "http://localhost:3000/methodology"
+        "http://localhost:3000/methodology",
+        "http://localhost:3000/compare",
+        "http://localhost:3000/compare/aider-vs-claude-code"
       ]
     },
     "assert": {

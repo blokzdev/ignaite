@@ -51,5 +51,68 @@
       "id": "text-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://wisprflow.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://api-docs.wisprflow.ai/introduction.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "api-ws",
+      "url": "https://api-docs.wisprflow.ai/websocket_api.md",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "weekly dictation allowance + Notetaker with 30-day history"
+    },
+    "startingPrice": {
+      "amount": 15,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "Flow Voice Interface API; access by approval ('exclusive access')"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SAML SSO from Growth ($23+/seat/mo) and Enterprise; not on Pro"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "Signed BAA on Growth and Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "MSA & DPA on Enterprise (custom terms)"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "api-ws",
+      "note": "WebSocket speech-to-text streaming; approval-gated access"
+    }
+  }
 }

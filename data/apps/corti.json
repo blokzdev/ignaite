@@ -75,5 +75,50 @@
       "id": "clinical-decision-support",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.corti.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "stt",
+      "url": "https://www.corti.ai/speech-to-text",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://corti.ai/enterprise",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "stt"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "enterprise"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "enterprise",
+      "note": "BAAs as part of enterprise contracts"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "enterprise"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "stt",
+      "note": "WebSocket streaming speech-to-text"
+    }
+  }
 }

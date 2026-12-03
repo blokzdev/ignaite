@@ -75,5 +75,82 @@
       "id": "dictation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "app-pricing",
+      "url": "https://soniox.com/soniox-app/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "tts",
+      "url": "https://soniox.com/text-to-speech",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "security",
+      "url": "https://docs.soniox.com/security-and-privacy",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "policies",
+      "url": "https://soniox.com/policies",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Soniox App Free: weekly free credits"
+    },
+    "startingPrice": {
+      "amount": 19.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "App Pro ($10/mo billed annually); API is usage-based"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "app-pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "tts",
+      "note": "STT, TTS and translation APIs"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "tts",
+      "note": "Streaming TTS + real-time STT over WebSocket"
+    },
+    "languages": {
+      "v": 60,
+      "src": "tts",
+      "note": "TTS v2: 60+ languages"
+    },
+    "voice-cloning": {
+      "v": "instant",
+      "src": "tts"
+    },
+    "voice-library": {
+      "v": 200,
+      "src": "tts",
+      "note": "200+ studio-quality voices"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "tts",
+      "note": "Audio tags for emotion and delivery"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "policies",
+      "note": "DPA available in Console Security & Compliance"
+    }
+  }
 }

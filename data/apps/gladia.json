@@ -78,5 +78,58 @@
       "id": "schema-extraction",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.gladia.io/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "compliance",
+      "url": "https://www.gladia.io/compliance-hub",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "security",
+      "url": "https://www.gladia.io/security",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "realtime",
+      "url": "https://www.gladia.io/product/speech-to-text-api/real-time",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "realtime"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "security"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "compliance"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "compliance"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "realtime",
+      "note": "WebSocket real-time speech-to-text"
+    }
+  }
 }

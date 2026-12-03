@@ -64,5 +64,77 @@
       "id": "subtitle-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.camb.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "tts",
+      "url": "https://www.camb.ai/solutions/text-to-speech",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "live-tts",
+      "url": "https://docs.camb.ai/api-reference/websockets/live-tts.md",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "terms",
+      "url": "https://www.camb.ai/terms-conditions",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 20K one-time credits; watermarked dubbing"
+    },
+    "startingPrice": {
+      "amount": 5,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Essentials"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "tts"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "live-tts",
+      "note": "Live TTS WebSocket"
+    },
+    "languages": {
+      "v": 150,
+      "src": "tts",
+      "note": "150+ (MARS8)"
+    },
+    "voice-cloning": {
+      "v": "instant",
+      "src": "tts",
+      "note": "Short reference sample; custom voices on all plans"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "tts",
+      "note": "Emotion tags + MARS-Instruct prosody control"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "terms",
+      "note": "DPA referenced in terms (Enterprise Trial Terms)"
+    }
+  }
 }

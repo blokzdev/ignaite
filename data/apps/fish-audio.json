@@ -66,5 +66,86 @@
       "id": "voice-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://fish.audio/plan/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "s2",
+      "url": "https://fish.audio/s2/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://fish.audio/enterprise/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "home",
+      "url": "https://fish.audio/",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "8,000 credits monthly, non-commercial"
+    },
+    "startingPrice": {
+      "amount": 15,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Plus"
+    },
+    "models": ["flat", "credits", "usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "enterprise"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "enterprise",
+      "note": "BAA for qualifying healthcare workloads"
+    },
+    "languages": {
+      "v": 80,
+      "src": "s2",
+      "note": "80+ (S2 Pro); homepage says 30+"
+    },
+    "voice-cloning": {
+      "v": "professional",
+      "src": "pricing",
+      "note": "1 professional voice slot on Plus"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "enterprise"
+    },
+    "latency-ms": {
+      "v": 100,
+      "src": "s2",
+      "note": "S2 Pro TTFA on a single H200"
+    },
+    "voice-library": {
+      "v": 2000000,
+      "src": "home",
+      "note": "2,000,000+ (community voice library)"
+    },
+    "commercial-free": {
+      "v": false,
+      "src": "pricing"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "s2",
+      "note": "inline [tag] prosody/emotion control"
+    }
+  }
 }

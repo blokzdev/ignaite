@@ -72,5 +72,87 @@
       "id": "video-understanding",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.tavus.io/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "trust",
+      "url": "https://trust.tavus.io/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "lang-docs",
+      "url": "https://docs.tavus.io/sections/conversational-video-interface/language-support",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "voice-docs",
+      "url": "https://docs.tavus.io/sections/conversational-video-interface/voices",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "tts-docs",
+      "url": "https://docs.tavus.io/sections/conversational-video-interface/pal/tts",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "cvi-docs",
+      "url": "https://docs.tavus.io/sections/conversational-video-interface/overview-cvi",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free developer plan: 20 min Conversational Video"
+    },
+    "startingPrice": {
+      "amount": 22,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter (developer)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAAs on Enterprise"
+    },
+    "languages": {
+      "v": 42,
+      "src": "lang-docs",
+      "note": "default tavus-auto TTS engine"
+    },
+    "voice-cloning": {
+      "v": "instant",
+      "src": "voice-docs",
+      "note": "voice from an audio sample; ready in minutes"
+    },
+    "realtime-api": {
+      "v": true,
+      "src": "cvi-docs",
+      "note": "real-time CVI sessions over WebRTC"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "tts-docs",
+      "note": "speed/volume settings; Cartesia SSML tags"
+    }
+  }
 }
