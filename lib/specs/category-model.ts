@@ -119,6 +119,7 @@ export function buildCategoryTable(category: AppCategory, apps: ReadonlyArray<Ap
         ...specIds.map<TableCell>((id) => {
           if (!allowed.get(a.slug)?.has(id)) return { text: "n/a", na: true };
           const f = a.specs?.[id];
+          if (!f && id === "license" && a.openSource === false) return { text: "Proprietary" };
           return f
             ? { text: formatSpecValue(SPEC_ATTRIBUTES[id], f.v) }
             : { text: "—", missing: true };
@@ -152,7 +153,10 @@ export interface CategoryPick {
   detail: string;
 }
 
-/** Positive verified category-feature facts — the tie-breaker for picks. */
+/** Verified category-feature facts that are POSITIVE by the registry's own
+ *  `better` direction — the tie-breaker for picks. A bool counts when true; an
+ *  ordered enum only at its best option (so "watermarked" or "trains: yes"
+ *  never score); an unordered enum unless "none"; lists and numbers when present. */
 function featureScore(a: App, category: AppCategory): number {
   let n = 0;
   for (const id of categoryAttributeIds(category)) {
@@ -160,10 +164,11 @@ function featureScore(a: App, category: AppCategory): number {
     if (attr.group !== "category") continue;
     const v = a.specs?.[id]?.v;
     if (v === undefined) continue;
-    if (v === true) n += 1;
-    else if (Array.isArray(v) && v.length > 0) n += 1;
-    else if (typeof v === "number") n += 1;
-    else if (typeof v === "string" && v !== "none" && v !== "yes") n += 1;
+    if (attr.type === "bool") n += v === true ? 1 : 0;
+    else if (attr.type === "enum")
+      n += attr.better === "order" ? Number(v === attr.options?.[0]?.value) : Number(v !== "none");
+    else if (Array.isArray(v)) n += v.length > 0 ? 1 : 0;
+    else n += 1;
   }
   return n;
 }

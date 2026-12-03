@@ -150,12 +150,22 @@ export function sourceById(app: Pick<App, "sources">, id: string) {
 }
 
 /** Display string for one fact's value: "Yes"/"No", "400K tokens", enum label, list labels. */
+/** 8 → "8 s" · 120 → "2 min" · 5400 → "1 h 30 min". */
+export function formatDuration(seconds: number): string {
+  if (seconds < 60) return `${seconds} s`;
+  const h = Math.floor(seconds / 3600);
+  const m = Math.round((seconds % 3600) / 60);
+  if (h === 0) return `${m} min`;
+  return m ? `${h} h ${m} min` : `${h} h`;
+}
+
 export function formatSpecValue(attribute: SpecAttribute, v: SpecFact["v"]): string {
   switch (attribute.type) {
     case "bool":
       return v ? "Yes" : "No";
     case "number": {
       const n = Number(v);
+      if (attribute.unit === "seconds") return formatDuration(n);
       const compact =
         n >= 1_000_000
           ? `${+(n / 1_000_000).toFixed(1)}M`
