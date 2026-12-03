@@ -64,5 +64,44 @@
       "id": "document-qa",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://glarity.app/",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "plan-faq",
+      "url": "https://glarity.app/blog/glarity-plan-faqs-2024/",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free via ChatGPT account or own OpenAI key"
+    },
+    "src": "home"
+  },
+  "specs": {
+    "models": {
+      "v": ["GPT", "Claude", "Gemini", "Llama"],
+      "src": "plan-faq"
+    },
+    "context-window": {
+      "v": 200000,
+      "src": "home",
+      "note": "Glarity AI Chat"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "home"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "home",
+      "note": "PDF chat/summary and image translation"
+    }
+  }
 }

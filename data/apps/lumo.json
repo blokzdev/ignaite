@@ -62,5 +62,100 @@
       "id": "web-research-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://proton.me/lumo/pricing",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "privacy",
+      "url": "https://proton.me/support/lumo-privacy",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "trust",
+      "url": "https://proton.me/business/trust",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "healthcare",
+      "url": "https://proton.me/business/healthcare",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "dpa",
+      "url": "https://proton.me/legal/dpa",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "lumo-2",
+      "url": "https://proton.me/blog/lumo-2",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "personalization",
+      "url": "https://proton.me/support/lumo-personalization",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan with limited Max-model use, chats, images and 1 Project"
+    },
+    "startingPrice": {
+      "amount": 12.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Lumo Plus ($9.99/mo billed $119.88 yearly)"
+    },
+    "models": ["flat", "seat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "trust",
+      "note": "Proton-wide SOC 2 Type II"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "healthcare",
+      "note": "Proton offers BAAs to all users; Lumo pitched as HIPAA-ready"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa",
+      "note": "Proton AG DPA covers its services"
+    },
+    "web-search": {
+      "v": true,
+      "src": "lumo-2"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "lumo-2"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "lumo-2"
+    },
+    "memory": {
+      "v": true,
+      "src": "personalization"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "lumo-2",
+      "note": "Custom Lumos"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy",
+      "note": "Except opt-in anonymized feedback for Apertus"
+    }
+  }
 }

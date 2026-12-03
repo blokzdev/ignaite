@@ -61,5 +61,57 @@
       "id": "image-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "meta-one",
+      "url": "https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "muse-spark",
+      "url": "https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "app-launch",
+      "url": "https://about.fb.com/news/2025/04/introducing-meta-ai-app-new-way-access-ai-assistant/",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "memory",
+      "url": "https://about.fb.com/news/2025/01/building-toward-a-smarter-more-personalized-assistant/",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Core Meta AI stays free; Meta One Core/Premium add more usage"
+    },
+    "src": "meta-one"
+  },
+  "specs": {
+    "models": {
+      "v": ["Muse"],
+      "src": "muse-spark",
+      "note": "Muse Spark (Meta Superintelligence Labs) replaced Llama 4"
+    },
+    "web-search": {
+      "v": true,
+      "src": "app-launch"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "muse-spark"
+    },
+    "voice-mode": {
+      "v": true,
+      "src": "muse-spark"
+    },
+    "memory": {
+      "v": true,
+      "src": "memory"
+    }
+  }
 }

@@ -78,5 +78,97 @@
       "id": "web-research-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "license",
+      "url": "https://raw.githubusercontent.com/danny-avila/LibreChat/main/LICENSE",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "repo",
+      "url": "https://raw.githubusercontent.com/danny-avila/LibreChat/main/README.md",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "agents-api",
+      "url": "https://www.librechat.ai/docs/features/agents_api",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "auth",
+      "url": "https://www.librechat.ai/docs/features/authentication",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "web-search",
+      "url": "https://www.librechat.ai/docs/features/web_search",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "image-gen",
+      "url": "https://www.librechat.ai/docs/features/image_gen",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "speech",
+      "url": "https://www.librechat.ai/docs/configuration/stt_tts",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "memory",
+      "url": "https://www.librechat.ai/docs/features/memory",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "MIT-licensed, self-hosted; bring your own provider keys"
+    },
+    "src": "license"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "agents-api",
+      "note": "Agents API (beta), OpenAI-compatible"
+    },
+    "sso": {
+      "v": "all-plans",
+      "src": "auth",
+      "note": "Self-hosted: admin can enable OIDC or SAML"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini", "Llama", "Mistral", "DeepSeek", "Qwen"],
+      "src": "repo",
+      "note": "Via your own provider keys or any OpenAI-compatible endpoint"
+    },
+    "web-search": {
+      "v": true,
+      "src": "web-search"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "repo"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "image-gen",
+      "note": "Via agent image tools (OpenAI, Gemini, Flux, Stable Diffusion)"
+    },
+    "voice-mode": {
+      "v": true,
+      "src": "speech",
+      "note": "Conversation mode chains STT and TTS"
+    },
+    "memory": {
+      "v": true,
+      "src": "memory"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "repo"
+    }
+  }
 }

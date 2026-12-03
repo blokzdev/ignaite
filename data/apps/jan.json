@@ -80,5 +80,72 @@
       "asOf": "2026-01-27",
       "source": "https://menlo.ai/"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.jan.ai/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.jan.ai/privacy",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "websearch",
+      "url": "https://docs.jan.ai/desktop/web-search",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "fileupload",
+      "url": "https://docs.jan.ai/desktop/file-upload",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "assistants",
+      "url": "https://docs.jan.ai/desktop/assistants",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "apiserver",
+      "url": "https://docs.jan.ai/desktop/api-server",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "free, open source (Apache 2.0)"
+    },
+    "src": "home"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "apiserver",
+      "note": "local OpenAI-compatible server"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini", "Llama", "Mistral", "Qwen", "DeepSeek", "Gemma", "Kimi"],
+      "src": "home"
+    },
+    "web-search": {
+      "v": true,
+      "src": "websearch"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "fileupload"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "assistants"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy",
+      "note": "local-first; remote API providers' own policies apply"
+    }
+  }
 }

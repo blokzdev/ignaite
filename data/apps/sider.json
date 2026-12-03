@@ -75,5 +75,32 @@
       "id": "web-research-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "ios",
+      "url": "https://apps.apple.com/us/app/sider-chat-work-with-all-ai/id6446394143",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "cws",
+      "url": "https://chromewebstore.google.com/detail/sider-ai-sidebar-with-cha/difoiogjjojoaoomphldepapgpbgkhkb",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "specs": {
+    "models": {
+      "v": ["GPT", "Claude", "Gemini", "Grok", "DeepSeek", "Kimi", "GLM", "Qwen"],
+      "src": "ios",
+      "note": "Vendor-authored App Store description"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "ios"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "cws"
+    }
+  }
 }

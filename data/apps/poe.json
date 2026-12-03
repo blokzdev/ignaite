@@ -60,5 +60,98 @@
       "id": "text-to-video",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://poe.com/subscription_plans",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "faq",
+      "url": "https://help.poe.com/api/v2/help_center/en-us/articles/19944206309524.json",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "purchases",
+      "url": "https://help.poe.com/api/v2/help_center/en-us/articles/19945140063636.json",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "privacy",
+      "url": "https://poe.com/pages/privacy-center",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "api",
+      "url": "https://creator.poe.com/docs/external-applications/openai-compatible-api",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "sonar",
+      "url": "https://poe.com/Perplexity-Sonar",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "free daily points that reset every 24 hours"
+    },
+    "startingPrice": {
+      "amount": 4.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "10 thousand points/day plan ($49.99/yr billed yearly)"
+    },
+    "models": ["flat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "OpenAI-compatible API, billed in Poe points"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini", "Llama"],
+      "src": "pricing",
+      "note": "plus thousands of third-party and user-created bots"
+    },
+    "context-window": {
+      "v": 2000000,
+      "src": "purchases",
+      "note": "subscribers unlock each bot's full context; largest bot up to 2M"
+    },
+    "web-search": {
+      "v": true,
+      "src": "sonar",
+      "note": "via search bots such as Perplexity Sonar"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "faq"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "faq",
+      "note": "via image bots (FLUX, Ideogram, Nano-Banana...)"
+    },
+    "memory": {
+      "v": true,
+      "src": "faq",
+      "note": "off by default"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "faq",
+      "note": "prompt bots and API bots"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy",
+      "note": "official model providers don't train; third-party developer bots may"
+    }
+  }
 }

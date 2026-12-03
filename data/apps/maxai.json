@@ -67,5 +67,47 @@
       "id": "cited-answers",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.maxai.co/pricing/",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Unlimited Free chat, 3 Pro chats/day, limited uploads"
+    },
+    "startingPrice": {
+      "amount": 30,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro ($12/member/mo billed yearly, limited-time offer)"
+    },
+    "models": ["seat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "models": {
+      "v": ["GPT", "Claude", "Gemini", "Grok", "Llama", "DeepSeek"],
+      "src": "pricing",
+      "note": "Pro unlocks the 'Smart' and 'Think' tiers"
+    },
+    "web-search": {
+      "v": true,
+      "src": "pricing"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "pricing"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "pricing",
+      "note": "GPT-Image-1, DALL-E 3, SD3, FLUX on Pro"
+    }
+  }
 }

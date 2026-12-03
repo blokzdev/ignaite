@@ -81,5 +81,89 @@
       "id": "long-form-writing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "plans",
+      "url": "https://help.gamma.app/en/articles/8077107-how-can-i-upgrade-my-gamma-subscription",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "training",
+      "url": "https://help.gamma.app/en/articles/12281928-does-gamma-use-my-content-to-train-its-ai-features",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "api",
+      "url": "https://help.gamma.app/en/articles/11962420-does-gamma-have-an-api",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "sso",
+      "url": "https://help.gamma.app/en/articles/16165412-how-do-i-set-up-single-sign-on-sso-for-my-gamma-workspace",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "images",
+      "url": "https://help.gamma.app/en/articles/11047176-how-do-i-generate-images-with-ai-in-gamma",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "import",
+      "url": "https://help.gamma.app/en/articles/11047840-how-can-i-import-slides-or-content-into-gamma",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "agent",
+      "url": "https://help.gamma.app/en/articles/15002203-how-do-i-create-with-agent-in-gamma",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "trust",
+      "url": "https://trust.gamma.app/",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan; AI credits don't refresh (earn via referrals)"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "src": "plans"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Generate API GA; available on all plans"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "sso",
+      "note": "Business ($40/member/mo, self-serve) and Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "training",
+      "note": "On for Free/Plus/Pro/Ultra; locked off on Business/Enterprise"
+    },
+    "web-search": {
+      "v": true,
+      "src": "agent"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "import",
+      "note": "PPTX, DOCX, PDF, XLSX/CSV and images"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "images"
+    }
+  }
 }

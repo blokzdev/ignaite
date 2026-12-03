@@ -76,5 +76,164 @@
       "id": "text-to-image",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://mistral.ai/pricing/",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "training",
+      "url": "https://help.mistral.ai/en/articles/347617-do-you-use-my-user-data-to-train-your-artificial-intelligence-models",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "soc2",
+      "url": "https://help.mistral.ai/en/articles/347638-do-you-have-soc-2-or-iso-27001-certification",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "dpa",
+      "url": "https://help.mistral.ai/en/articles/347641-where-can-i-find-your-dpa-data-processing-agreement",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "zdr",
+      "url": "https://help.mistral.ai/en/articles/347612-can-i-activate-zero-data-retention-zdr",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "knowledge",
+      "url": "https://help.mistral.ai/en/articles/396497-how-do-you-handle-my-data-when-using-the-knowledge-feature",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "web-search",
+      "url": "https://docs.mistral.ai/vibe/work/web/web-search-open-url",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "files",
+      "url": "https://docs.mistral.ai/vibe/work/web/files-and-canvas",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "image-gen",
+      "url": "https://docs.mistral.ai/vibe/work/web/image-generation",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "cli-agents",
+      "url": "https://docs.mistral.ai/vibe/code/cli/agents",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "code",
+      "url": "https://docs.mistral.ai/vibe/code",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "cli-install",
+      "url": "https://docs.mistral.ai/getting-started/quickstarts/vibe-code/install-cli",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "offline",
+      "url": "https://docs.mistral.ai/vibe/code/cli/offline-models",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Limited messages, web searches and coding sessions"
+    },
+    "startingPrice": {
+      "amount": 14.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro, excl. taxes ($5.99/mo for verified students)"
+    },
+    "models": ["flat", "seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "Mistral Studio API; Admin API on Enterprise"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML SSO"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "soc2"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "models": {
+      "v": ["Mistral"],
+      "src": "pricing",
+      "note": "Mistral Large 4, Devstral; CLI accepts any OpenAI-compatible model"
+    },
+    "web-search": {
+      "v": true,
+      "src": "web-search"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "files"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "image-gen",
+      "note": "Uses a third-party provider's image model"
+    },
+    "memory": {
+      "v": true,
+      "src": "knowledge",
+      "note": "Knowledge (successor to Memories)"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "cli-agents",
+      "note": "CLI custom agents; Skills in Work"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "training",
+      "note": "Enterprise opted out by default"
+    },
+    "form-factor": {
+      "v": ["web", "terminal", "vscode-extension", "jetbrains-plugin"],
+      "src": "pricing",
+      "note": "Plus Vibe Desktop and mobile; JetBrains via ACP"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "code"
+    },
+    "byok": {
+      "v": true,
+      "src": "cli-install",
+      "note": "CLI: any OpenAI-compatible API key"
+    },
+    "local-models": {
+      "v": true,
+      "src": "offline",
+      "note": "CLI via vLLM, llama.cpp, LM Studio, Ollama"
+    },
+    "privacy-mode": {
+      "v": true,
+      "src": "zdr",
+      "note": "ZDR for Vibe CLI with pay-as-you-go only; not Work/Chat"
+    }
+  }
 }

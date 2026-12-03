@@ -71,5 +71,95 @@
       "id": "tool-calling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://anythingllm.com/cloud",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "home",
+      "url": "https://anythingllm.com/",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "repo",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "memories",
+      "url": "https://docs.anythingllm.com/features/memories",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "llms",
+      "url": "https://docs.anythingllm.com/setup/llm-configuration/overview",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.anythingllm.com/features/api",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "imagegen",
+      "url": "https://docs.anythingllm.com/features/image-generation",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Desktop app and Docker self-host are free (MIT)"
+    },
+    "startingPrice": {
+      "amount": 50,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Cloud Basic (hosted private instance)"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini", "Mistral", "DeepSeek", "Grok"],
+      "src": "llms",
+      "note": "Via provider API keys; plus any local llama.cpp model"
+    },
+    "web-search": {
+      "v": true,
+      "src": "home"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "repo"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "imagegen",
+      "note": "/img command via a configured image provider"
+    },
+    "memory": {
+      "v": true,
+      "src": "memories",
+      "note": "Off by default; workspace and global memories"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "repo",
+      "note": "Custom agent skills + no-code Agent Flows"
+    }
+  }
 }

@@ -69,5 +69,99 @@
       "id": "text-to-video",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://monica.im/",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "faq",
+      "url": "https://monica.im/help/FAQs/common_question",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "api",
+      "url": "https://platform.monica.im/",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "terms",
+      "url": "https://monica.im/terms",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "files",
+      "url": "https://monica.im/help/Features/Chat/Chat-with-files",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "voice",
+      "url": "https://monica.im/help/Changelog/new_in_version_6.5.1",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "memory",
+      "url": "https://monica.im/help/Features/Memory",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "bots",
+      "url": "https://monica.im/help/Features/Bots/Introduction",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Daily free quota, reset at 0:00 UTC"
+    },
+    "models": ["flat", "credits"],
+    "src": "faq"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Monica API Platform (model access APIs)"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "terms",
+      "note": "DPA referenced in Terms; not published"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini"],
+      "src": "home"
+    },
+    "web-search": {
+      "v": true,
+      "src": "home"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "files",
+      "note": "50+ formats, up to 20 files"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "home"
+    },
+    "voice-mode": {
+      "v": true,
+      "src": "voice",
+      "note": "Live Voice calls in desktop and mobile apps"
+    },
+    "memory": {
+      "v": true,
+      "src": "memory",
+      "note": "Off by default; Monica Bot only"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "bots",
+      "note": "Monica Bots, no-code"
+    }
+  }
 }

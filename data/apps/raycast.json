@@ -61,5 +61,121 @@
       "id": "tool-calling",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.raycast.com/pricing",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "models",
+      "url": "https://www.raycast.com/core-features/ai/models",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "privacy",
+      "url": "https://manual.raycast.com/ai/raycast-ai-privacy-security",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "chat",
+      "url": "https://manual.raycast.com/ai/ai-chat",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "agents",
+      "url": "https://manual.raycast.com/ai/agents",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "sso",
+      "url": "https://manual.raycast.com/enterprise/saml-sso",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "trust",
+      "url": "https://manual.raycast.com/enterprise/security-and-compliance",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.raycast.com/dpa",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan has no AI; AI needs Pro"
+    },
+    "startingPrice": {
+      "amount": 10,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro"
+    },
+    "models": ["flat", "seat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "sso"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "models": {
+      "v": [
+        "GPT",
+        "Claude",
+        "Gemini",
+        "Grok",
+        "Mistral",
+        "DeepSeek",
+        "Sonar",
+        "GLM",
+        "Kimi",
+        "Qwen",
+        "Muse",
+        "Gemma"
+      ],
+      "src": "models"
+    },
+    "context-window": {
+      "v": 200000,
+      "src": "models"
+    },
+    "web-search": {
+      "v": true,
+      "src": "chat"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "chat"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "chat"
+    },
+    "memory": {
+      "v": true,
+      "src": "chat"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "agents"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy"
+    }
+  }
 }

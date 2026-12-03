@@ -65,5 +65,47 @@
       "id": "code-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "privacy",
+      "url": "https://www.doubao.com/legal/privacy",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "memory-faq",
+      "url": "https://www.doubao.com/legal/memory_faq",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "specs": {
+    "file-upload": {
+      "v": true,
+      "src": "privacy",
+      "note": "Text, voice, image and file input"
+    },
+    "voice-mode": {
+      "v": true,
+      "src": "privacy",
+      "note": "Includes real-time voice calls"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "privacy"
+    },
+    "web-search": {
+      "v": true,
+      "src": "privacy",
+      "note": "Real-time search results in chat"
+    },
+    "memory": {
+      "v": true,
+      "src": "memory-faq"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "privacy",
+      "note": "Personal edition; toggle in Settings > Privacy"
+    }
+  }
 }

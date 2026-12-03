@@ -61,5 +61,60 @@
       "id": "report-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://fellou.ai/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "home",
+      "url": "https://fellou.ai/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "privacy",
+      "url": "https://fellou.ai/policy/",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Chat + Deep Search free; 1,000 Sparks is a one-time bonus"
+    },
+    "models": ["flat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "web-search": {
+      "v": true,
+      "src": "home",
+      "note": "Deep Search reports with verifiable sources"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "home"
+    },
+    "memory": {
+      "v": true,
+      "src": "home",
+      "note": "Agentic Memory over browser + chat history"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "home",
+      "note": "Developer-built via open-source Eko framework"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "privacy"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "privacy",
+      "note": "De-identified use by default; object via email"
+    }
+  }
 }

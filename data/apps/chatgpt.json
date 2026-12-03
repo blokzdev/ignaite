@@ -79,5 +79,108 @@
       "asOf": "2026-04-03",
       "source": "https://openai.com/index/retiring-gpt-4o-and-older-models/"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://chatgpt.com/pricing/",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "data",
+      "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "business",
+      "url": "https://openai.com/business-data/",
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "security",
+      "url": "https://openai.com/security-and-privacy/",
+      "asOf": "2026-12-02"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: GPT-6 chats, limited uploads, images, voice, memory"
+    },
+    "startingPrice": {
+      "amount": 8,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Go (US price; plan may include ads)"
+    },
+    "models": ["flat", "seat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "OpenAI API; Pro includes monthly API credits"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "business",
+      "note": "ChatGPT Business and up; not Go/Plus/Pro"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security",
+      "note": "API and ChatGPT business products"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "business",
+      "note": "BAA for ChatGPT for Healthcare and API customers"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "business"
+    },
+    "models": {
+      "v": ["GPT"],
+      "src": "pricing"
+    },
+    "context-window": {
+      "v": 400000,
+      "src": "pricing",
+      "note": "Pro, GPT reasoning models (Go/Plus 256K)"
+    },
+    "web-search": {
+      "v": true,
+      "src": "pricing"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "pricing"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "pricing"
+    },
+    "voice-mode": {
+      "v": true,
+      "src": "pricing"
+    },
+    "memory": {
+      "v": true,
+      "src": "pricing",
+      "note": "Memory with past chats (limited on Free)"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "pricing",
+      "note": "Custom GPTs (Plus and up)"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "data",
+      "note": "Individual plans by default; Business/Enterprise/Edu/API not"
+    }
+  }
 }

@@ -64,5 +64,87 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-09-21"
+  "featuredAt": "2026-09-21",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://docs.grok.com/x-subscription/pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "overview",
+      "url": "https://docs.grok.com/grok/overview",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "org",
+      "url": "https://docs.grok.com/grok/organization",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "security",
+      "url": "https://docs.grok.com/developers/faq/security",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "websearch",
+      "url": "https://docs.grok.com/developers/tools/web-search",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.grok.com/overview",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: limited usage"
+    },
+    "startingPrice": {
+      "amount": 8,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Plus (The X Subscription)"
+    },
+    "models": ["flat", "seat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "org"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "models": {
+      "v": ["Grok"],
+      "src": "overview"
+    },
+    "web-search": {
+      "v": true,
+      "src": "websearch",
+      "note": "documented as a Grok tool in the xAI/SpaceXSI docs"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "overview"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "overview"
+    },
+    "voice-mode": {
+      "v": true,
+      "src": "overview"
+    }
+  }
 }

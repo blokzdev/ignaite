@@ -68,5 +68,115 @@
       "id": "rag-pipeline",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "legal",
+      "url": "https://www.glean.com/legal",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "protect",
+      "url": "https://docs.glean.com/administration/protect/overview",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "llms",
+      "url": "https://docs.glean.com/administration/llms",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "flex",
+      "url": "https://docs.glean.com/glean-enterprise-flex-pricing",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "fileupload",
+      "url": "https://docs.glean.com/user-guide/assistant/file-upload",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "imggen",
+      "url": "https://www.glean.com/blog/assistant-updates-search-img-gen-jan-drop-2026",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "citations",
+      "url": "https://docs.glean.com/user-guide/assistant/glean-chat/glean-chat-citations/glean-citations",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "agentbuilder",
+      "url": "https://www.glean.com/ai-agents/agent-builder",
+      "asOf": "2026-12-01"
+    },
+    {
+      "id": "api",
+      "url": "https://developers.glean.com/",
+      "asOf": "2026-12-01"
+    }
+  ],
+  "plans": {
+    "models": ["seat", "credits"],
+    "src": "flex"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "all-plans",
+      "src": "protect",
+      "note": "SSO is in base Glean Protect, part of every (sales-led) deployment"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "protect"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "legal"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "legal"
+    },
+    "models": {
+      "v": ["GPT", "Gemini", "Claude", "DeepSeek", "GLM", "Kimi", "Nemotron"],
+      "src": "llms",
+      "note": "Assistant-selectable; open models via Glean Universal Model Key"
+    },
+    "web-search": {
+      "v": true,
+      "src": "citations"
+    },
+    "file-upload": {
+      "v": true,
+      "src": "fileupload"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "imggen",
+      "note": "usage-based; admin-enabled"
+    },
+    "voice-mode": {
+      "v": true,
+      "src": "llms",
+      "note": "real-time voice via OpenAI realtime models"
+    },
+    "memory": {
+      "v": true,
+      "src": "flex",
+      "note": "saved memories in seat; learned memories use FlexCredits"
+    },
+    "custom-agents": {
+      "v": true,
+      "src": "agentbuilder"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "protect"
+    }
+  }
 }
