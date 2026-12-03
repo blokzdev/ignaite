@@ -9,6 +9,7 @@
         "http://localhost:3000/",
         "http://localhost:3000/about",
         "http://localhost:3000/category/agent",
+        "http://localhost:3000/category/ide",
         "http://localhost:3000/contact",
         "http://localhost:3000/apps/claude-code",
         "http://localhost:3000/methodology",

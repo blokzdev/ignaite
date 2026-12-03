@@ -148,6 +148,8 @@ components/
     featured-carousel.tsx         #   featured rail (scroll-snap)
     sponsored-card.tsx            #   sponsored slot card
     app-detail.tsx                #   /apps/[slug] body
+    app-facts.tsx                 #   sourced "Pricing & plans" + "Specs" blocks (every row cites source + date)
+    category-spec-table.tsx / category-picks.tsx / category-faq.tsx   # compared-category page sections
     capabilities.tsx / capability-chip.tsx   # level-aware capability chips (primary solid / secondary ghost)
     recipes-rail.tsx / recipe-flow.tsx       # per-app "Used in N recipes" rail · pure-CSS recipe DAG flow view
   workflow/                       # ── DORMANT (consumed only by app/(marketing)/_workflow; not in any shipped bundle) ──
@@ -201,7 +203,11 @@ lib/
   sponsored-schema.ts             # sponsored-slot zod schema
   specs/                          # SPEC DATA: registry.ts (attribute catalog + per-category comparison model,
                                   #   Record<AppCategory,…>; ids are permanent) · derive.ts (price band, dated
-                                  #   pricing sentence, value formatting, coverage, freshness)
+                                  #   pricing sentence, value formatting, coverage, freshness) · present.ts (app
+                                  #   page Pricing & plans / Specs rows, "Is X free?", Offer JSON-LD) ·
+                                  #   category-model.ts (category spec table — columns by ≥60% coverage —
+                                  #   rule-labelled picks, data FAQ; a category is "compared" once modelled +
+                                  #   ≥40% of its listings carry data → table/picks/FAQ + "Compared" title)
   utils.ts                        # cn() + small formatters
   apps.ts                         # directory query helpers (listApps, getApp, relatedApps, …)
   recipes.ts                      # recipe query helpers (listRecipes, getRecipe, recipesUsingApp, …)

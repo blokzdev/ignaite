@@ -114,6 +114,13 @@ export function monthYear(iso: string): string {
 
 /** The self-contained, dated sentence AI answers can quote verbatim:
  *  "As of Dec 2026, Cursor offers a free plan; paid plans start at $20/user/mo (Pro)." */
+/** " (Pro)" — or " — Claude Pro ($17/mo billed annually)" when the plan note
+ *  already carries parentheses, so sentences never nest them. */
+export function planSuffix(note: string | undefined): string {
+  if (!note) return "";
+  return note.includes("(") ? ` — ${note}` : ` (${note})`;
+}
+
 export function pricingSentence(app: Pick<App, "name" | "plans" | "sources">): string | null {
   const plans = app.plans;
   if (!plans) return null;
@@ -121,7 +128,7 @@ export function pricingSentence(app: Pick<App, "name" | "plans" | "sources">): s
   const lead = asOf ? `As of ${monthYear(asOf)}, ${app.name}` : app.name;
   const free = plans.freeTier?.available;
   const price = formatStartingPrice(plans);
-  const plan = plans.startingPrice?.note ? ` (${plans.startingPrice.note})` : "";
+  const plan = planSuffix(plans.startingPrice?.note);
   if (price) {
     return free
       ? `${lead} offers a free plan; paid plans start at ${price}${plan}.`
