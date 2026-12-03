@@ -186,13 +186,23 @@ export function buildCategoryPicks(
   const live = apps.filter((a) => (a.status ?? "active") === "active");
   const byFeatures = (x: App, y: App) =>
     featureScore(y, category) - featureScore(x, category) || x.name.localeCompare(y.name);
+  // "Most verified features" needs at least one verified feature to mean anything.
+  const hasFeatures = (a: App) => featureScore(a, category) > 0;
   const picks: CategoryPick[] = [];
   const taken = new Set<string>();
-  const add = (p: CategoryPick | null) => {
-    if (p && !taken.has(p.app.slug)) {
-      picks.push(p);
-      taken.add(p.app.slug);
-    }
+  // Each pick takes the best candidate by its rule that isn't already a pick,
+  // so one app winning two rules doesn't empty a card — and the rule says so.
+  const add = (candidates: ReadonlyArray<App>, make: (a: App) => Omit<CategoryPick, "app">) => {
+    const i = candidates.findIndex((a) => !taken.has(a.slug));
+    if (i < 0) return;
+    const app = candidates[i];
+    const p = make(app);
+    picks.push({
+      ...p,
+      app,
+      rule: i > 0 ? `${p.rule} Apps already picked above are skipped.` : p.rule,
+    });
+    taken.add(app.slug);
   };
 
   const priced = live
@@ -200,40 +210,28 @@ export function buildCategoryPicks(
     .sort(
       (x, y) => comparableMonthlyUsd(x.plans)! - comparableMonthlyUsd(y.plans)! || byFeatures(x, y),
     );
-  if (priced[0]) {
-    const a = priced[0];
-    add({
-      id: "lowest-price",
-      title: "Lowest paid plan",
-      rule: "Lowest published self-serve price in USD per month (annual-only plans ÷ 12).",
-      app: a,
-      detail: [formatStartingPrice(a.plans), a.plans?.startingPrice?.note]
-        .filter(Boolean)
-        .join(" · "),
-    });
-  }
+  add(priced, (a) => ({
+    id: "lowest-price",
+    title: "Lowest paid plan",
+    rule: "Lowest published self-serve price in USD per month (annual-only plans ÷ 12).",
+    detail: [formatStartingPrice(a.plans), a.plans?.startingPrice?.note]
+      .filter(Boolean)
+      .join(" · "),
+  }));
 
-  const freeBest = live.filter((a) => a.plans?.freeTier?.available).sort(byFeatures)[0];
-  if (freeBest) {
-    add({
-      id: "free-plan",
-      title: "Free plan, most features",
-      rule: "Has a permanent free plan; most verified features among those that do.",
-      app: freeBest,
-      detail: freeBest.plans?.freeTier?.note ?? "Free plan",
-    });
-  }
+  add(live.filter((a) => a.plans?.freeTier?.available && hasFeatures(a)).sort(byFeatures), (a) => ({
+    id: "free-plan",
+    title: "Free plan, most features",
+    rule: "Has a permanent free plan; most verified features among those that do.",
+    detail: a.plans?.freeTier?.note ?? "Free plan",
+  }));
 
-  const ossBest = live.filter((a) => licenseSignal(a) === "oss").sort(byFeatures)[0];
-  if (ossBest) {
-    add({
-      id: "open-source",
-      title: "Open-source pick",
-      rule: "Open source (not open-core); most verified features among those that are.",
-      app: ossBest,
-      detail: LICENSE_LABEL[licenseSignal(ossBest)],
-    });
-  }
+  add(live.filter((a) => licenseSignal(a) === "oss" && hasFeatures(a)).sort(byFeatures), (a) => ({
+    id: "open-source",
+    title: "Open-source pick",
+    rule: "Open source (not open-core); most verified features among those that are.",
+    detail: LICENSE_LABEL[licenseSignal(a)],
+  }));
 
   if (CATEGORY_SPECS[category].business) {
     const ent = live
@@ -244,23 +242,20 @@ export function buildCategoryPicks(
           (comparableMonthlyUsd(x.plans) ?? Infinity) -
             (comparableMonthlyUsd(y.plans) ?? Infinity) ||
           byFeatures(x, y),
-      )[0];
-    if (ent) {
-      add({
-        id: "enterprise",
-        title: "Enterprise-ready",
-        rule: "Publishes SAML/OIDC SSO and a SOC 2 Type II report; most compliance facts (HIPAA BAA, GDPR DPA), then lowest price.",
-        app: ent,
-        detail: [
-          "SSO",
-          "SOC 2 Type II",
-          ent.specs?.hipaa?.v === true ? "HIPAA" : null,
-          ent.specs?.["gdpr-dpa"]?.v === true ? "GDPR DPA" : null,
-        ]
-          .filter(Boolean)
-          .join(" · "),
-      });
-    }
+      );
+    add(ent, (a) => ({
+      id: "enterprise",
+      title: "Enterprise-ready",
+      rule: "Publishes SAML/OIDC SSO and a SOC 2 Type II report; most compliance facts (HIPAA BAA, GDPR DPA), then lowest price.",
+      detail: [
+        "SSO",
+        "SOC 2 Type II",
+        a.specs?.hipaa?.v === true ? "HIPAA" : null,
+        a.specs?.["gdpr-dpa"]?.v === true ? "GDPR DPA" : null,
+      ]
+        .filter(Boolean)
+        .join(" · "),
+    }));
   }
   return picks;
 }
