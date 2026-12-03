@@ -21,10 +21,19 @@ export function categoryTitle(
   category: AppCategory,
   count: number,
   verifiedAt: string | null,
+  /** The category has a sourced spec table (a real price/feature comparison). */
+  compared = false,
 ): string {
   const plural = categoryPlural(category);
   const when = verifiedAt ? ` (${monthYear(verifiedAt)})` : "";
   const candidates = [
+    ...(compared
+      ? [
+          `Best ${plural}${when}: ${count} Compared by Price & Features`,
+          `Best ${plural}${when}: ${count} Compared on Price`,
+          `Best ${plural}${when}: ${count} Compared`,
+        ]
+      : []),
     `Best ${plural}${when}: ${count} Tools, Verified`,
     `Best ${plural}${when}: ${count} Tools`,
     `Best ${plural}${when}`,
@@ -33,7 +42,16 @@ export function categoryTitle(
   return brandTitle(candidates.find((t) => t.length <= TITLE_MAX) ?? candidates.at(-1)!);
 }
 
-export function categoryDescription(category: AppCategory, count: number): string {
+export function categoryDescription(
+  category: AppCategory,
+  count: number,
+  compared = false,
+): string {
+  if (compared) {
+    return clampDescription(
+      `Compare ${count} ${categoryPlural(category)} by price, free plan and features — every fact sourced from the vendor and dated. ${CATEGORY_DESCRIPTION[category]}`,
+    );
+  }
   return clampDescription(
     `${count} ${categoryPlural(category)}, each researched and verified by Claude Code. ${CATEGORY_DESCRIPTION[category]}`,
   );
