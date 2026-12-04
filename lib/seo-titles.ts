@@ -97,3 +97,35 @@ export function homeDescription(count: number, categories: number): string {
     `An AI-managed directory of ${count.toLocaleString("en-US")} AI apps across ${categories} categories — every listing researched, verified and kept current by Claude Code.`,
   );
 }
+
+/** "Cursor vs Windsurf (Dec 2026): Pricing & Features Compared" — the month is
+ *  the newest pricing-source date of the two apps, never the build date. */
+export function pairTitle(
+  a: Pick<App, "name">,
+  b: Pick<App, "name">,
+  pricesAsOf: string | null,
+): string {
+  const vs = `${a.name} vs ${b.name}`;
+  const when = pricesAsOf ? ` (${monthYear(pricesAsOf)})` : "";
+  const candidates = [
+    `${vs}${when}: Pricing & Features Compared`,
+    `${vs}${when}: Pricing & Features`,
+    `${vs}${when}: Compared`,
+    `${vs}${when}`,
+    vs,
+  ];
+  return brandTitle(candidates.find((t) => t.length <= TITLE_MAX) ?? vs);
+}
+
+/** "Cursor vs Windsurf on price, free plan and features — Cursor: Free plan ·
+ *  from $20/user/mo; Windsurf: … Every fact sourced from the vendor and dated." */
+export function pairDescription(
+  a: Pick<App, "name" | "pricing" | "plans">,
+  b: Pick<App, "name" | "pricing" | "plans">,
+): string {
+  const side = (x: Pick<App, "name" | "pricing" | "plans">) =>
+    `${x.name}: ${pricingSummary(x.plans) ?? PRICING_PHRASE[x.pricing]}`;
+  return clampDescription(
+    `${a.name} vs ${b.name} on price, free plan and features — ${side(a)}; ${side(b)}. Every fact sourced from the vendor and dated.`,
+  );
+}

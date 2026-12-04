@@ -90,8 +90,10 @@ app/                              # Next App Router
     categories/page.tsx           #   /categories — cluster-grouped category index hub
     compare/                      #   /compare — the Compare TOOL (server-rendered from ?apps=a,b,c, 2–4 apps; noindex for
                                   #     selections, canonical /compare; 2 apps forming a curated pair → redirect to its page) +
-                                  #     /compare/<a>-vs-<b> — SSG head-to-heads over the curated `alternatives` graph (the same
-                                  #     tool pre-filled). Rows: lib/compare/compare-model.ts; UI: components/compare/*
+                                  #     /compare/<a>-vs-<b> — SSG head-to-heads: the curated `alternatives` graph GATED on sourced
+                                  #     spec coverage (both apps ≥60% of feature facts + ≥8 shared), demand-ranked, capped per wave
+                                  #     (lib/tools/comparisons.ts). Reversed slug → 308 canonical; ungated graph pair → 307 into the
+                                  #     tool; else 404. "At a glance" lines: lib/compare/pair-model.ts. Rows: lib/compare/compare-model.ts
     insights/page.tsx             #   /insights — build-time data-viz over the corpus (lib/stats.ts, pure RSC, no chart dep)
     recipes/                      #   /recipes hub + /recipes/<slug> — multi-app workflow walkthroughs (Chunks AD/AE/AG;
                                   #     SSG pure RSC, HowTo JSON-LD, per-step "Swap this step" substitution rail)
