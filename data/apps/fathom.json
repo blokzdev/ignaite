@@ -76,5 +76,104 @@
   ],
   "accentColor": "#F43F5E",
   "featured": false,
-  "featuredAt": "2026-09-21"
+  "featuredAt": "2026-09-21",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.fathom.ai/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "security",
+      "url": "https://help.fathom.video/en/articles/296512",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "api",
+      "url": "https://www.fathom.ai/features/api",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.fathom.ai/features/mcp-server",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "languages",
+      "url": "https://www.fathom.ai/features/language-support",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "in-person",
+      "url": "https://www.fathom.ai/use-case/in-person-meetings",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free forever: unlimited recordings + transcriptions"
+    },
+    "startingPrice": {
+      "amount": 19,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Team, monthly (2-user min); $15 billed annually; Premium solo $20"
+    },
+    "models": ["seat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "REST API, webhooks, TypeScript/Python SDKs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO & SCIM on Enterprise ($35/user/mo, annual)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "Standard BAA from Team; custom BAA on Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "capture-method": {
+      "v": "both",
+      "src": "pricing",
+      "note": "Bot-free capture is a Mac beta"
+    },
+    "languages": {
+      "v": 7,
+      "src": "languages",
+      "note": "Transcription + summaries in 7 languages"
+    },
+    "crm-integrations": {
+      "v": ["hubspot", "salesforce", "close"],
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "in-person",
+      "note": "iOS app"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet", "teams", "slack-huddles"],
+      "src": "pricing"
+    }
+  }
 }

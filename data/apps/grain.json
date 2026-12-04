@@ -75,5 +75,111 @@
   ],
   "featured": false,
   "featuredAt": "2026-07-07",
-  "accentColor": "#34D399"
+  "accentColor": "#34D399",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://grain.com/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "pricing-data",
+      "url": "https://grain.com/_/v1/public_pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "plans",
+      "url": "https://support.grain.com/en/articles/9253220-plans",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "billing",
+      "url": "https://support.grain.com/en/articles/9134931-billing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "security",
+      "url": "https://grain.com/security",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "docs",
+      "url": "https://developers.grain.com/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "mcp",
+      "url": "https://support.grain.com/en/articles/14811968-grain-mcp",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "download",
+      "url": "https://support.grain.com/en/articles/8068361-download-grain",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: one person, meetings up to 45 min, 30-day history"
+    },
+    "startingPrice": {
+      "amount": 19,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (single-seat personal plan); $15/mo billed yearly"
+    },
+    "models": ["flat", "seat", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "billing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "plans",
+      "note": "SAML SSO & SCIM on Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing-data",
+      "note": "Mutually signed DPAs on Pro and above (contact sales)"
+    },
+    "capture-method": {
+      "v": "both",
+      "src": "plans"
+    },
+    "languages": {
+      "v": 99,
+      "src": "pricing-data",
+      "note": "Help center language table lists 99 languages"
+    },
+    "crm-integrations": {
+      "v": ["hubspot", "salesforce"],
+      "src": "plans",
+      "note": "Business plan and above"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "download",
+      "note": "iPhone app (beta) and desktop capture"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet", "teams", "webex", "slack-huddles", "any-app"],
+      "src": "pricing",
+      "note": "any-app via bot-free Desktop Capture"
+    }
+  }
 }

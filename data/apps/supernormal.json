@@ -75,5 +75,82 @@
       "id": "report-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.supernormal.com/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "security",
+      "url": "https://www.supernormal.com/security",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "notetaker",
+      "url": "https://www.supernormal.com/features/meeting-notetaker",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "languages",
+      "url": "https://help.supernormal.com/en/articles/7208097-which-languages-does-supernormal-support",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 5 daily / 15 monthly credits"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Team (50 credits/mo, unlimited seats)"
+    },
+    "models": ["credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "Business ($40/mo) lists SSO; SAML via Okta documented"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "BAA on request"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "capture-method": {
+      "v": "bot-free",
+      "src": "notetaker",
+      "note": "Desktop app; bots and Chrome extension deprecated April 2026"
+    },
+    "languages": {
+      "v": 7,
+      "src": "languages",
+      "note": "Down from 63 when bots/extension were deprecated (Apr 2026)"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "pricing",
+      "note": "On every plan, Free included"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "notetaker",
+      "note": "Desktop app (started by hand) or mobile web"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet", "teams", "any-app"],
+      "src": "notetaker"
+    }
+  }
 }

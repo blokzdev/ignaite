@@ -62,5 +62,96 @@
       "id": "report-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.sembly.ai/pricing/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "meetings",
+      "url": "https://www.sembly.ai/product/meetings/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "offline",
+      "url": "https://www.sembly.ai/offline-meeting-recorder/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://www.sembly.ai/solutions/enterprise/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "sales",
+      "url": "https://www.sembly.ai/solutions/sales/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "automations",
+      "url": "https://www.sembly.ai/product/automations/",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 5 meeting hours"
+    },
+    "startingPrice": {
+      "amount": 14,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Basic (single user; $10/mo billed annually)"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "Custom SSO on MAX ($39/user/mo, 3-user min) and Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "enterprise",
+      "note": "DPAs as custom agreements on Enterprise"
+    },
+    "capture-method": {
+      "v": "bot",
+      "src": "meetings"
+    },
+    "languages": {
+      "v": 45,
+      "src": "pricing",
+      "note": "45+ transcription languages"
+    },
+    "crm-integrations": {
+      "v": ["hubspot", "salesforce", "ms-dynamics", "pipedrive"],
+      "src": "sales"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "automations",
+      "note": "Sembly MCP on Pro and up"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "offline",
+      "note": "iOS/Android app (offline) and browser recorder"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet", "teams", "webex"],
+      "src": "meetings"
+    }
+  }
 }
