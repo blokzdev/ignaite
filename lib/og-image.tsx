@@ -12,28 +12,39 @@ const INK_DIM = "#8FA3BA";
 const ACCENT = "#08D9D6";
 
 // Brand fonts for the OG cards. Satori needs the raw font data (ttf/otf — not
-// woff2), passed to ImageResponse; read once at module scope (SSG/build time).
-const FONT_DIR = join(process.cwd(), "node_modules/geist/dist/fonts");
-const fonts = [
-  {
-    name: "Geist",
-    data: readFileSync(join(FONT_DIR, "geist-sans/Geist-Regular.ttf")),
-    weight: 400 as const,
-    style: "normal" as const,
-  },
-  {
-    name: "Geist",
-    data: readFileSync(join(FONT_DIR, "geist-sans/Geist-SemiBold.ttf")),
-    weight: 600 as const,
-    style: "normal" as const,
-  },
-  {
-    name: "Geist Mono",
-    data: readFileSync(join(FONT_DIR, "geist-mono/GeistMono-Regular.ttf")),
-    weight: 400 as const,
-    style: "normal" as const,
-  },
+// woff2), passed to ImageResponse. Read LAZILY, on the first render, never at
+// module scope: Next also evaluates this module (for an opengraph-image's
+// size/alt/contentType exports) while a DYNAMIC route like /compare builds its
+// <head> inside a serverless function, and that function's file trace doesn't
+// carry node_modules/geist/dist/fonts — a module-scope read threw ENOENT there
+// and 500'd the whole page. The cards themselves render at build time, where the
+// files exist; if they're ever missing at runtime, fall back to next/og's
+// bundled default font rather than failing the image.
+type OgFont = {
+  name: string;
+  data: Buffer;
+  weight: 400 | 600;
+  style: "normal";
+};
+
+const FONT_FILES: ReadonlyArray<Omit<OgFont, "data"> & { file: string }> = [
+  { name: "Geist", file: "geist-sans/Geist-Regular.ttf", weight: 400, style: "normal" },
+  { name: "Geist", file: "geist-sans/Geist-SemiBold.ttf", weight: 600, style: "normal" },
+  { name: "Geist Mono", file: "geist-mono/GeistMono-Regular.ttf", weight: 400, style: "normal" },
 ];
+
+let fontCache: OgFont[] | undefined;
+
+function ogFonts(): OgFont[] | undefined {
+  if (fontCache) return fontCache;
+  try {
+    const dir = join(process.cwd(), "node_modules/geist/dist/fonts");
+    fontCache = FONT_FILES.map(({ file, ...f }) => ({ ...f, data: readFileSync(join(dir, file)) }));
+    return fontCache;
+  } catch {
+    return undefined;
+  }
+}
 
 const SANS = "Geist";
 const MONO = "Geist Mono";
@@ -393,13 +404,13 @@ function RecipeOgTemplate({ eyebrow, title, sub }: RecipeOgConfig): ReactElement
 }
 
 export async function renderOgImage(config: OgConfig) {
-  return new ImageResponse(<OgTemplate {...config} />, { ...OG_SIZE, fonts });
+  return new ImageResponse(<OgTemplate {...config} />, { ...OG_SIZE, fonts: ogFonts() });
 }
 
 export async function renderAppOgImage(config: AppOgConfig) {
-  return new ImageResponse(<AppOgTemplate {...config} />, { ...OG_SIZE, fonts });
+  return new ImageResponse(<AppOgTemplate {...config} />, { ...OG_SIZE, fonts: ogFonts() });
 }
 
 export async function renderRecipeOgImage(config: RecipeOgConfig) {
-  return new ImageResponse(<RecipeOgTemplate {...config} />, { ...OG_SIZE, fonts });
+  return new ImageResponse(<RecipeOgTemplate {...config} />, { ...OG_SIZE, fonts: ogFonts() });
 }
