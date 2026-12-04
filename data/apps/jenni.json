@@ -74,5 +74,38 @@
       "id": "literature-review",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://jenni.ai/pricing",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "data-policy",
+      "url": "https://intercom.help/jenniai/en/articles/11135457-data-protection-privacy-for-uploaded-papers",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 10 autocompletes/day, 5 AI requests, unlimited citations"
+    },
+    "startingPrice": {
+      "amount": 12,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Plus, annual rate; page data shows $30/mo when billed monthly"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "trains-on-data": {
+      "v": "no",
+      "src": "data-policy"
+    }
+  }
 }

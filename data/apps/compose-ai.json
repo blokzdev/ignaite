@@ -59,5 +59,26 @@
       "id": "long-form-writing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.compose.ai/",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Chrome extension free forever; premium adds advanced/personalization features"
+    },
+    "src": "home"
+  },
+  "specs": {
+    "works-inside": {
+      "v": ["browser-extension"],
+      "src": "home",
+      "note": "Chrome extension with autocomplete across sites"
+    }
+  }
 }

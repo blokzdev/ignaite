@@ -47,5 +47,55 @@
       "id": "text-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://writewithspiral.com/pricing.md",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "home",
+      "url": "https://writewithspiral.com/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "agents",
+      "url": "https://writewithspiral.com/agents",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "privacy",
+      "url": "https://writewithspiral.com/privacy",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 15,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Personal"
+    },
+    "models": ["flat", "seat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "agents",
+      "note": "REST API, MCP server and CLI on every plan"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "home",
+      "note": "Writing Styles built from your samples / brand documents"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy",
+      "note": "Third-party model providers governed by their own policies"
+    }
+  }
 }

@@ -51,5 +51,53 @@
       "id": "report-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://prowritingaid.com/pricing",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "integrations",
+      "url": "https://prowritingaid.com/integrations",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "privacy",
+      "url": "https://prowritingaid.com/en/Home/Privacy",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free (2 report runs/day on 500 words, 10 Rephrases/day)"
+    },
+    "startingPrice": {
+      "amount": 30,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Premium; $10/mo billed yearly ($120); $399 lifetime"
+    },
+    "models": ["flat", "one-time", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "works-inside": {
+      "v": ["word", "google-docs", "browser-extension", "desktop-overlay"],
+      "src": "integrations"
+    },
+    "originality-check": {
+      "v": ["plagiarism"],
+      "src": "pricing",
+      "note": "Plagiarism checks sold separately"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy",
+      "note": "Trains on copyeditor-corrected texts, not user content"
+    }
+  }
 }

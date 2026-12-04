@@ -90,5 +90,49 @@
       "id": "long-form-writing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "translate",
+      "url": "https://paperpal.com/tools/translate",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "home",
+      "url": "https://paperpal.com/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "pricing",
+      "url": "https://paperpal.com/pricing",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "security",
+      "url": "https://paperpal.com/data-security",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan with daily/monthly limits (e.g. 5 free translations/day)"
+    },
+    "src": "translate"
+  },
+  "specs": {
+    "works-inside": {
+      "v": ["word", "google-docs", "browser-extension"],
+      "src": "pricing",
+      "note": "Also Overleaf (via extension)"
+    },
+    "originality-check": {
+      "v": ["plagiarism", "ai-detection"],
+      "src": "home"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "security"
+    }
+  }
 }

@@ -67,5 +67,38 @@
   ],
   "featured": false,
   "featuredAt": "2026-07-07",
-  "accentColor": "#8B5CF6"
+  "accentColor": "#8B5CF6",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.novelcrafter.com/pricing",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.novelcrafter.com/privacy-policy",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": false
+    },
+    "startingPrice": {
+      "amount": 4,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Scribe (no AI); Hobbyist $8 adds BYOK AI"
+    },
+    "models": ["flat"],
+    "trialDays": 21,
+    "src": "pricing"
+  },
+  "specs": {
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy"
+    }
+  }
 }

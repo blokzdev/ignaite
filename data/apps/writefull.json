@@ -60,5 +60,51 @@
       "id": "summarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "faqs",
+      "url": "https://www.writefull.com/faqs",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "word",
+      "url": "https://www.writefull.com/writefull-for-word",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "api",
+      "url": "https://www.writefull.com/language-api",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free version with a daily quota; Premium unlocks unlimited use"
+    },
+    "src": "faqs"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Writefull language API (edits + quality metrics); access via sales contact"
+    },
+    "works-inside": {
+      "v": ["word"],
+      "src": "word",
+      "note": "Writefull for Word add-in; also integrated into Overleaf (not an option)"
+    },
+    "originality-check": {
+      "v": ["ai-detection"],
+      "src": "faqs",
+      "note": "GPT Detector on Writefull X; Writefull Cite is not anti-plagiarism"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "faqs",
+      "note": "Third-party AI features (OpenAI/Anthropic) are opt-in per feature"
+    }
+  }
 }

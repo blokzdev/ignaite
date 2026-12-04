@@ -76,5 +76,78 @@
       "id": "text-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "students",
+      "url": "https://gptzero.me/students",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "home",
+      "url": "https://gptzero.me/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "developers",
+      "url": "https://gptzero.me/developers",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "plagiarism",
+      "url": "https://gptzero.me/plagiarism-checker",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "educators",
+      "url": "https://gptzero.me/educators",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "privacy",
+      "url": "https://superhuman.com/legal/privacy-policy",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: up to 10,000 words/month plus Chrome extension"
+    },
+    "src": "students"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "developers"
+    },
+    "works-inside": {
+      "v": ["browser-extension", "google-docs", "word"],
+      "src": "home",
+      "note": "Chrome extension, Google Docs add-on, Microsoft Word add-in"
+    },
+    "originality-check": {
+      "v": ["plagiarism", "ai-detection"],
+      "src": "plagiarism"
+    },
+    "languages": {
+      "v": 5,
+      "src": "home",
+      "note": "Fully supported detection languages: EN, DE, PT, FR, ES"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "privacy",
+      "note": "Superhuman policy (covers GPTZero): trains, with a training control"
+    },
+    "edu-audience": {
+      "v": ["students", "teachers", "admins"],
+      "src": "educators"
+    },
+    "student-privacy": {
+      "v": ["ferpa"],
+      "src": "educators",
+      "note": "FERPA stated; COPPA not stated"
+    }
+  }
 }
