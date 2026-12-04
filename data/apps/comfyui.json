@@ -62,5 +62,81 @@
       "id": "model-inference",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.comfy.org/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "readme",
+      "url": "https://raw.githubusercontent.com/comfyanonymous/ComfyUI/master/README.md",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "nodes",
+      "url": "https://docs.comfy.org/_llms/en/built-in-nodes/nodes/model.txt",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "train-lora",
+      "url": "https://docs.comfy.org/built-in-nodes/TrainLoraNode.md",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "open-source ComfyUI runs locally for free (GPL-3.0)"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Comfy Cloud Standard"
+    },
+    "models": ["credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "readme",
+      "note": "local server API; Comfy Cloud / Developer Platform API"
+    },
+    "models": {
+      "v": [
+        "Stable Diffusion",
+        "Flux",
+        "Qwen",
+        "Z-Image",
+        "Hunyuan",
+        "HiDream",
+        "Lumina",
+        "Chroma",
+        "Anima",
+        "LongCat",
+        "Ideogram",
+        "Krea"
+      ],
+      "src": "readme",
+      "note": "any model; first 12 families in the README image list"
+    },
+    "custom-training": {
+      "v": "self-serve",
+      "src": "train-lora",
+      "note": "built-in Train LoRA node"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "video", "audio"],
+      "src": "nodes"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "readme",
+      "note": "joint audio-video models (MiniMax H3, LTX-AV)"
+    }
+  }
 }

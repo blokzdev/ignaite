@@ -51,5 +51,55 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-09-07"
+  "featuredAt": "2026-09-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://bfl.ai/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "home",
+      "url": "https://bfl.ai/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "klein-training",
+      "url": "https://docs.bfl.ml/flux_2/flux2_klein_training.md",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "open weights, e.g. FLUX.2 [klein] 4B under Apache 2.0"
+    },
+    "models": ["credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "home"
+    },
+    "commercial-free": {
+      "v": true,
+      "src": "klein-training",
+      "note": "Apache 2.0 open weights (klein 4B); 9B weights are non-commercial"
+    },
+    "max-image-res": {
+      "v": "4k",
+      "src": "pricing",
+      "note": "FLUX 3.1 Image 4K tier (~16 MP)"
+    },
+    "models": {
+      "v": ["Flux"],
+      "src": "pricing",
+      "note": "BFL's own FLUX family (FLUX 3.1, FLUX 3, FLUX.2, FLUX.1)"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "video"],
+      "src": "pricing"
+    }
+  }
 }

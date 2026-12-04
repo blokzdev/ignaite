@@ -71,5 +71,88 @@
       "id": "logo-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://ideogram.ai/pricing/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "tos",
+      "url": "https://ideogram.ai/legal/tos/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "upscale",
+      "url": "https://ideogram.ai/features/upscale/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "custom-models",
+      "url": "https://ideogram.ai/features/custom-models/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "home",
+      "url": "https://ideogram.ai/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "features",
+      "url": "https://ideogram.ai/features/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "api",
+      "url": "https://developer.ideogram.ai/ideogram-api/api-overview",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan; generated images are public"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Plus ($15/mo billed $180 yearly); pay-as-you-go credits 1¢ each"
+    },
+    "models": ["flat", "seat", "credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "commercial-free": {
+      "v": true,
+      "src": "tos",
+      "note": "ToS places no plan limit on commercial use of output"
+    },
+    "max-image-res": {
+      "v": "8k",
+      "src": "upscale",
+      "note": "via upscaler (up to 8,192 × 8,192 px); native generation up to 4K"
+    },
+    "models": {
+      "v": ["Ideogram", "GPT Image"],
+      "src": "features",
+      "note": "Image models; video via Seedance, Kling, MiniMax"
+    },
+    "custom-training": {
+      "v": "self-serve",
+      "src": "custom-models",
+      "note": "Any account with credits; 4,000 credits ($40) per run"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "video"],
+      "src": "home",
+      "note": "video = reference videos for Kling 4.0"
+    }
+  }
 }

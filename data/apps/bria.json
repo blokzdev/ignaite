@@ -79,5 +79,56 @@
       "id": "video-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://bria.ai/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.bria.ai/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "platform-overview",
+      "url": "https://docs.bria.ai/products-overview.md",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "upscale",
+      "url": "https://docs.bria.ai/image-editing/editing/upscale-exact.md",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "max-image-res": {
+      "v": "8k",
+      "src": "upscale",
+      "note": "via upscaler (Upscale Exact, output up to 70 MP)"
+    },
+    "models": {
+      "v": ["Fibo"],
+      "src": "platform-overview",
+      "note": "Bria's own Fibo family (Fibo, Fibo Lite)"
+    },
+    "custom-training": {
+      "v": "self-serve",
+      "src": "pricing",
+      "note": "self-serviced fine-tuning, per pricing FAQ"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "sketch"],
+      "src": "platform-overview"
+    }
+  }
 }

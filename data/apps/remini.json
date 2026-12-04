@@ -36,8 +36,14 @@
   ],
   "bestFor": ["Casual mobile users", "Family photo archivists", "Social media creators"],
   "capabilities": [
-    { "id": "image-upscaling", "level": "primary" },
-    { "id": "avatar-generation", "level": "secondary" }
+    {
+      "id": "image-upscaling",
+      "level": "primary"
+    },
+    {
+      "id": "avatar-generation",
+      "level": "secondary"
+    }
   ],
   "alternatives": ["topaz-labs", "magnific", "photoroom"],
   "references": [
@@ -50,5 +56,34 @@
   ],
   "addedAt": "2026-12-01",
   "addedSeq": 1047,
-  "lastVerifiedAt": "2026-12-01"
+  "lastVerifiedAt": "2026-12-01",
+  "sources": [
+    {
+      "id": "enlarger",
+      "url": "https://remini.ai/image-enlarger",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "ai-photos",
+      "url": "https://remini.ai/ai-photos",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "specs": {
+    "max-image-res": {
+      "v": "4k",
+      "src": "enlarger",
+      "note": "via upscaler (Image Enlarger, up to 4096x4096px)"
+    },
+    "custom-training": {
+      "v": "self-serve",
+      "src": "ai-photos",
+      "note": "AI Photos: train the AI on 8-12 of your own photos"
+    },
+    "input-types": {
+      "v": ["image", "video"],
+      "src": "enlarger",
+      "note": "Photo and video enhancement; AI Photos uses your images"
+    }
+  }
 }

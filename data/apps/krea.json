@@ -71,5 +71,85 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-08-07"
+  "featuredAt": "2026-08-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.krea.ai/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "models",
+      "url": "https://www.krea.ai/docs/user-guide/features/model-overview.md",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "image-docs",
+      "url": "https://www.krea.ai/docs/user-guide/features/krea-image.md",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "api",
+      "url": "https://www.krea.ai/docs/developers/introduction.md",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 100 compute units/day"
+    },
+    "startingPrice": {
+      "amount": 9,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Basic list price ($5.25/mo billed yearly); Cyber Monday promo was live"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "commercial-free": {
+      "v": false,
+      "src": "pricing",
+      "note": "Commercial license starts on Basic"
+    },
+    "max-image-res": {
+      "v": "8k",
+      "src": "pricing",
+      "note": "via upscaler (up to 22K, Basic and up)"
+    },
+    "models": {
+      "v": [
+        "Krea",
+        "Flux",
+        "Qwen",
+        "Z-Image",
+        "Gemini",
+        "Seedream",
+        "GPT Image",
+        "Recraft",
+        "Wan",
+        "Kling",
+        "Imagen",
+        "Runway"
+      ],
+      "src": "models",
+      "note": "Image models, first 12 of 13 families (Ideogram omitted); video models too"
+    },
+    "custom-training": {
+      "v": "self-serve",
+      "src": "pricing",
+      "note": "LoRA training from Basic (50 images); not on Free"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "sketch", "video", "audio"],
+      "src": "image-docs"
+    }
+  }
 }
