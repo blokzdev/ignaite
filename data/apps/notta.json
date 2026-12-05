@@ -68,5 +68,96 @@
       "id": "subtitle-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.notta.ai/en/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "security",
+      "url": "https://www.notta.ai/en/security",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "botfree",
+      "url": "https://www.notta.ai/en/features/bot-free",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "translation",
+      "url": "https://www.notta.ai/en/features/automatic-translation",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "transcription",
+      "url": "https://www.notta.ai/en/features/ai-transcription",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.notta.ai/en/features/notta-mcp",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "120 transcription min/month, 3 min per conversation"
+    },
+    "startingPrice": {
+      "amount": 8.17,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Pro (1 seat), $97.99 billed annually; monthly-billed price not shown statically"
+    },
+    "models": ["flat", "seat", "credits", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML SSO on Enterprise (from 51 seats)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "capture-method": {
+      "v": "both",
+      "src": "pricing"
+    },
+    "languages": {
+      "v": 58,
+      "src": "transcription"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "hubspot", "pipedrive", "zoho"],
+      "src": "pricing",
+      "note": "Business plan and above"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "botfree",
+      "note": "Notta Memo recorder and mobile app"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "teams", "google-meet", "webex", "any-app"],
+      "src": "pricing",
+      "note": "any-app via bot-free Notta Desktop"
+    },
+    "translates": {
+      "v": ["live-speech", "audio", "video"],
+      "src": "translation",
+      "note": "Transcript translation incl. subtitles; real-time translation"
+    }
+  }
 }

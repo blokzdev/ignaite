@@ -70,5 +70,105 @@
       "id": "voice-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://otter.ai/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "home",
+      "url": "https://otter.ai/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "desktop",
+      "url": "https://otter.ai/desktop",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "security",
+      "url": "https://otter.ai/privacy-security",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "terms",
+      "url": "https://otter.ai/terms-of-service",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "hipaa",
+      "url": "https://otter.ai/blog/bot-free-ai-notetakers",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Basic: 300 transcription min/month, 30 min per conversation"
+    },
+    "startingPrice": {
+      "amount": 16.99,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro; $8.33/user/mo billed annually"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "Otter API & Webhooks on Enterprise plan"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Minimum 100-user license"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "hipaa",
+      "note": "Enterprise add-on with signed BAA"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "terms",
+      "note": "DPA is Appendix 1 of the Terms of Service"
+    },
+    "capture-method": {
+      "v": "both",
+      "src": "home"
+    },
+    "languages": {
+      "v": 17,
+      "src": "pricing",
+      "note": "14 more announced as coming soon"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "hubspot"],
+      "src": "pricing",
+      "note": "Pro and above, user limits apply"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "pricing"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "desktop"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "teams", "google-meet", "slack-huddles"],
+      "src": "pricing",
+      "note": "Slack Huddles via bot-free desktop app"
+    }
+  }
 }

@@ -60,5 +60,59 @@
       "id": "dictation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.shadow.do/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "capture",
+      "url": "https://www.shadow.do/help/capture-a-meeting",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "agents",
+      "url": "https://www.shadow.do/agents",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: unlimited recording and transcription"
+    },
+    "startingPrice": {
+      "amount": 12,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Plus ($8/mo billed annually)"
+    },
+    "models": ["flat"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "capture-method": {
+      "v": "bot-free",
+      "src": "pricing",
+      "note": "Mac app captures system audio + mic"
+    },
+    "mcp-server": {
+      "v": false,
+      "src": "agents",
+      "note": "Agents read the local Markdown vault instead; no connector"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "capture"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet", "teams", "webex", "slack-huddles", "any-app"],
+      "src": "capture",
+      "note": "Autopilot detection list; manual Listening for any call"
+    }
+  }
 }
