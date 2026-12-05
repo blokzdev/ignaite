@@ -72,5 +72,66 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.mixedbread.com/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "home",
+      "url": "https://www.mixedbread.com/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "docs",
+      "url": "https://www.mixedbread.com/docs",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "security",
+      "url": "https://www.mixedbread.com/docs/production/security",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.mixedbread.com/mcp",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Scale ($20 of usage credits included monthly)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "searches-over": {
+      "v": ["files", "apps"],
+      "src": "home",
+      "note": "Your uploaded files plus Slack and Drive; not the public web"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

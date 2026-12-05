@@ -69,5 +69,70 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.valyu.ai/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "home",
+      "url": "https://www.valyu.ai",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "docs-why",
+      "url": "https://docs.valyu.ai/why-valyu.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "docs-mcp",
+      "url": "https://docs.valyu.ai/integrations/mcp-server",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 29,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Ridiculously Cheap"
+    },
+    "models": ["credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "home"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "docs-mcp"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "docs-why"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "docs-why",
+      "note": "SAML/OIDC listed under 'For enterprise teams'"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "home"
+    },
+    "searches-over": {
+      "v": ["web", "academic", "files"],
+      "src": "home",
+      "note": "files = enterprise private indexes on your documents"
+    }
+  }
 }

@@ -60,5 +60,50 @@
       "id": "translation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "research",
+      "url": "https://felo.ai/tools/research",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "api",
+      "url": "https://openapi.felo.ai/docs",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://felo.ai/enterprise",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan; no credit card required"
+    },
+    "src": "research"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Felo API Platform: Search, PPT, SuperAgent, LiveDoc APIs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "enterprise",
+      "note": "Listed under Felo Enterprise"
+    },
+    "searches-over": {
+      "v": ["web", "academic", "files"],
+      "src": "research"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "research",
+      "note": "Felo AI Research"
+    }
+  }
 }

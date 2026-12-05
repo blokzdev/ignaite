@@ -68,5 +68,67 @@
       "id": "cited-answers",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://parallel.ai/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "home",
+      "url": "https://parallel.ai",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Launch: free Search MCP, no account needed; Build gives $5 free monthly credit"
+    },
+    "models": ["usage", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "home"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "HIPAA BAA on Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA on Scale; custom DPA on Enterprise"
+    },
+    "searches-over": {
+      "v": ["web"],
+      "src": "home"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "home",
+      "note": "Task API deep research"
+    },
+    "own-index": {
+      "v": true,
+      "src": "home"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "home",
+      "note": "hosted Parallel Search MCP"
+    }
+  }
 }

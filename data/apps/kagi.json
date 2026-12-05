@@ -66,5 +66,62 @@
       "id": "cited-answers",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://kagi.com/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "api",
+      "url": "https://help.kagi.com/kagi/api/overview.html",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "sources",
+      "url": "https://help.kagi.com/kagi/search-details/search-sources.html",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "research",
+      "url": "https://help.kagi.com/kagi/ai/kagi-research.html",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 5,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter (300 searches/mo)"
+    },
+    "models": ["flat", "seat", "usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "searches-over": {
+      "v": ["web", "files"],
+      "src": "research"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "research",
+      "note": "Kagi Research mode in Assistant (Ultimate plan)"
+    },
+    "own-index": {
+      "v": true,
+      "src": "sources",
+      "note": "Own Teclis/TinyGem indexes blended with third-party providers"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "api"
+    }
+  }
 }

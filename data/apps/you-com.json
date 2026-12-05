@@ -63,5 +63,19 @@
       "id": "multi-model-access",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "mcp",
+      "url": "https://raw.githubusercontent.com/youdotcom-oss/mcp/main/README.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "specs": {
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "hosted at api.you.com/mcp + official npm STDIO bridge"
+    }
+  }
 }

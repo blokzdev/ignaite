@@ -60,5 +60,35 @@
       "id": "summarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "about",
+      "url": "https://scout.yahoo.com/about",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "press",
+      "url": "https://www.yahooinc.com/press/introducing-yahoo-scout-a-new-ai-answer-engine",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "free; some features need a Yahoo account"
+    },
+    "src": "about"
+  },
+  "specs": {
+    "searches-over": {
+      "v": ["web"],
+      "src": "about"
+    },
+    "own-index": {
+      "v": false,
+      "src": "press",
+      "note": "open-web grounding via Microsoft Bing's grounding API"
+    }
+  }
 }

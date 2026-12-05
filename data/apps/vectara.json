@@ -88,5 +88,71 @@
       "id": "agent-framework",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.vectara.com/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "security",
+      "url": "https://www.vectara.com/legal/security-at-vectara",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.vectara.com/docs/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "docs-sso",
+      "url": "https://docs.vectara.com/docs/saas/guides/vectara-sso-oidc.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://raw.githubusercontent.com/vectara/vectara-mcp/main/README.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": false,
+      "note": "30-day free trial only"
+    },
+    "trialDays": 30,
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAAs at the Enterprise tier"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "docs-sso",
+      "note": "OIDC SSO on SaaS deployment; all plans are sales-led"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "vectara-mcp on PyPI/GitHub (vectara org)"
+    },
+    "searches-over": {
+      "v": ["files"],
+      "src": "docs"
+    }
+  }
 }

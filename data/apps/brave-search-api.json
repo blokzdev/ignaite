@@ -55,5 +55,50 @@
       "id": "cited-answers",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://brave.com/search/api/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://brave.com/search/api/guides/use-with-claude-desktop-with-mcp/",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "$5 in free credits every month on Search and Answers plans"
+    },
+    "models": ["usage", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "Web, LLM Context, news, images, videos, Answers endpoints"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "own-index": {
+      "v": true,
+      "src": "pricing",
+      "note": "No Google/Bing fallback"
+    },
+    "searches-over": {
+      "v": ["web"],
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "@brave/brave-search-mcp-server"
+    }
+  }
 }

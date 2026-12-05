@@ -61,5 +61,22 @@
       "id": "embeddings",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://docs.voyageai.com/docs/pricing",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    }
+  }
 }

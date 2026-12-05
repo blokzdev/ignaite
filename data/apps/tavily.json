@@ -57,5 +57,66 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-09-07"
+  "featuredAt": "2026-09-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://tavily.com/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://tavily.com/enterprise",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.tavily.com/llms.txt",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "research-api",
+      "url": "https://docs.tavily.com/documentation/api-reference/endpoint/research.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Researcher: 1,000 API credits/month, no card"
+    },
+    "startingPrice": {
+      "amount": 30,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Project (4,000 API credits/month); pay-as-you-go $0.008/credit"
+    },
+    "models": ["credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "enterprise"
+    },
+    "searches-over": {
+      "v": ["web"],
+      "src": "docs"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "research-api",
+      "note": "Research endpoint"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "docs",
+      "note": "remote MCP at mcp.tavily.com"
+    }
+  }
 }
