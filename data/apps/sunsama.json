@@ -50,5 +50,58 @@
       "id": "calendar-scheduling",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.sunsama.com/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://help.sunsama.com/docs/integrations/mcp",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "calendar",
+      "url": "https://help.sunsama.com/docs/calendar-integration",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.sunsama.com/privacy",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": false
+    },
+    "startingPrice": {
+      "amount": 22,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro ($17/mo billed yearly)"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "email-calendar": {
+      "v": ["google", "microsoft", "apple"],
+      "src": "calendar",
+      "note": "Google, Outlook, iCloud and CalDAV calendars; Gmail/Outlook email"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Remote server at api.sunsama.com/mcp (OAuth)"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy"
+    }
+  }
 }

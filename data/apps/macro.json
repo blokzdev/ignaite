@@ -76,5 +76,55 @@
       "id": "automation-trigger",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://macro.com/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://macro.com/docs/AI/mcp/overview",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "calendar",
+      "url": "https://macro.com/calendar",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: limited AI usage, 2 email accounts, 5 GB"
+    },
+    "startingPrice": {
+      "amount": 40,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro"
+    },
+    "models": ["seat", "credits", "usage"],
+    "trialDays": 30,
+    "src": "pricing"
+  },
+  "specs": {
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Remote MCP endpoint, every plan incl. Free"
+    },
+    "email-calendar": {
+      "v": ["google", "microsoft"],
+      "src": "calendar",
+      "note": "Mail: Gmail/Workspace only (Outlook coming); Calendar: Google + Microsoft"
+    },
+    "offline-mode": {
+      "v": true,
+      "src": "pricing",
+      "note": "Docs use CRDTs for offline sync"
+    }
+  }
 }

@@ -71,5 +71,48 @@
       "id": "note-taking",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "api",
+      "url": "https://docs.omi.me/doc/developer/api/overview",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.omi.me/doc/developer/mcp/introduction",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "memories",
+      "url": "https://docs.omi.me/doc/how-omi-works/conversations-and-memories",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "personas",
+      "url": "https://docs.omi.me/doc/developer/apps/PromptBased",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Developer API for memories, conversations, action items"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "memory": {
+      "v": true,
+      "src": "memories",
+      "note": "Extracts memories (facts about you) used by chat"
+    },
+    "character-creation": {
+      "v": true,
+      "src": "personas",
+      "note": "Prompt-based persona apps; no server required"
+    }
+  }
 }

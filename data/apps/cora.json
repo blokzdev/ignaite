@@ -47,5 +47,31 @@
       "id": "summarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://cora.computer",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Professional ($240/yr; monthly-billed price not shown in static page)"
+    },
+    "models": ["flat"],
+    "trialDays": 7,
+    "src": "home"
+  },
+  "specs": {
+    "email-calendar": {
+      "v": ["google"],
+      "src": "home",
+      "note": "Gmail / Google Workspace only; Outlook not supported yet"
+    }
+  }
 }

@@ -68,5 +68,112 @@
   ],
   "accentColor": "#6366F1",
   "featured": false,
-  "featuredAt": "2026-09-21"
+  "featuredAt": "2026-09-21",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.notion.com/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "ai-security",
+      "url": "https://www.notion.com/help/notion-ai-security-practices",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "security",
+      "url": "https://www.notion.com/security",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "notetaker",
+      "url": "https://www.notion.com/help/how-to-use-notion-notetaker",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "api",
+      "url": "https://developers.notion.com/guides/notion-api/quick-start",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://developers.notion.com/guides/mcp/overview",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "calendar",
+      "url": "https://www.notion.com/product/calendar",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan; Notion AI only as a limited trial"
+    },
+    "startingPrice": {
+      "amount": 10,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "annual",
+      "note": "Plus (AI trial only; full Notion AI from Business $20)"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "email-calendar": {
+      "v": ["google", "microsoft", "apple"],
+      "src": "calendar",
+      "note": "Via Notion Calendar"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "ai-security",
+      "note": "Not used to train models by default"
+    },
+    "offline-mode": {
+      "v": true,
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SAML SSO from Business (self-serve); not on Plus"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "ai-security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "BAA on Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "capture-method": {
+      "v": "bot-free",
+      "src": "pricing"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "notetaker"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet"],
+      "src": "notetaker",
+      "note": "Speaker labels for Google Meet (Chrome add-on) and Zoom (Mac)"
+    }
+  }
 }

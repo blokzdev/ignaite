@@ -59,5 +59,103 @@
       "id": "calendar-scheduling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.fyxer.com/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "sales",
+      "url": "https://www.fyxer.com/sales",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "security",
+      "url": "https://www.fyxer.com/security",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "secdata",
+      "url": "https://docs.fyxer.com/teams-and-admins/security-and-data",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "integrations",
+      "url": "https://docs.fyxer.com/using-fyxer/integrations",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "notetaker",
+      "url": "https://docs.fyxer.com/using-fyxer/get-to-know-notetaker",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "meetings",
+      "url": "https://www.fyxer.com/ai-meeting-notes",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 49,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro (monthly; $37/seat/mo billed annually)"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "email-calendar": {
+      "v": ["google", "microsoft"],
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "integrations"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "secdata",
+      "note": "Trains own models on de-identified data; Enterprise opted out by default"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "sales"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "sales",
+      "note": "Enterprise plans; BAA on request"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "secdata"
+    },
+    "capture-method": {
+      "v": "bot",
+      "src": "notetaker",
+      "note": "Bot joins online calls; separate phone recording for in-person"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "teams", "google-meet"],
+      "src": "notetaker"
+    },
+    "crm-integrations": {
+      "v": ["hubspot"],
+      "src": "integrations"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "meetings"
+    }
+  }
 }

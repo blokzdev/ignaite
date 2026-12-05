@@ -51,5 +51,48 @@
       "id": "calendar-scheduling",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://akiflow.com/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://akiflow.com/mcp",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "integrations",
+      "url": "https://akiflow.com/integrations",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": false
+    },
+    "startingPrice": {
+      "amount": 34,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (monthly)"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Hosted MCP server at mcp.akiflow.com"
+    },
+    "email-calendar": {
+      "v": ["google", "microsoft", "apple"],
+      "src": "integrations"
+    }
+  }
 }

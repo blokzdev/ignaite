@@ -69,5 +69,19 @@
       "id": "text-classification",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "about",
+      "url": "https://goblin.tools/About",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "All web tools free; optional Pro subscription for accounts/advanced features"
+    },
+    "src": "about"
+  }
 }

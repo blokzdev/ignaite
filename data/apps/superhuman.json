@@ -60,5 +60,50 @@
       "id": "unified-search",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://superhuman.com/plans/mail",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://superhuman.com/mail/features/email-mcp",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "privacy",
+      "url": "https://superhuman.com/legal/privacy-policy",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 25,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "annual",
+      "note": "Starter, billed annually (monthly-billed price not in static page)"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "email-calendar": {
+      "v": ["google", "microsoft"],
+      "src": "mcp",
+      "note": "Gmail and Outlook inboxes + calendars"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Superhuman Mail MCP (Business plan and up)"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "privacy",
+      "note": "Suite-wide policy; user training control in settings"
+    }
+  }
 }

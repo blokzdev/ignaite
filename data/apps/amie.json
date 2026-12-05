@@ -69,5 +69,45 @@
       "id": "email-assistant",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://amie.so",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://amie.so/mcp",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "specs": {
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Remote MCP server at mcp.amie.so"
+    },
+    "email-calendar": {
+      "v": ["google", "apple"],
+      "src": "home"
+    },
+    "capture-method": {
+      "v": "bot-free",
+      "src": "home"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet", "slack-huddles", "teams", "any-app"],
+      "src": "home"
+    },
+    "languages": {
+      "v": 99,
+      "src": "home",
+      "note": "17 with speaker labels + 82 more without"
+    },
+    "crm-integrations": {
+      "v": ["hubspot", "pipedrive", "attio"],
+      "src": "home"
+    }
+  }
 }

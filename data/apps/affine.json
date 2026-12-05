@@ -79,5 +79,49 @@
       "id": "knowledge-base-authoring",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://affine.pro/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://affine.pro/mcp",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "desktop",
+      "url": "https://affine.pro/blog/affine-client-native-desktop-apps",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Local FOSS + Cloud Basic (10 GB cloud storage)"
+    },
+    "startingPrice": {
+      "amount": 6.75,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Pro (billed annually; monthly-billed price not shown on page)"
+    },
+    "models": ["flat", "seat", "one-time", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Workspace MCP endpoint on Cloud and self-hosted"
+    },
+    "offline-mode": {
+      "v": true,
+      "src": "desktop",
+      "note": "Desktop app edits offline, syncs on reconnect"
+    }
+  }
 }
