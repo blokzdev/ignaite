@@ -58,5 +58,58 @@
       "id": "note-taking",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.recall.it/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.recall.it/developer/api",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.recall.it/developer/mcp",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.recall.it/legal/privacy-policy",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free forever; 10 AI summaries/month"
+    },
+    "startingPrice": {
+      "amount": 12,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Plus ($10/mo billed yearly)"
+    },
+    "models": ["flat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Read-only REST API; available on Free"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Hosted MCP server (read-only)"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy"
+    }
+  }
 }

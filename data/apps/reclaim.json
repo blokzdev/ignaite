@@ -59,5 +59,44 @@
       "id": "task-management",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://reclaim.ai/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://help.reclaim.ai/en/articles/15265289-reclaim-2-0-claude-integration",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Lite plan, free forever (1 user)"
+    },
+    "startingPrice": {
+      "amount": 12,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Starter ($10/seat/mo billed yearly)"
+    },
+    "models": ["seat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "email-calendar": {
+      "v": ["google", "microsoft"],
+      "src": "pricing",
+      "note": "Google Calendar and Outlook Calendar"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Hosted at mcp.reclaim.ai"
+    }
+  }
 }

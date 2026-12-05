@@ -78,5 +78,29 @@
       "id": "task-management",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.shortwave.com/pricing/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "pricing-js",
+      "url": "https://www.shortwave.com/_next/static/chunks/pages/pricing-69ed290bbe3db344.js",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "models": ["seat"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "email-calendar": {
+      "v": ["google"],
+      "src": "pricing-js",
+      "note": "Native Gmail/Workspace only; Outlook etc. via Gmail forwarding"
+    }
+  }
 }

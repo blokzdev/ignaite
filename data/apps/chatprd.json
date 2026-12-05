@@ -71,5 +71,50 @@
       "id": "summarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.chatprd.ai/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.chatprd.ai/product/mcp",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "docs",
+      "url": "https://www.chatprd.ai/docs",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 3 chats, basic model"
+    },
+    "startingPrice": {
+      "amount": 15,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Pro ($179/yr; monthly-billed price not shown in static page)"
+    },
+    "models": ["flat", "seat", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Hosted MCP server, 19 tools"
+    },
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "REST API with personal API key (Pro and up)"
+    }
+  }
 }

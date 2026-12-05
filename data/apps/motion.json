@@ -59,5 +59,44 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.usemotion.com/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.usemotion.com/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.usemotion.com/features/integrations",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 19,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "annual",
+      "note": "Pro AI (teams view, annual billing)"
+    },
+    "models": ["seat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Public REST API for tasks, projects, schedules"
+    },
+    "email-calendar": {
+      "v": ["google", "microsoft", "apple"],
+      "src": "integrations"
+    }
+  }
 }

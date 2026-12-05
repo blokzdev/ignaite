@@ -63,5 +63,48 @@
       "id": "speech-to-text",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.saner.ai/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "home",
+      "url": "https://www.saner.ai/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "privacy",
+      "url": "https://hub.saner.ai/help/articles/9983529-security-and-privacy",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "~100 tasks & notes, limited AI usage"
+    },
+    "startingPrice": {
+      "amount": 12,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter ($8/mo billed yearly)"
+    },
+    "models": ["flat", "usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "email-calendar": {
+      "v": ["google", "microsoft"],
+      "src": "home",
+      "note": "Gmail, Google Calendar, Outlook mail and calendar"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy"
+    }
+  }
 }

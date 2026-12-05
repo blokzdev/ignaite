@@ -68,5 +68,46 @@
       "id": "ai-tutoring",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://support.heptabase.com/en/articles/12990121-plans-and-pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://support.heptabase.com/en/articles/12679581-heptabase-mcp",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "data",
+      "url": "https://support.heptabase.com/en/articles/10448141-is-my-data-safe-in-heptabase",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 11.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro"
+    },
+    "models": ["flat", "usage"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Official hosted MCP; requires a paid plan or trial"
+    },
+    "offline-mode": {
+      "v": true,
+      "src": "data",
+      "note": "Desktop app keeps a local database for offline use; cloud sync"
+    }
+  }
 }

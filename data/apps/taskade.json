@@ -65,5 +65,106 @@
       "id": "agent-memory",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.taskade.com/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "llms",
+      "url": "https://www.taskade.com/llms.txt",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.taskade.com/docs/mcp",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "security",
+      "url": "https://www.taskade.com/security",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.taskade.com/privacy",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "offline",
+      "url": "https://www.taskade.com/learn/account/offline.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free forever, 2 users, 3 AI apps, no monthly AI credits"
+    },
+    "startingPrice": {
+      "amount": 6,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Starter, 3 users included ($72/yr); monthly-billed price not shown"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "llms",
+      "note": "REST API v1 (GA) + Action API v2 (beta)"
+    },
+    "email-calendar": {
+      "v": ["google", "microsoft"],
+      "src": "pricing",
+      "note": "Gmail/Google Calendar and Outlook Calendar integrations"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Hosted MCP (paid plans) + open-source local server"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp",
+      "note": "MCP Client automation connector, all plans"
+    },
+    "offline-mode": {
+      "v": false,
+      "src": "offline"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SAML SSO from Business ($25/mo annual); not Starter/Pro"
+    },
+    "hipaa": {
+      "v": false,
+      "src": "privacy"
+    },
+    "gdpr-dpa": {
+      "v": false,
+      "src": "security"
+    },
+    "models": {
+      "v": ["GPT", "DeepSeek", "Qwen", "Claude", "Gemini"],
+      "src": "llms",
+      "note": "Claude/Gemini via BYOK on Pro+"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local"],
+      "src": "pricing",
+      "note": "Hosted SaaS + Mac/Windows/Linux desktop apps"
+    },
+    "byok": {
+      "v": true,
+      "src": "pricing",
+      "note": "Pro and up: OpenAI, Anthropic, Google keys"
+    }
+  }
 }
