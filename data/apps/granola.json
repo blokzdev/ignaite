@@ -69,5 +69,113 @@
       "id": "document-qa",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.granola.ai/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "home",
+      "url": "https://www.granola.ai/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.granola.ai/help-center/sharing/integrations/granola-api",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "sso",
+      "url": "https://docs.granola.ai/help-center/sso-setup-guide",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "hipaa",
+      "url": "https://docs.granola.ai/help-center/consent-security-privacy/is-granola-hipaa-compliant",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "languages",
+      "url": "https://docs.granola.ai/help-center/customising-granola/multi-language",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.granola.ai/help-center/sharing/integrations/mcp",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "mobile",
+      "url": "https://docs.granola.ai/help-center/ios/transcription",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Basic: limited (30-day) meeting history"
+    },
+    "startingPrice": {
+      "amount": 14,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Business"
+    },
+    "models": ["seat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Business and Enterprise plans"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "sso",
+      "note": "Enterprise, 50+ seats"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "hipaa",
+      "note": "BAA on Enterprise only"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing"
+    },
+    "capture-method": {
+      "v": "bot-free",
+      "src": "pricing"
+    },
+    "languages": {
+      "v": 31,
+      "src": "languages",
+      "note": "31 on desktop, 17 on mobile"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "attio", "hubspot", "pipedrive", "affinity"],
+      "src": "pricing",
+      "note": "Paid plans"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "mobile"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet", "teams", "slack-huddles", "any-app"],
+      "src": "home"
+    }
+  }
 }

@@ -71,5 +71,123 @@
       "id": "translation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://circleback.ai/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "security",
+      "url": "https://circleback.ai/docs/support/security/security",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "hipaa",
+      "url": "https://circleback.ai/docs/support/security/enable-hipaa-compliance",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "api",
+      "url": "https://circleback.ai/docs/support/platform/circleback-api",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "mcp",
+      "url": "https://circleback.ai/docs/support/platform/circleback-mcp",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "languages",
+      "url": "https://circleback.ai/docs/support/meetings/meeting-languages",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "integrations",
+      "url": "https://circleback.ai/integrations",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "desktop",
+      "url": "https://circleback.ai/desktop",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: unlimited meetings, 30-day history"
+    },
+    "startingPrice": {
+      "amount": 15,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "annual",
+      "note": "Pro, billed yearly (page renders yearly prices by default)"
+    },
+    "models": ["seat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML or OIDC + SCIM on Enterprise ($35/user/mo, self-serve)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "hipaa",
+      "note": "BAA included with Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "capture-method": {
+      "v": "both",
+      "src": "pricing"
+    },
+    "languages": {
+      "v": 100,
+      "src": "languages",
+      "note": "Supported-languages list names 100 languages"
+    },
+    "crm-integrations": {
+      "v": ["hubspot", "salesforce", "attio", "zoho"],
+      "src": "integrations"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "pricing",
+      "note": "iOS/Android and Apple Watch apps"
+    },
+    "meeting-platforms": {
+      "v": ["any-app", "zoom", "google-meet", "teams", "webex", "slack-huddles"],
+      "src": "desktop",
+      "note": "any-app via the bot-free desktop app"
+    },
+    "integrations": {
+      "v": 37,
+      "src": "integrations",
+      "note": "41 listed, minus webhooks, API, CLI and own MCP server entries"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local"],
+      "src": "desktop",
+      "note": "Web app plus macOS/Windows desktop app"
+    }
+  }
 }

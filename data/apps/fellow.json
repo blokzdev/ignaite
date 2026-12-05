@@ -67,5 +67,95 @@
       "id": "crm-automation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://fellow.ai/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "security",
+      "url": "https://fellow.ai/security",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "home",
+      "url": "https://fellow.ai/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "api",
+      "url": "https://fellow.ai/features/api",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 5 AI notes/recordings per user (lifetime)"
+    },
+    "startingPrice": {
+      "amount": 11,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Team; $7 billed annually"
+    },
+    "models": ["seat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "REST API (Team plan and up)"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "security",
+      "note": "OIDC SSO (Okta, OneLogin, custom) on Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "BAA on the Enterprise plan"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "capture-method": {
+      "v": "both",
+      "src": "security"
+    },
+    "languages": {
+      "v": 100,
+      "src": "pricing",
+      "note": "AI meeting transcription (100+ languages)"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "hubspot", "pipedrive"],
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "security",
+      "note": "On all paid plans"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "home",
+      "note": "iOS & Android apps via phone microphone"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet", "teams", "slack-huddles", "webex", "any-app"],
+      "src": "home",
+      "note": "any-app via desktop audio capture"
+    }
+  }
 }
