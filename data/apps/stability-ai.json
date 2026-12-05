@@ -68,5 +68,57 @@
       "id": "model-inference",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "license",
+      "url": "https://stability.ai/license",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "api-pricing",
+      "url": "https://docs.stability.ai/pricing",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Community License: free self-hosted use under $1M annual revenue"
+    },
+    "models": ["credits", "enterprise-quote"],
+    "src": "license"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-pricing",
+      "note": "Stability AI API platform, credit-based (1 credit = $0.01)"
+    },
+    "commercial-free": {
+      "v": true,
+      "src": "license",
+      "note": "Community License; only under $1M annual revenue"
+    },
+    "max-image-res": {
+      "v": "4k",
+      "src": "api-pricing",
+      "note": "via upscaler (Creative / Conservative Upscaler)"
+    },
+    "models": {
+      "v": ["Stable Diffusion"],
+      "src": "api-pricing",
+      "note": "SD 3.5 family, SDXL; Stable Image Ultra/Core built on SD 3.5"
+    },
+    "custom-training": {
+      "v": "enterprise",
+      "src": "license",
+      "note": "Custom Model Training is an Enterprise licence upgrade"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "sketch", "audio", "video"],
+      "src": "api-pricing",
+      "note": "Across image, audio and 3D services"
+    }
+  }
 }

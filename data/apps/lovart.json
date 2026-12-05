@@ -73,5 +73,56 @@
       "id": "image-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "subscribe-faq",
+      "url": "https://www.lovart.ai/statement/lovart-subscribe-faq",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "references",
+      "url": "https://www.lovart.ai/docs/how-to-prompt/adding-references",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "ai-editing",
+      "url": "https://www.lovart.ai/docs/edit-your-design/basic-ai-editing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "export",
+      "url": "https://www.lovart.ai/docs/export-your-assets/export-formats",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan (1 Brand Kit); paid tiers Starter/Basic/Pro/Ultimate"
+    },
+    "models": ["flat", "credits"],
+    "src": "subscribe-faq"
+  },
+  "specs": {
+    "max-image-res": {
+      "v": "8k",
+      "src": "ai-editing",
+      "note": "via upscaler (2K/4K/8K)"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "video", "audio", "document"],
+      "src": "references"
+    },
+    "export-formats": {
+      "v": ["png", "jpg", "mp4", "pdf", "pptx", "code", "svg", "psd"],
+      "src": "export",
+      "note": "code = HTML layouts"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "references",
+      "note": "Kits per plan: Free 1, Starter 5, up to 100"
+    }
+  }
 }

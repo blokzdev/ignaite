@@ -73,5 +73,77 @@
       "id": "avatar-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://dreamina.capcut.com/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "pricing",
+      "url": "https://dreamina.capcut.com/pricing/dreamina-price",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "image-gen",
+      "url": "https://dreamina.capcut.com/tools/ai-image-generator",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "seedance-2-5",
+      "url": "https://dreamina.capcut.com/seedance/seedance-2-5",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "free daily credits"
+    },
+    "startingPrice": {
+      "amount": 15,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Basic (regular US monthly reference price)"
+    },
+    "models": ["credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "commercial-free": {
+      "v": true,
+      "src": "image-gen",
+      "note": "images; user responsible for third-party rights in inputs/outputs"
+    },
+    "max-image-res": {
+      "v": "8k",
+      "src": "image-gen",
+      "note": "via upscaler (Creative Upscale 2K to 8K); native up to 4K"
+    },
+    "models": {
+      "v": ["Seedream", "GPT Image", "Gemini", "Seedance", "Sora", "Veo"],
+      "src": "home"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "sketch", "video", "audio"],
+      "src": "seedance-2-5"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "seedance-2-5",
+      "note": "Seedance 2.5"
+    },
+    "max-duration": {
+      "v": 30,
+      "src": "seedance-2-5",
+      "note": "standard mode; beta long-video mode extends to 180 s"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "seedance-2-5",
+      "note": "Seedance 2.5"
+    }
+  }
 }
