@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect, redirect } from "next/navigation";
 import { ArrowRight, Check, Minus } from "lucide-react";
 import { GlowOrb } from "@/components/effects/glow-orb";
 import { JsonLd } from "@/components/seo/json-ld";
@@ -12,7 +12,10 @@ import { alternativeApps } from "@/lib/apps";
 import { COMPARE_MAX, buildCompareGroups, compareHref } from "@/lib/compare/compare-model";
 import { CATEGORY_LABEL } from "@/lib/tools/category-labels";
 import { categoryHref } from "@/lib/tools/facet-links";
-import { comparisonHref, comparisonPairs, getComparison } from "@/lib/tools/comparisons";
+import { buildPairSummary } from "@/lib/compare/pair-model";
+import { monthYear } from "@/lib/specs/derive";
+import { pairDescription, pairTitle } from "@/lib/seo-titles";
+import { comparisonHref, comparisonPairs, resolvePairRoute } from "@/lib/tools/comparisons";
 import { buildComparisonVerdict } from "@/lib/tools/verdict";
 import type { App } from "@/types/app";
 
@@ -20,13 +23,21 @@ interface PageProps {
   params: Promise<{ pair: string }>;
 }
 
-// One static page per eligible curated comparison — a build-time projection over
-// two live `App` records. SSG, zero client JS: re-verify an app and the
-// comparison reflects it on the next build with no per-page upkeep (it inherits
-// the audit moat for free). `dynamicParams = false` 404s anything not in the
-// curated set; the pair is validated by Set membership (getComparison), NEVER by
-// splitting "-vs-" (an app slug can contain "vs").
-export const dynamicParams = false;
+// One static page per INDEXABLE head-to-head (lib/tools/comparisons.ts: the
+// alternatives graph, gated on sourced spec coverage, demand-ranked, capped per
+// wave) — a build-time projection over two live `App` records. SSG, zero client
+// JS: re-verify an app and the comparison reflects it on the next build.
+//
+// Every other slug renders on demand and only ever redirects or 404s
+// (resolvePairRoute — Map membership, NEVER splitting "-vs-", since an app slug
+// can contain "vs"):
+//   · the reversed spelling of an indexable pair → 308 to the canonical URL;
+//   · a candidate pair without its own page (the thin pre-C2b set) → 307 into
+//     the /compare tool pre-filled with both apps. Temporary on purpose: a pair
+//     re-qualifies as /fill-specs fills its apps in, and a cached permanent
+//     redirect would then loop against the tool's own curated-pair redirect;
+//   · anything else → 404.
+export const dynamicParams = true;
 
 export function generateStaticParams() {
   return comparisonPairs().map((p) => ({ pair: p.slug }));
@@ -34,22 +45,18 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { pair } = await params;
-  const cmp = getComparison(pair);
-  if (!cmp) return buildMetadata({ title: "Not found", path: `/compare/${pair}` });
-  const { a, b } = cmp;
+  const route = resolvePairRoute(pair);
+  if (route.kind !== "page") return buildMetadata({ title: "Compare", path: "/compare" });
+  const { a, b } = route.pair;
   return buildMetadata({
-    title: `${a.name} vs ${b.name}`,
-    description: `Compare ${a.name} and ${b.name} side by side — pricing, platforms, license, deployment, and model support, from Ignaite's AI-managed directory of AI apps.`,
+    title: pairTitle(a, b, buildPairSummary(a, b).pricesAsOf),
+    absoluteTitle: true,
+    description: pairDescription(a, b),
     path: comparisonHref(a.slug, b.slug),
-    // No per-pair OG yet (Chunk Y) — use the generated root card, like /category.
+    // No per-pair OG yet — use the generated root card, like /category.
     ogImage: "/opengraph-image",
   });
 }
-
-const latestVerified = (a: App, b: App): string | null => {
-  const dates = [a.lastVerifiedAt, b.lastVerifiedAt].filter((d): d is string => !!d);
-  return dates.length ? dates.sort().at(-1)! : null;
-};
 
 function AppColumn({ app }: { app: App }) {
   return (
@@ -114,12 +121,14 @@ function BriefColumn({ app }: { app: App }) {
 
 export default async function ComparePage({ params }: PageProps) {
   const { pair } = await params;
-  const cmp = getComparison(pair);
-  if (!cmp) notFound();
+  const route = resolvePairRoute(pair);
+  if (route.kind === "canonical") permanentRedirect(route.href);
+  if (route.kind === "tool") redirect(compareHref(route.slugs));
+  if (route.kind === "none") notFound();
 
-  const { a, b } = cmp;
+  const { a, b } = route.pair;
   const sameCat = a.category === b.category;
-  const verified = latestVerified(a, b);
+  const summary = buildPairSummary(a, b);
   const hasBrief = !!(
     a.edge ||
     a.pros?.length ||
@@ -174,9 +183,11 @@ export default async function ComparePage({ params }: PageProps) {
             {sameCat ? `, two ${CATEGORY_LABEL[a.category]} tools` : ""}, drawn from Ignaite&apos;s
             continuously-verified listings.
           </p>
-          {verified ? (
+          {summary.pricesAsOf ? (
             <p className="mt-3 font-mono text-[11px] tracking-[0.08em] text-[var(--color-ink-dim)] uppercase">
-              Compared from listings verified as of <time dateTime={verified}>{verified}</time>
+              Prices verified{" "}
+              <time dateTime={summary.pricesAsOf}>{monthYear(summary.pricesAsOf)}</time> ·{" "}
+              {summary.sharedFacts} sourced facts compared
             </p>
           ) : null}
         </div>
@@ -185,6 +196,44 @@ export default async function ComparePage({ params }: PageProps) {
           <AppColumn app={a} />
           <AppColumn app={b} />
         </div>
+
+        <section className="mt-12 max-w-3xl" aria-labelledby="glance-heading">
+          <h2
+            id="glance-heading"
+            className="text-eyebrow font-mono text-[11px] tracking-[0.12em] text-[var(--color-ink-dim)] uppercase"
+          >
+            At a glance
+          </h2>
+          {summary.pricing.map((sentence) => (
+            <p key={sentence} className="mt-3 text-base leading-relaxed text-[var(--color-ink)]">
+              {sentence}
+            </p>
+          ))}
+          {summary.lines.length > 0 ? (
+            <dl className="mt-4 divide-y divide-white/[0.06] overflow-hidden rounded-2xl bg-white/[0.02] ring-1 ring-white/[0.06] ring-inset">
+              {summary.lines.map((l) => (
+                <div
+                  key={l.id}
+                  className="grid grid-cols-1 gap-x-4 gap-y-1 px-4 py-3 sm:grid-cols-[9rem_minmax(0,1fr)]"
+                >
+                  <dt className="pt-0.5 font-mono text-[11px] tracking-[0.06em] text-[var(--color-ink-dim)] uppercase">
+                    {l.label}
+                  </dt>
+                  <dd className="text-sm text-[var(--color-ink-soft)]">{l.text}</dd>
+                </div>
+              ))}
+            </dl>
+          ) : null}
+          <p className="mt-3 font-mono text-[10px] tracking-[0.08em] text-[var(--color-ink-dim)] uppercase">
+            Every fact is read from the vendor&apos;s own pages and dated in the table below ·{" "}
+            <Link
+              href="/methodology"
+              className="underline decoration-white/15 underline-offset-2 transition-colors hover:text-[var(--color-ink)] focus-visible:ring-2 focus-visible:ring-[var(--color-accent-hot)] focus-visible:outline-none"
+            >
+              How we verify
+            </Link>
+          </p>
+        </section>
 
         <section className="mt-12" aria-labelledby="spec-heading">
           <div className="mb-4 flex flex-wrap items-end justify-between gap-4">

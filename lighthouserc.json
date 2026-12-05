@@ -14,7 +14,7 @@
         "http://localhost:3000/apps/claude-code",
         "http://localhost:3000/methodology",
         "http://localhost:3000/compare",
-        "http://localhost:3000/compare/aider-vs-claude-code"
+        "http://localhost:3000/compare/chatgpt-vs-claude"
       ]
     },
     "assert": {

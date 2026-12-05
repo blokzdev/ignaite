@@ -59,5 +59,50 @@
       "id": "video-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.topazlabs.com/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "web-pricing",
+      "url": "https://docs.topazlabs.com/cloud-apps/topaz-for-web-plans-and-pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "api",
+      "url": "https://developer.topazlabs.com/",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 19,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Topaz for Web - Image"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Topaz Labs developer API (image + video models), API keys"
+    },
+    "max-image-res": {
+      "v": "8k",
+      "src": "web-pricing",
+      "note": "via upscaler; 256 MP export limit on Topaz for Web Pro"
+    },
+    "input-types": {
+      "v": ["image", "video"],
+      "src": "web-pricing",
+      "note": "Enhancement/upscaling of your own photos and footage"
+    }
+  }
 }

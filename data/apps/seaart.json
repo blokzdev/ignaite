@@ -67,5 +67,71 @@
       "id": "roleplay-characters",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.seaart.ai/mall",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "home",
+      "url": "https://www.seaart.ai/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "upscaler",
+      "url": "https://www.seaart.ai/ai-tools/image-upscaler",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "130 Stamina per day (~21 images); one-time 180-credit welcome bonus"
+    },
+    "models": ["flat", "credits"],
+    "trialDays": 3,
+    "src": "pricing"
+  },
+  "specs": {
+    "commercial-free": {
+      "v": true,
+      "src": "pricing",
+      "note": "Not plan-restricted; you must hold rights to inputs/models used"
+    },
+    "custom-training": {
+      "v": "self-serve",
+      "src": "pricing",
+      "note": "LoRA training for all users, billed in Credits"
+    },
+    "max-image-res": {
+      "v": "8k",
+      "src": "upscaler",
+      "note": "via upscaler (up to 8x; '4K, 8K, or 16K level')"
+    },
+    "models": {
+      "v": [
+        "Seedance",
+        "MiniMax",
+        "Kling",
+        "Wan",
+        "Veo",
+        "PixVerse",
+        "Gemini",
+        "GPT Image",
+        "Krea",
+        "Flux",
+        "Seedream",
+        "Qwen"
+      ],
+      "src": "home",
+      "note": "1M+ models; first 12 families named, also community SD-based models"
+    },
+    "input-types": {
+      "v": ["text", "image", "video", "audio"],
+      "src": "home",
+      "note": "Video/audio inputs via models such as MiniMax H3"
+    }
+  }
 }

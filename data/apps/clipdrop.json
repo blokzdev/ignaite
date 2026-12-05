@@ -11,8 +11,15 @@
   "insight": "Stability AI bought Clipdrop in 2023, then sold it to marketing-AI startup Jasper less than a year later, in February 2024.",
   "tags": ["image-editing", "background-removal", "upscaling", "relight"],
   "links": [
-    { "kind": "website", "url": "https://clipdrop.co", "primary": true },
-    { "kind": "pricing", "url": "https://clipdrop.co/pricing" }
+    {
+      "kind": "website",
+      "url": "https://clipdrop.co",
+      "primary": true
+    },
+    {
+      "kind": "pricing",
+      "url": "https://clipdrop.co/pricing"
+    }
   ],
   "addedAt": "2026-12-01",
   "addedSeq": 1044,
@@ -32,10 +39,22 @@
   "bestFor": ["E-commerce sellers", "Marketers", "Developers"],
   "alternatives": ["photoroom", "bria", "freepik", "adobe-firefly"],
   "capabilities": [
-    { "id": "background-removal", "level": "primary" },
-    { "id": "image-editing", "level": "primary" },
-    { "id": "image-upscaling", "level": "secondary" },
-    { "id": "text-to-image", "level": "secondary" }
+    {
+      "id": "background-removal",
+      "level": "primary"
+    },
+    {
+      "id": "image-editing",
+      "level": "primary"
+    },
+    {
+      "id": "image-upscaling",
+      "level": "secondary"
+    },
+    {
+      "id": "text-to-image",
+      "level": "secondary"
+    }
   ],
   "references": [
     {
@@ -45,5 +64,46 @@
       "kind": "analysis"
     }
   ],
-  "accentColor": "#6E4BFF"
+  "accentColor": "#6E4BFF",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://clipdrop.co/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://clipdrop.co/apis/docs/image-upscaling",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "apis",
+      "url": "https://clipdrop.co/apis",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "daily per-tool quotas (e.g. 20/24h)"
+    },
+    "models": ["flat", "usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "100 free API credits; more credits via Jasper"
+    },
+    "max-image-res": {
+      "v": "4k",
+      "src": "api-docs",
+      "note": "via upscaler (target up to 4096 px per side)"
+    },
+    "input-types": {
+      "v": ["text", "image"],
+      "src": "apis"
+    }
+  }
 }

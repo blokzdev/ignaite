@@ -47,5 +47,43 @@
       "id": "image-editing",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "api",
+      "url": "https://blog.reve.com/posts/the-reve-api/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "launch-2-1",
+      "url": "https://blog.reve.com/posts/launching-reve-2.1/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "references",
+      "url": "https://blog.reve.com/posts/introducing-references/",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Reve 2.1 REST API (launched July 2026), credit-based console"
+    },
+    "max-image-res": {
+      "v": "4k",
+      "src": "api",
+      "note": "Native 4K x 4K (16 MP), no upscaling step"
+    },
+    "models": {
+      "v": ["Reve"],
+      "src": "launch-2-1",
+      "note": "Reve's own image model (Reve 2.1)"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image"],
+      "src": "references"
+    }
+  }
 }

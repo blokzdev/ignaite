@@ -69,5 +69,81 @@
       "id": "model-fine-tuning",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "tokens-faq",
+      "url": "https://intercom.help/leonardo-ai/en/articles/9044700-tokens-frequently-asked-questions",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "faq",
+      "url": "https://intercom.help/leonardo-ai/en/articles/7051613-frequently-asked-questions",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "upscaler",
+      "url": "https://intercom.help/leonardo-ai/en/articles/14698341-how-to-use-pro-upscaler",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "training",
+      "url": "https://intercom.help/leonardo-ai/en/articles/10501488-how-to-train-and-use-elements-loras-and-datasets-on-leonardo-ai",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "guidance",
+      "url": "https://intercom.help/leonardo-ai/en/articles/8497988-image-guidance",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "omni",
+      "url": "https://intercom.help/leonardo-ai/en/articles/11483692-using-omni-models-and-the-inline-editor",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.leonardo.ai/docs/getting-started",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 150 tokens/day; free images are public"
+    },
+    "models": ["credits", "usage"],
+    "src": "tokens-faq"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "API credits bought separately from web-app plans"
+    },
+    "commercial-free": {
+      "v": true,
+      "src": "faq",
+      "note": "Free-plan images are public and can be remixed by others"
+    },
+    "max-image-res": {
+      "v": "8k",
+      "src": "upscaler",
+      "note": "via Pro Upscaler (paid plans), up to 105 MP output"
+    },
+    "models": {
+      "v": ["Leonardo", "Flux", "GPT Image", "Gemini", "Seedream", "Stable Diffusion"],
+      "src": "omni",
+      "note": "Leonardo = Phoenix/Lucid; Stable Diffusion = SDXL legacy models"
+    },
+    "custom-training": {
+      "v": "self-serve",
+      "src": "training",
+      "note": "Elements (LoRA) training in-app on up to 50 images; plan gate not stated"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "sketch"],
+      "src": "guidance"
+    }
+  }
 }
