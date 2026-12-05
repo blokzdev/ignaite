@@ -70,5 +70,59 @@
       "id": "lip-sync",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://runway.com/pricing",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "api",
+      "url": "https://dev.runway.com/",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free forever plan, but only 125 one-time credits (no monthly refresh)"
+    },
+    "startingPrice": {
+      "amount": 15,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Standard (625 credits/mo; $12/mo billed annually)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Runway Dev API with Node/Python SDKs"
+    },
+    "input-types": {
+      "v": ["text", "image", "video"],
+      "src": "api",
+      "note": "Per-model inputs (e.g. Kling 4.0, Aleph 2.0, Seedance 2.5)"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "pricing",
+      "note": "upscaled — 4K upscaling from Standard"
+    },
+    "max-duration": {
+      "v": 30,
+      "src": "api",
+      "note": "Kling 4.0 / Seedance 2.5 / Aleph 2.0 up to 30s per clip"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "api",
+      "note": "Model-dependent: Gemini Omni 1.1 Flash"
+    }
+  }
 }

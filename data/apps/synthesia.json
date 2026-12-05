@@ -70,5 +70,75 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-09-07"
+  "featuredAt": "2026-09-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.synthesia.io/pricing",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "docs-create",
+      "url": "https://docs.synthesia.io/docs/video-creation.md",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "docs-assistant",
+      "url": "https://docs.synthesia.io/docs/assistant.md",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "docs-playground",
+      "url": "https://docs.synthesia.io/docs/ai-playground.md",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "docs-script",
+      "url": "https://docs.synthesia.io/docs/script.md",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "docs-developers",
+      "url": "https://docs.synthesia.io/docs/developers.md",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Basic plan ($0); watermarked, limited Studio minutes"
+    },
+    "models": ["flat", "seat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs-developers"
+    },
+    "input-types": {
+      "v": ["text", "document", "url", "image", "multi-image", "audio", "video"],
+      "src": "docs-assistant",
+      "note": "prompt/files/URLs; start frames & image refs; voice for lip-sync; video dubbing"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "docs-playground",
+      "note": "AI Playground Veo 3.1 clips; avatar video MP4 downloads are 1080p"
+    },
+    "max-duration": {
+      "v": 14400,
+      "src": "docs-create",
+      "note": "Studio video: up to 150 scenes x 5 min, 4 h total"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "docs-script",
+      "note": "talking-avatar video with generated speech"
+    },
+    "free-watermark": {
+      "v": "yes",
+      "src": "pricing"
+    }
+  }
 }

@@ -63,5 +63,43 @@
       "id": "image-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "wan3-docs",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/wan3-0-video",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "wan26-docs",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/wan2-6-t2v",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "wan26-docs",
+      "note": "via Alibaba Cloud Model Studio API"
+    },
+    "input-types": {
+      "v": ["text", "image", "video", "audio", "document", "url"],
+      "src": "wan3-docs",
+      "note": "Wan3.0: text/image/video/audio plus file and link references"
+    },
+    "max-video-res": {
+      "v": "1080p",
+      "src": "wan3-docs"
+    },
+    "max-duration": {
+      "v": 30,
+      "src": "wan3-docs",
+      "note": "Wan3.0 per generation"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "wan26-docs",
+      "note": "Wan2.6 outputs video with audio"
+    }
+  }
 }

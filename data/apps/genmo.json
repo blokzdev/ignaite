@@ -56,5 +56,28 @@
       "id": "text-to-video",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "faq",
+      "url": "https://www.genmo.ai/help/faq",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "specs": {
+    "input-types": {
+      "v": ["text"],
+      "src": "faq",
+      "note": "hosted Mochi Playground; image input explicitly not supported"
+    },
+    "max-video-res": {
+      "v": "480p",
+      "src": "faq"
+    },
+    "max-duration": {
+      "v": 5.4,
+      "src": "faq",
+      "note": "at 30fps"
+    }
+  }
 }

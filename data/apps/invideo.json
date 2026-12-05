@@ -76,5 +76,53 @@
       "id": "multi-model-access",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://invideo.io/pricing",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "seedance",
+      "url": "https://help.invideo.io/models/create-with-seedance-2-0",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "veo",
+      "url": "https://help.invideo.io/models/creating-with-veo-3-1",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan (accounts downgrade to it on cancel)"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Starter (400 credits/seat/mo; $10 billed annually)"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "input-types": {
+      "v": ["text", "image", "multi-image", "video", "audio", "sketch"],
+      "src": "seedance"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "pricing",
+      "note": "Seedance 2.0 4K on Plus/Max; editor timeline export is 1080p"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "veo",
+      "note": "via models such as Veo 3.1 and Kling 3.0"
+    }
+  }
 }

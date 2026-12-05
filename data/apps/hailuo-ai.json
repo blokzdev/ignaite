@@ -71,5 +71,39 @@
       "id": "text-to-image",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "h3-blog",
+      "url": "https://www.minimax.io/blog/minimax-h3",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "api",
+      "url": "https://platform.minimax.io/docs/guides/video-generation",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "MiniMax API platform (MiniMax-H3, the model behind Hailuo)"
+    },
+    "input-types": {
+      "v": ["text", "image", "video", "audio"],
+      "src": "h3-blog",
+      "note": "MiniMax H3 model, live on Hailuo"
+    },
+    "max-duration": {
+      "v": 15,
+      "src": "h3-blog",
+      "note": "MiniMax H3 per clip"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "h3-blog",
+      "note": "MiniMax H3 native stereo sound"
+    }
+  }
 }

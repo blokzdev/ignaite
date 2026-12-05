@@ -73,5 +73,73 @@
       "id": "text-to-speech",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.heygen.com/pricing",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "terms",
+      "url": "https://www.heygen.com/terms",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "api",
+      "url": "https://developers.heygen.com/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "video-model",
+      "url": "https://developers.heygen.com/docs/models/heygen-video",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 29,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Creator"
+    },
+    "models": ["flat", "credits", "seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "HeyGen developer API (REST, CLI, MCP)"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "video", "audio", "document"],
+      "src": "video-model"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "pricing",
+      "note": "Pro and Business plans"
+    },
+    "max-duration": {
+      "v": 3600,
+      "src": "pricing",
+      "note": "Business plan, per video (Pro/Creator: 30 min)"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "video-model",
+      "note": "HeyGen Video 1 clips and avatar speech"
+    },
+    "free-watermark": {
+      "v": "yes",
+      "src": "pricing"
+    },
+    "commercial-free": {
+      "v": false,
+      "src": "terms",
+      "note": "Free Plan output: personal, non-commercial use only"
+    }
+  }
 }

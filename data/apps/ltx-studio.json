@@ -76,5 +76,78 @@
       "id": "text-to-image",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://ltx.io/studio/pricing",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "studio",
+      "url": "https://ltx.io/studio",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.ltx.io/welcome",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "t2v",
+      "url": "https://ltx.io/model/capabilities/text-to-video",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free $0 forever; 800 one-time credits; personal use only"
+    },
+    "startingPrice": {
+      "amount": 15,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Lite (8,000 credits/month)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "LTX API for the LTX models that power Studio"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "video", "audio"],
+      "src": "studio"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "t2v",
+      "note": "LTX model native 4K"
+    },
+    "max-duration": {
+      "v": 20,
+      "src": "t2v",
+      "note": "LTX model, ~20s per generation"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "api",
+      "note": "LTX models generate synchronized audio"
+    },
+    "free-watermark": {
+      "v": "yes",
+      "src": "pricing",
+      "note": "'No watermarking' listed as a Lite upgrade over Free"
+    },
+    "commercial-free": {
+      "v": false,
+      "src": "pricing",
+      "note": "Free = personal use license"
+    }
+  }
 }

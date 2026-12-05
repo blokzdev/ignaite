@@ -52,5 +52,72 @@
       "id": "lip-sync",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://pika.art/pricing",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "home",
+      "url": "https://pika.art",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "faq",
+      "url": "https://pika.art/faq",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: $0, no monthly credits — generate with purchased credit packs"
+    },
+    "startingPrice": {
+      "amount": 10,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter (600 credits/mo; $8/mo billed annually)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "faq",
+      "note": "Pika API Club: 100+ models via one API, billed separately"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "video"],
+      "src": "faq",
+      "note": "Prompts, photo references (H3 Flex up to 12), video-to-video"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "home",
+      "note": "Seedance 2.5 4K; Pika H3 Flex finishes at up to 4K"
+    },
+    "max-duration": {
+      "v": 30,
+      "src": "faq",
+      "note": "Video Studio multi-shot videos with supported models"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "home",
+      "note": "Model-dependent (e.g. Seedance 2.5)"
+    },
+    "free-watermark": {
+      "v": "no",
+      "src": "pricing"
+    },
+    "commercial-free": {
+      "v": false,
+      "src": "pricing"
+    }
+  }
 }

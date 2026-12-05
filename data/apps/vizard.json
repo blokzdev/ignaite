@@ -56,5 +56,60 @@
       "id": "translation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://vizard.ai/pricing",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "free-plan",
+      "url": "https://help.vizard.ai/en/articles/8767572-what-does-the-free-plan-for-vizard-offer",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "api",
+      "url": "https://help.vizard.ai/en/articles/9422009-how-to-use-vizard-api",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "ai-video",
+      "url": "https://vizard.ai/tools/ai-video-generator",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Forever free plan: 60 credits/month, watermarked, 720p"
+    },
+    "models": ["credits", "seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "input-types": {
+      "v": ["text", "video"],
+      "src": "ai-video",
+      "note": "text-to-video generator; long-video AI clipping"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "pricing",
+      "note": "Creator and Business exports"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "ai-video",
+      "note": "text-to-video output is auto-narrated"
+    },
+    "free-watermark": {
+      "v": "yes",
+      "src": "free-plan"
+    }
+  }
 }

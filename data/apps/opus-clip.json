@@ -59,5 +59,58 @@
       "id": "speech-to-text",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.opus.pro/pricing",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "api",
+      "url": "https://www.opus.pro/api",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free forever: 60 credits/mo, watermark, 3-day export limit"
+    },
+    "startingPrice": {
+      "amount": 15,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter (150 credits/mo; monthly only)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "REST API + 6 official SDKs; limited API access on Pro"
+    },
+    "input-types": {
+      "v": ["video"],
+      "src": "api",
+      "note": "Long-form video (upload or link) clipped into shorts"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "pricing",
+      "note": "4K schedule and download on paid plans"
+    },
+    "max-duration": {
+      "v": 900,
+      "src": "pricing",
+      "note": "Longest custom clip length bucket: 10-15 min"
+    },
+    "free-watermark": {
+      "v": "yes",
+      "src": "pricing"
+    }
+  }
 }

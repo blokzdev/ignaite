@@ -59,5 +59,68 @@
       "id": "avatar-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://captions.ai/pricing",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "plans-help",
+      "url": "https://captions.ai/help/docs/subscriptions.md",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "api",
+      "url": "https://captions.ai/help/docs/api/overview.md",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "prompt-to-video",
+      "url": "https://captions.ai/help/docs/project/mirage-edit.md",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: basic editing + 60-200 one-time credits"
+    },
+    "startingPrice": {
+      "amount": 29.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Max (iOS list price; 500 credits/mo, 2 seats)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Mirage API (captions + Mirage Avatar X generation)"
+    },
+    "input-types": {
+      "v": ["text", "image", "video", "audio", "url"],
+      "src": "prompt-to-video"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "prompt-to-video",
+      "note": "talking-avatar videos (Mirage)"
+    },
+    "free-watermark": {
+      "v": "no",
+      "src": "plans-help",
+      "note": "free-plan features only; paid features prompt upgrade"
+    },
+    "commercial-free": {
+      "v": true,
+      "src": "prompt-to-video",
+      "note": "FAQ: you retain full rights to all videos created"
+    }
+  }
 }

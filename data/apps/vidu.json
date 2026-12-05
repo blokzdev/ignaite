@@ -55,5 +55,63 @@
       "id": "sound-effects",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.vidu.com/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "q4",
+      "url": "https://www.vidu.com/vidu-q4",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "q3",
+      "url": "https://www.vidu.com/vidu-q3",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "api",
+      "url": "https://platform.vidu.com/docs/api-reference/video-models/vidu-q4-preview/image-to-video",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "terms",
+      "url": "https://www.vidu.com/terms",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "audio"],
+      "src": "home",
+      "note": "text/image/reference-to-video; Q4 takes up to 3 voice/audio references"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "q4",
+      "note": "Vidu Q4"
+    },
+    "max-duration": {
+      "v": 16,
+      "src": "q4",
+      "note": "Vidu Q4/Q3 per-clip"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "q3",
+      "note": "Q3/Q4 generate dialogue, SFX and music with video"
+    },
+    "commercial-free": {
+      "v": false,
+      "src": "terms",
+      "note": "free users: personal, non-commercial; commercial for paid users"
+    }
+  }
 }

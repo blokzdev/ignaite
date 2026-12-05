@@ -60,5 +60,49 @@
       "id": "lip-sync",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://lumalabs.ai/pricing",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "api",
+      "url": "https://lumalabs.ai/api",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 30,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Plus (10,000 credits)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Luma APIs (Ray3.2 video, Uni-1.1 image)"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "video", "audio"],
+      "src": "pricing"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "pricing",
+      "note": "partner models (Kling 3.0, Seedance 2.0); Ray3.2 up to 1080p"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "pricing",
+      "note": "partner models (Veo 3.1, Kling, Seedance)"
+    }
+  }
 }
