@@ -59,5 +59,96 @@
       "id": "crm-automation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://tldv.io/app/pricing/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "home",
+      "url": "https://tldv.io/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "security",
+      "url": "https://tldv.io/features/security-commitment/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "desktop",
+      "url": "https://support.tldv.io/en/articles/14433922-record-on-any-platform-desktop-app",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "mobile",
+      "url": "https://support.tldv.io/en/articles/8490450-mobile-app",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "api",
+      "url": "https://support.tldv.io/en/articles/11583137-api",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "mcp",
+      "url": "https://support.tldv.io/en/articles/15322415-mcp",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: unlimited recordings and transcripts; limited AI notes"
+    },
+    "startingPrice": {
+      "amount": 29,
+      "currency": "EUR",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro (EUR 18/seat/mo billed annually); EUR as published in page data"
+    },
+    "models": ["seat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "v1alpha1 REST API on Pro and Business"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "home"
+    },
+    "capture-method": {
+      "v": "both",
+      "src": "desktop",
+      "note": "Bot for Zoom/Meet/Teams, or bot-free desktop app"
+    },
+    "crm-integrations": {
+      "v": ["hubspot", "salesforce", "pipedrive"],
+      "src": "home"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Claude and ChatGPT connectors; Pro plan or higher"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "mobile",
+      "note": "iOS and Android app"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet", "teams", "slack-huddles", "any-app"],
+      "src": "home",
+      "note": "Also WhatsApp calls; any app via bot-free desktop recording"
+    }
+  }
 }

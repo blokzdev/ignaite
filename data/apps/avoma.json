@@ -61,5 +61,105 @@
       "id": "data-analysis",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.avoma.com/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "security",
+      "url": "https://www.avoma.com/security",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "trust",
+      "url": "https://trust.avoma.com/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "api",
+      "url": "https://dev.avoma.com/openapi.yml",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.avoma.com/agentic-platform/mcp",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "desktop",
+      "url": "https://www.avoma.com/blog/botless-recording-avoma-desktop-app",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": false,
+      "note": "14-day trial; only view-only seats are free"
+    },
+    "startingPrice": {
+      "amount": 29,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Startup (per recorder seat); $19 billed annually"
+    },
+    "models": ["seat"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML/OIDC SSO listed on the Enterprise plan"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "Mutually signed DPAs on Enterprise"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "trust",
+      "note": "ISO/IEC 27001:2022"
+    },
+    "capture-method": {
+      "v": "both",
+      "src": "pricing",
+      "note": "Bot-based or botless desktop-app recording"
+    },
+    "languages": {
+      "v": 70,
+      "src": "pricing",
+      "note": "Transcription languages (70+)"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "hubspot", "zoho", "pipedrive", "copper"],
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "desktop",
+      "note": "Desktop app via the computer microphone"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet", "teams", "webex", "slack-huddles"],
+      "src": "pricing"
+    }
+  }
 }

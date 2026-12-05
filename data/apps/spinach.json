@@ -71,5 +71,95 @@
       "id": "crm-automation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.spinach.ai/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "security",
+      "url": "https://www.spinach.ai/security",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.spinach.ai/integrations",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "crm",
+      "url": "https://help.spinach.ai/en/articles/9961431-crm-integration",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "api-mcp",
+      "url": "https://help.spinach.ai/en/articles/18707425-get-your-spinach-meetings-into-your-own-tools-api-mcp-and-automations",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "quick-record",
+      "url": "https://help.spinach.ai/en/articles/10751130-quick-record-record-locate-and-recover-your-recordings",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Starter"
+    },
+    "models": ["usage", "seat"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML SSO & SCIM on Enterprise (talk to sales, 50-seat min)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA on Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security",
+      "note": "DPA listed in the Trust Center legal documents"
+    },
+    "capture-method": {
+      "v": "both",
+      "src": "quick-record",
+      "note": "Meeting bot; Quick Record can capture a browser-tab call bot-free"
+    },
+    "languages": {
+      "v": 100,
+      "src": "pricing"
+    },
+    "crm-integrations": {
+      "v": ["hubspot", "salesforce", "attio", "zoho"],
+      "src": "crm"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "api-mcp",
+      "note": "Spinach MCP server on Pro, Business, Enterprise and trials"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "quick-record",
+      "note": "Quick Record (browser) or desktop app (beta)"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet", "teams", "webex", "slack-huddles"],
+      "src": "integrations",
+      "note": "Slack Huddles in beta"
+    }
+  }
 }

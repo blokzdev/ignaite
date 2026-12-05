@@ -71,5 +71,89 @@
       "id": "document-qa",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.bluedothq.com/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "security",
+      "url": "https://www.bluedothq.com/security",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "home",
+      "url": "https://www.bluedothq.com/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "crm",
+      "url": "https://help.bluedothq.com/en/collections/14442198-crm",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "mcp",
+      "url": "https://help.bluedothq.com/en/articles/14708332-bluedot-mcp-overview",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan capped at 5 meetings per lifetime"
+    },
+    "startingPrice": {
+      "amount": 18,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Basic (audio only); $14 billed annually"
+    },
+    "models": ["seat", "flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SSO + SCIM from Business ($32/user/mo annual); not Basic/Pro"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "capture-method": {
+      "v": "bot-free",
+      "src": "home"
+    },
+    "languages": {
+      "v": 100,
+      "src": "home",
+      "note": "Transcription and summaries in 100+ languages"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "hubspot"],
+      "src": "crm",
+      "note": "CRM sync on Business plan"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "home",
+      "note": "Browser, iOS, Android and Apple Watch apps"
+    },
+    "meeting-platforms": {
+      "v": ["any-app", "zoom", "google-meet", "teams", "webex", "slack-huddles"],
+      "src": "home"
+    }
+  }
 }

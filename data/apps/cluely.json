@@ -65,5 +65,52 @@
       "id": "interview-assistance",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://cluely.com/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "home",
+      "url": "https://cluely.com/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "mobile-help",
+      "url": "https://support.cluely.com/en/collections/17104249-cluely-mobile",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "verify-languages",
+      "url": "https://cluely.com/",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Starter: limited AI responses and notetaking"
+    },
+    "models": ["flat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "languages": {
+      "v": 12,
+      "src": "verify-languages",
+      "note": "Over 12 languages supported"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "mobile-help",
+      "note": "iOS app for voice memos and in-person recordings"
+    },
+    "meeting-platforms": {
+      "v": ["any-app", "zoom", "webex", "teams", "google-meet", "slack-huddles"],
+      "src": "home",
+      "note": "Vendor: 'Compatible with every tool' incl. Slack"
+    }
+  }
 }

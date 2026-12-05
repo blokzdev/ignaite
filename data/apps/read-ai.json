@@ -55,5 +55,103 @@
       "id": "unified-search",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.read.ai/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "home",
+      "url": "https://www.read.ai/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.read.ai/privacy",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "desktop",
+      "url": "https://www.read.ai/desktop",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "mobile",
+      "url": "https://www.read.ai/mobile",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.read.ai/integrations",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 5 meeting transcripts per month"
+    },
+    "startingPrice": {
+      "amount": 19.75,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro ($15/user/mo billed annually)"
+    },
+    "models": ["seat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "integrations"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "Enterprise+ ($39.75/user/mo, 5+ licenses); not Pro/Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "privacy"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "privacy",
+      "note": "BAA available on request"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy"
+    },
+    "capture-method": {
+      "v": "both",
+      "src": "desktop",
+      "note": "Meeting assistant bot, or bot-free desktop/mobile apps"
+    },
+    "languages": {
+      "v": 20,
+      "src": "home",
+      "note": "20+; pricing table also says meeting reports in 16+ languages"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "hubspot"],
+      "src": "integrations"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "integrations"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "mobile"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet", "teams", "slack-huddles"],
+      "src": "pricing",
+      "note": "Slack Huddles via the bot-free desktop app"
+    }
+  }
 }

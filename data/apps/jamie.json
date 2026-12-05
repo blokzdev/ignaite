@@ -63,5 +63,95 @@
       "id": "translation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.meetjamie.ai/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "plans",
+      "url": "https://docs.meetjamie.ai/billing-pricing/subscriptions-plans",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "home",
+      "url": "https://www.meetjamie.ai/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.meetjamie.ai/developers/api/api",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "languages",
+      "url": "https://docs.meetjamie.ai/faqs-troubleshooting/language-support",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.meetjamie.ai/integrations/mcp",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "10 AI notes/month, 30-min meetings"
+    },
+    "startingPrice": {
+      "amount": 29,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Plus (individual); $24/mo billed annually"
+    },
+    "models": ["flat", "seat", "enterprise-quote"],
+    "src": "plans"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Pro, Team and Enterprise plans"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPAs / custom DPA on Enterprise"
+    },
+    "capture-method": {
+      "v": "bot-free",
+      "src": "home"
+    },
+    "languages": {
+      "v": 80,
+      "src": "languages",
+      "note": "Pricing page claims 99+; language doc says over 80"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "hubspot", "attio", "affinity", "ms-dynamics", "pipedrive", "zoho"],
+      "src": "pricing",
+      "note": "Pro+; Affinity on Enterprise; Zoho (EU data center) via connector"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Pro, Team and Enterprise plans"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "home"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "teams", "google-meet", "any-app"],
+      "src": "home"
+    }
+  }
 }

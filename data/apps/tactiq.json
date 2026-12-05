@@ -67,5 +67,85 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://tactiq.io/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://tactiq.io/enterprise",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "home",
+      "url": "https://tactiq.io/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "mcp",
+      "url": "https://tactiq.io/mcp",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "hubspot",
+      "url": "https://help.tactiq.io/en/articles/5861066-how-to-link-transcript-to-hubspot-leads",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 10 transcripts and 5 AI credits per month"
+    },
+    "startingPrice": {
+      "amount": 12,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro ($8/user/mo billed annually)"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SAML SSO from Business (20-200 users, self-serve) and Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "enterprise",
+      "note": "Standard DPA on Business; curated DPA on Enterprise"
+    },
+    "capture-method": {
+      "v": "bot-free",
+      "src": "home",
+      "note": "Chrome extension and Mac app; no bot joins"
+    },
+    "languages": {
+      "v": 60,
+      "src": "home"
+    },
+    "crm-integrations": {
+      "v": ["hubspot", "salesforce", "pipedrive"],
+      "src": "hubspot"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "meeting-platforms": {
+      "v": ["google-meet", "zoom", "teams", "slack-huddles"],
+      "src": "home",
+      "note": "Slack huddles via the Mac app"
+    }
+  }
 }
