@@ -72,5 +72,79 @@
       "id": "rag-pipeline",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "reader",
+      "url": "https://jina.ai/reader/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "home",
+      "url": "https://jina.ai/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "deepsearch",
+      "url": "https://jina.ai/deepsearch/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "embeddings",
+      "url": "https://jina.ai/embeddings/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "legal",
+      "url": "https://jina.ai/legal",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Reader usable for free (rate-limited, no key); new keys get 10M free tokens"
+    },
+    "models": ["usage", "enterprise-quote"],
+    "src": "reader"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "reader"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "legal",
+      "note": "Elastic Data Processing Addendum applies since the acquisition"
+    },
+    "searches-over": {
+      "v": ["web"],
+      "src": "home"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "deepsearch"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "home"
+    },
+    "data-types": {
+      "v": ["web", "document", "image", "text", "audio", "video"],
+      "src": "embeddings"
+    },
+    "pricing-units": {
+      "v": ["token"],
+      "src": "reader"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped"],
+      "src": "reader"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "reader"
+    }
+  }
 }

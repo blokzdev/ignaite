@@ -63,5 +63,78 @@
       "id": "document-qa",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://liner.com/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "developers",
+      "url": "https://liner.com/developers",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "safety",
+      "url": "https://liner.com/safety",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "scholar",
+      "url": "https://liner.com/scholar",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "scholar-mcp",
+      "url": "https://liner.com/mcp/scholar",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan with limited credits and 1 file upload/day; ads"
+    },
+    "startingPrice": {
+      "amount": 17.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro ($14.99/mo billed annually)"
+    },
+    "models": ["flat", "seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "developers"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "safety"
+    },
+    "searches-over": {
+      "v": ["web", "academic", "files"],
+      "src": "pricing"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "scholar-mcp"
+    },
+    "paper-corpus": {
+      "v": 480000000,
+      "src": "scholar"
+    },
+    "reference-export": {
+      "v": ["zotero"],
+      "src": "scholar-mcp",
+      "note": "Zotero import into Scholar Library"
+    }
+  }
 }

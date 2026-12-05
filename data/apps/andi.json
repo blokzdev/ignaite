@@ -55,5 +55,45 @@
       "id": "web-research-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://andiai.com/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.andiai.com/",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Andi Search is free; no login needed"
+    },
+    "src": "home"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Andi AI Search API (REST + CLI)"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "docs",
+      "note": "Hosted MCP server at api.andiai.com/mcp"
+    },
+    "own-index": {
+      "v": true,
+      "src": "home",
+      "note": "Trantora proprietary AI index"
+    },
+    "searches-over": {
+      "v": ["web"],
+      "src": "home"
+    }
+  }
 }

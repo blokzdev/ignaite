@@ -55,5 +55,79 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs-pricing",
+      "url": "https://docs.linkup.so/pages/documentation/platform/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "security-faq",
+      "url": "https://docs.linkup.so/pages/security-and-privacy/faq",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "faq",
+      "url": "https://docs.linkup.so/pages/faq/faq",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "research",
+      "url": "https://docs.linkup.so/pages/documentation/endpoints/research/overview",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.linkup.so/pages/integrations/mcp/mcp",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "home",
+      "url": "https://www.linkup.so/",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Eligible accounts topped back up to $20 of credit each month"
+    },
+    "models": ["usage", "enterprise-quote"],
+    "src": "docs-pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "home"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "security-faq"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security-faq"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security-faq"
+    },
+    "searches-over": {
+      "v": ["web"],
+      "src": "research"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "research"
+    },
+    "own-index": {
+      "v": true,
+      "src": "faq"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

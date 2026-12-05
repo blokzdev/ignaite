@@ -75,5 +75,44 @@
       "id": "voice-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://scira.ai/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "about",
+      "url": "https://scira.ai/about",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 20 credits/month on basic models"
+    },
+    "startingPrice": {
+      "amount": 15,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro ($9/mo with a verified student email)"
+    },
+    "models": ["flat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "searches-over": {
+      "v": ["web", "academic", "files", "apps"],
+      "src": "pricing",
+      "note": "files = PDF analysis (Pro); apps via 100+ MCP apps (Pro)"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "about",
+      "note": "multi-agent research runs"
+    }
+  }
 }

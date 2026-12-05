@@ -70,5 +70,107 @@
       "id": "cited-answers",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://ragflow.io",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "python-api",
+      "url": "https://ragflow.io/docs/python_api_reference",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "http-api",
+      "url": "https://ragflow.io/docs/http_api_reference",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://ragflow.io/docs/use_ragflow_as_mcp_server",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "workflow",
+      "url": "https://ragflow.io/docs/agent_overview",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "data-sources",
+      "url": "https://ragflow.io/docs/add_data_source/data_source_categories_and_selection",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "release-notes",
+      "url": "https://ragflow.io/docs/release_notes",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "dpa",
+      "url": "https://ragflow.io/policies/dpa",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "license",
+      "url": "https://raw.githubusercontent.com/infiniflow/ragflow/main/LICENSE",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free cloud plan: 5 apps, 500 credits/month, no API key"
+    },
+    "startingPrice": {
+      "amount": 29,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter (shown as $29, $59 struck through)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "http-api"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "searches-over": {
+      "v": ["files", "apps", "web"],
+      "src": "data-sources",
+      "note": "web via agent web-search tools (AnySearch, Tavily…)"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "release-notes"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "python-api"
+    },
+    "build-interface": {
+      "v": ["visual"],
+      "src": "workflow"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "license",
+      "note": "Apache-2.0"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host"],
+      "src": "pricing"
+    }
+  }
 }

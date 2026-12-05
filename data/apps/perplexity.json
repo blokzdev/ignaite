@@ -79,5 +79,91 @@
       "id": "multi-model-access",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.perplexity.ai/enterprise/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "enterprise-help",
+      "url": "https://www.perplexity.ai/help-center/en/articles/10352973-what-is-enterprise-pro",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "deep-research",
+      "url": "https://www.perplexity.ai/help-center/en/articles/10738684-what-is-research-mode",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "sdk",
+      "url": "https://docs.perplexity.ai/docs/sdk/overview.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.perplexity.ai/docs/getting-started/integrations/mcp-server.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "search-docs",
+      "url": "https://docs.perplexity.ai/docs/search/overview.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "privacy",
+      "url": "https://docs.perplexity.ai/docs/resources/privacy-security.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: search with limited daily usage"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro ($17/mo billed annually)"
+    },
+    "models": ["flat", "seat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdk"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "enterprise-help"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "enterprise-help"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy"
+    },
+    "searches-over": {
+      "v": ["web", "files", "apps"],
+      "src": "pricing"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "deep-research"
+    },
+    "own-index": {
+      "v": true,
+      "src": "search-docs"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

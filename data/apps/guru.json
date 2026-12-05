@@ -74,5 +74,68 @@
       "id": "guardrails",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.getguru.com/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "security",
+      "url": "https://www.getguru.com/security",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "features",
+      "url": "https://www.getguru.com/features",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "developers",
+      "url": "https://developer.getguru.com/",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "developers"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Only custom sales-led packages are offered; they include SSO"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "searches-over": {
+      "v": ["apps", "web"],
+      "src": "features",
+      "note": "Web search is scoped to admin-approved domains"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "features"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "developers"
+    }
+  }
 }

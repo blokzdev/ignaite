@@ -68,5 +68,89 @@
       "id": "document-parsing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://contextual.ai/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "home",
+      "url": "https://contextual.ai/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "soc2",
+      "url": "https://docs.contextual.ai/admin-setup/soc2.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "faq",
+      "url": "https://docs.contextual.ai/reference/faq.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.contextual.ai/quickstarts/mcp-server.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp-client",
+      "url": "https://docs.contextual.ai/reference/ac-mcp-integration.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "connectors",
+      "url": "https://docs.contextual.ai/connectors/overview.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "faq",
+      "note": "REST API + Python/Node SDKs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML/SSO not on On-demand"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "soc2"
+    },
+    "searches-over": {
+      "v": ["web", "files", "apps"],
+      "src": "connectors",
+      "note": "web via Agent Composer WebSearchStep"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "home",
+      "note": "Deep Research template is enterprise-only"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp-client",
+      "note": "Agent Composer MCPClientStep"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc", "self-host"],
+      "src": "home"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "faq"
+    }
+  }
 }

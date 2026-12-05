@@ -61,5 +61,40 @@
       "id": "document-qa",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.morphic.sh/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "repo",
+      "url": "https://raw.githubusercontent.com/miurla/morphic/main/README.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Hosted app free to use; Apache-2.0 open source for self-hosting"
+    },
+    "src": "repo"
+  },
+  "specs": {
+    "searches-over": {
+      "v": ["web", "files"],
+      "src": "home"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "home",
+      "note": "Adaptive mode: multi-step research with cited answers"
+    },
+    "own-index": {
+      "v": false,
+      "src": "repo",
+      "note": "Uses Tavily, SearXNG, Brave or Exa"
+    }
+  }
 }

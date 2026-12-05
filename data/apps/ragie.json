@@ -82,5 +82,87 @@
       "id": "schema-extraction",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.ragie.ai/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "home",
+      "url": "https://www.ragie.ai",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "tools",
+      "url": "https://www.ragie.ai/tools",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.ragie.ai/mcp-server",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.ragie.ai/privacy-policy",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Developer: 1,000 pages processed max"
+    },
+    "startingPrice": {
+      "amount": 100,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter (10,000 pages included)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "home"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "privacy",
+      "note": "executes BAAs as a Business Associate"
+    },
+    "searches-over": {
+      "v": ["files", "apps"],
+      "src": "home"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "hosted Context-Aware MCP server"
+    },
+    "data-types": {
+      "v": ["text", "document", "image", "audio", "video"],
+      "src": "home"
+    },
+    "pricing-units": {
+      "v": ["page", "gb"],
+      "src": "pricing"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host"],
+      "src": "home"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "tools"
+    }
+  }
 }

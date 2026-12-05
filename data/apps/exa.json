@@ -65,5 +65,79 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-08-07"
+  "featuredAt": "2026-08-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://exa.ai/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "home",
+      "url": "https://exa.ai/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "security",
+      "url": "https://exa.ai/docs/admin/security/overview.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://exa.ai/docs/get-started/exa-mcp.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Starter: $10 free credits a month, no payment method required"
+    },
+    "models": ["usage", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "Search, Contents, Agent, Monitors, Websets APIs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO and SCIM for Exa Dashboard"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "Enterprise only"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA on Growth; custom DPA on Enterprise"
+    },
+    "searches-over": {
+      "v": ["web", "academic"],
+      "src": "home"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "pricing",
+      "note": "Agent API async deep research with citations"
+    },
+    "own-index": {
+      "v": true,
+      "src": "home"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Hosted at mcp.exa.ai/mcp"
+    }
+  }
 }
