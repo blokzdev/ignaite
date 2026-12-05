@@ -74,5 +74,72 @@
       "id": "long-form-writing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://harpa.ai/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "api",
+      "url": "https://harpa.ai/grid/grid-rest-api-reference",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "grid",
+      "url": "https://harpa.ai/grid/web-automation",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "flow",
+      "url": "https://harpa.ai/guides/flow-canvas-workflows",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "summ",
+      "url": "https://harpa.ai/guides/summarize-pages-and-youtube-videos-to-text",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan on your own ChatGPT/Claude/Gemini login"
+    },
+    "startingPrice": {
+      "amount": 140,
+      "currency": "USD",
+      "per": "year",
+      "billing": "annual",
+      "note": "S1 ($11.67/mo shown, billed yearly)"
+    },
+    "models": ["flat", "seat", "credits", "one-time", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "HARPA GRID REST API"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "pricing"
+    },
+    "code-steps": {
+      "v": true,
+      "src": "flow",
+      "note": "Run JS step in Flow canvas commands"
+    },
+    "deployment-options": {
+      "v": ["local"],
+      "src": "grid",
+      "note": "browser extension"
+    },
+    "data-types": {
+      "v": ["web", "document", "video", "image"],
+      "src": "summ"
+    }
+  }
 }

@@ -53,5 +53,63 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.askui.com/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "compliance",
+      "url": "https://www.askui.com/compliance",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "custom-tools",
+      "url": "https://docs.askui.com/docs/extending/custom-tools",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "web-browser",
+      "url": "https://docs.askui.com/docs/devices/web-browser",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": false,
+      "note": "14-day trial only; Team and Enterprise quoted"
+    },
+    "models": ["enterprise-quote"],
+    "trialDays": 14,
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO / SAML with audit trail on Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA on Enterprise"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "web-browser",
+      "note": "Agent drives Chromium/Firefox/WebKit, plus desktop and mobile UIs"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local", "self-host", "air-gapped"],
+      "src": "compliance"
+    },
+    "code-steps": {
+      "v": true,
+      "src": "custom-tools",
+      "note": "Custom C# tools join the agent's toolbox in every run"
+    }
+  }
 }

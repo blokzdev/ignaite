@@ -67,5 +67,89 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-09-07"
+  "featuredAt": "2026-09-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.lindy.ai/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "security",
+      "url": "https://www.lindy.ai/security",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "docsec",
+      "url": "https://docs.lindy.ai/resources/security.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "integ",
+      "url": "https://docs.lindy.ai/integrations/overview.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.lindy.ai/integrations/mcp.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcpserver",
+      "url": "https://docs.lindy.ai/integrations/lindy-mcp-server.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 49.99,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Team (5,000 credits/seat/mo)"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "Enterprise, signed BAA"
+    },
+    "integrations": {
+      "v": 3000,
+      "src": "integ"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "pricing",
+      "note": "computer use; browser with saved website logins"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcpserver"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "security"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "docsec"
+    }
+  }
 }

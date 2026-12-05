@@ -63,5 +63,118 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.activepieces.com/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "security",
+      "url": "https://www.activepieces.com/security",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "home",
+      "url": "https://www.activepieces.com/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "license",
+      "url": "https://raw.githubusercontent.com/activepieces/activepieces/main/LICENSE",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.activepieces.com/mcp",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp-docs",
+      "url": "https://www.activepieces.com/docs/mcp/overview.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "agent-tools",
+      "url": "https://www.activepieces.com/docs/agents/tools.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "api-keys",
+      "url": "https://www.activepieces.com/docs/admin-guide/guides/api-keys.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: 1,000 credits a month, up to 5 users"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Plus (flat, 10,000 credits/mo)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-keys"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SSO from the self-serve Team plan ($200/mo)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA available on request"
+    },
+    "integrations": {
+      "v": 770,
+      "src": "mcp",
+      "note": "770+ apps (778 pieces incl. core helpers)"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp-docs"
+    },
+    "mcp-role": {
+      "v": ["server", "client"],
+      "src": "agent-tools",
+      "note": "Built-in MCP server; agents can attach external MCP servers"
+    },
+    "mcp-transports": {
+      "v": ["streamable-http", "sse"],
+      "src": "agent-tools"
+    },
+    "mcp-oauth": {
+      "v": true,
+      "src": "mcp-docs"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped"],
+      "src": "security"
+    },
+    "code-steps": {
+      "v": true,
+      "src": "home",
+      "note": "Inline TypeScript code steps"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "license",
+      "note": "MIT core; packages/ee under a separate commercial license"
+    }
+  }
 }

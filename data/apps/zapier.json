@@ -63,5 +63,100 @@
       "id": "app-builder",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://zapier.com/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "pricing-blog",
+      "url": "https://zapier.com/blog/zapier-pricing/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "security",
+      "url": "https://zapier.com/security-compliance",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "dpa",
+      "url": "https://zapier.com/legal/data-processing-addendum",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.zapier.com/api-reference/overview.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.zapier.com",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://zapier.com/mcp",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "code",
+      "url": "https://zapier.com/apps/code/integrations",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free forever: 100 tasks/month"
+    },
+    "startingPrice": {
+      "amount": 19.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Professional, 750 tasks/month (billed annually; monthly-billed price not shown…"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "public APIs on api.zapier.com (Workflow API, SDK)"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing-blog",
+      "note": "SAML SSO from Team plan ($69/mo billed annually); not on Professional"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "integrations": {
+      "v": 10000,
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "docs"
+    },
+    "code-steps": {
+      "v": true,
+      "src": "code",
+      "note": "Code by Zapier: Run Python / Run JavaScript steps"
+    }
+  }
 }

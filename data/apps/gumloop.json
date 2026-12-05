@@ -64,5 +64,130 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "credits",
+      "url": "https://docs.gumloop.com/core-concepts/credits.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "security",
+      "url": "https://www.gumloop.com/solutions/security",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "sso",
+      "url": "https://docs.gumloop.com/previews/enterprise-features/sso_saml_oidc_scim.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.gumloop.com/api-reference/getting-started.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "browser",
+      "url": "https://docs.gumloop.com/core-concepts/agent_browser.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.gumloop.com/mcp-server/overview.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcpclient",
+      "url": "https://docs.gumloop.com/nodes/mcp/custom_mcp_servers.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "models",
+      "url": "https://docs.gumloop.com/core-concepts/ai_models.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.gumloop.com/privacy-policy",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 37,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (unlimited seats, 20k credits/mo)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "credits"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "sso"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "BAAs for eligible plans"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security",
+      "note": "DPAs on request for Enterprise customers"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "browser"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcpclient"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc"],
+      "src": "security"
+    },
+    "byok": {
+      "v": true,
+      "src": "security"
+    },
+    "models": {
+      "v": [
+        "Claude",
+        "GPT",
+        "Gemini",
+        "Gemma",
+        "Muse",
+        "Ergo",
+        "Grok",
+        "Kimi",
+        "DeepSeek",
+        "MiniMax",
+        "GLM"
+      ],
+      "src": "models",
+      "note": "families in the docs model table"
+    },
+    "trains-on-data": {
+      "v": "yes",
+      "src": "privacy",
+      "note": "self-serve tiers incl. Pro; not Enterprise unless requested"
+    }
+  }
 }

@@ -62,5 +62,89 @@
       "id": "web-scraping",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://docs.anchorbrowser.io/pricing.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "home",
+      "url": "https://anchorbrowser.io/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "sdk",
+      "url": "https://docs.anchorbrowser.io/quickstart/use-via-sdk.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.anchorbrowser.io/advanced/mcp.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: 5 credits/month, up to 5 concurrent browsers"
+    },
+    "startingPrice": {
+      "amount": 50,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter (50 credits/month)"
+    },
+    "models": ["flat", "credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdk"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing",
+      "note": "Listed from the Growth plan up"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA on Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA on Enterprise"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "home"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host"],
+      "src": "pricing",
+      "note": "BYOC / on-premise on Enterprise"
+    },
+    "sdk-languages": {
+      "v": ["typescript", "python"],
+      "src": "sdk"
+    },
+    "billing-increment": {
+      "v": "per-minute",
+      "src": "pricing",
+      "note": "Browser hours $0.05, rounded to the nearest full minute"
+    }
+  }
 }

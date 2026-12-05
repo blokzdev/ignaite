@@ -72,5 +72,74 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://pipedream.com/docs/pricing.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "security",
+      "url": "https://pipedream.com/docs/privacy-and-security",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://pipedream.com/docs/connect/mcp",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcpdev",
+      "url": "https://pipedream.com/docs/connect/mcp/developers.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "api",
+      "url": "https://pipedream.com/docs/connect/api-reference/introduction.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "daily credit limit; Connect free in development"
+    },
+    "models": ["flat", "credits", "usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "integrations": {
+      "v": 3000,
+      "src": "mcp"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "mcp-role": {
+      "v": ["server"],
+      "src": "mcp"
+    },
+    "mcp-transports": {
+      "v": ["sse", "streamable-http"],
+      "src": "mcpdev"
+    }
+  }
 }

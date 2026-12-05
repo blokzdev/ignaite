@@ -78,5 +78,140 @@
       "id": "app-deployment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.stackai.com/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.stackai.com/privacy",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "trust",
+      "url": "https://trust.stackai.com/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.stackai.com",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "deploy",
+      "url": "https://docs.stackai.com/technical-reference/deployment-models-and-terminology.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "browser",
+      "url": "https://docs.stackai.com/stackai-tools/browser-and-computer/browser-navigation.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "code",
+      "url": "https://docs.stackai.com/guides-and-quickstarts/workflow-builder/code-execution.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp-client",
+      "url": "https://docs.stackai.com/guides-and-quickstarts/using-tools-and-actions/mcp-tools-in-an-agent.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp-server",
+      "url": "https://docs.stackai.com/stackai-mcp/overview.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "models",
+      "url": "https://docs.stackai.com/guides-and-quickstarts/workflow-builder/configure-models-and-prompts/choosing-thinking-levels.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "model-settings",
+      "url": "https://docs.stackai.com/technical-reference/models-agents-and-skills/model-settings-and-supported-capabilities.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "catalog",
+      "url": "https://docs.stackai.com/integrations/catalog.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: 500 runs/month, 2 projects, 1 seat"
+    },
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "REST API v2 + legacy inference API"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML SSO listed on Enterprise plan"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA row in Enterprise plan; 'Sign BAA With Us'"
+    },
+    "integrations": {
+      "v": 514,
+      "src": "catalog",
+      "note": "Provider Catalog: 514 entries (homepage says 500+)"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "browser",
+      "note": "Browser Navigation tool"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp-server",
+      "note": "StackAI MCP, 51 tools"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc", "self-host", "air-gapped"],
+      "src": "deploy"
+    },
+    "code-steps": {
+      "v": true,
+      "src": "code",
+      "note": "Code node: Python or TypeScript"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini", "Kimi", "Grok", "Mistral", "Sonar", "Llama"],
+      "src": "models",
+      "note": "via OpenAI, Anthropic, Google, Azure, Bedrock, Together, xAI…"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp-client",
+      "note": "catalog or custom MCP servers in agents"
+    },
+    "byok": {
+      "v": true,
+      "src": "model-settings",
+      "note": "model-provider connections with your own API key"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy"
+    }
+  }
 }

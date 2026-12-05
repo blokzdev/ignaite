@@ -62,5 +62,68 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-08-07"
+  "featuredAt": "2026-08-07",
+  "sources": [
+    {
+      "id": "cancel",
+      "url": "https://help.make.com/cancel-your-subscription.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "dev",
+      "url": "https://developers.make.com/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "sso",
+      "url": "https://help.make.com/single-sign-on.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "code",
+      "url": "https://help.make.com/the-make-code-app-is-available.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcpserver",
+      "url": "https://help.make.com/make-mcp-server.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "browser",
+      "url": "https://help.make.com/openai-model-transition-anthropic-claude-browser-use-toolset-and-other-app-updates-and-fixes.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true
+    },
+    "src": "cancel"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "dev"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "sso",
+      "note": "OIDC / SAML 2.0"
+    },
+    "code-steps": {
+      "v": true,
+      "src": "code",
+      "note": "Make Code app (JS/Python), paid plans"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcpserver"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "browser",
+      "note": "via Anthropic Claude app's browser use tool"
+    }
+  }
 }
