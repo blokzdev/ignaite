@@ -218,6 +218,29 @@ export function specCoverage(app: Pick<App, "plans" | "specs">, category: AppCat
   return filled / total;
 }
 
+/** Like specCoverage, but over the FEATURE attributes only (core + category,
+ *  not the business/compliance group) — the head-to-head page gate, so a
+ *  consumer app isn't penalised for compliance facts it will never publish. */
+export function featureCoverage(app: Pick<App, "plans" | "specs">, category: AppCategory): number {
+  const ids = categoryAttributeIds(category).filter(
+    (id) => SPEC_ATTRIBUTES[id].group !== "business",
+  );
+  let filled = app.plans ? 1 : 0;
+  for (const id of ids) if (app.specs?.[id]) filled += 1;
+  return filled / (ids.length + 1);
+}
+
+/** Facts BOTH listings carry (plans counts as one) — what a head-to-head can
+ *  actually compare side by side. */
+export function sharedFactCount(
+  a: Pick<App, "plans" | "specs">,
+  b: Pick<App, "plans" | "specs">,
+): number {
+  let n = a.plans && b.plans ? 1 : 0;
+  for (const id of Object.keys(a.specs ?? {})) if (b.specs?.[id]) n += 1;
+  return n;
+}
+
 /** How many facts this listing has filled (plans counts as one). */
 export function filledFactCount(app: Pick<App, "plans" | "specs">): number {
   return (app.plans ? 1 : 0) + Object.keys(app.specs ?? {}).length;

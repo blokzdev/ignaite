@@ -76,5 +76,52 @@
       "id": "sound-effects",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.adobe.com/products/firefly/plans.html",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "api",
+      "url": "https://developer.adobe.com/firefly-services/docs/firefly-api/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "verify-commercial-free",
+      "url": "https://www.adobe.com/cc-shared/fragments/products/firefly/plans/faq.plain.html",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "verify-models",
+      "url": "https://www.adobe.com/products/firefly.html",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Firefly Free: limited free daily generations"
+    },
+    "models": ["flat", "seat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Firefly Services API"
+    },
+    "commercial-free": {
+      "v": true,
+      "src": "verify-commercial-free",
+      "note": "Firefly-model outputs; partner-model outputs at user's discretion"
+    },
+    "models": {
+      "v": ["Firefly", "GPT Image", "Gemini", "Flux", "Runway", "Kling", "Luma"],
+      "src": "verify-models",
+      "note": "Adobe Firefly models plus partner models"
+    }
+  }
 }

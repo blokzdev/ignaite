@@ -80,5 +80,120 @@
       "id": "conversation-intelligence",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://fireflies.ai/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "security",
+      "url": "https://fireflies.ai/security",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "dpa",
+      "url": "https://fireflies.ai/dpa",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.fireflies.ai/getting-started/introduction",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.fireflies.ai/getting-started/mcp-configuration",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "crm",
+      "url": "https://guide.fireflies.ai/articles/7306220598-crm-platforms-supported",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "mobile",
+      "url": "https://fireflies.ai/mobile",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free forever: limited AI summaries, 400 mins storage/team"
+    },
+    "startingPrice": {
+      "amount": 18,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro; $10 billed annually"
+    },
+    "models": ["seat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "GraphQL API"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO + SCIM on Enterprise ($39/seat/mo, annual)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "BAA on Enterprise with Private Storage"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "capture-method": {
+      "v": "both",
+      "src": "pricing",
+      "note": "Bot, or bot-free via Chrome extension / desktop app"
+    },
+    "languages": {
+      "v": 100,
+      "src": "pricing",
+      "note": "Transcription in 100+ languages"
+    },
+    "crm-integrations": {
+      "v": [
+        "affinity",
+        "attio",
+        "close",
+        "copper",
+        "hubspot",
+        "ms-dynamics",
+        "pipedrive",
+        "salesforce",
+        "zoho"
+      ],
+      "src": "crm"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "mobile",
+      "note": "iOS/Android app"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet", "teams", "webex", "slack-huddles", "any-app"],
+      "src": "pricing",
+      "note": "any-app/Slack huddles via the bot-free desktop app"
+    }
+  }
 }

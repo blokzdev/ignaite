@@ -56,5 +56,91 @@
       "id": "model-fine-tuning",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://civitai.com/pricing",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "ecosystems",
+      "url": "https://civitai.com/ecosystems",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "seedream",
+      "url": "https://civitai.com/ecosystems/seedream",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "nano-banana",
+      "url": "https://civitai.com/ecosystems/nano-banana",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "training",
+      "url": "https://education.civitai.com/civitais-guide-to-training-studio/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "dev-docs",
+      "url": "https://developer.civitai.com/llms.txt",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "free daily Blue Buzz for on-site generation"
+    },
+    "startingPrice": {
+      "amount": 10,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Bronze membership"
+    },
+    "models": ["flat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "dev-docs",
+      "note": "Orchestration API + Site REST API"
+    },
+    "max-image-res": {
+      "v": "4k",
+      "src": "seedream",
+      "note": "Seedream v4.5 / v5.0 Lite"
+    },
+    "models": {
+      "v": [
+        "Flux",
+        "Stable Diffusion",
+        "Pony",
+        "Illustrious",
+        "NoobAI",
+        "Gemini",
+        "Seedream",
+        "Chroma",
+        "Qwen",
+        "HiDream",
+        "Krea",
+        "Anima"
+      ],
+      "src": "ecosystems",
+      "note": "any hub model; first 12 families the vendor lists"
+    },
+    "custom-training": {
+      "v": "self-serve",
+      "src": "training",
+      "note": "LoRA training in Training Studio, paid in Buzz"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image"],
+      "src": "nano-banana"
+    }
+  }
 }

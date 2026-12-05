@@ -59,5 +59,42 @@
       "id": "document-qa",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://docs.plaud.ai/overview",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.plaud.ai/plaud-mcp-cli/mcp",
+      "asOf": "2026-12-03"
+    },
+    {
+      "id": "devices",
+      "url": "https://docs.plaud.ai/plaud-embedded/devices",
+      "asOf": "2026-12-03"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Plaud Embedded device SDK + transcription API"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "capture-method": {
+      "v": "bot-free",
+      "src": "devices",
+      "note": "Records on Plaud's own recorder hardware"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "devices"
+    }
+  }
 }
