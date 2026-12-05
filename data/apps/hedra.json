@@ -56,5 +56,44 @@
       "id": "multi-model-access",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "models",
+      "url": "https://www.hedra.com/develop/models",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "api-video",
+      "url": "https://www.hedra.com/docs/pages/developer/v3/generate-video.md",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-video",
+      "note": "Hedra v3 model API (prepaid wallet, separate from Play plans)"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "video", "audio"],
+      "src": "models",
+      "note": "across Hedra-hosted models (Hedra Avatar, Seedance, MiniMax H3, Krea 3)"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "models",
+      "note": "Seedance 2.0 model"
+    },
+    "max-duration": {
+      "v": 600,
+      "src": "models",
+      "note": "Hedra Avatar longform model (audio-driven)"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "models",
+      "note": "Seedance 2.0 / 2.5 models"
+    }
+  }
 }

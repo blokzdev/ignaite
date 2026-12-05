@@ -66,5 +66,82 @@
       "id": "multi-model-access",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://higgsfield.ai/pricing.md",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "watermark",
+      "url": "https://higgsfield.ai/creator-hub/help-center/credits/watermark-and-how-to-remove",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "commercial",
+      "url": "https://higgsfield.ai/creator-hub/help-center/account/who-owns-my-generations-and-can-i-use-them-commercially",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "ai-video",
+      "url": "https://higgsfield.ai/ai-video",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.higgsfield.ai/docs",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "seedance",
+      "url": "https://higgsfield.ai/seedance/2.0",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: selected models, no monthly credits, one generation at a time"
+    },
+    "startingPrice": {
+      "amount": 19,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter (270 credits/mo)"
+    },
+    "models": ["flat", "credits", "seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Higgsfield API (multi-model generation)"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "video", "audio"],
+      "src": "seedance"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "ai-video",
+      "note": "selected models (e.g. Veo 3.1, Kling 3.0, Seedance 2.0)"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "ai-video",
+      "note": "models such as Seedance and Kling"
+    },
+    "free-watermark": {
+      "v": "yes",
+      "src": "watermark"
+    },
+    "commercial-free": {
+      "v": true,
+      "src": "commercial",
+      "note": "Terms do not restrict commercial use for any user"
+    }
+  }
 }

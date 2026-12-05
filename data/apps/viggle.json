@@ -51,5 +51,72 @@
       "id": "lip-sync",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://viggle.ai/pricing",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "models",
+      "url": "https://viggle.ai/models",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "veo",
+      "url": "https://viggle.ai/models/veo-3-1",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "seedance-2-5",
+      "url": "https://viggle.ai/models/seedance-2-5",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: daily-refresh credits, watermarked, non-commercial"
+    },
+    "startingPrice": {
+      "amount": 9.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro; $7.99/mo billed yearly (-20%)"
+    },
+    "models": ["flat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "video", "audio"],
+      "src": "models",
+      "note": "prompts, frames, multi-image refs, video-to-video Remake, audio refs"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "models",
+      "note": "Seedance 2.0 on Pro Plus & Max"
+    },
+    "max-duration": {
+      "v": 30,
+      "src": "seedance-2-5",
+      "note": "Seedance 2.5 single take (Pro Plus & Max)"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "veo",
+      "note": "Veo 3.1 / Seedance generate synced sound"
+    },
+    "free-watermark": {
+      "v": "yes",
+      "src": "pricing"
+    }
+  }
 }

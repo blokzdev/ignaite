@@ -75,5 +75,67 @@
       "id": "text-to-video",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "plans",
+      "url": "https://www.veed.io/pricing/plans.md",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "features",
+      "url": "https://www.veed.io/pricing/features.md",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "ai-video",
+      "url": "https://www.veed.io/tools/ai-video",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "api",
+      "url": "https://www.veed.io/api",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: watermarked, 720p, 10-min exports"
+    },
+    "startingPrice": {
+      "amount": 25,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Creator; $12.25/mo billed yearly"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "src": "plans"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "input-types": {
+      "v": ["text", "image", "video", "audio"],
+      "src": "ai-video",
+      "note": "prompts/scripts, image-to-video, video-to-video; Fabric image+audio"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "features",
+      "note": "Pro and Enterprise exports"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "ai-video",
+      "note": "generated videos include AI narration"
+    },
+    "free-watermark": {
+      "v": "yes",
+      "src": "plans"
+    }
+  }
 }

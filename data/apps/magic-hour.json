@@ -78,5 +78,94 @@
       "id": "music-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://magichour.ai/pricing",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "models",
+      "url": "https://magichour.ai/models",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.magichour.ai/introduction",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "resolution",
+      "url": "https://docs.magichour.ai/billing/resolution-limits",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free/Basic account: 300 signup credits + limited daily claims; personal use"
+    },
+    "startingPrice": {
+      "amount": 19,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Creator ($12/mo billed yearly)"
+    },
+    "models": ["flat", "credits", "one-time", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Magic Hour API + MCP"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "video", "audio"],
+      "src": "models"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "resolution",
+      "note": "model-dependent (e.g. Kling 3.0); paid plans"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "models",
+      "note": "models such as MiniMax H3, Wan 3.0, Veo 3.1 Lite"
+    },
+    "free-watermark": {
+      "v": "yes",
+      "src": "pricing"
+    },
+    "commercial-free": {
+      "v": false,
+      "src": "pricing",
+      "note": "non-paying users: personal, non-commercial only"
+    },
+    "max-image-res": {
+      "v": "4k",
+      "src": "resolution"
+    },
+    "models": {
+      "v": [
+        "MiniMax",
+        "Kling",
+        "LTX",
+        "Wan",
+        "Seedance",
+        "Veo",
+        "Flux",
+        "Qwen",
+        "Krea",
+        "Seedream",
+        "Gemini",
+        "GPT Image"
+      ],
+      "src": "models",
+      "note": "video + image models; Z-Image also offered"
+    }
+  }
 }

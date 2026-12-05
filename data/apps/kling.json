@@ -85,5 +85,44 @@
       "summary": "Primary link moved to kling.ai — official domain relocated from klingai.com (301 permanent redirect).",
       "source": "https://kling.ai/"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "guide",
+      "url": "https://kling.ai/quickstart/kling-4-model-user-guide",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "api",
+      "url": "https://kling.ai/dev",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Kling AI API platform"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "video", "audio"],
+      "src": "guide",
+      "note": "Kling 4.0 Omni Reference; audio = voice profiles"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "guide",
+      "note": "Kling 4.0"
+    },
+    "max-duration": {
+      "v": 30,
+      "src": "guide",
+      "note": "Kling 4.0 single generation"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "guide",
+      "note": "Kling 4.0 audio + lip sync"
+    }
+  }
 }

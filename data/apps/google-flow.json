@@ -62,5 +62,61 @@
       "id": "text-to-image",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "get-started",
+      "url": "https://support.google.com/flow/answer/16353333?hl=en",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "credits",
+      "url": "https://support.google.com/flow/answer/16526234?hl=en",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "models",
+      "url": "https://support.google.com/flow/answer/16352836?hl=en",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "create-videos",
+      "url": "https://support.google.com/flow/answer/16353334?hl=en",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "50 Google Flow credits per day without a subscription"
+    },
+    "models": ["flat", "credits"],
+    "src": "credits"
+  },
+  "specs": {
+    "input-types": {
+      "v": ["text", "image", "multi-image", "video"],
+      "src": "create-videos"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "models",
+      "note": "upscaled; 4K upscale for Google AI Ultra subscribers"
+    },
+    "max-duration": {
+      "v": 15,
+      "src": "models",
+      "note": "Omni Flash 1.2 with a Google AI Plus/Pro/Ultra subscription"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "get-started",
+      "note": "Veo/Omni generate audio with the video"
+    },
+    "free-watermark": {
+      "v": "no",
+      "src": "get-started",
+      "note": "visible watermark is an optional toggle (forced in India, South Korea, Vietnam)"
+    }
+  }
 }

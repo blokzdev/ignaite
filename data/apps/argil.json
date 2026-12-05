@@ -56,5 +56,64 @@
       "id": "lip-sync",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.argil.ai",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.argil.ai/pages/get-started/introduction.md",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "docs-index",
+      "url": "https://docs.argil.ai/llms.txt",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "heygen-avatar-6",
+      "url": "https://docs.argil.ai/v2/models/heygen-avatar-6.md",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": false,
+      "note": "generating requires an active paid plan; no trial"
+    },
+    "startingPrice": {
+      "amount": 50,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (lowest monthly credit allowance)"
+    },
+    "models": ["credits", "enterprise-quote"],
+    "src": "home"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Public API + webhooks; also an MCP server"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "video", "audio", "url"],
+      "src": "docs-index",
+      "note": "via Playground models (e.g. Seedance 2.5) + article-to-video"
+    },
+    "max-duration": {
+      "v": 600,
+      "src": "heygen-avatar-6",
+      "note": "HeyGen Avatar 6 talking-head model, as long as the speech"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "docs-index",
+      "note": "talking avatars + models with sound (MAGI-2, FLUX 3 Max, LTX 2.3)"
+    }
+  }
 }

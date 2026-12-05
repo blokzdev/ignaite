@@ -55,5 +55,70 @@
       "id": "lip-sync",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "help-credits",
+      "url": "https://pixverse.ai/en/help-center/credits",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "help-features",
+      "url": "https://pixverse.ai/en/help-center/models-features",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "v6",
+      "url": "https://pixverse.ai/en/model/pixverse-v6",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "developers",
+      "url": "https://pixverse.ai/en/developers",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "terms",
+      "url": "https://pixverse.ai/en/terms-of-service",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free daily login credits (up to 60/day), watermarked, non-commercial"
+    },
+    "models": ["flat", "credits"],
+    "src": "help-credits"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "developers",
+      "note": "API Platform with text-to-video, image-to-video docs"
+    },
+    "input-types": {
+      "v": ["text", "image"],
+      "src": "v6"
+    },
+    "max-duration": {
+      "v": 30,
+      "src": "help-features",
+      "note": "Per generation; extension/Canvas stitching excluded"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "v6",
+      "note": "PixVerse V6: dialogue, SFX and ambient sound"
+    },
+    "free-watermark": {
+      "v": "yes",
+      "src": "help-features"
+    },
+    "commercial-free": {
+      "v": false,
+      "src": "terms",
+      "note": "Commercial use only for outputs made on paid services"
+    }
+  }
 }

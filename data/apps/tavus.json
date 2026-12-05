@@ -103,6 +103,11 @@
       "id": "cvi-docs",
       "url": "https://docs.tavus.io/sections/conversational-video-interface/overview-cvi",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "api-video",
+      "url": "https://docs.tavus.io/api-reference/video-request/create-video.md",
+      "asOf": "2026-12-04"
     }
   ],
   "plans": {
@@ -153,6 +158,20 @@
       "v": true,
       "src": "tts-docs",
       "note": "speed/volume settings; Cartesia SSML tags"
+    },
+    "input-types": {
+      "v": ["text", "audio", "image"],
+      "src": "api-video",
+      "note": "script or audio file drives video; faces can be created from a single image"
+    },
+    "max-video-res": {
+      "v": "1080p",
+      "src": "pricing"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "api-video",
+      "note": "talking-face video with generated speech"
     }
   }
 }
