@@ -47,5 +47,114 @@
       "id": "workflow-orchestration",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.tines.com/pricing/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "pricing-docs",
+      "url": "https://docs.3b.tines.com/en/articles/15872428-tines-3b-pricing-and-packaging-overview.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "security",
+      "url": "https://www.tines.com/security/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.tines.com/dpa/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.3b.tines.com/en/articles/16151250-find-and-use-the-tines-3b-api-documentation.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.3b.tines.com/en/articles/16050745-connect-an-ai-client-to-tines-3b-with-mcp.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "step",
+      "url": "https://docs.3b.tines.com/en/articles/16024734-step.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "solutions-security",
+      "url": "https://www.tines.com/solutions/security/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "regions",
+      "url": "https://explained.tines.com/en/articles/9827068-which-aws-regions-does-tines-stories-cloud-currently-support",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "iso",
+      "url": "https://www.tines.com/blog/tines-achieves-the-iso-trifecta-iso-27001-iso-27701-and-iso-42001-certification/",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Explore edition: 3 live workflows, 5,000 Tines units/mo, one-time $50 AI allowa…"
+    },
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "REST API with OpenAPI 3.1 spec"
+    },
+    "sso": {
+      "v": "all-plans",
+      "src": "security",
+      "note": "SAML or OIDC"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "tenant /mcp endpoint over Streamable HTTP"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "self-host", "air-gapped"],
+      "src": "pricing-docs"
+    },
+    "code-steps": {
+      "v": true,
+      "src": "step",
+      "note": "steps in Shell, Python, TypeScript/Bun, React"
+    },
+    "siem-integrations": {
+      "v": ["crowdstrike", "elastic"],
+      "src": "solutions-security",
+      "note": "named connectors on Security solutions page"
+    },
+    "data-residency": {
+      "v": ["us", "eu", "uk", "ch", "jp", "au"],
+      "src": "regions",
+      "note": "Tines Stories Cloud AWS regions"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "iso"
+    }
+  }
 }

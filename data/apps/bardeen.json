@@ -69,5 +69,48 @@
       "id": "outbound-prospecting",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.bardeen.ai/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "security",
+      "url": "https://www.bardeen.ai/security",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "100 free credits every month"
+    },
+    "startingPrice": {
+      "amount": 10,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Basic (+100 credits/month; higher credit tiers cost more)"
+    },
+    "models": ["credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "deployment-options": {
+      "v": ["local", "cloud"],
+      "src": "security",
+      "note": "Chrome extension plus cloud instances for triggered playbooks"
+    },
+    "works-inside": {
+      "v": ["browser-extension"],
+      "src": "security",
+      "note": "Chrome extension; scraper works on any website"
+    }
+  }
 }

@@ -77,5 +77,59 @@
       "id": "data-analysis",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "byob",
+      "url": "https://sema4.ai/docs/v3/byob.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "deploy",
+      "url": "https://sema4.ai/docs/v3/deploy.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "integrations",
+      "url": "https://sema4.ai/docs/v3/admin/connections/integrations.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "task-engine",
+      "url": "https://sema4.ai/docs/v3/task-engine.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "task-dev",
+      "url": "https://sema4.ai/docs/v3/task-engine/develop.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "specs": {
+    "mcp-server": {
+      "v": true,
+      "src": "byob",
+      "note": "per-workspace MCP server for building from Claude/Copilot"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "deploy",
+      "note": "self-host on AWS EKS or Azure AKS"
+    },
+    "integrations": {
+      "v": 14,
+      "src": "integrations",
+      "note": "V3 platform catalog; MCP servers extra"
+    },
+    "code-steps": {
+      "v": true,
+      "src": "task-engine",
+      "note": "Python robot steps; Task Engine in private preview"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "task-dev",
+      "note": "robocorp-browser (Playwright) in robot steps; private preview"
+    }
+  }
 }

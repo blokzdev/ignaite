@@ -61,5 +61,104 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.skyvern.com/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "docs",
+      "url": "https://www.skyvern.com/docs/llms.txt",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.skyvern.com/docs/developers/getting-started/mcp.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "self",
+      "url": "https://www.skyvern.com/docs/developers/self-hosted/overview.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "config",
+      "url": "https://www.skyvern.com/docs/reference/configuration.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "studio",
+      "url": "https://www.skyvern.com/docs/cloud/studio.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "terms",
+      "url": "https://www.skyvern.com/terms",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 29,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Hobby"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "REST API + Python/TypeScript SDKs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML SSO"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "mcp"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "hosted at api.skyvern.com/mcp/, also local stdio"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "local"],
+      "src": "self",
+      "note": "pip local server, Docker Compose or Kubernetes"
+    },
+    "code-steps": {
+      "v": true,
+      "src": "studio",
+      "note": "Code block; pricing lists custom code blocks on Enterprise"
+    },
+    "models": {
+      "v": ["Claude", "GPT", "Grok", "Gemini"],
+      "src": "config",
+      "note": "self-hosted LLM_KEY choice; more providers supported"
+    },
+    "byok": {
+      "v": true,
+      "src": "self",
+      "note": "self-hosted"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "terms",
+      "note": "anonymized data; opt-out only via enterprise agreement"
+    }
+  }
 }

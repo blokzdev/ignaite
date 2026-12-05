@@ -79,5 +79,74 @@
       "id": "web-scraping",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.mindstudio.ai/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "api",
+      "url": "https://university.mindstudio.ai/deployment-of-ai-agents/running-agents-via-api.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://university.mindstudio.ai/deployment-of-ai-agents/ai-agents-for-mcp.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Individual (legacy MindStudio plan) + model usage"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Business (custom-priced) plan"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "integrations": {
+      "v": 1000,
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "expose your agents as an MCP server"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "pricing"
+    },
+    "code-steps": {
+      "v": true,
+      "src": "pricing"
+    },
+    "models": {
+      "v": ["Claude", "GPT", "Gemini"],
+      "src": "pricing",
+      "note": "families named on pricing; 200+ models"
+    },
+    "byok": {
+      "v": true,
+      "src": "pricing"
+    }
+  }
 }

@@ -61,5 +61,53 @@
       "id": "schema-extraction",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://docs.stagehand.dev",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "paths",
+      "url": "https://docs.stagehand.dev/v4/first-steps/choosing-your-path.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "models",
+      "url": "https://docs.stagehand.dev/v4/configuration/models.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "paths",
+      "note": "TypeScript, Python and Go SDKs"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "docs"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "paths",
+      "note": "hosted Browserbase MCP (navigate/act/observe/extract)"
+    },
+    "deployment-options": {
+      "v": ["library", "local", "cloud"],
+      "src": "paths",
+      "note": "SDK; local browse CLI; Browserbase Functions hosting"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini", "Llama", "Kimi", "Qwen"],
+      "src": "models",
+      "note": "any provider via bring-your-own-LLM callback"
+    },
+    "byok": {
+      "v": true,
+      "src": "models",
+      "note": "pass a provider apiKey to bypass Browserbase Model Gateway"
+    }
+  }
 }

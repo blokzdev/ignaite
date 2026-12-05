@@ -69,5 +69,61 @@
       "id": "workflow-orchestration",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.tinyfish.ai/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "faq",
+      "url": "https://docs.tinyfish.ai/faq.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "agent",
+      "url": "https://docs.tinyfish.ai/tinyagent/index.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.tinyfish.ai/mcp-integration/index.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "TinySearch and TinyFetch free within rate limits; new accounts get $8 Wallet fu…"
+    },
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "faq",
+      "note": "REST API plus Python and TypeScript SDKs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML SSO via Organizations (beta, sales-only)"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "agent",
+      "note": "TinyAgent goal-based runs; TinyBrowser CDP sessions"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "hosted endpoint agent.tinyfish.ai/mcp, OAuth 2.1"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "pricing"
+    }
+  }
 }

@@ -78,5 +78,72 @@
       "id": "schema-extraction",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://aws.amazon.com/nova/pricing/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "home",
+      "url": "https://aws.amazon.com/nova/act/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.aws.amazon.com/nova-act/latest/userguide/what-is-nova-act.html",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "interfaces",
+      "url": "https://docs.aws.amazon.com/nova-act/latest/userguide/interfaces.html",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "tools",
+      "url": "https://docs.aws.amazon.com/nova-act/latest/userguide/tool-use.html",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "hipaa",
+      "url": "https://aws.amazon.com/compliance/hipaa-eligible-services-reference/",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "models": ["usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "interfaces",
+      "note": "Python SDK (pip install nova-act)"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "hipaa",
+      "note": "HIPAA-eligible AWS service under the AWS BAA"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "home"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "tools",
+      "note": "preview; remote MCP tools via client bridge"
+    },
+    "code-steps": {
+      "v": true,
+      "src": "docs",
+      "note": "workflows mix act() calls with Python code"
+    },
+    "deployment-options": {
+      "v": ["cloud", "library"],
+      "src": "interfaces",
+      "note": "AWS service + local Python SDK"
+    }
+  }
 }

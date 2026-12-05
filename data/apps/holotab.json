@@ -55,5 +55,35 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://hcompany.ai/holotab",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "pricing",
+      "url": "https://hcompany.ai/pricing",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "free Chrome extension, no signup"
+    },
+    "src": "pricing"
+  },
+  "specs": {
+    "browser-automation": {
+      "v": true,
+      "src": "product"
+    },
+    "deployment-options": {
+      "v": ["local"],
+      "src": "product",
+      "note": "Chrome extension; Holo models hosted by H"
+    }
+  }
 }

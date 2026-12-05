@@ -52,5 +52,48 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.browse.ai/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "home",
+      "url": "https://www.browse.ai/",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free forever: 50 credits/month"
+    },
+    "startingPrice": {
+      "amount": 19,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Personal, $228 billed annually (monthly-billed price not shown in static page)"
+    },
+    "models": ["credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "REST API, webhooks and bulk runs on every plan"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "home",
+      "note": "Robots click, paginate and fill forms on any site"
+    }
+  }
 }

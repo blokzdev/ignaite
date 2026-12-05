@@ -65,5 +65,76 @@
       "id": "app-deployment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.notte.cc/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "home",
+      "url": "https://www.notte.cc",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.notte.cc/mcp-server.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.notte.cc/index.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "act",
+      "url": "https://docs.notte.cc/features/sessions/act.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "$10 one-time credits, 5 concurrent browsers"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Developer"
+    },
+    "models": ["flat", "credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "mcp"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "hosted at api.notte.cc/mcp"
+    },
+    "deployment-options": {
+      "v": ["cloud", "library"],
+      "src": "act",
+      "note": "cloud sessions + local sessions via Python SDK"
+    },
+    "byok": {
+      "v": true,
+      "src": "pricing",
+      "note": "Startup plan and above"
+    }
+  }
 }

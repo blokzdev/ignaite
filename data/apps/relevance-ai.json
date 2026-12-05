@@ -75,5 +75,71 @@
       "id": "outbound-prospecting",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://relevanceai.com/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "mcp",
+      "url": "https://relevanceai.com/docs/integrations/mcp/mcp-server.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "python",
+      "url": "https://relevanceai.com/docs/build/tools/tool-steps/python-code/code-python.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "airtop",
+      "url": "https://relevanceai.com/docs/build/tools/tool-steps/airtop-browser-automation/page-interaction.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "api",
+      "url": "https://relevanceai.com/docs/get-started/core-concepts/api-integration.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Relevance API key + SDK"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "integrations": {
+      "v": 2000,
+      "src": "pricing"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "airtop",
+      "note": "via Airtop integration tool steps"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "hosted at mcp.relevanceai.com"
+    },
+    "code-steps": {
+      "v": true,
+      "src": "python",
+      "note": "Python tool step"
+    }
+  }
 }

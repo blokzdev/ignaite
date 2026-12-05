@@ -88,5 +88,95 @@
       "id": "document-parsing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.workato.com/pricing",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "compliance",
+      "url": "https://docs.workato.com/security/security-compliance.html",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "legal",
+      "url": "https://www.workato.com/legal",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.workato.com/en/workato-api.html",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "deploy",
+      "url": "https://www.workato.com/press/private-workato-aws-private-cloud",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "python",
+      "url": "https://docs.workato.com/en/connectors/python.html",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "process",
+      "url": "https://docs.workato.com/en/process-automation.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Developer API"
+    },
+    "sso": {
+      "v": "all-plans",
+      "src": "pricing",
+      "note": "SAML SSO included from Standard edition (all editions quote-only)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "compliance"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "compliance"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "legal"
+    },
+    "integrations": {
+      "v": 1200,
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "pricing",
+      "note": "pre-built and custom MCP servers (Business MCP edition and up)"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc"],
+      "src": "deploy",
+      "note": "multi-tenant, Virtual Private Workato, Private Workato in customer AWS"
+    },
+    "code-steps": {
+      "v": true,
+      "src": "python",
+      "note": "Python and JavaScript snippet connectors"
+    },
+    "build-interface": {
+      "v": ["visual"],
+      "src": "process",
+      "note": "no-code/low-code recipe editor"
+    }
+  }
 }

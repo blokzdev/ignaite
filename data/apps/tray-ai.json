@@ -60,5 +60,105 @@
       "id": "mcp-gateway",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://tray.ai/pricing/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "trust",
+      "url": "https://tray.ai/trust/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "docs",
+      "url": "https://tray.ai/documentation",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "api",
+      "url": "https://tray.ai/documentation/developer/getting-started/introduction.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "gateway",
+      "url": "https://tray.ai/documentation/platform/artificial-intelligence/agent-gateway/overview.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "headless-mcp",
+      "url": "https://tray.ai/documentation/platform/tray-headless/tray-headless-mcp.md",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "script",
+      "url": "https://tray.ai/documentation/connectors/core/script.md",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 500,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Tray Pro ($100 of usage included monthly)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Auths, Connectors and Users (GraphQL) APIs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "from Tray Team (sales-bought, from $2,000/mo); not on Pro"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "trust"
+    },
+    "integrations": {
+      "v": 700,
+      "src": "docs",
+      "note": "docs: 700+ pre-built connectors (marketing says 12,000+ services)"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "headless-mcp",
+      "note": "Tray Headless MCP + Agent Gateway MCP servers"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "pricing",
+      "note": "on-prem agents only bridge connectivity"
+    },
+    "code-steps": {
+      "v": true,
+      "src": "script",
+      "note": "Script connector (JavaScript ES6)"
+    },
+    "mcp-role": {
+      "v": ["server", "gateway"],
+      "src": "gateway"
+    },
+    "mcp-transports": {
+      "v": ["streamable-http"],
+      "src": "headless-mcp"
+    },
+    "mcp-oauth": {
+      "v": true,
+      "src": "headless-mcp"
+    }
+  }
 }
