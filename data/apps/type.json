@@ -51,5 +51,44 @@
       "id": "text-editing",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://type.ai/pricing",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "faqs",
+      "url": "https://blog.type.ai/faqs",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: limited one-time credits that never expire"
+    },
+    "startingPrice": {
+      "amount": 12,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Basic ($6/mo billed annually)"
+    },
+    "models": ["flat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "brand-kit": {
+      "v": true,
+      "src": "faqs",
+      "note": "Custom Styles generated from your writing samples or instructions"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "pricing",
+      "note": "Official FAQ on pricing/home pages"
+    }
+  }
 }

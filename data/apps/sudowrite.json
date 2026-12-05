@@ -56,5 +56,50 @@
       "id": "text-to-image",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "plans",
+      "url": "https://docs.sudowrite.com/plans--account/wBnmhtSyMcWtk2BLzifGkz/what-plans-are-available/mwfVvj2rGcKYs1BQy4Pdcb",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "pricing",
+      "url": "https://www.sudowrite.com/pricing",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "style",
+      "url": "https://docs.sudowrite.com/using-sudowrite/1ow1qkGqof9rtcyGnrWUBS/style/4gqKgVVjdN6XTKo71HChqV",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 19,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Hobby & Student ($10/mo paid annually)"
+    },
+    "models": ["flat", "credits"],
+    "src": "plans"
+  },
+  "specs": {
+    "languages": {
+      "v": 30,
+      "src": "pricing",
+      "note": "'Speaks 30+ languages'; no per-account language setting"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "style",
+      "note": "Story Bible Style box, filled manually or via Match My Style"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "pricing",
+      "note": "Official FAQ on the pricing page"
+    }
+  }
 }

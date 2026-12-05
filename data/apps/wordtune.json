@@ -57,5 +57,50 @@
       "id": "translation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.wordtune.com/plans",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "faq",
+      "url": "https://www.wordtune.com/faq",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "home",
+      "url": "https://www.wordtune.com/",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Basic: 10 rewrites/day, 3 summaries/month"
+    },
+    "startingPrice": {
+      "amount": 13.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Advanced list price (promo $9.79; $6.99/mo billed annually)"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "trialDays": 3,
+    "src": "pricing"
+  },
+  "specs": {
+    "works-inside": {
+      "v": ["browser-extension", "google-docs"],
+      "src": "faq",
+      "note": "Chrome/Edge extension; Spices feature only in Google Docs"
+    },
+    "languages": {
+      "v": 1,
+      "src": "home",
+      "note": "Writes only in English; translates 10 languages into English"
+    }
+  }
 }

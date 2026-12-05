@@ -59,5 +59,90 @@
   ],
   "accentColor": "#15C39A",
   "featured": false,
-  "featuredAt": "2026-09-07"
+  "featuredAt": "2026-09-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.grammarly.com/plans",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "pro",
+      "url": "https://www.grammarly.com/pro",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "docs",
+      "url": "https://developer.grammarly.com/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "office",
+      "url": "https://www.grammarly.com/microsoft-office",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "languages",
+      "url": "https://www.grammarly.com/languages",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "training",
+      "url": "https://support.grammarly.com/hc/en-us/articles/25555503115277-Product-Improvement-and-Training-Control",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: spelling/grammar, tone detection, 100 AI prompts/month"
+    },
+    "startingPrice": {
+      "amount": 30,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro; $12/member/month billed annually"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "src": "pro"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Enterprise REST APIs (analytics, writing score, AI/plagiarism detection)"
+    },
+    "works-inside": {
+      "v": [
+        "browser-extension",
+        "desktop-overlay",
+        "word",
+        "outlook",
+        "powerpoint",
+        "ms-teams",
+        "slack",
+        "gmail",
+        "google-docs",
+        "linkedin"
+      ],
+      "src": "office",
+      "note": "Via browser extension, desktop app and Office integration"
+    },
+    "originality-check": {
+      "v": ["plagiarism", "ai-detection"],
+      "src": "pricing",
+      "note": "Pro plan"
+    },
+    "languages": {
+      "v": 24,
+      "src": "languages",
+      "note": "24 named languages incl. English (5 + 18 additional + English)"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "training",
+      "note": "On by default for individual users; toggle to opt out"
+    }
+  }
 }

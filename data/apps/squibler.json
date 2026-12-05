@@ -51,5 +51,39 @@
       "id": "text-to-image",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.squibler.io/pricing/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "settings",
+      "url": "https://www.squibler.io/knowledge-center/tutorials/ai-chat-and-ai-tools/ai-chat-settings/",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 500 AI credits/month"
+    },
+    "startingPrice": {
+      "amount": 29.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Plus ($15.83/mo billed annually)"
+    },
+    "models": ["flat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "brand-kit": {
+      "v": true,
+      "src": "settings",
+      "note": "AI Chat Settings: saved style/genre instructions the AI follows"
+    }
+  }
 }

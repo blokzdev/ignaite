@@ -58,5 +58,69 @@
       "id": "image-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://docs.novelai.net/en/subscription/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "privacy",
+      "url": "https://novelai.net/privacy",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "text-models",
+      "url": "https://docs.novelai.net/en/text/models/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "modules",
+      "url": "https://docs.novelai.net/en/text/modules/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "vibe",
+      "url": "https://docs.novelai.net/en/image/vibetransfer/",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": false,
+      "note": "Paper is a one-time free trial (50 text / 30 image generations), not a plan"
+    },
+    "startingPrice": {
+      "amount": 10,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Tablet"
+    },
+    "models": ["flat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy",
+      "note": "Prompts processed only to produce output, not kept; stories E2E-encrypted"
+    },
+    "models": {
+      "v": ["NovelAI Diffusion", "GLM", "Llama", "Kayra"],
+      "src": "text-models",
+      "note": "Xialong = GLM-4.6 finetune; Erato = Llama 3 70B finetune"
+    },
+    "custom-training": {
+      "v": "none",
+      "src": "modules",
+      "note": "Custom text Module training discontinued; no custom image modules"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image"],
+      "src": "vibe",
+      "note": "Image2Image, Vibe Transfer (up to 16 vibes), Precise Reference"
+    }
+  }
 }

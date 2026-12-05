@@ -70,5 +70,60 @@
       "id": "text-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://koala.sh/pricing",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://koala.sh/pages/api-docs",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "mcp",
+      "url": "https://koala.sh/mcp",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "brand-dna",
+      "url": "https://koala.sh/brand-dna",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 25,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter; $20/mo billed annually ($240/yr)"
+    },
+    "models": ["flat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "REST API on all paid plans"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "brand-dna",
+      "note": "Brand DNA knowledge base (services, voice) fed into every article"
+    },
+    "ai-engines-tracked": {
+      "v": ["google-ai-overviews"],
+      "src": "mcp",
+      "note": "Checks Google AI Overview citations of your site (MCP tools)"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "pricing",
+      "note": "Koala AI MCP included with every paid plan"
+    }
+  }
 }

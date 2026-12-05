@@ -12,9 +12,19 @@
   "insight": "Began in 2003 as Daniel Naber's diploma thesis; US-based Learneo, parent of QuillBot, acquired it in April 2023.",
   "tags": ["grammar", "proofreading", "multilingual", "style-guide"],
   "links": [
-    { "kind": "website", "url": "https://languagetool.org", "primary": true },
-    { "kind": "pricing", "url": "https://languagetool.org/premium" },
-    { "kind": "github", "url": "https://github.com/languagetool-org/languagetool" }
+    {
+      "kind": "website",
+      "url": "https://languagetool.org",
+      "primary": true
+    },
+    {
+      "kind": "pricing",
+      "url": "https://languagetool.org/premium"
+    },
+    {
+      "kind": "github",
+      "url": "https://github.com/languagetool-org/languagetool"
+    }
   ],
   "addedAt": "2026-12-01",
   "addedSeq": 1042,
@@ -34,7 +44,12 @@
   ],
   "bestFor": ["Multilingual writers", "Privacy-conscious teams", "Non-native speakers"],
   "alternatives": ["grammarly", "prowritingaid", "quillbot", "wordtune"],
-  "capabilities": [{ "id": "text-editing", "level": "primary" }],
+  "capabilities": [
+    {
+      "id": "text-editing",
+      "level": "primary"
+    }
+  ],
   "references": [
     {
       "title": "Learneo adds LanguageTool to its stable of AI-powered writing tools",
@@ -43,5 +58,66 @@
       "kind": "analysis"
     }
   ],
-  "accentColor": "#45A8FC"
+  "accentColor": "#45A8FC",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://languagetool.org/premium",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "api",
+      "url": "https://languagetool.org/proofreading-api",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "privacy",
+      "url": "https://languagetool.org/legal/privacy",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "mac",
+      "url": "https://languagetool.org/mac-desktop",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Basic (2,000 characters per text field, 3 AI rephrasings/day)"
+    },
+    "models": ["flat", "seat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Proofreading HTTP API (paid tiers by daily calls)"
+    },
+    "works-inside": {
+      "v": [
+        "word",
+        "outlook",
+        "gmail",
+        "google-docs",
+        "slack",
+        "ms-teams",
+        "browser-extension",
+        "desktop-overlay"
+      ],
+      "src": "mac",
+      "note": "Outlook via Windows desktop app; Slack/Teams via macOS app"
+    },
+    "languages": {
+      "v": 30,
+      "src": "pricing",
+      "note": "30+ languages"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy",
+      "note": "Learneo policy: no LanguageTool user inputs used for training"
+    }
+  }
 }

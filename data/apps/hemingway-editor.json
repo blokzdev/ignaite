@@ -11,8 +11,15 @@
   "insight": "Launched as a free web app in 2013 by brothers Adam and Ben Long, a New York copywriter and a North Carolina marketer.",
   "tags": ["readability", "editing", "clarity", "proofreading"],
   "links": [
-    { "kind": "website", "url": "https://hemingwayapp.com", "primary": true },
-    { "kind": "pricing", "url": "https://hemingwayapp.com/hemingway-editor-plus" }
+    {
+      "kind": "website",
+      "url": "https://hemingwayapp.com",
+      "primary": true
+    },
+    {
+      "kind": "pricing",
+      "url": "https://hemingwayapp.com/hemingway-editor-plus"
+    }
   ],
   "addedAt": "2026-12-01",
   "addedSeq": 1043,
@@ -32,7 +39,12 @@
   ],
   "bestFor": ["Bloggers", "Business writers", "Journalists"],
   "alternatives": ["grammarly", "prowritingaid", "wordtune", "languagetool"],
-  "capabilities": [{ "id": "text-editing", "level": "primary" }],
+  "capabilities": [
+    {
+      "id": "text-editing",
+      "level": "primary"
+    }
+  ],
   "references": [
     {
       "title": "Hemingway App Review: Read This Before Using It!",
@@ -41,5 +53,39 @@
       "kind": "review"
     }
   ],
-  "accentColor": "#E1B34A"
+  "accentColor": "#E1B34A",
+  "sources": [
+    {
+      "id": "billing",
+      "url": "https://hemingwayapp.com/help/support-articles/billing-faqs",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "privacy",
+      "url": "https://hemingwayapp.com/legal/privacy-policy",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free web editor: readability scoring + issue highlighting (no AI fixes)"
+    },
+    "startingPrice": {
+      "amount": 10,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Editor Plus Individual 5K; $8.33/mo billed annually ($100/yr)"
+    },
+    "models": ["flat", "seat", "one-time", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "billing"
+  },
+  "specs": {
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy"
+    }
+  }
 }

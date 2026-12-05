@@ -64,5 +64,44 @@
       "id": "browser-automation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.hyperwriteai.com/pricing",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "personas",
+      "url": "https://www.hyperwriteai.com/blog/introducing-personas-teach-your-ai-to-write-just-like-you",
+      "asOf": "2026-12-04"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free account with limited monthly credits on basic AI"
+    },
+    "startingPrice": {
+      "amount": 19.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Premium; $16/mo billed annually ($192/yr)"
+    },
+    "models": ["flat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "works-inside": {
+      "v": ["browser-extension"],
+      "src": "pricing",
+      "note": "Chrome extension (TypeAheads + assistant on any website)"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "personas",
+      "note": "Custom Personas capture your writing style (3 on Premium)"
+    }
+  }
 }
