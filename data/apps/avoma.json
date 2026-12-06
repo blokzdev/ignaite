@@ -9,7 +9,7 @@
   "pricing": "paid",
   "deployment": "cloud",
   "vendor": "Avoma",
-  "platforms": ["web"],
+  "platforms": ["web", "ios", "android", "browser-extension"],
   "tags": ["meeting-notes", "conversation-intelligence", "sales", "transcription", "revenue"],
   "links": [
     {
@@ -24,7 +24,7 @@
   ],
   "addedAt": "2026-06-09",
   "addedSeq": 307,
-  "lastVerifiedAt": "2026-06-09",
+  "lastVerifiedAt": "2026-12-06",
   "edge": "Bundles notetaker, conversation intelligence, scheduler and forecasting in one tool at a fraction of Gong's per-seat cost.",
   "pros": [
     "All-in-one: notes, CI, scheduler, forecasting",
@@ -60,6 +60,14 @@
     {
       "id": "data-analysis",
       "level": "secondary"
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-06",
+      "kind": "fixed",
+      "summary": "Added native platforms — iOS, Android and a Chrome extension are listed on Avoma's site but were missing (previously web-only).",
+      "source": "https://www.avoma.com/pricing"
     }
   ],
   "sources": [

@@ -32,7 +32,7 @@
   ],
   "addedAt": "2026-06-09",
   "addedSeq": 328,
-  "lastVerifiedAt": "2026-06-09",
+  "lastVerifiedAt": "2026-12-06",
   "edge": "One platform spans the whole LLM lifecycle — prompts to production tracing — fed by an open-source eval SDK rather than a closed black box.",
   "pros": [
     "50+ preset + custom evals",

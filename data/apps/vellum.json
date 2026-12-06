@@ -32,7 +32,8 @@
   ],
   "addedAt": "2026-06-08",
   "addedSeq": 232,
-  "lastVerifiedAt": "2026-06-08",
+  "status": "archived",
+  "lastVerifiedAt": "2026-12-06",
   "edge": "Passes model token costs straight through at cost, so the platform fee is unbundled from usage — unlike marked-up LLMOps tools.",
   "pros": [
     "Visual builder plus Python SDK",
@@ -73,6 +74,15 @@
     {
       "id": "rag-pipeline",
       "level": "secondary"
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-06",
+      "kind": "archived",
+      "summary": "Archived — the LLMOps/eval platform was discontinued; vellum.ai pivoted to a personal AI assistant that is itself now shutting down (hosted data deleted 2026-12-13).",
+      "asOf": "2026-11-07",
+      "source": "https://www.vellum.ai/vellum-assistant-platform-shutdown"
     }
   ]
 }
