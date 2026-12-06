@@ -16,15 +16,11 @@
       "kind": "website",
       "url": "https://www.adcreative.ai",
       "primary": true
-    },
-    {
-      "kind": "pricing",
-      "url": "https://www.adcreative.ai/pricing"
     }
   ],
   "addedAt": "2026-06-09",
   "addedSeq": 324,
-  "lastVerifiedAt": "2026-06-09",
+  "lastVerifiedAt": "2026-12-06",
   "edge": "Couples ad-creative generation with a Creative Scoring model that predicts performance before you spend.",
   "pros": [
     "Generates banners, copy, product shots, video",
@@ -58,6 +54,14 @@
     {
       "id": "image-upscaling",
       "level": "secondary"
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-06",
+      "kind": "fixed",
+      "summary": "Removed dead pricing link — /pricing returns 404; pricing is now a homepage anchor with no standalone page.",
+      "source": "https://www.adcreative.ai/pricing"
     }
   ]
 }

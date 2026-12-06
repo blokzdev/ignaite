@@ -19,15 +19,11 @@
       "kind": "website",
       "url": "https://www.beatoven.ai",
       "primary": true
-    },
-    {
-      "kind": "pricing",
-      "url": "https://www.beatoven.ai/pricing"
     }
   ],
   "addedAt": "2026-06-09",
   "addedSeq": 272,
-  "lastVerifiedAt": "2026-06-09",
+  "lastVerifiedAt": "2026-12-06",
   "edge": "Fairly Trained certified, tuned for adaptive instrumental background tracks — cleaner licensing than Suno or Soundraw.",
   "pros": [
     "Musicians compensated for training data",
@@ -58,6 +54,14 @@
     {
       "id": "sound-effects",
       "level": "primary"
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-06",
+      "kind": "fixed",
+      "summary": "Removed dead pricing link — /pricing returns 404; pricing is now in-app only with no standalone page.",
+      "source": "https://www.beatoven.ai/pricing"
     }
   ]
 }

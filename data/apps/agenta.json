@@ -32,7 +32,7 @@
   ],
   "addedAt": "2026-06-09",
   "addedSeq": 339,
-  "lastVerifiedAt": "2026-06-09",
+  "lastVerifiedAt": "2026-12-06",
   "edge": "Unifies prompt management, eval, and tracing in one self-hostable tool, keeping the whole loop on your own infra.",
   "pros": [
     "Self-hostable on your own infra",
