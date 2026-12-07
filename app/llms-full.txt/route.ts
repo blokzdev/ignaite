@@ -8,6 +8,7 @@ import { listRecipes } from "@/lib/recipes";
 import { recipeExecutionOrder } from "@/lib/tools/recipe-graph";
 import { APP_CATEGORIES } from "@/types/app";
 import { PRICING_LABEL } from "@/lib/tools/app-labels";
+import { pricingSentence } from "@/lib/specs/derive";
 
 // /llms-full.txt — the exhaustive LLM-facing index: one line per listing,
 // grouped by category in enum order. Build-generated from the Velite data
@@ -22,7 +23,10 @@ export function GET(): Response {
       .sort((a, b) => b.addedSeq - a.addedSeq)
       .map((a) => {
         const archived = (a.status ?? "active") === "archived" ? " [ARCHIVED]" : "";
-        return `- [${a.name}](${siteUrl}/apps/${a.slug})${archived} — ${a.tagline} (${PRICING_LABEL[a.pricing]})`;
+        // The dated, sourced pricing sentence (when the listing carries plans) —
+        // the same self-contained line the detail page renders, quotable as-is.
+        const priced = pricingSentence(a);
+        return `- [${a.name}](${siteUrl}/apps/${a.slug})${archived} — ${a.tagline} (${PRICING_LABEL[a.pricing]})${priced ? ` ${priced}` : ""}`;
       });
     if (entries.length === 0) return null;
     return `## ${CATEGORY_LABEL[category]}\n\n${entries.join("\n")}`;
@@ -95,6 +99,8 @@ ${recipeBlocks.join("\n\n")}`;
 ${apps.length} listings. Each links to a detail page carrying the full structured
 record: description, pricing, license signal, platforms, deployment, model support,
 task capabilities, pros/cons, alternatives, references, and a dated change history.
+Where a listing's pricing has been sourced from the vendor's own pricing page, its
+line ends with a dated pricing sentence ("As of <month>, …"); method: ${siteUrl}/methodology.
 
 ${sections.join("\n\n")}
 
