@@ -5,6 +5,7 @@ import { CATEGORY_LABEL } from "@/lib/tools/category-labels";
 import { capabilityList } from "@/lib/tools/capability-stats";
 import { recentApps } from "@/lib/tools/filter-apps";
 import { listRecipes } from "@/lib/recipes";
+import { pricingSentence } from "@/lib/specs/derive";
 
 // /feed.json — JSON Feed 1.1 (jsonfeed.org) of the 50 newest active listings,
 // in accession (addedSeq) order: the subscribe surface for the weekly
@@ -22,7 +23,13 @@ export function GET(): Response {
       id: url,
       url,
       title: a.name,
-      content_text: a.insight ? `${a.tagline} Worth knowing: ${a.insight}` : a.tagline,
+      content_text: [
+        a.tagline,
+        a.insight ? `Worth knowing: ${a.insight}` : null,
+        pricingSentence(a), // dated + sourced, when the listing carries plans
+      ]
+        .filter(Boolean)
+        .join(" "),
       tags: [CATEGORY_LABEL[a.category], ...(a.tags ?? [])],
       // JSON Feed wants RFC 3339; addedAt is day-granular — skip when absent
       // rather than fabricate.
