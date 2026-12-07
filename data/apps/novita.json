@@ -69,5 +69,80 @@
       "id": "code-execution",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://novita.ai/pricing.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.novita.ai/llms.txt",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dedicated",
+      "url": "https://docs.novita.ai/guides/llm-dedicated-endpoint.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "gpus",
+      "url": "https://novita.ai/gpus.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sdk",
+      "url": "https://docs.novita.ai/guides/sandbox-installation.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://raw.githubusercontent.com/novitalabs/novita-mcp-server/main/README.md",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "REST API for models, GPU instances, serverless GPUs"
+    },
+    "pricing-units": {
+      "v": ["token", "request", "page", "item", "compute-time"],
+      "src": "pricing",
+      "note": "Per-Mt tokens; search per request/page/item; dedicated endpoints per GPU-second"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "docs"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "dedicated",
+      "note": "Any Hugging Face model incl. private/fine-tuned; also custom Docker images"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "gpus"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "sdk",
+      "note": "novita-sandbox SDK (Python, JS/TS)"
+    },
+    "billing-increment": {
+      "v": "per-second",
+      "src": "dedicated"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Beta; GPU instance management only"
+    }
+  }
 }

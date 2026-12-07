@@ -74,5 +74,71 @@
       "id": "model-fine-tuning",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.coreweave.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dedinf",
+      "url": "https://www.coreweave.com/products/coreweave-forge/dedicated-inference",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "serverless",
+      "url": "https://www.coreweave.com/products/coreweave-forge/serverless-inference",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "trust",
+      "url": "https://trust.coreweave.com/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dpa",
+      "url": "https://docs.coreweave.com/policies/terms-of-service/data-processing-agreement",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "serverless"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "pricing-units": {
+      "v": ["compute-time", "token", "gb"],
+      "src": "pricing"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "dedinf"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "dedinf"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant"],
+      "src": "dedinf"
+    },
+    "gpu-types": {
+      "v": ["b300", "b200", "rtx-pro-6000", "h200", "h100", "l40s", "a100"],
+      "src": "pricing",
+      "note": "GH200 mapped to H100 (Grace pairing)"
+    }
+  }
 }

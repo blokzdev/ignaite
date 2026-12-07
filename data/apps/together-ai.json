@@ -74,5 +74,90 @@
       "id": "gpu-compute",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.together.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.together.ai/llms.txt",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "billing",
+      "url": "https://docs.together.ai/docs/billing-credits",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sso",
+      "url": "https://docs.together.ai/docs/sso",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "soc2",
+      "url": "https://www.together.ai/blog/soc-2-compliance",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "credits", "enterprise-quote"],
+    "src": "billing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "sso",
+      "note": "Scale and Enterprise accounts (contact sales)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "soc2"
+    },
+    "pricing-units": {
+      "v": ["token", "output", "compute-time", "gb"],
+      "src": "pricing"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "docs"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "docs"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant"],
+      "src": "pricing",
+      "note": "dedicated endpoints; VPC deployments via sales"
+    },
+    "gpu-types": {
+      "v": ["b300", "b200", "h200", "h100"],
+      "src": "pricing",
+      "note": "GB200/GB300 NVL72 map to b200/b300"
+    },
+    "tuning-methods": {
+      "v": ["lora", "full", "preference", "rl"],
+      "src": "pricing"
+    },
+    "models": {
+      "v": ["Qwen", "DeepSeek", "Gemma", "Llama", "Mistral", "Kimi", "GPT", "GLM"],
+      "src": "pricing",
+      "note": "fine-tunable base model families (gpt-oss = GPT, Mixtral = Mistral)"
+    },
+    "weights-export": {
+      "v": true,
+      "src": "docs"
+    },
+    "hosted-inference": {
+      "v": true,
+      "src": "docs"
+    }
+  }
 }

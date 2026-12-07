@@ -69,5 +69,97 @@
       "id": "speech-to-text",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://fireworks.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-openai",
+      "url": "https://docs.fireworks.ai/tools-sdks/openai-compatibility",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-sso",
+      "url": "https://docs.fireworks.ai/accounts/sso",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-upload",
+      "url": "https://docs.fireworks.ai/models/uploading-custom-models",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-training",
+      "url": "https://docs.fireworks.ai/fine-tuning/training-api/introduction",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-loras",
+      "url": "https://docs.fireworks.ai/fine-tuning/deploying-loras",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs-openai"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "docs-sso"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing"
+    },
+    "pricing-units": {
+      "v": ["token", "compute-time"],
+      "src": "pricing"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "docs-openai"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "docs-upload"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc"],
+      "src": "pricing",
+      "note": "Sovereign (BYOC) is private preview for Enterprise"
+    },
+    "gpu-types": {
+      "v": ["b300", "b200", "h200", "h100"],
+      "src": "pricing"
+    },
+    "tuning-methods": {
+      "v": ["full", "lora", "preference", "rl"],
+      "src": "docs-training"
+    },
+    "models": {
+      "v": ["Kimi", "Qwen", "GLM", "Nemotron", "DeepSeek", "MiniMax", "GPT"],
+      "src": "pricing",
+      "note": "families named on pricing; catalog is larger"
+    },
+    "weights-export": {
+      "v": true,
+      "src": "docs-loras"
+    },
+    "hosted-inference": {
+      "v": true,
+      "src": "pricing"
+    }
+  }
 }

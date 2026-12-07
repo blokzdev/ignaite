@@ -75,5 +75,82 @@
       "id": "speech-to-text",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://cohere.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "deploy",
+      "url": "https://cohere.com/deployment-options",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-compat",
+      "url": "https://docs.cohere.com/v2/docs/compatibility-api",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "trust",
+      "url": "https://trustcenter.cohere.com/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dpa",
+      "url": "https://cohere.com/dpa",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-vault-api",
+      "url": "https://docs.cohere.com/v2/docs/model-vault/standard/api-access",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Trial API key: free, rate-limited, not for production/commercial use"
+    },
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs-vault-api"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "trust",
+      "note": "BAA case-by-case, for custom model development engagements"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "pricing-units": {
+      "v": ["token", "request", "compute-time"],
+      "src": "pricing",
+      "note": "Rerank billed per search; Model Vault per GPU-hour"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "docs-compat"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "self-host"],
+      "src": "deploy"
+    },
+    "gpu-types": {
+      "v": ["b200", "h200", "h100", "a100", "l4", "amd-instinct"],
+      "src": "pricing",
+      "note": "Model Vault dedicated GPUs"
+    }
+  }
 }

@@ -62,5 +62,63 @@
       "id": "model-fine-tuning",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.crusoe.ai/cloud/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-serverless",
+      "url": "https://docs.crusoe.ai/serverless-inference",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-ssd",
+      "url": "https://docs.crusoe.ai/self-serve-deployments/overview",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "soc2",
+      "url": "https://www.crusoe.ai/resources/blog/crusoe-cloud-achieves-soc-2-type-ii",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs-serverless"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "soc2"
+    },
+    "pricing-units": {
+      "v": ["compute-time", "token", "gb"],
+      "src": "pricing"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "docs-serverless"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "pricing",
+      "note": "Tailored Deployments; self-serve takes LoRA adapters"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant"],
+      "src": "docs-ssd"
+    },
+    "gpu-types": {
+      "v": ["b300", "b200", "h200", "h100", "a100", "l40s", "amd-instinct"],
+      "src": "pricing",
+      "note": "also NVIDIA Vera Rubin NVL72 (no option yet)"
+    }
+  }
 }

@@ -65,5 +65,59 @@
       "id": "llm-observability",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.litellm.ai/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://docs.litellm.ai/docs/enterprise",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "enterprise-site",
+      "url": "https://www.litellm.ai/enterprise",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "compliance",
+      "url": "https://docs.litellm.ai/docs/enterprise/compliance",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "MIT-licensed open-source gateway, free to self-host"
+    },
+    "models": ["enterprise-quote"],
+    "trialDays": 30,
+    "src": "enterprise"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "home"
+    },
+    "sso": {
+      "v": "all-plans",
+      "src": "enterprise",
+      "note": "free for up to 5 users; Enterprise licence beyond that"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "compliance"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "home"
+    },
+    "deployment-options": {
+      "v": ["self-host", "air-gapped", "library"],
+      "src": "enterprise-site"
+    }
+  }
 }

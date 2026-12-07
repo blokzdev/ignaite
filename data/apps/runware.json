@@ -74,5 +74,52 @@
       "id": "image-upscaling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://runware.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://runware.ai/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "home"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "pricing-units": {
+      "v": ["output", "token", "request", "compute-time"],
+      "src": "pricing"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "home"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant"],
+      "src": "home",
+      "note": "single-tenant = dedicated bare-metal cluster on Sonic Pods"
+    },
+    "gpu-types": {
+      "v": ["b300", "b200", "h200", "h100", "a100", "l40s", "rtx-pro-6000"],
+      "src": "pricing"
+    }
+  }
 }

@@ -73,5 +73,71 @@
       "id": "gpu-compute",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://fal.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "inference",
+      "url": "https://fal.ai/inference",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dpa",
+      "url": "https://fal.ai/legal/data-processing-addendum",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-llms",
+      "url": "https://fal.ai/docs/llms.txt",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-serverless",
+      "url": "https://fal.ai/docs/documentation/serverless/index",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs-llms"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "inference"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "inference"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "pricing-units": {
+      "v": ["compute-time", "output", "token"],
+      "src": "pricing",
+      "note": "output = per image/MP, video second, 1k characters"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "docs-serverless"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant"],
+      "src": "inference"
+    },
+    "gpu-types": {
+      "v": ["b300", "b200", "h200", "h100", "rtx-pro-6000", "l40s", "a100"],
+      "src": "pricing"
+    }
+  }
 }

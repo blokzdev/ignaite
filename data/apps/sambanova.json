@@ -56,5 +56,72 @@
       "id": "multi-model-access",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://cloud.sambanova.ai/plans/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "plans",
+      "url": "https://cloud.sambanova.ai/plans",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "cloud",
+      "url": "https://sambanova.ai/products/sambacloud",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://sambanova.ai/solutions/ai-natives-enterprises",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "publicsector",
+      "url": "https://sambanova.ai/solutions/us-public-sector",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "openai",
+      "url": "https://docs.sambanova.ai/docs/en/features/openai-compatibility",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "plans"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "openai"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "publicsector"
+    },
+    "pricing-units": {
+      "v": ["token"],
+      "src": "pricing"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "openai"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "enterprise",
+      "note": "own checkpoints (BYOC) on Enterprise / SambaStack"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "self-host", "air-gapped"],
+      "src": "publicsector"
+    },
+    "gpu-types": {
+      "v": ["rdu"],
+      "src": "cloud"
+    }
+  }
 }

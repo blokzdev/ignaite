@@ -67,5 +67,84 @@
       "id": "app-deployment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://tinfoil.sh/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://tinfoil.sh/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "faq",
+      "url": "https://tinfoil.sh/security-and-privacy-faq",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "containers",
+      "url": "https://tinfoil.sh/containers",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Tinfoil Chat"
+    },
+    "models": ["flat", "seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Business & Enterprise custom plans"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "faq"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "faq",
+      "note": "BAAs for Enterprise customers"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "home"
+    },
+    "pricing-units": {
+      "v": ["token", "request", "compute-time", "gb"],
+      "src": "pricing"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "home"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "containers",
+      "note": "any Docker image in a GPU enclave"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant"],
+      "src": "containers",
+      "note": "dedicated infrastructure add-on"
+    },
+    "gpu-types": {
+      "v": ["b300", "b200", "h200"],
+      "src": "pricing"
+    }
+  }
 }

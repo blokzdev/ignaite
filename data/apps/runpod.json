@@ -63,5 +63,94 @@
       "id": "app-deployment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.runpod.io/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://www.runpod.io/enterprise",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "compliance",
+      "url": "https://www.runpod.io/legal/compliance",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.runpod.io/api-reference-v2/overview",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "openai",
+      "url": "https://docs.runpod.io/serverless/vllm/openai-compatibility",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "enterprise",
+      "note": "SSO/SAML under Enterprise Organizations"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "compliance"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "enterprise",
+      "note": "BAAs available"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "enterprise"
+    },
+    "pricing-units": {
+      "v": ["compute-time", "gb", "token", "request", "output"],
+      "src": "pricing"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "openai",
+      "note": "vLLM serverless workers"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "enterprise"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc"],
+      "src": "pricing",
+      "note": "byoc = Hybrid Cloud (beta) on your own GPUs"
+    },
+    "gpu-types": {
+      "v": [
+        "b300",
+        "b200",
+        "h200",
+        "h100",
+        "a100",
+        "l40s",
+        "l4",
+        "rtx-pro-6000",
+        "rtx-5090",
+        "rtx-4090",
+        "other"
+      ],
+      "src": "pricing"
+    }
+  }
 }

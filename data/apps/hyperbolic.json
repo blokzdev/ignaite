@@ -61,5 +61,78 @@
       "id": "llm-gateway",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "plans",
+      "url": "https://www.hyperbolic.ai/docs/general/account-management",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "billing",
+      "url": "https://www.hyperbolic.ai/docs/general/billing-payments",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "inference",
+      "url": "https://www.hyperbolic.ai/inference",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "infdocs",
+      "url": "https://www.hyperbolic.ai/docs/inference/overview",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://www.hyperbolic.ai/docs/overview/overview",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://www.hyperbolic.ai/docs/general/security-compliance",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "plans"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "infdocs"
+    },
+    "soc2": {
+      "v": "type-1",
+      "src": "security",
+      "note": "Type II engagement underway"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "BAAs for qualified use cases; not HIPAA-certified"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security",
+      "note": "DPA on request"
+    },
+    "pricing-units": {
+      "v": ["token", "compute-time"],
+      "src": "billing"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "inference"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant"],
+      "src": "docs"
+    },
+    "gpu-types": {
+      "v": ["b300", "b200", "h200", "h100"],
+      "src": "docs"
+    }
+  }
 }

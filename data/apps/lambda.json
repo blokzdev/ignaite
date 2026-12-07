@@ -61,5 +61,79 @@
       "id": "gpu-compute",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://lambda.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "billing",
+      "url": "https://docs.lambda.com/public-cloud/billing/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://lambda.com/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "inference",
+      "url": "https://lambda.com/inference",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "trust",
+      "url": "https://lambda.com/trust",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sso",
+      "url": "https://docs.lambda.com/public-cloud/enabling-sso/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.lambda.com/api/cloud",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "billing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Lambda Cloud REST API (instances, clusters)"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "sso",
+      "note": "requires a 1-Click Cluster; set up via account manager"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "pricing-units": {
+      "v": ["compute-time", "gb"],
+      "src": "billing"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "inference",
+      "note": "serve your own models on GPU instances"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant"],
+      "src": "home"
+    },
+    "gpu-types": {
+      "v": ["b300", "b200", "h200", "h100", "a100", "other"],
+      "src": "pricing"
+    }
+  }
 }

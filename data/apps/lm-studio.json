@@ -61,5 +61,48 @@
       "id": "embeddings",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://lmstudio.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dev",
+      "url": "https://lmstudio.ai/docs/developer",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "openai",
+      "url": "https://lmstudio.ai/docs/developer/openai-compat",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://lmstudio.ai/enterprise",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: Bionic Agent + local models"
+    },
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "dev"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "openai"
+    },
+    "deployment-options": {
+      "v": ["local", "cloud", "self-host"],
+      "src": "enterprise"
+    }
+  }
 }

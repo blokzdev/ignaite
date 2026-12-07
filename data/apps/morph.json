@@ -55,5 +55,27 @@
       "id": "model-inference",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://docs.morphllm.com/llms.txt",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "docs"
+    },
+    "pricing-units": {
+      "v": ["token", "request"],
+      "src": "docs",
+      "note": "From docs list prices; www pricing page blocked (bot checkpoint)"
+    }
+  }
 }

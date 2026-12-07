@@ -80,5 +80,90 @@
       "id": "app-deployment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.baseten.co/pricing/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://www.baseten.co/security/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-overview",
+      "url": "https://docs.baseten.co/overview",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-modelapis",
+      "url": "https://docs.baseten.co/development/model-apis/overview",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-sso",
+      "url": "https://docs.baseten.co/organization/sso-and-scim",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.baseten.co/dpa/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-custom",
+      "url": "https://docs.baseten.co/development/model/custom-server",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs-overview"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "docs-sso"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "pricing-units": {
+      "v": ["token", "compute-time", "gb"],
+      "src": "pricing",
+      "note": "GiB/month for sandbox snapshots, volumes, images"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "docs-modelapis"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "docs-custom"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc"],
+      "src": "security"
+    },
+    "gpu-types": {
+      "v": ["b200", "h100", "a100", "l4", "other"],
+      "src": "pricing",
+      "note": "other = T4, A10G"
+    }
+  }
 }
