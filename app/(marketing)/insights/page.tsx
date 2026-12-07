@@ -5,7 +5,8 @@ import { GlowOrb } from "@/components/effects/glow-orb";
 import { JsonLd } from "@/components/seo/json-ld";
 import { BarChart } from "@/components/insights/bar-chart";
 import { buildMetadata, siteUrl } from "@/lib/seo";
-import { directoryStats } from "@/lib/stats";
+import { monthYear } from "@/lib/specs/derive";
+import { directoryStats, PRICE_INDEX_MIN_PRICED } from "@/lib/stats";
 
 // /insights — a build-time data-viz layer over Ignaite's own corpus. Pure RSC,
 // hand-rolled SSG charts (no charting dep, 0 B route JS). Regenerated every
@@ -77,8 +78,14 @@ const capabilityCoverageNote = (enriched: number, total: number): string =>
     (enriched / total) * 100,
   )}%) — the rest carry none yet, never assumed.`;
 
+const usd = (n: number): string =>
+  `$${Number.isInteger(n) ? n.toLocaleString("en-US") : n.toFixed(2)}`;
+const pct = (yes: number, of: number): string => (of ? `${Math.round((yes / of) * 100)}%` : "—");
+
 export default function InsightsPage() {
   const s = directoryStats();
+  const pi = s.pricingIndex;
+  const priceMonth = pi.asOf ? monthYear(pi.asOf) : null;
 
   return (
     <div className="relative overflow-clip px-6 pt-40 pb-32 sm:pt-44">
@@ -221,6 +228,89 @@ export default function InsightsPage() {
           </div>
         </section>
 
+        {pi.rows.length > 0 && priceMonth ? (
+          <section aria-labelledby="pricing-index" className="mt-12">
+            <h2
+              id="pricing-index"
+              className="text-display text-2xl tracking-[-0.02em] text-[var(--color-ink)] sm:text-3xl"
+            >
+              AI App Pricing Index ({priceMonth})
+            </h2>
+            <p className="mt-2 max-w-[68ch] text-sm leading-relaxed text-[var(--color-ink-soft)]">
+              As of {priceMonth}, the median starting price across{" "}
+              {pi.overall.priced.toLocaleString()} AI apps with a published self-serve USD price is{" "}
+              {usd(pi.overall.median)}/month. {pct(pi.overall.freeYes, pi.overall.freeRecorded)} of
+              the {pi.overall.freeRecorded.toLocaleString()} apps with sourced pricing and a known
+              free-plan status offer a permanent free plan.
+            </p>
+            <p className="mt-2 max-w-[68ch] text-sm leading-relaxed text-[var(--color-ink-dim)]">
+              Built only from sourced, dated vendor pricing pages. Comparable units only: a USD
+              per-seat or flat monthly price, with annual prices divided by 12. Usage-based,
+              quote-only and non-USD prices are left out, with no currency conversion. A category
+              appears once it has at least {PRICE_INDEX_MIN_PRICED} comparable prices.{" "}
+              <Link
+                href="/methodology"
+                className="rounded text-[var(--color-accent)] underline-offset-4 hover:underline focus-visible:ring-2 focus-visible:ring-[var(--color-accent-hot)] focus-visible:outline-none"
+              >
+                Methodology →
+              </Link>
+            </p>
+            <div className="mt-6 overflow-x-auto rounded-2xl ring-1 ring-white/[0.06] ring-inset">
+              <table className="w-full text-left text-sm">
+                <caption className="sr-only">
+                  Median starting price and free-plan share by category, {priceMonth}
+                </caption>
+                <thead className="bg-white/[0.03] font-mono text-[11px] tracking-[0.08em] text-[var(--color-ink-dim)] uppercase">
+                  <tr>
+                    <th scope="col" className="px-2 py-3 font-normal sm:px-4">
+                      Category
+                    </th>
+                    <th scope="col" className="px-2 py-3 text-right font-normal sm:px-4">
+                      <span className="sm:hidden">Median/mo</span>
+                      <span className="hidden sm:inline">Median starting price</span>
+                    </th>
+                    <th scope="col" className="px-2 py-3 text-right font-normal sm:px-4">
+                      <span className="sm:hidden">Priced</span>
+                      <span className="hidden sm:inline">Apps priced</span>
+                    </th>
+                    <th scope="col" className="px-2 py-3 text-right font-normal sm:px-4">
+                      Free plan
+                    </th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-white/[0.06]">
+                  {pi.rows.map((r) => (
+                    <tr key={r.category}>
+                      <th scope="row" className="px-2 py-3 font-normal sm:px-4">
+                        <Link
+                          href={r.href}
+                          className="rounded text-[var(--color-ink)] underline-offset-4 hover:underline focus-visible:ring-2 focus-visible:ring-[var(--color-accent-hot)] focus-visible:outline-none"
+                        >
+                          {r.label}
+                        </Link>
+                      </th>
+                      <td className="px-2 py-3 text-right font-mono text-[var(--color-ink)] sm:px-4">
+                        {usd(r.median)}
+                        <span className="hidden text-[var(--color-ink-dim)] sm:inline">/mo</span>
+                      </td>
+                      <td className="px-2 py-3 text-right font-mono text-[var(--color-ink-soft)] sm:px-4">
+                        {r.priced}
+                      </td>
+                      <td className="px-2 py-3 text-right font-mono text-[var(--color-ink-soft)] sm:px-4">
+                        {pct(r.freeYes, r.freeRecorded)}
+                        <span className="hidden text-[var(--color-ink-dim)] sm:inline">
+                          {" "}
+                          of {r.freeRecorded}
+                        </span>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        ) : null}
+
         <p className="mt-12 max-w-[68ch] text-sm leading-relaxed text-[var(--color-ink-dim)]">
           Every figure here is recomputed from the live directory on each deploy and researched
           &amp; kept current by Claude Code — no hand-maintained numbers, no estimates.{" "}
@@ -239,7 +329,7 @@ export default function InsightsPage() {
           "@type": "Dataset",
           name: "Ignaite AI-app directory insights",
           description:
-            "Aggregate statistics on the AI-app landscape — pricing, category, platform, license, and model-support distributions — derived from Ignaite's continuously-verified directory.",
+            "Aggregate statistics on the AI-app landscape — an AI app pricing index (median starting price and free-plan share by category, from sourced vendor pricing), pricing, category, platform, license, and model-support distributions — derived from Ignaite's continuously-verified directory.",
           url: `${siteUrl}/insights`,
           isAccessibleForFree: true,
           creator: { "@type": "Organization", name: "Ignaite", url: siteUrl },
@@ -251,6 +341,8 @@ export default function InsightsPage() {
             "pricing distribution",
             "open source AI",
             "AI directory statistics",
+            "AI app pricing index",
+            "AI tool prices",
           ],
         }}
       />
