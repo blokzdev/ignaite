@@ -150,6 +150,16 @@
       "v": true,
       "src": "voice-api",
       "note": "<break> tags, speed & stability, pauses/emphasis"
+    },
+    "export-formats": {
+      "v": ["mp3", "wav"],
+      "src": "pricing",
+      "note": "audio export; WAV on paid plans"
+    },
+    "noise-removal": {
+      "v": true,
+      "src": "pricing",
+      "note": "Magic Dust / AI Noise reduction"
     }
   }
 }

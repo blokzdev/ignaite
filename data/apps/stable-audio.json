@@ -60,5 +60,35 @@
       "id": "audio-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "plans",
+      "url": "https://kb.stability.ai/knowledge-base/stable-audio-subscription-plans-and-credit-system",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "api",
+      "url": "https://kb.stability.ai/knowledge-base/tips-for-using-the-audio-to-audio-api",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 12,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Creator"
+    },
+    "models": ["flat", "credits"],
+    "src": "plans"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Stability AI Platform API endpoints"
+    }
+  }
 }

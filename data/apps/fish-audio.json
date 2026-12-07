@@ -87,6 +87,16 @@
       "id": "home",
       "url": "https://fish.audio/",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "tts-docs",
+      "url": "https://docs.fish.audio/features/text-to-speech.md",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "stem-splitter",
+      "url": "https://fish.audio/stem-splitter/",
+      "asOf": "2026-12-06"
     }
   ],
   "plans": {
@@ -146,6 +156,20 @@
       "v": true,
       "src": "s2",
       "note": "inline [tag] prosody/emotion control"
+    },
+    "export-formats": {
+      "v": ["mp3", "wav"],
+      "src": "tts-docs",
+      "note": "API also outputs raw PCM and Opus"
+    },
+    "max-stems": {
+      "v": 9,
+      "src": "stem-splitter"
+    },
+    "noise-removal": {
+      "v": true,
+      "src": "stem-splitter",
+      "note": "Stem Splitter isolates speech from background noise"
     }
   }
 }

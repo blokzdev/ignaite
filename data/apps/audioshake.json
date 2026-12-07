@@ -54,5 +54,61 @@
       "id": "audio-cleanup",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://developer.audioshake.ai/billing",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "docs",
+      "url": "https://developer.audioshake.ai/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "formats",
+      "url": "https://developer.audioshake.ai/api-reference/formats",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "languages",
+      "url": "https://developer.audioshake.ai/api-reference/languages",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "models",
+      "url": "https://developer.audioshake.ai/models",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "models": ["credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "export-formats": {
+      "v": ["wav", "mp3", "flac", "aiff", "m4a", "mp4", "srt", "txt"],
+      "src": "formats",
+      "note": "AAC per marketing FAQ; mp4 = separated audio in original video"
+    },
+    "languages": {
+      "v": 57,
+      "src": "languages",
+      "note": "count of listed lyric transcription/alignment languages"
+    },
+    "noise-removal": {
+      "v": true,
+      "src": "models",
+      "note": "speech_denoise / speech_dereverb models"
+    },
+    "input-types": {
+      "v": ["audio", "video"],
+      "src": "formats"
+    }
+  }
 }

@@ -58,5 +58,40 @@
       "id": "note-taking",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.snipd.com/pricing",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "features",
+      "url": "https://www.snipd.com/all-features",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "unlimited listening; AI on 2 episodes/week"
+    },
+    "startingPrice": {
+      "amount": 6.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Premium (annual-billed rate; monthly-billed price not in server HTML)"
+    },
+    "models": ["flat"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "languages": {
+      "v": 26,
+      "src": "features",
+      "note": "AI features (transcripts etc.)"
+    }
+  }
 }

@@ -75,5 +75,33 @@
       "id": "summarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "api-docs",
+      "url": "https://dev.happyscribe.com/sections/general/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api-product",
+      "url": "https://dev.happyscribe.com/sections/product/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "export-formats": {
+      "v": ["txt", "docx", "pdf", "srt"],
+      "src": "api-product",
+      "note": "also VTT, STL, CSV/XLSX, JSON, HTML, Avid/Premiere/FCP/EDL"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet", "teams"],
+      "src": "api-product",
+      "note": "notetaker bot via Meetings API"
+    }
+  }
 }

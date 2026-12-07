@@ -57,5 +57,58 @@
       "id": "summarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://cleanvoice.ai/pricing/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "home",
+      "url": "https://cleanvoice.ai",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.cleanvoice.ai/docs/v2/rest/configuration",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "languages",
+      "url": "https://docs.cleanvoice.ai/docs/v2/python/languages",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 11,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Subscription, 10 hours processed audio/month"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "home"
+    },
+    "export-formats": {
+      "v": ["mp3", "wav", "flac", "m4a"],
+      "src": "docs",
+      "note": "audio export_format; also opus, aac"
+    },
+    "languages": {
+      "v": 99,
+      "src": "languages",
+      "note": "Whisper transcription; filler-word removal 20+"
+    },
+    "noise-removal": {
+      "v": true,
+      "src": "home"
+    }
+  }
 }

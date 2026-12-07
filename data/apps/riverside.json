@@ -71,5 +71,59 @@
       "id": "summarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://riverside.com/pricing",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.riverside.fm/quickstart.md",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "transcription",
+      "url": "https://riverside.com/transcription",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "magic-audio",
+      "url": "https://riverside.com/magic-audio",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 29,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Business API, select Business accounts"
+    },
+    "languages": {
+      "v": 100,
+      "src": "transcription"
+    },
+    "noise-removal": {
+      "v": true,
+      "src": "magic-audio",
+      "note": "Magic Audio"
+    },
+    "export-formats": {
+      "v": ["mp3", "srt", "txt"],
+      "src": "transcription"
+    }
+  }
 }

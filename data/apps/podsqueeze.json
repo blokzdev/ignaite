@@ -55,5 +55,59 @@
       "id": "audio-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://podsqueeze.com/pricing/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://podsqueeze.com/transcription-api/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://podsqueeze.com/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "noise",
+      "url": "https://podsqueeze.com/remove-background-noise-with-ai/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 30 minutes/month"
+    },
+    "startingPrice": {
+      "amount": 5.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Starter ($71.88 billed annually)"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Transcription API (REST)"
+    },
+    "export-formats": {
+      "v": ["txt", "srt"],
+      "src": "home",
+      "note": "transcript exports; API also JSON"
+    },
+    "noise-removal": {
+      "v": true,
+      "src": "noise",
+      "note": "AI background noise removal / Audio Enhancement"
+    }
+  }
 }

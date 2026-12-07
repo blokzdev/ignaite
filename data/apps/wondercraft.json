@@ -101,6 +101,11 @@
       "id": "help-voice-controls",
       "url": "https://support.wondercraft.ai/articles/8617705264-advanced-ai-voice-performance-controls",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "podcast",
+      "url": "https://www.wondercraft.ai/podcast",
+      "asOf": "2026-12-06"
     }
   ],
   "plans": {
@@ -146,6 +151,10 @@
       "v": true,
       "src": "help-voice-controls",
       "note": "Inline audio-tag prompts + Director Mode"
+    },
+    "export-formats": {
+      "v": ["wav"],
+      "src": "podcast"
     }
   }
 }

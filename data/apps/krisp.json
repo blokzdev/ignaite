@@ -87,6 +87,21 @@
       "id": "translation-api",
       "url": "https://krisp.ai/developers/voice-translation-api/",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "notetaker",
+      "url": "https://krisp.ai/ai-note-taker/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "integrations",
+      "url": "https://krisp.ai/integrations/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://krisp.ai/ai-note-taker/mcp/",
+      "asOf": "2026-12-07"
     }
   ],
   "plans": {
@@ -135,6 +150,35 @@
       "v": true,
       "src": "translation-api",
       "note": "WebSocket streaming Voice Translation API"
+    },
+    "noise-removal": {
+      "v": true,
+      "src": "notetaker",
+      "note": "Noise Cancellation"
+    },
+    "capture-method": {
+      "v": "both",
+      "src": "notetaker",
+      "note": "bot-free by default; optional Krisp Bot (Zoom/Meet/Teams)"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet", "teams", "webex", "any-app"],
+      "src": "notetaker",
+      "note": "also lists Slack"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "notetaker"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "29 tools"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "hubspot", "pipedrive", "affinity"],
+      "src": "integrations",
+      "note": "native; Business and Enterprise plans"
     }
   }
 }

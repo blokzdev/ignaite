@@ -64,5 +64,105 @@
       "id": "cited-answers",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.rev.com/pricing",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "security",
+      "url": "https://www.rev.com/security",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "baa",
+      "url": "https://www.rev.com/legal/business-associate-agreement",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "legal",
+      "url": "https://www.rev.com/legal",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "api",
+      "url": "https://www.rev.com/api",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "notetaker",
+      "url": "https://www.rev.com/services/ai-note-taker",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "zoom",
+      "url": "https://www.rev.com/integration/zoom",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "45 AI transcription minutes/month, English only"
+    },
+    "startingPrice": {
+      "amount": 29.99,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Essentials"
+    },
+    "models": ["seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "RESTful API for human transcription/captions; Rev AI STT API on rev.ai"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML 2.0 on enterprise (Unlimited) plan"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "baa",
+      "note": "BAA published; HIPAA on enterprise plan"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "legal"
+    },
+    "languages": {
+      "v": 37,
+      "src": "pricing",
+      "note": "\"37+ languages\" on Pro/Unlimited"
+    },
+    "export-formats": {
+      "v": ["docx", "pdf"],
+      "src": "pricing",
+      "note": "document editor export to Word or PDF"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet", "teams", "webex"],
+      "src": "notetaker"
+    },
+    "capture-method": {
+      "v": "bot",
+      "src": "zoom"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "pricing",
+      "note": "mobile app recording"
+    }
+  }
 }

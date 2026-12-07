@@ -76,5 +76,72 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-07-07"
+  "featuredAt": "2026-07-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.descript.com/pricing",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "api",
+      "url": "https://www.descript.com/api",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "video-export",
+      "url": "https://help.descript.com/export-and-share/video-gif.md",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 1 media hour/month, 100 one-time AI credits, 720p"
+    },
+    "startingPrice": {
+      "amount": 24,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Hobbyist ($16/mo billed annually)"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "export-formats": {
+      "v": ["mp4", "gif", "mp3", "wav", "m4a", "srt", "docx", "txt"],
+      "src": "video-export",
+      "note": "also .rtf/.md/.html transcripts"
+    },
+    "languages": {
+      "v": 25,
+      "src": "pricing",
+      "note": "transcription languages"
+    },
+    "noise-removal": {
+      "v": true,
+      "src": "pricing",
+      "note": "Studio Sound"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "pricing",
+      "note": "Creator and Business plans"
+    },
+    "free-watermark": {
+      "v": "yes",
+      "src": "video-export"
+    },
+    "input-types": {
+      "v": ["text", "image"],
+      "src": "pricing",
+      "note": "text-to-video; avatar from image upload"
+    }
+  }
 }

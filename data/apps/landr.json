@@ -63,5 +63,52 @@
       "id": "stem-separation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "terms",
+      "url": "https://www.landr.com/pricing-terms",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "mastering",
+      "url": "https://www.landr.com/online-audio-mastering",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "api",
+      "url": "https://www.landr.com/pro-audio-mastering-api",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "rehance",
+      "url": "https://www.landr.com/background-noise-remover",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "free account with restrictions"
+    },
+    "models": ["flat", "one-time", "usage"],
+    "src": "terms"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Mastering API, from $2.50/track via sales"
+    },
+    "export-formats": {
+      "v": ["mp3", "wav"],
+      "src": "mastering",
+      "note": "mastering output: MP3 320, WAV 16-bit, HD WAV 24-bit"
+    },
+    "noise-removal": {
+      "v": true,
+      "src": "rehance",
+      "note": "ReHance (LANDR Studio)"
+    }
+  }
 }

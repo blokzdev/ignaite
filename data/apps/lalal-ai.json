@@ -66,5 +66,72 @@
       "id": "voice-cloning",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.lalal.ai/pricing/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "api",
+      "url": "https://www.lalal.ai/api/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "stems",
+      "url": "https://www.lalal.ai/stem-splitter/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "cleaner",
+      "url": "https://www.lalal.ai/voice-cleaner/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "home",
+      "url": "https://www.lalal.ai/",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Starter: 10 minutes"
+    },
+    "startingPrice": {
+      "amount": 7.5,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Lite ($90 billed annually)"
+    },
+    "models": ["flat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "export-formats": {
+      "v": ["mp3", "wav", "flac", "m4a"],
+      "src": "stems",
+      "note": "also OGG; AAC mapped to m4a"
+    },
+    "noise-removal": {
+      "v": true,
+      "src": "cleaner",
+      "note": "Voice Cleaner"
+    },
+    "max-stems": {
+      "v": 9,
+      "src": "home",
+      "note": "one stem type per pass; 9 vocal/instrument stem types"
+    },
+    "input-types": {
+      "v": ["audio", "video"],
+      "src": "home"
+    }
+  }
 }

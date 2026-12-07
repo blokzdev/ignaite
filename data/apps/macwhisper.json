@@ -70,5 +70,37 @@
       "id": "speech-translation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.macwhisper.com/",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "MacWhisper Free"
+    },
+    "startingPrice": {
+      "amount": 64,
+      "currency": "EUR",
+      "per": "one-time",
+      "note": "MacWhisper Pro (lifetime license)"
+    },
+    "models": ["one-time"],
+    "src": "pricing"
+  },
+  "specs": {
+    "languages": {
+      "v": 100,
+      "src": "pricing"
+    },
+    "export-formats": {
+      "v": ["srt", "txt", "pdf", "docx"],
+      "src": "pricing",
+      "note": "also .md and .html"
+    }
+  }
 }
