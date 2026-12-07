@@ -89,6 +89,16 @@
       "id": "api",
       "url": "https://www.kits.ai/api",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "tools",
+      "url": "https://www.kits.ai/tools",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "stem-splitter",
+      "url": "https://www.kits.ai/tools/stem-splitter",
+      "asOf": "2026-12-07"
     }
   ],
   "plans": {
@@ -116,6 +126,31 @@
       "v": "professional",
       "src": "pricing",
       "note": "Professional voice cloning from the $10 Starter plan"
+    },
+    "noise-removal": {
+      "v": true,
+      "src": "tools",
+      "note": "Vocal Enhance"
+    },
+    "max-stems": {
+      "v": 4,
+      "src": "stem-splitter",
+      "note": "vocals, drums, bass, instruments"
+    },
+    "vocals": {
+      "v": true,
+      "src": "tools",
+      "note": "Vocal Generator from lyric input"
+    },
+    "voice-library": {
+      "v": 100,
+      "src": "tools",
+      "note": "100+ royalty-free artist voices"
+    },
+    "input-types": {
+      "v": ["text", "audio", "url"],
+      "src": "tools",
+      "note": "lyrics; audio conversion; YouTube link for vocal remover"
     }
   }
 }

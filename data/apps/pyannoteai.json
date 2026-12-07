@@ -121,6 +121,16 @@
       "v": true,
       "src": "pricing",
       "note": "Live-1 streaming diarization (speech input, not TTS)"
+    },
+    "languages": {
+      "v": 99,
+      "src": "pricing",
+      "note": "STT orchestration language coverage"
+    },
+    "latency-ms": {
+      "v": 300,
+      "src": "pricing",
+      "note": "streaming diarization latency (not TTS time-to-first-audio)"
     }
   }
 }

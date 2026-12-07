@@ -60,5 +60,39 @@
       "id": "audio-cleanup",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://www.gaudiolab.com/products/gaudio-studio",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "features",
+      "url": "https://www.gaudiolab.com/gaudio-studio",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "features",
+      "note": "Gaudio Lab developer REST API"
+    },
+    "max-stems": {
+      "v": 6,
+      "src": "product",
+      "note": "vocals, drums, bass, guitar, piano, other"
+    },
+    "noise-removal": {
+      "v": true,
+      "src": "features",
+      "note": "Noise Reduction"
+    },
+    "input-types": {
+      "v": ["audio", "video", "url"],
+      "src": "product",
+      "note": "URL = YouTube link"
+    }
+  }
 }

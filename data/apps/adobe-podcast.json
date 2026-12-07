@@ -56,5 +56,51 @@
       "id": "speech-to-text",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "guide",
+      "url": "https://podcast.adobe.com/en/guides/what-is-enhance-speech",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "home",
+      "url": "https://podcast.adobe.com/en",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "transcribe",
+      "url": "https://podcast.adobe.com/en/transcribe-audio-with-adobe-podcast",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "whatsnew",
+      "url": "https://podcast.adobe.com/en/guides/whats-new-in-adobe-podcast-march-2026",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Enhance Speech free with daily limits; Studio recording free"
+    },
+    "src": "guide"
+  },
+  "specs": {
+    "export-formats": {
+      "v": ["pdf", "txt", "docx"],
+      "src": "transcribe",
+      "note": "transcript downloads; audio/video download formats not stated"
+    },
+    "noise-removal": {
+      "v": true,
+      "src": "home",
+      "note": "Enhance Speech"
+    },
+    "max-stems": {
+      "v": 3,
+      "src": "whatsnew",
+      "note": "speech, background noise, music"
+    }
+  }
 }

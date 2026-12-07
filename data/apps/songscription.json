@@ -46,5 +46,33 @@
       "source": "TechCrunch",
       "kind": "analysis"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.songscription.ai/pricing",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "home",
+      "url": "https://www.songscription.ai/",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "first 30 seconds of each song"
+    },
+    "models": ["credits", "one-time", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "export-formats": {
+      "v": ["pdf", "midi"],
+      "src": "home",
+      "note": "also MusicXML and Guitar Pro (not options)"
+    }
+  }
 }

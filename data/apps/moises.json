@@ -61,5 +61,36 @@
       "id": "audio-mastering",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://moises.ai/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "stems",
+      "url": "https://moises.ai/features/stem-separation/",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "limited uploads per month"
+    },
+    "src": "home"
+  },
+  "specs": {
+    "export-formats": {
+      "v": ["mp3", "wav", "flac", "m4a"],
+      "src": "stems",
+      "note": "also OGG"
+    },
+    "max-stems": {
+      "v": 27,
+      "src": "stems",
+      "note": "27 stem types"
+    }
+  }
 }

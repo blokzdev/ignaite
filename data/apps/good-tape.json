@@ -74,5 +74,85 @@
       "id": "translation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://app.goodtape.io/pricing",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "faq",
+      "url": "https://goodtape.io/frequently-asked-questions/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "languages",
+      "url": "https://goodtape.io/languages/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "mcp",
+      "url": "https://goodtape.io/mcp/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "app",
+      "url": "https://goodtape.io/good-tape-app/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "dpa",
+      "url": "https://goodtape.io/data-processing-agreement/",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 16,
+      "currency": "EUR",
+      "per": "month",
+      "billing": "annual",
+      "note": "Pro (20h/month); monthly-billed price not shown; EUR only"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "faq",
+      "note": "API key on request"
+    },
+    "export-formats": {
+      "v": ["mp3", "docx", "srt", "txt", "pdf"],
+      "src": "pricing",
+      "note": "also .webm audio and .tex"
+    },
+    "languages": {
+      "v": 100,
+      "src": "languages",
+      "note": "over 100"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Business (custom) plan"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa",
+      "note": "Pro and Business plans"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "beta"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "app",
+      "note": "Good Tape recorder app (iOS/Android)"
+    }
+  }
 }

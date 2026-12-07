@@ -84,5 +84,60 @@
       "id": "speech-to-text",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://auphonic.com/pricing",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "api",
+      "url": "https://auphonic.com/help/api/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "docs",
+      "url": "https://auphonic.com/help/web/production.html",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "stt",
+      "url": "https://auphonic.com/help/algorithms/speech_recognition.html",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "features",
+      "url": "https://auphonic.com/features",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "2 hours of processed audio per month"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "export-formats": {
+      "v": ["mp3", "m4a", "flac", "wav", "srt", "pdf"],
+      "src": "docs",
+      "note": "also Opus, Ogg Vorbis, ALAC; transcript HTML/PDF/WebVTT"
+    },
+    "languages": {
+      "v": 100,
+      "src": "stt",
+      "note": "Auphonic Whisper ASR, 'about 100 languages'; paid users"
+    },
+    "noise-removal": {
+      "v": true,
+      "src": "features"
+    }
+  }
 }
