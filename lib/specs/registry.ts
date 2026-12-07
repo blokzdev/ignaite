@@ -890,6 +890,7 @@ const SPEC_ATTRIBUTE_DEFS = {
     type: "list",
     group: "category",
     options: [
+      { value: "rubin", label: "Vera Rubin / Rubin" },
       { value: "b300", label: "B300 / GB300" },
       { value: "b200", label: "B200 / GB200" },
       { value: "h200", label: "H200" },
