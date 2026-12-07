@@ -14,9 +14,18 @@
     "notes": "Proprietary in-house rendering and generation models."
   },
   "capabilities": [
-    { "id": "image-editing", "level": "primary" },
-    { "id": "image-to-3d", "level": "secondary" },
-    { "id": "image-upscaling", "level": "secondary" }
+    {
+      "id": "image-editing",
+      "level": "primary"
+    },
+    {
+      "id": "image-to-3d",
+      "level": "secondary"
+    },
+    {
+      "id": "image-upscaling",
+      "level": "secondary"
+    }
   ],
   "tags": ["industrial-design", "rendering", "product-design", "sketch-to-render"],
   "links": [
@@ -57,5 +66,69 @@
       "source": "Maginative",
       "kind": "analysis"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.vizcom.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "formats",
+      "url": "https://docs.vizcom.com/reference/file-formats.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "collab",
+      "url": "https://docs.vizcom.com/guides/collaborate.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "brand",
+      "url": "https://docs.vizcom.com/workflows/on-brand.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "references",
+      "url": "https://docs.vizcom.com/reference-images.md",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Starter $0, 800 credits/month"
+    },
+    "startingPrice": {
+      "amount": 49,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Professional; $480/user/year billed annually"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "input-types": {
+      "v": ["sketch", "image", "multi-image", "text", "video"],
+      "src": "references",
+      "note": "sketch-to-render, up to 4 reference images, 2-5 views to 3D, prompts, video sub…"
+    },
+    "export-formats": {
+      "v": ["png", "jpg", "svg", "psd", "mp4", "gif", "obj", "glb", "stl", "usdz", "fbx"],
+      "src": "formats",
+      "note": "3D export from Studio needs a paid plan"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "brand",
+      "note": "Library Brand collections, palettes, logos; applied via @-mention"
+    },
+    "realtime-collab": {
+      "v": true,
+      "src": "collab",
+      "note": "live cursors/follow; teams on Edu, Organization, Enterprise"
+    }
+  }
 }

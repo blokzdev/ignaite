@@ -62,5 +62,28 @@
       "id": "video-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "dev",
+      "url": "https://developer.adobe.com/express/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "embed",
+      "url": "https://developer.adobe.com/express/embed-sdk/",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "dev",
+      "note": "Express API (Firefly Services) + Embed SDK"
+    },
+    "input-types": {
+      "v": ["text"],
+      "src": "embed"
+    }
+  }
 }

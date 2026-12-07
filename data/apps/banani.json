@@ -43,5 +43,52 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.banani.co/pricing",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "home",
+      "url": "https://www.banani.co/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "changelog",
+      "url": "https://www.banani.co/changelog",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 12 monthly credits + 3 daily"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Plus ($12/mo billed yearly)"
+    },
+    "models": ["flat", "credits", "seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "input-types": {
+      "v": ["text", "image"],
+      "src": "home"
+    },
+    "export-formats": {
+      "v": ["png", "jpg", "figma", "code"],
+      "src": "home"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "changelog",
+      "note": "attach logos/visual assets used in generated designs"
+    }
+  }
 }

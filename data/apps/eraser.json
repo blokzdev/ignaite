@@ -61,5 +61,71 @@
       "id": "code-documentation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.eraser.io/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "file-docs",
+      "url": "https://docs.eraser.io/file-to-diagram",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "export-docs",
+      "url": "https://docs.eraser.io/export",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "presets",
+      "url": "https://docs.eraser.io/ai-presets",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.eraser.io/reference/api-token",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 3 files, 3 AI credits"
+    },
+    "startingPrice": {
+      "amount": 60,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Business ($45 billed annually)"
+    },
+    "models": ["seat", "credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "paid teams only"
+    },
+    "input-types": {
+      "v": ["text", "image", "document"],
+      "src": "file-docs"
+    },
+    "export-formats": {
+      "v": ["png", "svg", "pdf", "pptx"],
+      "src": "export-docs"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "presets",
+      "note": "AI presets: team rules incl. branding auto-applied"
+    },
+    "realtime-collab": {
+      "v": true,
+      "src": "pricing"
+    }
+  }
 }

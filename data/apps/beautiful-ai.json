@@ -62,5 +62,58 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-07-07"
+  "featuredAt": "2026-07-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.beautiful.ai/pricing",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "maker",
+      "url": "https://www.beautiful.ai/presentation-maker",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.beautiful.ai/reference/createpresentation-1",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 45,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro billed monthly ($14.50/mo billed annually)"
+    },
+    "models": ["flat", "seat", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "REST API (early access per help center)"
+    },
+    "input-types": {
+      "v": ["text", "url", "document"],
+      "src": "maker"
+    },
+    "export-formats": {
+      "v": ["pdf", "pptx"],
+      "src": "pricing"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "pricing"
+    },
+    "realtime-collab": {
+      "v": true,
+      "src": "pricing",
+      "note": "Team plan"
+    }
+  }
 }

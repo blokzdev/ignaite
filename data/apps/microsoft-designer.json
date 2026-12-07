@@ -60,5 +60,36 @@
       "id": "image-upscaling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "faq",
+      "url": "https://support.microsoft.com/en-us/designer/frequently-asked-questions-about-microsoft-designer",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "welcome",
+      "url": "https://support.microsoft.com/en-us/designer/welcome-to-microsoft-designer",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "free with a Microsoft account; personal, non-commercial use"
+    },
+    "src": "faq"
+  },
+  "specs": {
+    "input-types": {
+      "v": ["text", "image", "multi-image"],
+      "src": "faq",
+      "note": "collages combine up to 10 uploaded images"
+    },
+    "brand-kit": {
+      "v": false,
+      "src": "welcome",
+      "note": "brand kits removed with legacy editor, Oct 2025 (FAQ still describes them)"
+    }
+  }
 }

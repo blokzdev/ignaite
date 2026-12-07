@@ -48,5 +48,48 @@
       "id": "ui-design",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://uizard.io/pricing/",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 3 AI generations/month, 2 projects"
+    },
+    "startingPrice": {
+      "amount": 12,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Pro; only annual-billed price published"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "input-types": {
+      "v": ["text", "image", "sketch"],
+      "src": "pricing",
+      "note": "text prompts, screenshot scanner, hand-drawn wireframe scanner"
+    },
+    "export-formats": {
+      "v": ["jpg", "png", "pdf", "code"],
+      "src": "pricing",
+      "note": "React/CSS developer handoff on Pro+"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "pricing",
+      "note": "Custom brand kit on Business"
+    },
+    "realtime-collab": {
+      "v": true,
+      "src": "pricing"
+    }
+  }
 }

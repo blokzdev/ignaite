@@ -70,5 +70,47 @@
       "id": "image-to-video",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "plans",
+      "url": "https://help.photoroom.com/en/articles/6976012-what-are-photoroom-s-plans",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "api",
+      "url": "https://www.photoroom.com/api",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "formats",
+      "url": "https://help.photoroom.com/en/articles/14342892-supported-file-formats",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: limited features, personal non-commercial use"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "plans"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "separate API plans (Basic, Plus, Enterprise)"
+    },
+    "input-types": {
+      "v": ["text", "image"],
+      "src": "api"
+    },
+    "export-formats": {
+      "v": ["jpg", "png", "webp"],
+      "src": "formats",
+      "note": "WebP on Android/web; AVIF on Chromium web"
+    }
+  }
 }

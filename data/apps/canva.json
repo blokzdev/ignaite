@@ -70,5 +70,39 @@
   ],
   "accentColor": "#00C4CC",
   "featured": false,
-  "featuredAt": "2026-09-07"
+  "featuredAt": "2026-09-07",
+  "sources": [
+    {
+      "id": "dev",
+      "url": "https://www.canva.dev/docs/apps/rest-apis/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "export-api",
+      "url": "https://www.canva.dev/docs/apps/rest-apis/reference/exports/create-design-export-job/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "gen-api",
+      "url": "https://www.canva.dev/docs/apps/rest-apis/reference/generations/create-design-generation-job/",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "dev",
+      "note": "Canva REST (Connect) APIs"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image"],
+      "src": "gen-api",
+      "note": "per REST API docs"
+    },
+    "export-formats": {
+      "v": ["jpg", "png", "gif", "pptx", "mp4", "pdf", "code"],
+      "src": "export-api",
+      "note": "formats listed in export API; code = HTML bundle"
+    }
+  }
 }

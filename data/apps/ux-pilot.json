@@ -40,5 +40,49 @@
       "id": "ui-design",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "llms",
+      "url": "https://uxpilot.ai/llms.txt",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "pricing",
+      "url": "https://uxpilot.ai/plans",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "80 credits/day, 1 project, no card"
+    },
+    "startingPrice": {
+      "amount": 29,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro; $19/mo billed yearly"
+    },
+    "models": ["flat", "seat", "credits", "enterprise-quote"],
+    "src": "llms"
+  },
+  "specs": {
+    "input-types": {
+      "v": ["text", "document", "image", "sketch", "url"],
+      "src": "llms",
+      "note": "prompt, PRD/brief, screenshot/reference, sketch, website URL (cloner)"
+    },
+    "export-formats": {
+      "v": ["figma", "pdf", "code"],
+      "src": "pricing",
+      "note": "also 'images' and zip (image format unspecified)"
+    },
+    "realtime-collab": {
+      "v": true,
+      "src": "pricing",
+      "note": "Teams plan"
+    }
+  }
 }

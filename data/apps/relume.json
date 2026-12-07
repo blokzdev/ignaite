@@ -44,5 +44,60 @@
       "id": "ui-design",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.relume.ai/pricing",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "docs",
+      "url": "https://www.relume.ai/resources/publish/doc/getting-started-with-relume-publish",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "api",
+      "url": "https://apis.relume.io/publish/docs/openapi.json",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "export",
+      "url": "https://www.relume.ai/export",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free forever; relumesite.ai hosting, 30 Webflow/React components"
+    },
+    "startingPrice": {
+      "amount": 16,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Launch hosting (per site); $12/mo billed yearly"
+    },
+    "models": ["flat", "seat", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Relume API (CMS endpoints); token needs a paid plan"
+    },
+    "input-types": {
+      "v": ["text", "document", "audio", "url"],
+      "src": "docs",
+      "note": "brief from files/PDFs, call recordings, URLs, notes"
+    },
+    "export-formats": {
+      "v": ["figma", "code"],
+      "src": "export",
+      "note": "Figma file, Webflow, React (Tailwind/shadcn) or HTML"
+    }
+  }
 }

@@ -60,6 +60,26 @@
       "id": "security",
       "url": "https://docs.flowstep.ai/security",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "home",
+      "url": "https://flowstep.ai/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "references",
+      "url": "https://flowstep.ai/docs/design-references",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "export",
+      "url": "https://flowstep.ai/docs/export-formats",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "themes",
+      "url": "https://flowstep.ai/docs/themes",
+      "asOf": "2026-12-06"
     }
   ],
   "plans": {
@@ -87,6 +107,25 @@
     "trains-on-data": {
       "v": "no",
       "src": "privacy"
+    },
+    "input-types": {
+      "v": ["text", "image", "sketch", "document", "url"],
+      "src": "references",
+      "note": "PRD/PDF/MD/TXT docs, screenshots or hand sketches, URLs"
+    },
+    "export-formats": {
+      "v": ["jpg", "png", "code", "figma"],
+      "src": "export",
+      "note": "exports need a paid plan or the trial"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "themes",
+      "note": "org-saved themes + per-file instructions applied to every generation"
+    },
+    "realtime-collab": {
+      "v": true,
+      "src": "home"
     }
   }
 }

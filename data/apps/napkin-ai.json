@@ -58,5 +58,77 @@
       "id": "graphic-design",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.napkin.ai/pricing/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "home",
+      "url": "https://www.napkin.ai/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "api",
+      "url": "https://www.napkin.ai/api/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "training",
+      "url": "https://help.napkin.ai/en/articles/15924390-is-my-content-used-to-train-napkin-s-ai",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free Forever: 500 AI credits per week"
+    },
+    "startingPrice": {
+      "amount": 9,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Plus"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "REST API on every plan"
+    },
+    "input-types": {
+      "v": ["text", "document"],
+      "src": "home",
+      "note": "imports PPT, DOC, PDF, HTML, MD"
+    },
+    "export-formats": {
+      "v": ["pptx", "pdf", "png", "svg"],
+      "src": "home"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "pricing",
+      "note": "Brand Studio: brand colours and fonts"
+    },
+    "realtime-collab": {
+      "v": true,
+      "src": "home"
+    },
+    "mcp-server": {
+      "v": false,
+      "src": "api",
+      "note": "vendor FAQ: no MCP server; build your own on the REST API"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "training",
+      "note": "anonymized interaction data; enterprise excluded"
+    }
+  }
 }

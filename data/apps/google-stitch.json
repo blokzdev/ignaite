@@ -69,6 +69,16 @@
       "id": "devblog",
       "url": "https://developers.googleblog.com/en/stitch-a-new-way-to-design-uis/",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "devblog-2",
+      "url": "https://developers.googleblog.com/stitch-a-new-way-to-design-uis/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "design-md",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-design-md/",
+      "asOf": "2026-12-06"
     }
   ],
   "specs": {
@@ -85,6 +95,20 @@
       "v": ["web"],
       "src": "devblog",
       "note": "web app"
+    },
+    "input-types": {
+      "v": ["text", "image", "sketch", "url"],
+      "src": "devblog-2",
+      "note": "URL extracts a design system"
+    },
+    "export-formats": {
+      "v": ["figma", "code"],
+      "src": "devblog-2"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "design-md",
+      "note": "DESIGN.md design rules applied to new generations"
     }
   }
 }

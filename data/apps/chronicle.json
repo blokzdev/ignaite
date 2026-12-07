@@ -48,5 +48,68 @@
       "id": "graphic-design",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://chroniclehq.com/pricing",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "home",
+      "url": "https://chroniclehq.com/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "api",
+      "url": "https://chroniclehq.com/api",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.chroniclehq.com/overview",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: up to 10 decks, AI features require upgrade"
+    },
+    "startingPrice": {
+      "amount": 15,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro ($12 billed annually)"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "api"
+    },
+    "input-types": {
+      "v": ["text", "document"],
+      "src": "home"
+    },
+    "export-formats": {
+      "v": ["pdf", "pptx"],
+      "src": "home"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "home"
+    },
+    "realtime-collab": {
+      "v": true,
+      "src": "home"
+    }
+  }
 }
