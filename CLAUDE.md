@@ -94,7 +94,8 @@ app/                              # Next App Router
                                   #     spec coverage (both apps ≥60% of feature facts + ≥8 shared), demand-ranked, capped per wave
                                   #     (lib/tools/comparisons.ts). Reversed slug → 308 canonical; ungated graph pair → 307 into the
                                   #     tool; else 404. "At a glance" lines: lib/compare/pair-model.ts. Rows: lib/compare/compare-model.ts
-    insights/page.tsx             #   /insights — build-time data-viz over the corpus (lib/stats.ts, pure RSC, no chart dep)
+    insights/page.tsx             #   /insights — build-time data-viz over the corpus (lib/stats.ts, pure RSC, no chart dep) +
+                                  #     the dated "AI App Pricing Index" (median comparable USD price + free-plan share by category)
     recipes/                      #   /recipes hub + /recipes/<slug> — multi-app workflow walkthroughs (Chunks AD/AE/AG;
                                   #     SSG pure RSC, HowTo JSON-LD, per-step "Swap this step" substitution rail)
     _workflow/                    #   DORMANT (private folder, not routed — see §1). Rename to `workflow` to republish.

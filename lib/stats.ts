@@ -7,6 +7,7 @@ import { DEPLOYMENT_LABEL, MODEL_KIND_LABEL, PLATFORM_LABEL } from "@/lib/tools/
 import { CAPABILITY_FAMILY_LABEL } from "@/lib/tools/capability-families";
 import { capabilityCoverage, capabilityFamilyTotals } from "@/lib/tools/capability-stats";
 import { categoryHref, facetHref } from "@/lib/tools/facet-links";
+import { comparableMonthlyUsd, sourceById } from "@/lib/specs/derive";
 
 // Server-only, build-time aggregates over the verified corpus — the data layer
 // behind /insights. Imports @/.velite, so NEVER pull this into a client
@@ -233,6 +234,94 @@ function freshness(generatedAt: Date): Freshness {
   return { within30, within90, over90, unverified, pctWithin30, medianAgeDays };
 }
 
+// ── AI App Pricing Index ────────────────────────────────────────────────────
+// Over SOURCED plans only (`plans`, each price citing a dated vendor page).
+// Comparable units only — a USD per-seat or flat monthly price (annual ÷ 12);
+// usage-based, quote-only and non-USD prices are excluded (no FX conversion),
+// exactly the rule the category "lowest price" picks use. A category gets a
+// row only with ≥ PRICE_INDEX_MIN_PRICED comparable prices, so a median is
+// never drawn from two or three apps.
+export const PRICE_INDEX_MIN_PRICED = 5;
+
+export interface PricingIndexRow {
+  category: string;
+  label: string;
+  href: string;
+  /** Listings with a comparable USD monthly starting price. */
+  priced: number;
+  /** Median of those prices (USD/month, cents-rounded). */
+  median: number;
+  /** Listings with sourced plans whose free-plan status is known (stated, or tier `paid`). */
+  freeRecorded: number;
+  /** …of which offer a permanent free plan. */
+  freeYes: number;
+}
+
+export interface PricingIndex {
+  rows: PricingIndexRow[];
+  overall: Omit<PricingIndexRow, "category" | "label" | "href">;
+  /** Newest pricing-source date across the indexed listings (ISO), or null. */
+  asOf: string | null;
+}
+
+function median(values: number[]): number {
+  const v = [...values].sort((a, b) => a - b);
+  const mid = Math.floor(v.length / 2);
+  const m = v.length % 2 ? v[mid]! : (v[mid - 1]! + v[mid]!) / 2;
+  return Math.round(m * 100) / 100;
+}
+
+function pricingIndex(): PricingIndex {
+  type Acc = { prices: number[]; freeRecorded: number; freeYes: number };
+  const blank = (): Acc => ({ prices: [], freeRecorded: 0, freeYes: 0 });
+  const byCat = new Map<string, Acc>();
+  const all = blank();
+  let asOf: string | null = null;
+  for (const a of active) {
+    if (!a.plans) continue;
+    const acc = byCat.get(a.category) ?? blank();
+    byCat.set(a.category, acc);
+    const price = comparableMonthlyUsd(a.plans);
+    // Free-plan status is KNOWN when the sourced plans state it, or when the
+    // listing's verified tier is `paid` (the schema forbids a paid listing a
+    // free tier). A freemium listing with no sourced free tier is unknown, not
+    // "no" — research omits rather than guesses, so silence never counts.
+    const stated = a.plans.freeTier?.available;
+    const free = typeof stated === "boolean" ? stated : a.pricing === "paid" ? false : undefined;
+    for (const t of [acc, all]) {
+      if (price !== null) t.prices.push(price);
+      if (free !== undefined) {
+        t.freeRecorded += 1;
+        if (free) t.freeYes += 1;
+      }
+    }
+    const d = sourceById(a, a.plans.src)?.asOf;
+    if (d && (!asOf || d > asOf)) asOf = d;
+  }
+  const rows: PricingIndexRow[] = [...byCat]
+    .filter(([, t]) => t.prices.length >= PRICE_INDEX_MIN_PRICED)
+    .map(([cat, t]) => ({
+      category: cat,
+      label: CATEGORY_LABEL[cat as App["category"]],
+      href: categoryHref(cat),
+      priced: t.prices.length,
+      median: median(t.prices),
+      freeRecorded: t.freeRecorded,
+      freeYes: t.freeYes,
+    }))
+    .sort((a, b) => a.median - b.median || a.label.localeCompare(b.label));
+  return {
+    rows,
+    overall: {
+      priced: all.prices.length,
+      median: all.prices.length ? median(all.prices) : 0,
+      freeRecorded: all.freeRecorded,
+      freeYes: all.freeYes,
+    },
+    asOf,
+  };
+}
+
 export interface DirectoryStats {
   /** ISO date the build computed these — the "data as of" provenance stamp. */
   generatedAt: string;
@@ -246,6 +335,7 @@ export interface DirectoryStats {
   categories: { clusters: ClusterCoverage[]; total: number };
   capabilities: CapabilityCoverageStat;
   freshness: Freshness;
+  pricingIndex: PricingIndex;
 }
 
 // Memoized once per build.
@@ -266,6 +356,7 @@ export function directoryStats(): DirectoryStats {
     categories: categoryCoverage(),
     capabilities: capabilityMix(),
     freshness: freshness(now),
+    pricingIndex: pricingIndex(),
   };
   return cached;
 }
