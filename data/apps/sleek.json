@@ -41,5 +41,49 @@
       "id": "ui-design",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://sleek.design/pricing",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "home",
+      "url": "https://sleek.design/",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "60 one-time credits, 1 project, 3 screens"
+    },
+    "startingPrice": {
+      "amount": 29,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter; $240/yr billed yearly"
+    },
+    "models": ["flat", "seat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "REST API + MCP/agent skill on Pro and Team"
+    },
+    "input-types": {
+      "v": ["text", "image"],
+      "src": "home",
+      "note": "prompt or pasted spec; reference image/screenshot"
+    },
+    "export-formats": {
+      "v": ["figma", "code"],
+      "src": "pricing",
+      "note": "native Figma layers; HTML or React + Tailwind"
+    }
+  }
 }

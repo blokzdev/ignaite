@@ -59,5 +59,74 @@
       "id": "image-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.figma.com/pricing/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "make",
+      "url": "https://www.figma.com/make/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "design",
+      "url": "https://www.figma.com/design/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "api",
+      "url": "https://developers.figma.com/docs/rest-api/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "formats",
+      "url": "https://help.figma.com/hc/en-us/articles/13402894554519-Export-formats-and-settings-for-static-designs",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Starter: 150 AI credits/day, up to 500/mo"
+    },
+    "startingPrice": {
+      "amount": 16,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "annual",
+      "note": "Professional, Full seat (annual rate shown by default)"
+    },
+    "models": ["seat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Figma REST API (files, comments, variables, webhooks)"
+    },
+    "input-types": {
+      "v": ["text", "image", "video", "audio", "document"],
+      "src": "make",
+      "note": "Figma Make prompt attachments"
+    },
+    "export-formats": {
+      "v": ["png", "jpg", "svg", "pdf", "mp4", "gif", "code"],
+      "src": "formats",
+      "note": "MP4/GIF via Motion; code via Make PR"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "make",
+      "note": "Make kits sync library styles + guidelines into generation"
+    },
+    "realtime-collab": {
+      "v": true,
+      "src": "design",
+      "note": "multiplayer files"
+    }
+  }
 }

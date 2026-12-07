@@ -73,5 +73,68 @@
       "id": "background-removal",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.recraft.ai/pricing",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "plans",
+      "url": "https://www.recraft.ai/docs/plans-and-billing/paid-plans",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "export",
+      "url": "https://www.recraft.ai/docs/recraft-studio/exporting-and-sharing/how-to-export-an-image",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "style",
+      "url": "https://www.recraft.ai/docs/recraft-studio/styles/custom-styles/how-to-create-a-custom-style",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "palette",
+      "url": "https://www.recraft.ai/docs/recraft-studio/color-palettes/using-color-palettes-in-generation",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "limited credits; images public in community gallery, no commercial licence"
+    },
+    "startingPrice": {
+      "amount": 12,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Basic (1,000 credits)"
+    },
+    "models": ["flat", "seat", "credits"],
+    "src": "plans"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image"],
+      "src": "style",
+      "note": "custom style from up to 10 reference images"
+    },
+    "export-formats": {
+      "v": ["png", "jpg", "pdf", "svg"],
+      "src": "export",
+      "note": "also TIFF and Lottie"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "palette",
+      "note": "saved custom colour palettes and styles (paid plans)"
+    }
+  }
 }

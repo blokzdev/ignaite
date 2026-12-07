@@ -81,6 +81,26 @@
       "id": "faq",
       "url": "https://docs.subframe.com/faq",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "home",
+      "url": "https://www.subframe.com/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "docs-image",
+      "url": "https://docs.subframe.com/design/ask-ai/image-to-design.md",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "docs-export",
+      "url": "https://docs.subframe.com/design/code-mode/overview.md",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "docs-design-docs",
+      "url": "https://docs.subframe.com/design/documents.md",
+      "asOf": "2026-12-06"
     }
   ],
   "plans": {
@@ -121,6 +141,26 @@
       "v": ["Claude", "GPT"],
       "src": "pricing",
       "note": "via connected Claude Code / Codex subscription or Subframe credits"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "url", "document"],
+      "src": "docs-image",
+      "note": "screenshots/mockups (several per prompt), pasted URLs, attached specs/PDFs"
+    },
+    "export-formats": {
+      "v": ["png", "jpg", "webp", "pdf", "code"],
+      "src": "docs-export",
+      "note": "React + Tailwind/CSS code; image/PDF export of pages & components"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "docs-design-docs",
+      "note": "'Always read by the agent' design guidelines doc + project theme tokens"
+    },
+    "realtime-collab": {
+      "v": true,
+      "src": "home",
+      "note": "multiplayer canvas"
     }
   }
 }

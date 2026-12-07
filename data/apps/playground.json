@@ -72,5 +72,62 @@
       "id": "logo-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://playground.com/pricing",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "home",
+      "url": "https://playground.com/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "muse",
+      "url": "https://playground.com/muse-image",
+      "asOf": "2026-12-06"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 5 PGv3 images every 3 hours, 6 monthly credits"
+    },
+    "startingPrice": {
+      "amount": 15,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro ($12/mo billed annually)"
+    },
+    "models": ["flat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "input-types": {
+      "v": ["text", "image"],
+      "src": "muse"
+    },
+    "export-formats": {
+      "v": ["png", "svg"],
+      "src": "pricing",
+      "note": "SVG export costs 20 credits"
+    },
+    "commercial-free": {
+      "v": true,
+      "src": "pricing"
+    },
+    "max-image-res": {
+      "v": "4k",
+      "src": "pricing",
+      "note": "Pro Plus; 3840×2160"
+    },
+    "models": {
+      "v": ["Muse", "GPT Image", "Gemini", "Seedream", "Playground"],
+      "src": "home",
+      "note": "Muse = Meta; Nano Banana = Gemini; Playground v3"
+    }
+  }
 }

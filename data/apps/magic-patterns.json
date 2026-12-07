@@ -43,5 +43,62 @@
       "id": "code-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.magicpatterns.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "prompting",
+      "url": "https://www.magicpatterns.com/docs/documentation/editor/how-to-prompt",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "export",
+      "url": "https://www.magicpatterns.com/docs/documentation/exporting/overview",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "features",
+      "url": "https://www.magicpatterns.com/docs/documentation/features/overview",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "limited monthly free credits, no card"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter, 1,000 credits/mo, unlimited members"
+    },
+    "models": ["flat", "credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "input-types": {
+      "v": ["text", "image", "document", "url"],
+      "src": "prompting"
+    },
+    "export-formats": {
+      "v": ["figma", "pdf", "pptx", "code"],
+      "src": "export",
+      "note": "PDF/PPTX for slide decks; code as .zip or GitHub sync"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "prompting",
+      "note": "workspace design systems applied to every design"
+    },
+    "realtime-collab": {
+      "v": true,
+      "src": "features"
+    }
+  }
 }

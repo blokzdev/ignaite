@@ -87,6 +87,21 @@
       "id": "privacy",
       "url": "https://www.onlook.com/privacy-policy",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "home",
+      "url": "https://www.onlook.com/",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "ai",
+      "url": "https://www.onlook.com/features/ai",
+      "asOf": "2026-12-06"
+    },
+    {
+      "id": "faq",
+      "url": "https://www.onlook.com/faq",
+      "asOf": "2026-12-06"
     }
   ],
   "plans": {
@@ -118,6 +133,29 @@
       "v": "no",
       "src": "privacy",
       "note": "Except content you explicitly submit as feedback"
+    },
+    "input-types": {
+      "v": ["text", "image"],
+      "src": "home",
+      "note": "screenshots/moodboards steer the agent"
+    },
+    "export-formats": {
+      "v": ["code"],
+      "src": "home"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "ai",
+      "note": "global brand colours, fonts, spacing applied by AI"
+    },
+    "realtime-collab": {
+      "v": true,
+      "src": "faq"
+    },
+    "models": {
+      "v": ["Claude", "GPT"],
+      "src": "home",
+      "note": "via Claude Code or built-in Codex agent"
     }
   }
 }
