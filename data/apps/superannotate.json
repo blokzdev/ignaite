@@ -62,5 +62,51 @@
       "id": "eval-suite",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.superannotate.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://www.superannotate.com/security-at-superannotate",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sdk",
+      "url": "https://superannotate.readthedocs.io/en/stable/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "overview",
+      "url": "https://doc.superannotate.com/docs/superannotate-overview.md",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdk",
+      "note": "Python SDK (SAClient) authenticated with an API key"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "sdk"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "data-types": {
+      "v": ["image", "video", "text", "audio"],
+      "src": "pricing"
+    },
+    "human-annotation": {
+      "v": true,
+      "src": "overview",
+      "note": "In-product LLM/GenAI evaluation and labeling tasks"
+    }
+  }
 }

@@ -63,5 +63,89 @@
       "id": "rag-pipeline",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.llamaindex.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://www.llamaindex.ai/llamaparse",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://developers.llamaindex.ai/llms.txt",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "10,000 free credits every month (Pay-as-you-go)"
+    },
+    "startingPrice": {
+      "amount": 500,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (400,000 credits/month)"
+    },
+    "models": ["flat", "credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "home",
+      "note": "REST API"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "Enterprise only"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing"
+    },
+    "data-types": {
+      "v": ["document", "image"],
+      "src": "pricing"
+    },
+    "pricing-units": {
+      "v": ["page"],
+      "src": "pricing",
+      "note": "1-25 credits per page by parse tier"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc", "self-host", "air-gapped"],
+      "src": "pricing",
+      "note": "All but managed SaaS are Enterprise options"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "pricing",
+      "note": "Extract to custom schema with citations"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "go", "java"],
+      "src": "docs"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "docs",
+      "note": "Hosted at mcp.llamaindex.ai/mcp"
+    }
+  }
 }

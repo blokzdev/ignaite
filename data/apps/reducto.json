@@ -79,5 +79,84 @@
       "id": "rag-pipeline",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://reducto.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://docs.reducto.ai/enterprise/enterprise-readiness/index.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.reducto.ai/mcp-server/index.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "developers",
+      "url": "https://reducto.ai/developers",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "features",
+      "url": "https://reducto.ai/extract",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "developers"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "enterprise"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "enterprise",
+      "note": "Signed BAA on Growth and Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "enterprise",
+      "note": "Custom MSA & DPA on Enterprise"
+    },
+    "data-types": {
+      "v": ["document", "image"],
+      "src": "pricing"
+    },
+    "pricing-units": {
+      "v": ["page"],
+      "src": "pricing"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host", "air-gapped"],
+      "src": "enterprise"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "features"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "go"],
+      "src": "developers"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

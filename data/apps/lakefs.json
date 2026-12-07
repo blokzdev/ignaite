@@ -68,5 +68,60 @@
       "id": "etl-pipeline",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "editions",
+      "url": "https://docs.lakefs.io/editions/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "hosted",
+      "url": "https://docs.lakefs.io/admin/install/hosted/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sso",
+      "url": "https://docs.lakefs.io/security/sso/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "python",
+      "url": "https://docs.lakefs.io/reference/python/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "lakeFS Community, free under the Business Source License (1 user)"
+    },
+    "models": ["enterprise-quote"],
+    "src": "editions"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "python",
+      "note": "Full REST API with generated SDKs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "sso"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "hosted",
+      "note": "lakeFS Cloud"
+    },
+    "deployment-options": {
+      "v": ["single-tenant", "self-host", "air-gapped"],
+      "src": "hosted",
+      "note": "lakeFS Cloud is single-tenant managed; Community/Enterprise self-managed"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "python"
+    }
+  }
 }

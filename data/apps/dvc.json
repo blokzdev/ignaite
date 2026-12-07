@@ -52,5 +52,45 @@
       "id": "etl-pipeline",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://doc.dvc.org/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "user-guide",
+      "url": "https://doc.dvc.org/user-guide",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "python-api",
+      "url": "https://doc.dvc.org/api-reference",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free, open-source tool"
+    },
+    "src": "user-guide"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "python-api",
+      "note": "Python API (plus CLI)"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "python-api"
+    },
+    "deployment-options": {
+      "v": ["local", "library"],
+      "src": "docs",
+      "note": "CLI, VS Code extension, Python library"
+    }
+  }
 }

@@ -61,5 +61,98 @@
       "id": "etl-pipeline",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://unstract.com/pricing/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.unstract.com/unstract/unstract_platform/api_deployment/unstract_api_deployment_intro.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.unstract.com/unstract/unstract_platform/mcp/unstract_platform_mcp_server.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "pyc",
+      "url": "https://docs.unstract.com/unstract/llm_whisperer/python_client/llm_whisperer_python_client_intro.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "schema",
+      "url": "https://docs.unstract.com/unstract/unstract_platform/features/agentic_prompt_studio/generate_schema.md",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "LLMWhisperer free tier: 100 pages/day; open-source edition"
+    },
+    "startingPrice": {
+      "amount": 499,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Document Studio Starter (5,000 pages/mo)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "Cloud/On-Prem Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA on Cloud Enterprise"
+    },
+    "data-types": {
+      "v": ["document", "image"],
+      "src": "pricing"
+    },
+    "pricing-units": {
+      "v": ["page"],
+      "src": "pricing"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "pricing",
+      "note": "Managed cloud, on-prem enterprise, open-source"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "schema"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "pyc",
+      "note": "LLMWhisperer Python and JavaScript clients"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

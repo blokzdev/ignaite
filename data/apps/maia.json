@@ -46,5 +46,71 @@
       "id": "workflow-orchestration",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.maia.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://www.maia.ai/security",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.maia.ai/docs/api-reference/maia-api-overview.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "deploy",
+      "url": "https://docs.maia.ai/docs/security/deployment-options.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.matillion.com/legal/data-processing-agreement",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "credits",
+      "url": "https://www.matillion.com/legal/credit-consumption-terms",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["credits"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Custom SAML/OIDC SSO on top Scale plan; lower plans Google/Microsoft only"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc"],
+      "src": "deploy",
+      "note": "Full SaaS, or Hybrid SaaS with runners in your own cloud"
+    },
+    "pricing-units": {
+      "v": ["compute-time"],
+      "src": "credits",
+      "note": "Credits per pipeline task hour"
+    }
+  }
 }

@@ -77,5 +77,115 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-09-21"
+  "featuredAt": "2026-09-21",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.firecrawl.dev/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://www.firecrawl.dev/enterprise",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://www.firecrawl.dev/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.firecrawl.dev/introduction",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sdks",
+      "url": "https://docs.firecrawl.dev/sdks/overview",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.firecrawl.dev/mcp-server",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "json-mode",
+      "url": "https://docs.firecrawl.dev/features/llm-extract",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "search",
+      "url": "https://docs.firecrawl.dev/features/search",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 1,000 credits/month, no card"
+    },
+    "startingPrice": {
+      "amount": 19,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Hobby (5,000 credits/month)"
+    },
+    "models": ["credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "v2 REST API: scrape, crawl, map, search, parse, agent"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML or OIDC SSO + SCIM on Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "Countersigned on paid plans (Standard and up)"
+    },
+    "data-types": {
+      "v": ["web", "document"],
+      "src": "home"
+    },
+    "pricing-units": {
+      "v": ["page", "request", "output", "compute-time"],
+      "src": "pricing",
+      "note": "Credits: per page, per Map call, per 10 search results, per browser minute"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "local"],
+      "src": "enterprise"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "json-mode",
+      "note": "JSON mode with a JSON schema / Pydantic model"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "go", "java", "ruby", "rust", "csharp", "php"],
+      "src": "sdks",
+      "note": "Also an Elixir SDK"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Hosted at mcp.firecrawl.dev"
+    },
+    "searches-over": {
+      "v": ["web", "academic"],
+      "src": "search"
+    }
+  }
 }

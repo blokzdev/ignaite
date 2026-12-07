@@ -74,5 +74,65 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://rossum.ai/pricing/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://rossum.ai/intelligent-document-processing/security-and-trust/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "trialDays": 14,
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "security"
+    },
+    "data-types": {
+      "v": ["document"],
+      "src": "pricing"
+    },
+    "pricing-units": {
+      "v": ["page"],
+      "src": "pricing"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant"],
+      "src": "security"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "pricing"
+    },
+    "erp-integrations": {
+      "v": ["sap", "oracle", "workday", "quickbooks", "netsuite", "ms-dynamics"],
+      "src": "pricing"
+    }
+  }
 }

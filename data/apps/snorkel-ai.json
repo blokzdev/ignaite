@@ -59,5 +59,33 @@
       "id": "eval-suite",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "sdk",
+      "url": "https://docs.snorkel.ai/docs/26.7/administration/installation/sdk-installation",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "install",
+      "url": "https://docs.snorkel.ai/docs/26.7/administration/installation/prior-to-installing/installation-overview-and-conventions",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdk",
+      "note": "snorkelflow Python SDK, API-key authenticated"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "sdk"
+    },
+    "deployment-options": {
+      "v": ["self-host"],
+      "src": "install",
+      "note": "Kubernetes or a standalone Linux server"
+    }
+  }
 }

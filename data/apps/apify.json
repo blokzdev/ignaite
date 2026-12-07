@@ -60,5 +60,93 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://apify.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://docs.apify.com/platform/security",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dpa",
+      "url": "https://docs.apify.com/legal/data-processing-addendum",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.apify.com/api",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.apify.com/platform/integrations/mcp",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "actors",
+      "url": "https://docs.apify.com/platform/actors",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 19,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter (includes $19 usage, then pay as you go)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO row checked only in the Enterprise column"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "data-types": {
+      "v": ["web"],
+      "src": "actors"
+    },
+    "pricing-units": {
+      "v": ["compute-time", "gb", "request", "output"],
+      "src": "pricing",
+      "note": "CU = 1 GB RAM-hour; proxy/storage per GB; per 1,000 results/requests"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "actors"
+    },
+    "sdk-languages": {
+      "v": ["typescript", "python", "go", "php", "java", "csharp", "rust"],
+      "src": "api",
+      "note": "Go/PHP/Java/.NET/Rust clients are official but experimental"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "actors"
+    }
+  }
 }

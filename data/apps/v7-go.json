@@ -61,5 +61,98 @@
       "id": "cited-answers",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.v7labs.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://www.v7labs.com/security",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "apikey",
+      "url": "https://docs.go.v7labs.com/reference/generate-an-api-key.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.go.v7labs.com/docs/connect-go-to-claude-chatgpt-and-other-ai-assistants.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcpc",
+      "url": "https://docs.go.v7labs.com/docs/mcp-connectors.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "byom",
+      "url": "https://docs.go.v7labs.com/docs/bring-your-own-model.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "formats",
+      "url": "https://docs.go.v7labs.com/docs/supported-file-formats.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "props",
+      "url": "https://docs.go.v7labs.com/docs/define-properties-and-data-types.md",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "apikey"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "data-types": {
+      "v": ["document", "image", "audio", "video", "text"],
+      "src": "formats"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "security",
+      "note": "Vendor-hosted on AWS (EU/US regions)"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "props",
+      "note": "Typed properties (fields) incl. JSON and collection types"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcpc",
+      "note": "Custom MCP connectors by URL"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini"],
+      "src": "security"
+    },
+    "byok": {
+      "v": true,
+      "src": "byom",
+      "note": "Own model deployments/keys, e.g. Azure OpenAI"
+    }
+  }
 }

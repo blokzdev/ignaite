@@ -66,5 +66,94 @@
       "id": "schema-extraction",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.runpulse.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://www.runpulse.com/security",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sdks",
+      "url": "https://docs.runpulse.com/v2/sdks.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.runpulse.com/v2/agents/mcp.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api-pricing",
+      "url": "https://docs.runpulse.com/v2/pricing.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "files",
+      "url": "https://docs.runpulse.com/v2/files.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "extract",
+      "url": "https://docs.runpulse.com/v2/extract.md",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdks"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "BAA on Enterprise plans"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "data-types": {
+      "v": ["document", "image"],
+      "src": "files"
+    },
+    "pricing-units": {
+      "v": ["page", "item"],
+      "src": "api-pricing",
+      "note": "Credits per page; Tables/Charts per table or chart"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "self-host", "air-gapped"],
+      "src": "pricing"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "extract"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "sdks"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

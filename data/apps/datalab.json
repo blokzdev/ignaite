@@ -71,5 +71,83 @@
       "id": "schema-extraction",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.datalab.to/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://documentation.datalab.to",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sdk",
+      "url": "https://documentation.datalab.to/docs/welcome/sdk",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "extraction",
+      "url": "https://documentation.datalab.to/docs/recipes/structured-extraction/api-overview",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 25,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Launch (includes $25 usage/month)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA on Team and Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA on Team and annual Launch"
+    },
+    "data-types": {
+      "v": ["document", "image"],
+      "src": "docs"
+    },
+    "pricing-units": {
+      "v": ["page"],
+      "src": "pricing"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped"],
+      "src": "pricing",
+      "note": "self-host / air-gapped on Enterprise"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "extraction"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "sdk"
+    }
+  }
 }
