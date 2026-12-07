@@ -69,5 +69,99 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-09-07"
+  "featuredAt": "2026-09-07",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://groq.com/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "models",
+      "url": "https://console.groq.com/docs/models",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "billing",
+      "url": "https://console.groq.com/docs/billing-faqs",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "openai",
+      "url": "https://console.groq.com/docs/openai",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "libs",
+      "url": "https://console.groq.com/docs/libraries",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "lora",
+      "url": "https://console.groq.com/docs/lora",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "baa",
+      "url": "https://console.groq.com/docs/legal/customer-business-associate-addendum",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dpa",
+      "url": "https://console.groq.com/docs/legal/customer-data-processing-addendum",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free tier with lower rate limits"
+    },
+    "models": ["usage", "enterprise-quote"],
+    "src": "billing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "libs"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "baa"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "pricing-units": {
+      "v": ["token", "output"],
+      "src": "models",
+      "note": "per 1M tokens; TTS per 1M characters"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "openai"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "lora",
+      "note": "LoRA adapters only; enterprise tier"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "home"
+    },
+    "gpu-types": {
+      "v": ["lpu"],
+      "src": "home"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "libs"
+    }
+  }
 }

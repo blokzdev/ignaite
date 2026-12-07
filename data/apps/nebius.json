@@ -71,5 +71,118 @@
       "id": "multi-model-access",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://nebius.com/prices",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "trust",
+      "url": "https://nebius.com/trust-center",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.nebius.com/llms.txt",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "tf-docs",
+      "url": "https://docs.tokenfactory.nebius.com/llms.txt",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "custom-weights",
+      "url": "https://docs.tokenfactory.nebius.com/ai-models-inference/dedicated-endpoints/custom-weights.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "compute-pricing",
+      "url": "https://docs.nebius.com/compute/resources/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dpa",
+      "url": "https://docs.nebius.com/legal/dpa.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "hipaa",
+      "url": "https://docs.nebius.com/legal/hipaa.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.nebius.com/ai-agents/mcp-server.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://nebius.com/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "gRPC + REST API, Go/Python/TypeScript SDKs"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "hipaa",
+      "note": "BAA required; covered services only"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "pricing-units": {
+      "v": ["compute-time", "gb", "token"],
+      "src": "pricing",
+      "note": "GPU/CPU-hour, storage per GiB; Token Factory billed per token"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "tf-docs",
+      "note": "Token Factory"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "custom-weights",
+      "note": "Custom weights on dedicated endpoints, beta on request"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "home"
+    },
+    "gpu-types": {
+      "v": ["b300", "b200", "h200", "h100", "rtx-pro-6000", "l40s"],
+      "src": "pricing",
+      "note": "GB300/GB200 NVL72 map to b300/b200"
+    },
+    "sdk-languages": {
+      "v": ["go", "python", "typescript"],
+      "src": "docs"
+    },
+    "billing-increment": {
+      "v": "per-second",
+      "src": "compute-pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "In preview; runs Nebius CLI commands"
+    }
+  }
 }

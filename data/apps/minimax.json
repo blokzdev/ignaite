@@ -76,5 +76,69 @@
       "id": "music-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://platform.minimax.io/docs/pricing/overview",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "openai",
+      "url": "https://platform.minimax.io/docs/api-reference/text-openai-api",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "video",
+      "url": "https://platform.minimax.io/docs/guides/video-generation.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "vcreate",
+      "url": "https://platform.minimax.io/docs/api-reference/video-generation-v2-create.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "selfhost",
+      "url": "https://platform.minimax.io/docs/guides/local-deploy-m3.md",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "flat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "vcreate"
+    },
+    "pricing-units": {
+      "v": ["token", "output"],
+      "src": "pricing",
+      "note": "LLM per M tokens; video per output second"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "openai"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "selfhost",
+      "note": "self-host = open-weight models via SGLang"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "video", "audio"],
+      "src": "video"
+    },
+    "max-duration": {
+      "v": 15,
+      "src": "video",
+      "note": "MiniMax-H3"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "video"
+    }
+  }
 }

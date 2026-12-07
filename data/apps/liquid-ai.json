@@ -63,5 +63,43 @@
       "id": "app-deployment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.liquid.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.liquid.ai/api/overview",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "open-weight models free incl. commercial use under $10M annual revenue"
+    },
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "pricing-units": {
+      "v": ["token"],
+      "src": "pricing"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "docs"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "local"],
+      "src": "pricing"
+    }
+  }
 }

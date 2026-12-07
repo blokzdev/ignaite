@@ -74,5 +74,39 @@
       "id": "model-inference",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://relace.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.relace.ai/llms.txt",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "pricing-units": {
+      "v": ["token"],
+      "src": "pricing"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "docs"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "docs"
+    }
+  }
 }

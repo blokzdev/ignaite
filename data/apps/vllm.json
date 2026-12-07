@@ -74,5 +74,39 @@
       "id": "tool-calling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://docs.vllm.ai/en/latest/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "quickstart",
+      "url": "https://docs.vllm.ai/en/latest/getting_started/quickstart/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "open-source engine"
+    },
+    "src": "docs"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "quickstart",
+      "note": "Python LLM class + HTTP server"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "quickstart"
+    },
+    "deployment-options": {
+      "v": ["self-host", "library"],
+      "src": "quickstart"
+    }
+  }
 }

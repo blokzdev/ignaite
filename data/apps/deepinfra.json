@@ -82,5 +82,62 @@
       "id": "text-to-speech",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://deepinfra.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-chat",
+      "url": "https://docs.deepinfra.com/chat/overview",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "terms",
+      "url": "https://deepinfra.com/terms",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs-chat"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA on annual contracts"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "terms"
+    },
+    "pricing-units": {
+      "v": ["token", "compute-time", "output"],
+      "src": "pricing",
+      "note": "output = per image / per audio minute"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "docs-chat"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "pricing"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant"],
+      "src": "pricing"
+    },
+    "gpu-types": {
+      "v": ["b300", "b200", "h200", "h100", "a100"],
+      "src": "pricing"
+    }
+  }
 }

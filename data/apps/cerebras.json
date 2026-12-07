@@ -60,5 +60,68 @@
       "id": "model-fine-tuning",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.cerebras.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-openai",
+      "url": "https://inference-docs.cerebras.ai/resources/openai",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-dedicated",
+      "url": "https://inference-docs.cerebras.ai/dedicated/overview",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://www.cerebras.ai/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "inference",
+      "url": "https://www.cerebras.ai/inference",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-model",
+      "url": "https://inference-docs.cerebras.ai/models/openai-oss",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs-openai"
+    },
+    "pricing-units": {
+      "v": ["token"],
+      "src": "docs-model"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "docs-openai"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "docs-dedicated",
+      "note": "custom/fine-tuned weights on Dedicated Inference (by agreement)"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "self-host"],
+      "src": "home"
+    },
+    "gpu-types": {
+      "v": ["wse"],
+      "src": "inference"
+    }
+  }
 }

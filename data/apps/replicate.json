@@ -71,5 +71,105 @@
       "id": "app-deployment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://replicate.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "billing",
+      "url": "https://replicate.com/docs/topics/billing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://replicate.com/enterprise",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://replicate.com/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://replicate.com/docs/reference/http",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "finetune",
+      "url": "https://replicate.com/docs/get-started/fine-tune-with-flux",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "llms",
+      "url": "https://replicate.com/docs/llms.txt",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "billing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "enterprise",
+      "note": "DPAs offered on enterprise contracts"
+    },
+    "pricing-units": {
+      "v": ["compute-time", "output", "token"],
+      "src": "pricing"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "pricing",
+      "note": "Package with Cog"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "llms"
+    },
+    "gpu-types": {
+      "v": ["b200", "h200", "h100", "a100", "l40s", "other"],
+      "src": "pricing",
+      "note": "B200 named in custom-model guide; T4 = other"
+    },
+    "tuning-methods": {
+      "v": ["lora"],
+      "src": "finetune",
+      "note": "FLUX LoRA trainer"
+    },
+    "models": {
+      "v": [
+        "Flux",
+        "Gemini",
+        "Seedream",
+        "Grok",
+        "Recraft",
+        "GPT Image",
+        "Claude",
+        "MiniMax",
+        "DeepSeek",
+        "Ideogram",
+        "Wan"
+      ],
+      "src": "home",
+      "note": "any model; families named on home/pricing"
+    },
+    "weights-export": {
+      "v": true,
+      "src": "finetune"
+    },
+    "hosted-inference": {
+      "v": true,
+      "src": "finetune"
+    }
+  }
 }

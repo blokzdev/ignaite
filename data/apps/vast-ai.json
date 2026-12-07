@@ -69,5 +69,87 @@
       "id": "model-inference",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://vast.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://vast.ai/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "compliance",
+      "url": "https://vast.ai/compliance",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dpa",
+      "url": "https://vast.ai/data-processing-agreement",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "gpucloud",
+      "url": "https://vast.ai/products/gpu-cloud",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "serverless",
+      "url": "https://vast.ai/products/serverless",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.vast.ai/llms.txt",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "home"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "compliance"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "compliance",
+      "note": "BAAs for qualifying customers on Secure Cloud"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "pricing-units": {
+      "v": ["compute-time"],
+      "src": "pricing"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "docs",
+      "note": "Serverless endpoints"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "serverless"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant"],
+      "src": "gpucloud",
+      "note": "Secure Cloud dedicated infrastructure"
+    },
+    "gpu-types": {
+      "v": ["b300", "b200", "h200", "h100", "a100", "rtx-5090", "rtx-4090", "other"],
+      "src": "gpucloud"
+    }
+  }
 }

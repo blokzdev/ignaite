@@ -70,5 +70,91 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-08-07"
+  "featuredAt": "2026-08-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://modal.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://modal.com/docs/guide/security",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "vllm",
+      "url": "https://modal.com/docs/examples/vllm_inference",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "model-apis",
+      "url": "https://modal.com/docs/guide/model-apis",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Starter: $0/month platform fee, $30/month included compute, up to 3 seats"
+    },
+    "startingPrice": {
+      "amount": 250,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Team ($250/month + compute, $100/month credits)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "security",
+      "note": "gRPC API via open-source modal CLI and Python client"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SSO and SCIM on the self-serve Team plan"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "HIPAA on the Enterprise plan via sales"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "pricing-units": {
+      "v": ["compute-time", "token", "gb"],
+      "src": "pricing",
+      "note": "GPU/CPU per second; Model APIs per 1M tokens; volumes/egress per GiB"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "model-apis",
+      "note": "Model APIs endpoints"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "vllm",
+      "note": "Deploy your own vLLM/SGLang model servers"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "pricing"
+    },
+    "gpu-types": {
+      "v": ["b300", "b200", "h200", "h100", "rtx-pro-6000", "a100", "l40s", "l4", "other"],
+      "src": "pricing",
+      "note": "other = A10, T4"
+    }
+  }
 }

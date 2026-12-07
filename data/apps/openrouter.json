@@ -68,5 +68,85 @@
       "id": "multi-model-access",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://openrouter.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://openrouter.ai/enterprise",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sdks",
+      "url": "https://openrouter.ai/docs/client-sdks/overview.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "otel",
+      "url": "https://openrouter.ai/docs/guides/features/broadcast/otel-collector.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "agent",
+      "url": "https://openrouter.ai/docs/client-sdks/agent-migration.md",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: 25+ free models, 50 requests/day"
+    },
+    "models": ["credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdks"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA via Terms of Service; signed copy on Business"
+    },
+    "pricing-units": {
+      "v": ["token"],
+      "src": "pricing"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "pricing"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "enterprise"
+    },
+    "sdk-languages": {
+      "v": ["typescript", "python", "go"],
+      "src": "sdks"
+    },
+    "build-interface": {
+      "v": ["code"],
+      "src": "agent",
+      "note": "@openrouter/agent toolkit (TypeScript)"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otel",
+      "note": "Broadcast exports traces via OTLP"
+    }
+  }
 }

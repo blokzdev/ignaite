@@ -63,5 +63,66 @@
       "id": "embeddings",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://ollama.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.ollama.com/api/introduction",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "openai",
+      "url": "https://docs.ollama.com/api/openai-compatibility",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "import",
+      "url": "https://docs.ollama.com/import",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Pay as you go $0: local models free/unlimited, cloud billed per token"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro ($60 usage credits/mo); $200/yr annual"
+    },
+    "models": ["flat", "usage", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "pricing-units": {
+      "v": ["token"],
+      "src": "pricing"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "openai",
+      "note": "Subset of the OpenAI API, local and cloud"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "import",
+      "note": "Import own Safetensors/GGUF weights and serve locally"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local", "self-host"],
+      "src": "api"
+    }
+  }
 }
