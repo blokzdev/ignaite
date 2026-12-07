@@ -77,5 +77,90 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.extend.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.extend.ai/llms.txt",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sdks",
+      "url": "https://docs.extend.ai/developers/sdks",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.extend.ai/mcp",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "deployment",
+      "url": "https://docs.extend.ai/security/deployment-options",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "schema",
+      "url": "https://docs.extend.ai/extraction/schema",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "Parse, Extract, Classify, Split, Edit APIs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA is an add-on on Pay As You Go; included on Growth+"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "Custom DPA on Growth and Enterprise"
+    },
+    "data-types": {
+      "v": ["document", "image"],
+      "src": "docs"
+    },
+    "pricing-units": {
+      "v": ["page"],
+      "src": "pricing",
+      "note": "Credits/$ per page; Verify Agentic adds a per-document fee"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc"],
+      "src": "deployment",
+      "note": "Also Hybrid (docs in your cloud, inference in Extend's); no air-gapped"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "schema",
+      "note": "JSON Schema extractors"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "java", "go"],
+      "src": "sdks"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Hosted at mcp.extend.ai/mcp"
+    }
+  }
 }

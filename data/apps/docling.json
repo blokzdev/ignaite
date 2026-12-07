@@ -66,5 +66,62 @@
       "id": "speech-to-text",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "license",
+      "url": "https://raw.githubusercontent.com/docling-project/docling/main/LICENSE",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "readme",
+      "url": "https://raw.githubusercontent.com/docling-project/docling/main/README.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "extraction",
+      "url": "https://docling-project.github.io/docling/_generated/examples/extraction/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docling-project.github.io/docling/usage/mcp/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "MIT-licensed open source"
+    },
+    "src": "license"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "readme",
+      "note": "Python API plus docling-serve REST API"
+    },
+    "data-types": {
+      "v": ["document", "image", "audio", "video", "web", "text"],
+      "src": "readme"
+    },
+    "deployment-options": {
+      "v": ["library", "local", "self-host", "air-gapped"],
+      "src": "readme"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "extraction",
+      "note": "dict or Pydantic template"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "readme"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

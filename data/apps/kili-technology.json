@@ -63,5 +63,76 @@
       "source": "Silicon Republic",
       "kind": "analysis"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://kili-technology.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.kili-technology.com/docs/introduction-to-kili-technology",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "hosting",
+      "url": "https://docs.kili-technology.com/docs/hosting",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "formats",
+      "url": "https://docs.kili-technology.com/reference/supported-file-formats",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "llm-data",
+      "url": "https://docs.kili-technology.com/docs/labeling-llm-data",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "GraphQL API + Python SDK (Grow and up)"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "data-types": {
+      "v": ["image", "video", "document", "text", "audio"],
+      "src": "formats",
+      "note": "Audio is a beta modality; also geospatial imagery"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host"],
+      "src": "hosting",
+      "note": "BYOC = managed app on your Azure subscription; on-prem is Enterprise add-on"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "docs",
+      "note": "Listed in docs; dedicated MCP doc page not found"
+    },
+    "human-annotation": {
+      "v": true,
+      "src": "llm-data",
+      "note": "RLHF ranking of model responses is private beta"
+    }
+  }
 }

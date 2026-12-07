@@ -66,5 +66,54 @@
       "id": "agent-framework",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "trust",
+      "url": "https://www.datarobot.com/trustcenter/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "deployment",
+      "url": "https://www.datarobot.com/platform/deployment-saas/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.datarobot.com/en/docs/api/index.html",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.datarobot.com/en/docs/agentic-ai/agentic-mcp/agentic-mcp-overview.html",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "trust"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "trust"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "self-host"],
+      "src": "deployment"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "api"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Global MCP; premium feature"
+    }
+  }
 }

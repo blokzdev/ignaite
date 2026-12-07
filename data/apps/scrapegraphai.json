@@ -64,5 +64,94 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://scrapegraphai.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.scrapegraphai.com/api-reference/introduction.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "extract",
+      "url": "https://docs.scrapegraphai.com/services/extract.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "install",
+      "url": "https://docs.scrapegraphai.com/install.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.scrapegraphai.com/services/mcp-server/introduction.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "terms",
+      "url": "https://scrapegraphai.com/terms",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: 500 API credits (one-time), 10 requests/min"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter (10,000 API credits/mo)"
+    },
+    "models": ["flat", "credits", "one-time", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "terms",
+      "note": "DPA available on request"
+    },
+    "data-types": {
+      "v": ["web", "document"],
+      "src": "pricing",
+      "note": "Webpages and PDFs"
+    },
+    "pricing-units": {
+      "v": ["page"],
+      "src": "pricing",
+      "note": "Credits per scraped page / processed PDF page"
+    },
+    "deployment-options": {
+      "v": ["cloud", "library"],
+      "src": "api",
+      "note": "Hosted API; open-source scrapegraphai core library"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "extract"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "install"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

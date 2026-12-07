@@ -68,5 +68,85 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-08-07"
+  "featuredAt": "2026-08-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://unstructured.io/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "schema",
+      "url": "https://docs.unstructured.io/transform/extract-schema.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "py",
+      "url": "https://docs.unstructured.io/transform/sdk-python.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.unstructured.io/transform/get-started/overview.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "legal",
+      "url": "https://unstructured.io/legal",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Open-source library; hosted Personal plan includes $150 one-time credit"
+    },
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "py"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Business plan"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "legal"
+    },
+    "data-types": {
+      "v": ["document", "image", "audio", "video"],
+      "src": "pricing"
+    },
+    "pricing-units": {
+      "v": ["page"],
+      "src": "pricing",
+      "note": "Audio/video billed per minute processed"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc", "library"],
+      "src": "pricing",
+      "note": "Dedicated Instance and In-VPC on Business plan; OSS library"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "schema"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "py"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

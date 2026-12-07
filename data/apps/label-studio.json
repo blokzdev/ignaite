@@ -60,5 +60,86 @@
       "id": "eval-suite",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://humansignal.com/pricing/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://humansignal.com/goenterprise/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://humansignal.com/security/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "install",
+      "url": "https://labelstud.io/guide/install",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sdk",
+      "url": "https://labelstud.io/guide/sdk",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Open-source Community Edition (self-hosted)"
+    },
+    "startingPrice": {
+      "amount": 99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter Cloud; +$49/month per additional user"
+    },
+    "models": ["flat", "seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML or LDAP, plus SCIM"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "enterprise",
+      "note": "Label Studio Enterprise"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "enterprise",
+      "note": "BAA during onboarding for HIPAA Enterprise customers"
+    },
+    "data-types": {
+      "v": ["text", "image", "video", "audio", "document"],
+      "src": "security",
+      "note": "Also time series, HTML, agent traces"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped", "local"],
+      "src": "install"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "sdk"
+    },
+    "human-annotation": {
+      "v": true,
+      "src": "pricing",
+      "note": "Review/verify predictions; human supervision of LLM-judge evals"
+    }
+  }
 }

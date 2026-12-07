@@ -57,5 +57,103 @@
       "id": "rag-pipeline",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://crawl4ai.com/pricing/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://crawl4ai.com/security/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://crawl4ai.com/enterprise/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "readme",
+      "url": "https://raw.githubusercontent.com/unclecode/crawl4ai/main/README.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "llm",
+      "url": "https://docs.crawl4ai.com/extraction/llm-strategies/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://crawl4ai.com/docs",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Cloud Free: 1,000 credits a month; open-source crawler free"
+    },
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "security"
+    },
+    "soc2": {
+      "v": "type-1",
+      "src": "security",
+      "note": "Type II in progress"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security",
+      "note": "DPA on request"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "security"
+    },
+    "data-types": {
+      "v": ["web"],
+      "src": "pricing"
+    },
+    "pricing-units": {
+      "v": ["page"],
+      "src": "pricing",
+      "note": "credits charged per page (0.1 plain, 0.8 browser, 3 hard site)"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc", "self-host", "library"],
+      "src": "enterprise"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "llm"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "readme",
+      "note": "open-source crawler is a Python library; Cloud SDK 'coming soon'"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "readme"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Llama"],
+      "src": "llm",
+      "note": "any provider via LiteLLM"
+    },
+    "byok": {
+      "v": true,
+      "src": "llm"
+    }
+  }
 }

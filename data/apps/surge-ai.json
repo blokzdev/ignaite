@@ -67,5 +67,33 @@
       "id": "red-teaming",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "sdk",
+      "url": "https://raw.githubusercontent.com/surge-ai/surge-python/main/README.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "products",
+      "url": "https://surgehq.ai/products",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdk",
+      "note": "Surge API via official surge-api Python SDK"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "sdk"
+    },
+    "data-types": {
+      "v": ["image", "audio", "video"],
+      "src": "products",
+      "note": "Multimodal data programs; text implied but not itemized"
+    }
+  }
 }

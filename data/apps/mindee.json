@@ -68,5 +68,78 @@
       "id": "text-classification",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.mindee.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://www.mindee.com/platform/security",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.mindee.com/legals/data-processing-agreement",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sdk",
+      "url": "https://docs.mindee.com/integrations/client-libraries-sdk",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "limits",
+      "url": "https://docs.mindee.com/integrations/technical-limitations.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "features",
+      "url": "https://www.mindee.com/platform/data-extraction-api",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["flat", "credits", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdk"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "BAAs supported upon request"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "data-types": {
+      "v": ["document", "image"],
+      "src": "limits"
+    },
+    "pricing-units": {
+      "v": ["page"],
+      "src": "pricing",
+      "note": "1 page processed = 1 credit"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "features"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "php", "ruby", "java", "csharp"],
+      "src": "sdk"
+    }
+  }
 }

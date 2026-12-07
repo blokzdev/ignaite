@@ -73,5 +73,92 @@
       "id": "unified-search",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.diffbot.com/pricing/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "gdpr",
+      "url": "https://www.diffbot.com/docs/account-billing/gdpr",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "websearch",
+      "url": "https://www.diffbot.com/products/web-search",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.diffbot.com/docs/interfaces/mcp-server",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "python",
+      "url": "https://www.diffbot.com/docs/interfaces/python",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://www.diffbot.com/docs/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "10,000 credits / month, no credit card"
+    },
+    "startingPrice": {
+      "amount": 299,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Startup (250,000 credits / month)"
+    },
+    "models": ["credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "gdpr"
+    },
+    "data-types": {
+      "v": ["web", "text"],
+      "src": "pricing"
+    },
+    "pricing-units": {
+      "v": ["page", "item", "request"],
+      "src": "pricing",
+      "note": "credits per page extracted, per KG entity, per search"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "websearch",
+      "note": "self-host applies to Web Search"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "python"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "searches-over": {
+      "v": ["web"],
+      "src": "websearch"
+    },
+    "own-index": {
+      "v": true,
+      "src": "websearch"
+    }
+  }
 }

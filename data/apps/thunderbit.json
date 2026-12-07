@@ -59,5 +59,59 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://thunderbit.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "intro",
+      "url": "https://thunderbit.com/docs/introduction",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://thunderbit.com/docs/mcp",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://thunderbit.com/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan (limited pages)"
+    },
+    "models": ["credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "intro"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "intro"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "@thunderbit/mcp-server on npm"
+    },
+    "data-types": {
+      "v": ["web", "document", "image"],
+      "src": "home"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local"],
+      "src": "pricing",
+      "note": "Hosted API; Chrome/Edge extension"
+    }
+  }
 }

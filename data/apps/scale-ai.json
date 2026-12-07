@@ -76,5 +76,78 @@
       "id": "red-teaming",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "demo",
+      "url": "https://scale.com/demo",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://scale.com/security",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://api-reference.scale.com/docs/api-reference/introduction-to-scale-api.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-index",
+      "url": "https://api-reference.scale.com/llms.txt",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dex",
+      "url": "https://docs.gp.scale.com/docs/capabilities/document-understanding/introduction-to-dex.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sgp-deploy",
+      "url": "https://docs.gp.scale.com/docs/infrastructure/aws/aws-sgp-deployment.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "evals",
+      "url": "https://docs.gp.scale.com/docs/v5/next-gen-evaluation/overview.md",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "demo"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "data-types": {
+      "v": ["document", "image", "video", "point-cloud"],
+      "src": "docs-index"
+    },
+    "deployment-options": {
+      "v": ["byoc"],
+      "src": "sgp-deploy",
+      "note": "SGP in customer AWS/Azure/GCP; vendor-hosted SaaS not stated on fetched pages"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "dex"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "api"
+    },
+    "human-annotation": {
+      "v": true,
+      "src": "evals"
+    }
+  }
 }

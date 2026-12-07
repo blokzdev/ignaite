@@ -64,5 +64,58 @@
       "id": "knowledge-graph",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "license",
+      "url": "https://raw.githubusercontent.com/cocoindex-io/cocoindex/main/LICENSE",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "site",
+      "url": "https://cocoindex.io",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sdk",
+      "url": "https://cocoindex.io/docs/programming_guide/sdk_overview",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://cocoindex.io/enterprise",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Open-source edition, Apache-2.0"
+    },
+    "src": "enterprise"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdk"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "license",
+      "note": "Apache-2.0"
+    },
+    "sdk-languages": {
+      "v": ["python", "rust"],
+      "src": "sdk"
+    },
+    "deployment-options": {
+      "v": ["library", "self-host"],
+      "src": "enterprise",
+      "note": "self-host = licensed CocoIndex Plus on your cloud/servers"
+    },
+    "data-types": {
+      "v": ["document", "video", "image", "audio", "text"],
+      "src": "site"
+    }
+  }
 }

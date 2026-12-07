@@ -73,5 +73,95 @@
       "id": "unified-search",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "limits",
+      "url": "https://docs.labelbox.com/horizon/guides/limits",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "billing",
+      "url": "https://docs.labelbox.com/horizon/guides/billing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sso",
+      "url": "https://docs.labelbox.com/horizon/guides/single-sign-on",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://labelbox.com/company/security/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs-index",
+      "url": "https://docs.labelbox.com/llms.txt",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "horizon-index",
+      "url": "https://docs.labelbox.com/_llms/horizon.txt",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.labelbox.com/horizon/guides/labelbox-mcp",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "llm-pref",
+      "url": "https://docs.labelbox.com/horizon/guides/llm-human-preference-editor",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 500 LBUs each month"
+    },
+    "models": ["usage", "credits", "enterprise-quote"],
+    "src": "limits"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "limits",
+      "note": "Rate-limited API on every plan; Python SDK"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "sso",
+      "note": "SAML/OIDC SSO is an Enterprise add-on"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "data-types": {
+      "v": ["image", "video", "text", "document", "audio"],
+      "src": "horizon-index",
+      "note": "Also geospatial tiled imagery, HTML, chat"
+    },
+    "pricing-units": {
+      "v": ["item", "page"],
+      "src": "billing",
+      "note": "LBUs per data row; PDFs per page"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "docs-index"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Remote server at api.labelbox.com/v1/agent-tools/mcp"
+    },
+    "human-annotation": {
+      "v": true,
+      "src": "llm-pref",
+      "note": "LLM human-preference and chat-evaluation editors"
+    }
+  }
 }
