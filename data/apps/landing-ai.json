@@ -68,5 +68,84 @@
       "id": "defect-detection",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://landing.ai/pricing-agentic-apis",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "ll-plans",
+      "url": "https://landinglens.docs.landing.ai/plans",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "landinglens",
+      "url": "https://landing.ai/landinglens",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://landing.ai/security-at-landingai",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://landing.ai/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "landinglens"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "ll-plans",
+      "note": "SAML SSO: '-' on Free, included on Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "ADE Team/Enterprise with ZDR + signed BAA"
+    },
+    "data-types": {
+      "v": ["image", "document"],
+      "src": "home"
+    },
+    "data-labeling": {
+      "v": true,
+      "src": "landinglens"
+    },
+    "custom-training": {
+      "v": "self-serve",
+      "src": "ll-plans",
+      "note": "LandingLens Free plan includes model training"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host"],
+      "src": "pricing",
+      "note": "VPC/on-prem Enterprise-only"
+    },
+    "edge-deployment": {
+      "v": true,
+      "src": "landinglens"
+    },
+    "models": {
+      "v": ["DPT"],
+      "src": "pricing",
+      "note": "ADE: choose DPT-3 Pro or DPT-3 Verity"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "security",
+      "note": "PAYG/subscription data may improve services; ZDR or enterprise terms exclude"
+    }
+  }
 }

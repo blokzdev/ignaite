@@ -63,5 +63,81 @@
       "id": "model-inference",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://supervisely.com/pricing/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://supervisely.com/security",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://supervisely.com",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "training",
+      "url": "https://supervisely.com/model-training",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://supervisely.com/ecosystem/api-and-sdk",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Community: 2 members, 5 GB storage"
+    },
+    "startingPrice": {
+      "amount": 199,
+      "currency": "EUR",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro, 3 members included; prices published in euros only; billing cadence not st…"
+    },
+    "models": ["flat", "seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "REST API + open-source Python SDK"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "security",
+      "note": "OpenID Connect / LDAP"
+    },
+    "data-types": {
+      "v": ["image", "video", "point-cloud", "medical", "audio"],
+      "src": "home"
+    },
+    "data-labeling": {
+      "v": true,
+      "src": "home"
+    },
+    "custom-training": {
+      "v": "self-serve",
+      "src": "training",
+      "note": "on every plan incl. free Community (bring your own GPU agent)"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "self-host", "air-gapped"],
+      "src": "pricing"
+    },
+    "edge-deployment": {
+      "v": true,
+      "src": "home",
+      "note": "serve checkpoints on Jetson edge devices via agent"
+    }
+  }
 }

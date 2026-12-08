@@ -58,5 +58,64 @@
       "id": "model-fine-tuning",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "licensing",
+      "url": "https://docs.lightly.ai/train/stable/licensing.html",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://www.lightly.ai/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "train-docs",
+      "url": "https://docs.lightly.ai/train/stable/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "studio-docs",
+      "url": "https://docs.lightly.ai/studio/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["flat", "enterprise-quote"],
+    "src": "licensing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "home",
+      "note": "Python SDK/API"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "home"
+    },
+    "data-types": {
+      "v": ["image", "video", "medical"],
+      "src": "studio-docs",
+      "note": "DICOM input in LightlyTrain"
+    },
+    "data-labeling": {
+      "v": true,
+      "src": "home"
+    },
+    "custom-training": {
+      "v": "self-serve",
+      "src": "train-docs",
+      "note": "LightlyTrain pip package; AGPL/community/commercial licenses"
+    },
+    "deployment-options": {
+      "v": ["self-host", "local", "library"],
+      "src": "home"
+    },
+    "edge-deployment": {
+      "v": true,
+      "src": "train-docs"
+    }
+  }
 }

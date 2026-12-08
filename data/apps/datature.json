@@ -76,5 +76,64 @@
       "id": "defect-detection",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://datature.io/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "trust",
+      "url": "https://datature.io/security",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 300 images, 300 training compute minutes/month"
+    },
+    "models": ["enterprise-quote"],
+    "trialDays": 14,
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "REST APIs + Python SDK"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "trust"
+    },
+    "data-types": {
+      "v": ["image", "video", "medical"],
+      "src": "pricing"
+    },
+    "data-labeling": {
+      "v": true,
+      "src": "pricing"
+    },
+    "custom-training": {
+      "v": "self-serve",
+      "src": "pricing",
+      "note": "Free plan includes 300 training compute minutes/month"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "pricing",
+      "note": "on-premise and VPC are contact-for-price"
+    },
+    "edge-deployment": {
+      "v": true,
+      "src": "pricing"
+    }
+  }
 }

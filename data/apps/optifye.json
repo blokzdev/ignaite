@@ -63,5 +63,23 @@
       "id": "report-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.optifye.ai/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "data-types": {
+      "v": ["video"],
+      "src": "home",
+      "note": "live CCTV / IP camera streams"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "home"
+    }
+  }
 }

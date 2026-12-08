@@ -69,5 +69,71 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "security",
+      "url": "https://www.hyperscience.ai/security/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "platform",
+      "url": "https://www.hyperscience.ai/platform/hypercell/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.hyperscience.ai/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sdk",
+      "url": "https://flows-sdk.hyperscience.ai/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "tdm",
+      "url": "https://help.hyperscience.ai/v43/docs/training-data-management.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "layouts",
+      "url": "https://help.hyperscience.ai/v43/docs/what-is-a-layout.md",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "self-host", "air-gapped"],
+      "src": "platform",
+      "note": "SaaS, customer private tenant, on-prem, air-gapped"
+    },
+    "data-types": {
+      "v": ["document"],
+      "src": "platform"
+    },
+    "data-labeling": {
+      "v": true,
+      "src": "tdm",
+      "note": "annotate training documents in Training Data Management"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "layouts",
+      "note": "user-defined layouts with field lists"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "sdk",
+      "note": "Flows SDK"
+    }
+  }
 }

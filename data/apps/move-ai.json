@@ -55,5 +55,77 @@
       "id": "video-understanding",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://docs.move.ai/knowledge/move-one-pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "exports",
+      "url": "https://docs.move.ai/knowledge/which-file-formats-are-available-for-exporting",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://developers.move.ai/docs/intro",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "apiref",
+      "url": "https://developers.move.ai/docs/api-reference",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "upload",
+      "url": "https://docs.move.ai/knowledge/single-file-upload",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "products",
+      "url": "https://www.move.ai/products",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: one-time 30 credits, 30-second recordings"
+    },
+    "startingPrice": {
+      "amount": 18,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Move One Starter (+ VAT), 60 credits/month"
+    },
+    "models": ["flat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "apiref",
+      "note": "GraphQL API at api.move.ai"
+    },
+    "data-types": {
+      "v": ["video"],
+      "src": "api"
+    },
+    "input-types": {
+      "v": ["video"],
+      "src": "upload"
+    },
+    "export-formats": {
+      "v": ["fbx", "blend", "usdz", "mp4", "glb"],
+      "src": "exports",
+      "note": "GLB via the Move API"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local"],
+      "src": "products",
+      "note": "local = Genesis desktop app on studio NVIDIA GPUs"
+    }
+  }
 }

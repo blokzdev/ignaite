@@ -69,5 +69,80 @@
       "id": "speaker-diarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://mixpeek.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://mixpeek.com/enterprise",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "agents",
+      "url": "https://mixpeek.com/docs/overview/agents",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "llms",
+      "url": "https://mixpeek.com/llms.txt",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 25,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Build (plus usage; $10 usage pool included)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "llms"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "agents",
+      "note": "hosted at mcp.mixpeek.com"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "Scale ($250/mo) and Enterprise; not on Build"
+    },
+    "hipaa": {
+      "v": false,
+      "src": "enterprise",
+      "note": "no BAA offered today"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "enterprise"
+    },
+    "data-types": {
+      "v": ["video", "image", "audio", "document", "text", "web"],
+      "src": "pricing"
+    },
+    "custom-training": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "listed in the Enterprise plan"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc", "self-host", "air-gapped"],
+      "src": "enterprise"
+    },
+    "searches-over": {
+      "v": ["files"],
+      "src": "agents"
+    }
+  }
 }

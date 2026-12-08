@@ -61,5 +61,61 @@
       "id": "recommendation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "formats",
+      "url": "https://docs.coactive.ai/latest/docs-guides/getting-started/accepted-media-formats.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sso",
+      "url": "https://docs.coactive.ai/latest/docs-guides/administration/single-sign-on-sso.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "concepts",
+      "url": "https://docs.coactive.ai/latest/docs-guides/core-features/concepts.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "trust",
+      "url": "https://www.coactive.ai/security",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.coactive.ai/latest/docs-guides/introduction/overview.md",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "formats"
+    },
+    "sso": {
+      "v": "all-plans",
+      "src": "sso",
+      "note": "SAML 2.0 / OIDC, configured per org at onboarding"
+    },
+    "data-types": {
+      "v": ["image", "video"],
+      "src": "formats"
+    },
+    "data-labeling": {
+      "v": true,
+      "src": "concepts",
+      "note": "review/add labels to train custom Concepts"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "trust"
+    },
+    "searches-over": {
+      "v": ["files"],
+      "src": "docs",
+      "note": "your own ingested image/video library"
+    }
+  }
 }

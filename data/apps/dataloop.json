@@ -62,5 +62,75 @@
       "id": "app-deployment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "billing",
+      "url": "https://docs.dataloop.ai/docs/billing.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "pricing",
+      "url": "https://dataloop.ai/pricing/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "trust",
+      "url": "https://dataloop.ai/security/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "training",
+      "url": "https://docs.dataloop.ai/docs/model-training.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "qualcomm",
+      "url": "https://dataloop.ai/partners/qualcomm/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sdk",
+      "url": "https://docs.dataloop.ai/docs/sdk-help.md",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "billing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "Python SDK (dtlpy)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "data-types": {
+      "v": ["image", "video", "text", "point-cloud", "audio", "document"],
+      "src": "pricing"
+    },
+    "data-labeling": {
+      "v": true,
+      "src": "pricing"
+    },
+    "custom-training": {
+      "v": "enterprise",
+      "src": "training",
+      "note": "all access is sales-led (no self-serve plans)"
+    },
+    "edge-deployment": {
+      "v": true,
+      "src": "qualcomm",
+      "note": "via Qualcomm AI Hub to Snapdragon devices"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "sdk"
+    }
+  }
 }

@@ -61,5 +61,55 @@
       "id": "embeddings",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://voxel51.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://voxel51.com/security",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "annotation",
+      "url": "https://docs.voxel51.com/getting_started/annotation/01_quickstart.html",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 3 datasets, 20GB hosted storage"
+    },
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "security",
+      "note": "APIs + webhooks; open-source FiftyOne Python SDK"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "Team plan (contact sales)"
+    },
+    "data-types": {
+      "v": ["image", "video", "point-cloud", "medical", "audio"],
+      "src": "pricing"
+    },
+    "data-labeling": {
+      "v": true,
+      "src": "annotation"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped", "library"],
+      "src": "pricing"
+    }
+  }
 }

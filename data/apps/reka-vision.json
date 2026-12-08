@@ -66,5 +66,66 @@
       "id": "video-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://docs.reka.ai/vision/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.reka.ai/vision/mcp-server",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "overview",
+      "url": "https://docs.reka.ai/vision/overview",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "faq",
+      "url": "https://docs.reka.ai/resources/faqs",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "vision",
+      "url": "https://reka.ai/vision",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "overview"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "installable via uvx reka-mcp"
+    },
+    "soc2": {
+      "v": "type-1",
+      "src": "faq",
+      "note": "as of June 2025"
+    },
+    "data-types": {
+      "v": ["video", "image"],
+      "src": "vision"
+    },
+    "searches-over": {
+      "v": ["files"],
+      "src": "overview",
+      "note": "your uploaded videos and images"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "overview",
+      "note": "hosted API at vision-agent.api.reka.ai"
+    }
+  }
 }

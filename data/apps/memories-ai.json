@@ -56,5 +56,76 @@
       "id": "speech-to-text",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs-pricing",
+      "url": "https://docs.memories.ai/datalake/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "llms",
+      "url": "https://memories.ai/llms.txt",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.memories.ai/mcp-server",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.memories.ai/overview",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "concepts",
+      "url": "https://docs.memories.ai/datalake/core-concepts",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "upload",
+      "url": "https://docs.memories.ai/visual-intelligence/base/upload",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "docs-pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "hosted at mcp.memories.ai, OAuth"
+    },
+    "data-types": {
+      "v": ["video", "audio", "image"],
+      "src": "upload"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "self-host"],
+      "src": "llms",
+      "note": "private cloud / on-prem are custom enterprise deployments"
+    },
+    "edge-deployment": {
+      "v": true,
+      "src": "llms",
+      "note": "hardware SDK for NVIDIA Jetson / Qualcomm Snapdragon"
+    },
+    "custom-training": {
+      "v": "enterprise",
+      "src": "llms",
+      "note": "custom model fine-tuning on Enterprise"
+    },
+    "storage-model": {
+      "v": ["vector"],
+      "src": "concepts",
+      "note": "OmniRetriever 3072-dim embeddings"
+    }
+  }
 }

@@ -71,5 +71,53 @@
       "id": "eval-suite",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://encord.com/pricing/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sso",
+      "url": "https://docs.encord.com/platform-documentation/Other/encord-sso.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "deploy",
+      "url": "https://docs.encord.com/platform-documentation/Other/deployment-options.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sdk",
+      "url": "https://docs.encord.com/sdk-documentation/getting-started-sdk/sdk-intro.md",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdk",
+      "note": "Python SDK"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "sso",
+      "note": "SAML or OIDC"
+    },
+    "data-types": {
+      "v": ["image", "video", "audio", "document", "medical", "point-cloud"],
+      "src": "pricing",
+      "note": "DICOM/NIfTI and 3D/LiDAR are add-ons"
+    },
+    "data-labeling": {
+      "v": true,
+      "src": "pricing"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "deploy",
+      "note": "VPC and on-prem are Enterprise add-ons"
+    }
+  }
 }

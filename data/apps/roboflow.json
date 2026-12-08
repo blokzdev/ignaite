@@ -74,5 +74,95 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-08-21"
+  "featuredAt": "2026-08-21",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://roboflow.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "deploy",
+      "url": "https://roboflow.com/deploy",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "annotate",
+      "url": "https://roboflow.com/annotate",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api-specs",
+      "url": "https://docs.roboflow.com/agents/api-specs.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "teams",
+      "url": "https://docs.roboflow.com/platform/billing-and-plans/teams-add-on.md",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free Tier, 10 credits a month"
+    },
+    "startingPrice": {
+      "amount": 39,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Core (+10 credits a month pack)"
+    },
+    "models": ["credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-specs",
+      "note": "Platform API, Serverless API, OpenAPI specs"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "teams",
+      "note": "self-serve SSO via paid Teams add-on on Core; also Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "deploy"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA as Enterprise custom-contracting add-on"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "customized DPA via Enterprise custom contracting"
+    },
+    "data-types": {
+      "v": ["image", "video"],
+      "src": "annotate"
+    },
+    "data-labeling": {
+      "v": true,
+      "src": "annotate"
+    },
+    "custom-training": {
+      "v": "self-serve",
+      "src": "pricing",
+      "note": "model training included on all plans incl. Free Tier"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "self-host", "air-gapped"],
+      "src": "pricing",
+      "note": "air-gapped via Roboflow for Manufacturing add-on"
+    },
+    "edge-deployment": {
+      "v": true,
+      "src": "deploy"
+    }
+  }
 }
