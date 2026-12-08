@@ -63,5 +63,68 @@
       "id": "model-fine-tuning",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.vlm.run/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.vlm.run/llms.txt",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "feedback",
+      "url": "https://docs.vlm.run/guides/feedback.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "physical-ai",
+      "url": "https://www.vlm.run/product/physical-ai",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 799,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro ($1,000 usage included / month)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "REST API + Python and Node.js SDKs"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA on Pro and Enterprise"
+    },
+    "data-types": {
+      "v": ["document", "image", "video", "audio"],
+      "src": "docs"
+    },
+    "data-labeling": {
+      "v": true,
+      "src": "physical-ai",
+      "note": "agentic auto-labeling of robotics video"
+    },
+    "custom-training": {
+      "v": "enterprise",
+      "src": "feedback"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc"],
+      "src": "pricing",
+      "note": "In-VPC deployments on Enterprise"
+    }
+  }
 }

@@ -66,5 +66,105 @@
       "id": "summarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.twelvelabs.io/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://www.twelvelabs.io",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.twelvelabs.io/v1.3/home.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "models",
+      "url": "https://docs.twelvelabs.io/v1.3/docs/concepts/llms.txt",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.twelvelabs.io/v1.3/agents/advanced/model-context-protocol.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "soc2",
+      "url": "https://www.twelvelabs.io/blog/our-soc-2-type-2-certification",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.twelvelabs.io/legal/dpa",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "government",
+      "url": "https://www.twelvelabs.io/government",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan, 3 GB storage, usage capped"
+    },
+    "startingPrice": {
+      "amount": 29,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Plus"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Models API (Marengo, Pegasus) + Agents API; Python & Node.js SDKs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "soc2"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "data-types": {
+      "v": ["video", "audio", "image", "document"],
+      "src": "models",
+      "note": "Marengo 3.5 embeds video, audio, images and documents"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host", "air-gapped"],
+      "src": "home"
+    },
+    "edge-deployment": {
+      "v": true,
+      "src": "government",
+      "note": "edge setup via TwelveLabs Government"
+    },
+    "searches-over": {
+      "v": ["files"],
+      "src": "mcp",
+      "note": "your uploaded videos and images"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Jockey MCP server"
+    }
+  }
 }

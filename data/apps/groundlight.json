@@ -74,5 +74,75 @@
       "id": "data-labeling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "faq",
+      "url": "https://www.groundlight.ai/faq",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://www.groundlight.ai/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "edge-docs",
+      "url": "https://code.groundlight.ai/python-sdk/docs/guide/edge",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "features",
+      "url": "https://www.groundlight.ai/products/computer-vision-tools",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "soc2",
+      "url": "https://www.groundlight.ai/blog/groundlight-ai-achieves-soc-2-type-2-compliance",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free account (6 image queries/min cloud limit)"
+    },
+    "src": "faq"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "home",
+      "note": "REST API + Python SDK"
+    },
+    "edge-deployment": {
+      "v": true,
+      "src": "edge-docs",
+      "note": "edge-endpoint on Jetson, servers, Raspberry Pi"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "edge-docs",
+      "note": "self-host = open-source edge-endpoint on your devices"
+    },
+    "data-labeling": {
+      "v": true,
+      "src": "features",
+      "note": "label in-product or via cloud labelers"
+    },
+    "custom-training": {
+      "v": "self-serve",
+      "src": "faq",
+      "note": "detectors auto-train on your images/labels; free account"
+    },
+    "data-types": {
+      "v": ["image"],
+      "src": "faq"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "soc2",
+      "note": "announced May 2024"
+    }
+  }
 }

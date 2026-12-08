@@ -60,5 +60,27 @@
       "id": "object-detection",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://trexlabel.com/en/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "data-types": {
+      "v": ["image"],
+      "src": "home"
+    },
+    "data-labeling": {
+      "v": true,
+      "src": "home"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "home",
+      "note": "browser-based, no installation"
+    }
+  }
 }

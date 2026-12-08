@@ -61,5 +61,74 @@
       "id": "data-labeling",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.cvat.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://www.cvat.ai/cvat-enterprise",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.cvat.ai/privacy",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "sdk",
+      "url": "https://docs.cvat.ai/docs/api_sdk/sdk/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 1 GB storage, 1 project, 3 tasks"
+    },
+    "startingPrice": {
+      "amount": 33,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Solo ($23/mo billed yearly); Team $33/user/mo, min 2 seats"
+    },
+    "models": ["flat", "seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "Team plan, annual billing only; also Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy"
+    },
+    "data-types": {
+      "v": ["image", "video", "point-cloud", "audio"],
+      "src": "pricing"
+    },
+    "data-labeling": {
+      "v": true,
+      "src": "pricing"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped"],
+      "src": "enterprise",
+      "note": "CVAT Online; Community (MIT) and Enterprise self-hosted"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "sdk"
+    }
+  }
 }

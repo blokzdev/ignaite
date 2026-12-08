@@ -48,5 +48,71 @@
       "id": "ocr-extraction",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://mathpix.com/pricing/snip",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://mathpix.com/security",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "privacy",
+      "url": "https://mathpix.com/privacy",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.mathpix.com/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "private-cloud",
+      "url": "https://docs.mathpix.com/guides/private-cloud-ocr-overview",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 10 PDF pages + 10 images/month"
+    },
+    "startingPrice": {
+      "amount": 4.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Snip Pro"
+    },
+    "models": ["flat", "seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy",
+      "note": "API org content processed under a DPA"
+    },
+    "data-types": {
+      "v": ["document", "image"],
+      "src": "docs"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped", "local"],
+      "src": "private-cloud",
+      "note": "hosted API; Private Cloud OCR container; desktop apps/CLI"
+    }
+  }
 }

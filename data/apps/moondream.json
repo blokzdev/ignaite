@@ -71,5 +71,46 @@
       "id": "model-fine-tuning",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://moondream.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "local",
+      "url": "https://docs.moondream.ai/running-locally",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "open models and Photon local inference engine are free"
+    },
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "local",
+      "note": "Python client (pip install moondream); hosted cloud API shut down"
+    },
+    "data-types": {
+      "v": ["image", "audio"],
+      "src": "local",
+      "note": "audio = ASR models run via Photon on NVIDIA GPUs"
+    },
+    "deployment-options": {
+      "v": ["local", "library"],
+      "src": "local",
+      "note": "Photon local engine via the Python package"
+    },
+    "edge-deployment": {
+      "v": true,
+      "src": "pricing",
+      "note": "docs list NVIDIA Jetson AGX Thor/Orin support"
+    }
+  }
 }

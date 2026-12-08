@@ -64,5 +64,46 @@
       "id": "app-builder",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "api",
+      "url": "https://www.matroid.com/api/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "creation",
+      "url": "https://www.matroid.com/detector-creation/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "why",
+      "url": "https://www.matroid.com/why-matroid/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "data-types": {
+      "v": ["image", "video"],
+      "src": "creation"
+    },
+    "data-labeling": {
+      "v": true,
+      "src": "creation",
+      "note": "boxes, polygons, brush in Matroid Studio"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped"],
+      "src": "why",
+      "note": "on-prem 'no internet required'"
+    },
+    "edge-deployment": {
+      "v": true,
+      "src": "why"
+    }
+  }
 }

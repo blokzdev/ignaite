@@ -62,5 +62,46 @@
       "id": "etl-pipeline",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "readme",
+      "url": "https://raw.githubusercontent.com/allenai/olmocr/main/README.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "license",
+      "url": "https://raw.githubusercontent.com/allenai/olmocr/main/LICENSE",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "open-source toolkit (Apache-2.0); bring your own GPU or inference provider"
+    },
+    "src": "license"
+  },
+  "specs": {
+    "data-types": {
+      "v": ["document"],
+      "src": "readme",
+      "note": "PDF, PNG and JPEG documents"
+    },
+    "deployment-options": {
+      "v": ["local", "self-host"],
+      "src": "readme",
+      "note": "pip CLI on your GPU, Docker image, or your own vLLM server"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "readme",
+      "note": "Python toolkit installed via pip"
+    },
+    "custom-training": {
+      "v": "self-serve",
+      "src": "readme",
+      "note": "open-source SFT and GRPO trainer code in the repo"
+    }
+  }
 }

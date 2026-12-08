@@ -59,5 +59,99 @@
       "id": "model-fine-tuning",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.ultralytics.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://www.ultralytics.com",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.ultralytics.com/legal/ultralytics-data-processing-agreement",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.ultralytics.com/platform/api.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "jetson",
+      "url": "https://docs.ultralytics.com/guides/nvidia-jetson.md",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "predict",
+      "url": "https://docs.ultralytics.com/modes/predict.md",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free (AGPL-3.0), signup credits"
+    },
+    "startingPrice": {
+      "amount": 29,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro (incl. $30/seat/month in credits)"
+    },
+    "models": ["seat", "credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Platform REST API + Python SDK; also MCP server"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-1",
+      "src": "home"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA for eligible Enterprise customers"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "data-types": {
+      "v": ["image", "video"],
+      "src": "predict"
+    },
+    "data-labeling": {
+      "v": true,
+      "src": "pricing",
+      "note": "manual + SAM 3.1 / YOLO smart annotation"
+    },
+    "custom-training": {
+      "v": "self-serve",
+      "src": "pricing",
+      "note": "cloud training on Free plan (credit-metered)"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "library"],
+      "src": "pricing",
+      "note": "on-prem on Enterprise; open-source ultralytics Python package"
+    },
+    "edge-deployment": {
+      "v": true,
+      "src": "jetson"
+    }
+  }
 }
