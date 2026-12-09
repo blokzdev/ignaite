@@ -61,5 +61,39 @@
       "id": "speech-to-text",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "features",
+      "url": "https://www.deepscribe.ai/solutions/ai-medical-scribe",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "epic",
+      "url": "https://www.deepscribe.ai/ehr-integrations/epic",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.deepscribe.ai/privacy",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "languages": {
+      "v": 110,
+      "src": "features",
+      "note": "patient conversations in 110+ languages"
+    },
+    "ehr-integrations": {
+      "v": ["epic"],
+      "src": "epic",
+      "note": "also OncoEMR and iKnowMed (not in option set)"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "privacy",
+      "note": "acts as Business Associate under customer BAAs"
+    }
+  }
 }

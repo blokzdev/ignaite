@@ -56,5 +56,33 @@
   ],
   "accentColor": "#14B8A6",
   "featured": false,
-  "featuredAt": "2026-09-21"
+  "featuredAt": "2026-09-21",
+  "sources": [
+    {
+      "id": "informatics",
+      "url": "https://www.ambiencehealthcare.com/informatics",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.ambiencehealthcare.com/privacy",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "informatics"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "privacy",
+      "note": "BAAs with healthcare provider customers"
+    },
+    "ehr-integrations": {
+      "v": ["epic", "oracle-health", "athenahealth"],
+      "src": "informatics",
+      "note": "Read/write via FHIR; Cerner Millennium = Oracle Health"
+    }
+  }
 }

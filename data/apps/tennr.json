@@ -64,5 +64,19 @@
       "id": "automation-trigger",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "privacy",
+      "url": "https://www.tennr.com/privacy-policy",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "trains-on-data": {
+      "v": "yes",
+      "src": "privacy",
+      "note": "De-identified customer health data used to refine ML; no opt-out described"
+    }
+  }
 }

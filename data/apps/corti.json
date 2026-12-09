@@ -91,6 +91,11 @@
       "id": "enterprise",
       "url": "https://corti.ai/enterprise",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "ehr",
+      "url": "https://www.corti.ai/solutions/ehr",
+      "asOf": "2026-12-07"
     }
   ],
   "plans": {
@@ -119,6 +124,16 @@
       "v": true,
       "src": "stt",
       "note": "WebSocket streaming speech-to-text"
+    },
+    "languages": {
+      "v": 45,
+      "src": "stt",
+      "note": "45+ languages for speech-to-text"
+    },
+    "data-residency": {
+      "v": ["eu", "us"],
+      "src": "ehr",
+      "note": "EU or US hosting; on-prem also offered"
     }
   }
 }

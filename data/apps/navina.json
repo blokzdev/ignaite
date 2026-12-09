@@ -63,5 +63,32 @@
       "id": "summarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "ethics",
+      "url": "https://www.navina.ai/articles/navinas-ethical-approach-to-clinical-ai",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "epic",
+      "url": "https://www.navina.ai/news/navina-ai-now-integrated-with-epic",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "ethics"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "ethics"
+    },
+    "ehr-integrations": {
+      "v": ["epic"],
+      "src": "epic",
+      "note": "Insights shown in Epic Best Practice Advisory"
+    }
+  }
 }

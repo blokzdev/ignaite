@@ -57,5 +57,53 @@
       "id": "medical-coding",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "platform",
+      "url": "https://www.abridge.com/platform/clinicians",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.abridge.com/privacy",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "press-languages",
+      "url": "https://www.abridge.com/press-release/cambridge-health-alliance-announcement",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "press-epic",
+      "url": "https://www.abridge.com/press-release/abridge-inside-for-inpatient-and-outpatient-orders",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "platform",
+      "note": "Sold to enterprise health systems only; SSO listed in enterprise features"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "privacy",
+      "note": "Customer Data governed by BAAs"
+    },
+    "data-residency": {
+      "v": ["us"],
+      "src": "platform"
+    },
+    "languages": {
+      "v": 28,
+      "src": "press-languages",
+      "note": "28 officially supported (validated) languages"
+    },
+    "ehr-integrations": {
+      "v": ["epic"],
+      "src": "press-epic",
+      "note": "Abridge Inside for Epic (Haiku to Hyperspace)"
+    }
+  }
 }

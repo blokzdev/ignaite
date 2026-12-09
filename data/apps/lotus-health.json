@@ -66,5 +66,40 @@
       "id": "clinical-documentation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "help-free",
+      "url": "https://help.lotus.ai/en/articles/13404529-if-this-app-is-free-how-do-you-make-money",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "help-storage",
+      "url": "https://help.lotus.ai/en/articles/13404504-where-is-my-data-stored-and-who-can-access-it",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "privacy",
+      "url": "https://lotus.ai/privacy-policy",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free for patients; sponsor-funded"
+    },
+    "src": "help-free"
+  },
+  "specs": {
+    "data-residency": {
+      "v": ["us"],
+      "src": "help-storage"
+    },
+    "trains-on-data": {
+      "v": "yes",
+      "src": "privacy",
+      "note": "Policy says personal data may be used to train AI models"
+    }
+  }
 }

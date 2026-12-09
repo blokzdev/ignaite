@@ -41,5 +41,46 @@
       "id": "companion-chat",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "privacy",
+      "url": "https://legal.wysa.io/privacy-policy",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "faq",
+      "url": "https://www.wysa.com/faq",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Talking to Wysa AI is free; premium tools at cost"
+    },
+    "src": "faq"
+  },
+  "specs": {
+    "hipaa": {
+      "v": true,
+      "src": "privacy",
+      "note": "Acts as business associate where HIPAA applies"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "privacy",
+      "note": "Also ISO 27701"
+    },
+    "trains-on-data": {
+      "v": "yes",
+      "src": "privacy",
+      "note": "De-identified chats train Wysa's own AI; consent required to use the service"
+    },
+    "data-residency": {
+      "v": ["us", "uk"],
+      "src": "privacy",
+      "note": "UK for some institutions"
+    }
+  }
 }

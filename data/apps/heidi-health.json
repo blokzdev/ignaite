@@ -62,5 +62,99 @@
       "id": "summarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.heidihealth.com/en-us/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.heidihealth.com/en-us/legal/privacy-policy",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "transcribe",
+      "url": "https://www.heidihealth.com/en-us/product/transcribe-dictate",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.heidihealth.com/en-us/integrations",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "devfaq",
+      "url": "https://www.heidihealth.com/developers/faq",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: one free seat, weekly usage allowance"
+    },
+    "models": ["seat"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "devfaq",
+      "note": "Heidi API, Widget and SDK"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO only on Teams (custom, talk-to-sales) plan"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "privacy"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "privacy",
+      "note": "ISO/IEC 27001:2022"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "privacy"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy",
+      "note": "customer DPA governs handling"
+    },
+    "data-residency": {
+      "v": ["au", "us", "uk", "eu", "ca", "ch"],
+      "src": "privacy"
+    },
+    "trains-on-data": {
+      "v": "paid-no",
+      "src": "privacy",
+      "note": "free-plan de-identified content may be used for training"
+    },
+    "languages": {
+      "v": 110,
+      "src": "transcribe",
+      "note": "transcription in 110+ languages"
+    },
+    "ehr-integrations": {
+      "v": ["epic", "oracle-health", "athenahealth", "eclinicalworks", "veradigm"],
+      "src": "integrations",
+      "note": "eClinicalWorks via Vim; also Best Practice, Gentu, others"
+    },
+    "capture-method": {
+      "v": "bot-free",
+      "src": "transcribe",
+      "note": "desktop app captures telehealth call audio; mobile/web mic"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "transcribe"
+    }
+  }
 }

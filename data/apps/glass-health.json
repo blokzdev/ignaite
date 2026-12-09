@@ -68,5 +68,64 @@
       "id": "cited-answers",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "compare",
+      "url": "https://glass.health/compare/chatgpt-clinicians",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "integrations",
+      "url": "https://glass.health/integrations",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://glass.health/resources/hipaa-compliant-ai-api",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "languages",
+      "url": "https://glass.health/resources/best-multilingual-ai-medical-scribe",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Lite (limited); unlimited free for U.S. NPI-verified clinicians"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter"
+    },
+    "models": ["flat"],
+    "src": "compare"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Glass Developer API"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "api",
+      "note": "BAA signed as part of enterprise API agreement"
+    },
+    "ehr-integrations": {
+      "v": ["epic", "eclinicalworks", "athenahealth", "elation"],
+      "src": "integrations",
+      "note": "assisted EHR workflows on Max plan"
+    },
+    "languages": {
+      "v": 49,
+      "src": "languages",
+      "note": "49 single languages + 7 mixed-language scenarios"
+    }
+  }
 }

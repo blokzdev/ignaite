@@ -59,5 +59,48 @@
       "id": "clinical-decision-support",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "privacy",
+      "url": "https://www.suki.ai/privacy-policy/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "clinicians",
+      "url": "https://www.suki.ai/clinicians/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "ehr",
+      "url": "https://www.suki.ai/ehr-integrations/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "developer",
+      "url": "https://developer.suki.ai/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "developer",
+      "note": "Suki for Partners REST APIs + Web/Mobile SDKs"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "privacy",
+      "note": "Processes PHI as Business Associate under BAAs"
+    },
+    "languages": {
+      "v": 80,
+      "src": "clinicians"
+    },
+    "ehr-integrations": {
+      "v": ["epic", "athenahealth", "oracle-health", "meditech"],
+      "src": "ehr",
+      "note": "Two-way integrations; per-EHR pages"
+    }
+  }
 }

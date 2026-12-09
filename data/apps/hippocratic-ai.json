@@ -55,11 +55,28 @@
       "id": "home",
       "url": "https://www.hippocraticai.com",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "polaris",
+      "url": "https://hippocraticai.com/polaris-6-ultra/",
+      "asOf": "2026-12-09"
     }
   ],
   "plans": {
     "models": ["credits", "enterprise-quote"],
     "enterpriseOnly": true,
     "src": "home"
+  },
+  "specs": {
+    "latency-ms": {
+      "v": 278,
+      "src": "polaris",
+      "note": "Polaris 6.0 voice: time to first sentence"
+    },
+    "expressive-control": {
+      "v": true,
+      "src": "polaris",
+      "note": "emotion, prosody, pacing; pronunciation biasing"
+    }
   }
 }

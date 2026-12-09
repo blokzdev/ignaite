@@ -59,5 +59,28 @@
       "id": "medical-coding",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "integrations",
+      "url": "https://www.notablehealth.com/ai-platform/integrations",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "integrations"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "integrations",
+      "note": "ISO 27001:2022"
+    },
+    "ehr-integrations": {
+      "v": ["epic", "oracle-health", "meditech", "athenahealth"],
+      "src": "integrations",
+      "note": "Bi-directional sync; Epic Showroom, Oracle Build Partner, athenahealth Marketpl…"
+    }
+  }
 }
