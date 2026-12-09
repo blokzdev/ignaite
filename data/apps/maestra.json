@@ -77,5 +77,51 @@
       "id": "voice-cloning",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://maestra.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://maestra.ai/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://maestra.ai/enterprise",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["credits", "flat", "seat", "one-time", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "API access on Premium+ plans"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "enterprise"
+    },
+    "languages": {
+      "v": 125,
+      "src": "home",
+      "note": "Vendor states 125+"
+    },
+    "translates": {
+      "v": ["video", "audio", "live-speech"],
+      "src": "home"
+    },
+    "glossary": {
+      "v": true,
+      "src": "pricing",
+      "note": "Translation glossary on Business plans"
+    }
+  }
 }

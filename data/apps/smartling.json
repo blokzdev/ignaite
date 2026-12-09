@@ -57,5 +57,69 @@
       "id": "localization",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "plans",
+      "url": "https://www.smartling.com/plans",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "developers",
+      "url": "https://www.smartling.com/teams/developer",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "ai-translation",
+      "url": "https://www.smartling.com/software/ai-translation-solutions",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "translate",
+      "url": "https://www.smartling.com/software/smartling-translate",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "mcp",
+      "url": "https://help.smartling.com/en-us/articles/16965748-smartling-mcp-server-connect-your-ai-chat-tools-to-smartling",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "developers"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "plans",
+      "note": "plan table: not on Core, included on Enterprise"
+    },
+    "translates": {
+      "v": ["text", "documents", "websites", "software"],
+      "src": "translate"
+    },
+    "glossary": {
+      "v": true,
+      "src": "ai-translation"
+    },
+    "human-translation": {
+      "v": true,
+      "src": "plans",
+      "note": "network of 4,000+ linguists"
+    },
+    "data-types": {
+      "v": ["document", "text", "web"],
+      "src": "translate"
+    },
+    "sdk-languages": {
+      "v": ["java", "python", "typescript"],
+      "src": "developers"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "hosted at mcp.smartling.com"
+    }
+  }
 }

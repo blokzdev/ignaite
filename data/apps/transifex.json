@@ -68,5 +68,50 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.transifex.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.transifex.com/legal/dpa/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "all-plans",
+      "src": "pricing",
+      "note": "single plan; SSO included"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "translates": {
+      "v": ["software", "websites", "documents", "video"],
+      "src": "pricing",
+      "note": "video = subtitles"
+    },
+    "glossary": {
+      "v": true,
+      "src": "pricing"
+    },
+    "human-translation": {
+      "v": true,
+      "src": "pricing",
+      "note": "partner network review/post-editing, billed by the LSP"
+    }
+  }
 }

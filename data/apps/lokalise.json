@@ -55,5 +55,89 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://lokalise.com/pricing/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://lokalise.com/product/security/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "ai",
+      "url": "https://lokalise.com/ai-statement/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dpa",
+      "url": "https://lokalise.com/dpa/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://developers.lokalise.com/reference/lokalise-rest-api",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "orders",
+      "url": "https://docs.lokalise.com/en/articles/2141000-professional-translation-services",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://lokalise.com/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 169,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Explorer ($149/mo billed yearly)"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "security"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "translates": {
+      "v": ["software", "websites", "documents"],
+      "src": "home"
+    },
+    "glossary": {
+      "v": true,
+      "src": "pricing"
+    },
+    "human-translation": {
+      "v": true,
+      "src": "orders"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "ai",
+      "note": "Used to train internal models (e.g. AI Scoring) unless opted out"
+    }
+  }
 }

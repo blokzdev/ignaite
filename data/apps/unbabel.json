@@ -72,5 +72,52 @@
       "id": "localization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://unbabel.com/product/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://unbabel.com/security/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "languages",
+      "url": "https://unbabel.com/supported-languages/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "product"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "languages": {
+      "v": 90,
+      "src": "languages",
+      "note": "90+ languages"
+    },
+    "translates": {
+      "v": ["documents", "software", "video"],
+      "src": "product",
+      "note": "file formats incl. docx/pptx, json/strings, srt"
+    },
+    "human-translation": {
+      "v": true,
+      "src": "product",
+      "note": "community of editors reviews lower-scoring MT"
+    },
+    "trains-on-data": {
+      "v": "yes",
+      "src": "security",
+      "note": "trains on anonymized customer data"
+    }
+  }
 }

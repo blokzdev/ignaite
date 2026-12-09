@@ -56,5 +56,66 @@
       "id": "speech-to-text",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.rask.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://www.rask.ai/enterprise",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 39,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Creator (25 minutes/month)"
+    },
+    "models": ["flat", "credits", "usage", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "enterprise",
+      "note": "SSO / SAML listed as an Enterprise capability"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "languages": {
+      "v": 135,
+      "src": "pricing",
+      "note": "translation targets, stated as 'over 135'"
+    },
+    "translates": {
+      "v": ["video", "audio"],
+      "src": "pricing"
+    },
+    "glossary": {
+      "v": true,
+      "src": "pricing"
+    },
+    "human-translation": {
+      "v": true,
+      "src": "enterprise",
+      "note": "Enterprise: professional human review (human in the loop)"
+    },
+    "input-types": {
+      "v": ["video", "audio"],
+      "src": "enterprise"
+    }
+  }
 }

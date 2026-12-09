@@ -68,5 +68,45 @@
       "id": "ocr-extraction",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://papago-plus.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "business",
+      "url": "https://papago.naver.com/business",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "features",
+      "url": "https://papago-plus.com/about",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Papago free plan (limited text, 30 images, 20 docs/month)"
+    },
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "business",
+      "note": "Papago Translation API via NAVER Cloud Platform"
+    },
+    "glossary": {
+      "v": true,
+      "src": "pricing",
+      "note": "free plan: 1 glossary, 10 terms"
+    },
+    "translates": {
+      "v": ["text", "documents", "websites", "images", "live-speech", "audio"],
+      "src": "features"
+    }
+  }
 }

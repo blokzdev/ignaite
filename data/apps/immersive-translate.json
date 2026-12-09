@@ -67,5 +67,52 @@
       "id": "multi-model-access",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://immersivetranslate.com/en/pricing/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "terms",
+      "url": "https://immersivetranslate.com/docs/MEMBERSHIP-TERMS/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://immersivetranslate.com/en/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free with daily request limits"
+    },
+    "startingPrice": {
+      "amount": 14.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro Monthly ($119.88/year annual)"
+    },
+    "models": ["flat"],
+    "src": "terms"
+  },
+  "specs": {
+    "translates": {
+      "v": ["text", "websites", "documents", "video", "images", "live-speech"],
+      "src": "home"
+    },
+    "glossary": {
+      "v": true,
+      "src": "home",
+      "note": "Customizable AI terminology / term libraries"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "pricing"
+    }
+  }
 }

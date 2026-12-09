@@ -68,5 +68,68 @@
       "id": "localization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.systransoft.com/pricing/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "pricing-enterprise",
+      "url": "https://www.systransoft.com/pricing/enterprise/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://www.systransoft.com/translation-products/translate-enterprise/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://www.systransoft.com/translation-products/translate-api/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 25.99,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Translate Pro Plus, no commitment ($18.99 with annual commitment)"
+    },
+    "models": ["seat", "usage", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "enterprise",
+      "note": "SSO/SAML on SYSTRAN translate Enterprise"
+    },
+    "languages": {
+      "v": 55,
+      "src": "pricing-enterprise"
+    },
+    "translates": {
+      "v": ["text", "documents", "websites", "images", "software"],
+      "src": "pricing-enterprise"
+    },
+    "glossary": {
+      "v": true,
+      "src": "pricing-enterprise",
+      "note": "User Dictionaries"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "pricing-enterprise",
+      "note": "Cloud service FAQ: translated data neither stored nor used"
+    }
+  }
 }

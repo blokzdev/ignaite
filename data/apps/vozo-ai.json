@@ -62,5 +62,89 @@
       "id": "video-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.vozo.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://www.vozo.ai/api",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.vozo.ai/dpa",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "terms",
+      "url": "https://www.vozo.ai/terms",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 29,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Creator"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": false,
+      "src": "terms",
+      "note": "terms bar HIPAA-regulated use"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "languages": {
+      "v": 165,
+      "src": "pricing",
+      "note": "165 target / 113 source languages (Translate & Dub)"
+    },
+    "translates": {
+      "v": ["video", "audio"],
+      "src": "pricing"
+    },
+    "glossary": {
+      "v": true,
+      "src": "pricing",
+      "note": "Studio plans and up"
+    },
+    "human-translation": {
+      "v": true,
+      "src": "pricing",
+      "note": "Enterprise add-on"
+    },
+    "input-types": {
+      "v": ["video", "image", "audio", "text"],
+      "src": "pricing"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "pricing"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "pricing",
+      "note": "AI dubbing / talking photo with TTS"
+    }
+  }
 }

@@ -85,6 +85,11 @@
       "id": "terms",
       "url": "https://www.camb.ai/terms-conditions",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "lsp",
+      "url": "https://www.camb.ai/industries/language-service-providers",
+      "asOf": "2026-12-07"
     }
   ],
   "plans": {
@@ -135,6 +140,25 @@
       "v": true,
       "src": "terms",
       "note": "DPA referenced in terms (Enterprise Trial Terms)"
+    },
+    "translates": {
+      "v": ["text", "documents", "websites", "video", "live-speech", "images"],
+      "src": "pricing"
+    },
+    "glossary": {
+      "v": true,
+      "src": "lsp",
+      "note": "Dictionaries for client terminology"
+    },
+    "latency-ms": {
+      "v": 60,
+      "src": "tts",
+      "note": "MARS-Nano on-device TTFB; MARS-Flash quoted at 100ms/600ms"
+    },
+    "trains-on-data": {
+      "v": "yes",
+      "src": "terms",
+      "note": "Terms 10.5: user content may be used for training"
     }
   }
 }

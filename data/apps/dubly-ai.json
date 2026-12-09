@@ -57,5 +57,54 @@
       "id": "speech-translation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://dubly.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://dubly.ai/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://dubly.ai/data-security",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "models": ["credits", "one-time", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "languages": {
+      "v": 78,
+      "src": "home",
+      "note": "78+ target languages (pricing FAQ: 'languages and dialects')"
+    },
+    "translates": {
+      "v": ["video"],
+      "src": "pricing"
+    },
+    "glossary": {
+      "v": true,
+      "src": "pricing",
+      "note": "Custom translations per term; do-not-translate lists"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "security"
+    }
+  }
 }
