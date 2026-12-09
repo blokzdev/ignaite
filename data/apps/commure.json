@@ -58,5 +58,43 @@
       "id": "voice-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "ambient-ai",
+      "url": "https://www.commure.com/ambient-ai",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "baa",
+      "url": "https://www.commure.com/legal/business-associate-agreement/current",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "epic-toolbox",
+      "url": "https://www.commure.com/press-releases/commure-autonomous-coding-achieves-epic-toolbox-designation-for-fully-autonomous-coding",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "ambient-ai"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "baa",
+      "note": "Published BAA for service agreements"
+    },
+    "languages": {
+      "v": 100,
+      "src": "ambient-ai",
+      "note": "Ambient AI: more than 100 languages"
+    },
+    "ehr-integrations": {
+      "v": ["epic", "meditech"],
+      "src": "epic-toolbox",
+      "note": "Epic Toolbox (Ambient + Coding); MEDITECH Alliance; 60+ EHRs claimed"
+    }
+  }
 }

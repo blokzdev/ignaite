@@ -57,5 +57,48 @@
       "id": "companion-chat",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.talktoash.com/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "how-it-works",
+      "url": "https://www.talktoash.com/how-it-works",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.talktoash.com/privacy",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "eula",
+      "url": "https://www.talktoash.com/terms",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "voice-mode": {
+      "v": true,
+      "src": "home",
+      "note": "Talk to Ash like a phone call, or text"
+    },
+    "memory": {
+      "v": true,
+      "src": "how-it-works",
+      "note": "Gets to know you over time; stored memories"
+    },
+    "min-age": {
+      "v": 18,
+      "src": "eula"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy",
+      "note": "Transcripts used for training only if the user opts in"
+    }
+  }
 }

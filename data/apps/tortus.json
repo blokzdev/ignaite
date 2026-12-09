@@ -66,5 +66,53 @@
       "id": "speech-to-text",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://tortus.ai/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "nhs-trusts",
+      "url": "https://tortus.ai/hospitals",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "privacy",
+      "url": "https://tortus.ai/privacy",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.tortus.ai/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["seat", "enterprise-quote"],
+    "src": "nhs-trusts"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "TORTUS Embed SDK + API reference"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "home",
+      "note": "Certified by LRQA (UKAS-accredited)"
+    },
+    "ehr-integrations": {
+      "v": ["epic", "oracle-health"],
+      "src": "nhs-trusts",
+      "note": "Also EMIS, TPP SystmOne, Access via SDK/partners"
+    },
+    "data-residency": {
+      "v": ["uk"],
+      "src": "privacy"
+    }
+  }
 }

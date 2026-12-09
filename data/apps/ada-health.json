@@ -39,5 +39,55 @@
       "id": "symptom-triage",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "terms",
+      "url": "https://ada.com/terms-and-conditions/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://ada.com/security/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "privacy",
+      "url": "https://ada.com/privacy-policy/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "app",
+      "url": "https://ada.com/app/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Symptom assessments free, unlimited"
+    },
+    "src": "terms"
+  },
+  "specs": {
+    "iso-27001": {
+      "v": true,
+      "src": "security"
+    },
+    "data-residency": {
+      "v": ["eu"],
+      "src": "privacy",
+      "note": "Health and sensitive data always stays in the EU"
+    },
+    "languages": {
+      "v": 7,
+      "src": "app",
+      "note": "7 product languages"
+    },
+    "trains-on-data": {
+      "v": "yes",
+      "src": "privacy",
+      "note": "Anonymized past assessment data used for AI/LLM capability work (s3.20)"
+    }
+  }
 }

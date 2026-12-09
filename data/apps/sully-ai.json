@@ -58,5 +58,72 @@
       "id": "clinical-decision-support",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "trust",
+      "url": "https://www.sully.ai/trust",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://www.sully.ai/api",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.sully.ai/integrations",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.sully.ai/privacy-policy",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "scribe",
+      "url": "https://www.sully.ai/agents/scribe",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Sully API: transcription, notes, text-to-JSON, Sully M1 LLM"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "scribe",
+      "note": "Compliance badge on product pages"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "trust"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "trust",
+      "note": "ISO 27001:2022 listed among certifications; wording is 'meets'"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "trust",
+      "note": "PHI never used to train; 'without explicit consent' caveat on model improvement"
+    },
+    "languages": {
+      "v": 30,
+      "src": "api",
+      "note": "Visit transcription in 30+ languages (API)"
+    },
+    "ehr-integrations": {
+      "v": ["epic", "athenahealth", "oracle-health", "meditech", "nextgen", "elation"],
+      "src": "integrations",
+      "note": "Also AdvancedMD, DrChrono, Healthie"
+    }
+  }
 }

@@ -60,5 +60,29 @@
       "id": "report-generation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "xr",
+      "url": "https://www.mecha-health.ai/models/mecha-xr",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "glass",
+      "url": "https://www.mecha-health.ai/products/glass",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "specs": {
+    "data-types": {
+      "v": ["medical"],
+      "src": "xr",
+      "note": "X-ray, CT and MR studies"
+    },
+    "deployment-options": {
+      "v": ["local"],
+      "src": "glass",
+      "note": "mecha Glass desktop workspace"
+    }
+  }
 }

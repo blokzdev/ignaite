@@ -51,5 +51,102 @@
       "id": "speech-to-text",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "help-pricing",
+      "url": "https://help.nabla.com/en/articles/10692354",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "help-languages",
+      "url": "https://help.nabla.com/en/articles/4903042",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "epic",
+      "url": "https://www.nabla.com/epic",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "trust",
+      "url": "https://trust.nabla.com/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "ehr",
+      "url": "https://www.nabla.com/ehr",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://www.nabla.com/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "terms",
+      "url": "https://www.nabla.com/docs/terms",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.nabla.com/docs/copilot-dpa",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 119,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Individual subscription"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "trialDays": 30,
+    "src": "help-pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "home",
+      "note": "Nabla Connect embed or API-first"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "ehr"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "terms",
+      "note": "BAA attached to US Terms of Service as Appendix I"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "data-residency": {
+      "v": ["us", "eu"],
+      "src": "trust"
+    },
+    "languages": {
+      "v": 35,
+      "src": "help-languages",
+      "note": "'over 35 different languages'"
+    },
+    "ehr-integrations": {
+      "v": ["epic", "athenahealth", "oracle-health"],
+      "src": "epic",
+      "note": "Epic Toolbox; athenahealth marketplace; Cerner problem import/export"
+    },
+    "trains-on-data": {
+      "v": "yes",
+      "src": "terms",
+      "note": "ToS: de-identified data used to train Nabla's internal AI model"
+    }
+  }
 }

@@ -73,6 +73,16 @@
       "id": "security",
       "url": "https://www.getfreed.ai/security",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "features",
+      "url": "https://www.getfreed.ai/features",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "ehr",
+      "url": "https://www.getfreed.ai/ehr-push",
+      "asOf": "2026-12-07"
     }
   ],
   "plans": {
@@ -100,6 +110,25 @@
     "hipaa": {
       "v": true,
       "src": "security"
+    },
+    "languages": {
+      "v": 90,
+      "src": "features",
+      "note": "90+ languages; notes produced in English"
+    },
+    "ehr-integrations": {
+      "v": ["athenahealth", "eclinicalworks", "elation", "modmed", "nextgen", "tebra"],
+      "src": "ehr",
+      "note": "EHR push via Chrome extension; athenahealth also two-way EHR connect"
+    },
+    "data-residency": {
+      "v": ["us"],
+      "src": "security"
+    },
+    "trains-on-data": {
+      "v": "yes",
+      "src": "security",
+      "note": "trains on de-identified notes; never on PHI"
     }
   }
 }
