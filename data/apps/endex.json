@@ -77,5 +77,82 @@
       "id": "web-research-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://endex.ai/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://endex.ai/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://endex.ai/integrations",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "privacy",
+      "url": "https://endex.ai/privacy-policy",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "home"
+    },
+    "works-inside": {
+      "v": ["excel", "word", "powerpoint", "outlook", "ms-teams", "slack"],
+      "src": "home"
+    },
+    "erp-integrations": {
+      "v": [
+        "sap",
+        "acumatica",
+        "quickbooks",
+        "oracle",
+        "netsuite",
+        "sage-intacct",
+        "ms-dynamics",
+        "workday",
+        "xero"
+      ],
+      "src": "integrations"
+    },
+    "data-connectors": {
+      "v": [
+        "snowflake",
+        "bigquery",
+        "postgres",
+        "sql-server",
+        "databricks",
+        "redshift",
+        "clickhouse",
+        "mysql",
+        "google-sheets",
+        "csv-excel"
+      ],
+      "src": "integrations"
+    },
+    "financial-datasets": {
+      "v": ["sp-capital-iq", "earnings-calls", "filings", "factset"],
+      "src": "integrations"
+    }
+  }
 }

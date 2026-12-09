@@ -63,5 +63,59 @@
       "id": "data-analysis",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "security",
+      "url": "https://rogo.com/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://rogo.com/platform/integrations",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "downloads",
+      "url": "https://rogo.com/downloads",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "security"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "security"
+    },
+    "financial-datasets": {
+      "v": [
+        "filings",
+        "earnings-calls",
+        "expert-calls",
+        "news",
+        "factset",
+        "sp-capital-iq",
+        "pitchbook",
+        "preqin"
+      ],
+      "src": "integrations"
+    },
+    "works-inside": {
+      "v": ["excel", "word", "powerpoint"],
+      "src": "downloads",
+      "note": "Office add-ins; Excel plug-in detailed on May 2026 update"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "downloads",
+      "note": "MCP listed on Microsoft Marketplace from the downloads page"
+    }
+  }
 }

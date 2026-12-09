@@ -57,5 +57,48 @@
       "id": "cited-answers",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.roe-ai.com/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "home",
+      "url": "https://www.roe-ai.com/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.roe-ai.com/mcp/introduction",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.roe-ai.com/api-reference/introduction",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "hosted MCP server, OAuth or API key"
+    },
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "REST API plus official Python SDK"
+    }
+  }
 }

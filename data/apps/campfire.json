@@ -65,5 +65,46 @@
   ],
   "featured": false,
   "featuredAt": "2026-07-07",
-  "accentColor": "#F97316"
+  "accentColor": "#F97316",
+  "sources": [
+    {
+      "id": "ember",
+      "url": "https://campfire.ai/ember",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.campfire.ai/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.campfire.ai/guides/ai-integration",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "privacy",
+      "url": "https://campfire.ai/privacy-policy",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "ember"
+    },
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "works-inside": {
+      "v": ["slack"],
+      "src": "privacy",
+      "note": "AskEmber Slack app"
+    }
+  }
 }

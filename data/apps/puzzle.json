@@ -54,5 +54,41 @@
       "id": "data-analysis",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://puzzle.io/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api-mcp",
+      "url": "https://puzzle.io/api-mcp",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 30,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter (1 seat)"
+    },
+    "models": ["flat"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-mcp",
+      "note": "developer docs at puzzle-api.readme.io; access on request"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "api-mcp",
+      "note": "hosted at app.puzzle.io/mcp"
+    }
+  }
 }

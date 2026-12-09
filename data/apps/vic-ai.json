@@ -69,5 +69,42 @@
       "id": "data-analysis",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "trust",
+      "url": "https://www.vic.ai/trust-and-security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "int-oracle",
+      "url": "https://www.vic.ai/integrations/oracle",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.vic.ai/",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "trains-on-data": {
+      "v": "yes",
+      "src": "trust",
+      "note": "global header-field model trained on derived customer data; no opt-out stated"
+    },
+    "erp-integrations": {
+      "v": ["ms-dynamics", "oracle", "netsuite", "sage-intacct", "workday"],
+      "src": "int-oracle",
+      "note": "also Sage 300/X3, Dynamics GP, JD Edwards, Coupa, Vista"
+    },
+    "api": {
+      "v": true,
+      "src": "docs"
+    }
+  }
 }

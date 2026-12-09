@@ -56,5 +56,43 @@
       "id": "document-parsing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.truewind.ai/solutions/startups/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "home",
+      "url": "https://www.truewind.ai/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.truewind.ai/privacy-policy",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "erp-integrations": {
+      "v": ["sage-intacct", "quickbooks", "netsuite"],
+      "src": "home",
+      "note": "also Intuit Enterprise Suite (not an option)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "works-inside": {
+      "v": ["slack", "ms-teams"],
+      "src": "privacy",
+      "note": "Workpaper Agent requests via Truewind Slack and Teams apps"
+    }
+  }
 }

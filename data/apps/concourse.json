@@ -47,5 +47,75 @@
       "id": "report-generation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.concourse.ai/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://www.concourse.ai/how-we-deploy",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.concourse.ai/integrations",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "overview",
+      "url": "https://www.concourse.ai/overview",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 17,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "annual",
+      "note": "Pro (annual billing; monthly-billed rate shown only via JS toggle)"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "Custom DPA on Enterprise"
+    },
+    "erp-integrations": {
+      "v": ["oracle", "sap", "quickbooks", "netsuite", "workday", "xero"],
+      "src": "integrations"
+    },
+    "data-connectors": {
+      "v": ["snowflake", "bigquery", "databricks"],
+      "src": "integrations"
+    },
+    "works-inside": {
+      "v": ["slack"],
+      "src": "pricing"
+    },
+    "semantic-layer": {
+      "v": true,
+      "src": "overview"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant"],
+      "src": "pricing",
+      "note": "Dedicated environment on Enterprise; AWS-hosted SaaS"
+    }
+  }
 }

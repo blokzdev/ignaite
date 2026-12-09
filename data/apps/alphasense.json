@@ -73,5 +73,66 @@
       "id": "report-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.alpha-sense.com/pricing/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://www.alpha-sense.com/security/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.alpha-sense.com/platform/superanalyst-mcp/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "addins",
+      "url": "https://www.alpha-sense.com/platform/add-ins/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs",
+      "url": "https://developer.alpha-sense.com/",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "security",
+      "note": "ISO/IEC 27001:2022"
+    },
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Agent API / SuperAnalyst API; Enterprise Suite"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "SuperAnalyst MCP; Enterprise Suite"
+    },
+    "works-inside": {
+      "v": ["powerpoint", "excel"],
+      "src": "addins"
+    },
+    "financial-datasets": {
+      "v": ["filings", "earnings-calls", "broker-research", "expert-calls", "news"],
+      "src": "pricing"
+    }
+  }
 }
