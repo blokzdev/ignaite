@@ -64,5 +64,41 @@
       "id": "regulatory-compliance",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "security",
+      "url": "https://www.luminance.com/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "negotiation",
+      "url": "https://www.luminance.com/platform/product/negotiation",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "repository",
+      "url": "https://www.luminance.com/platform/product/repository",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "security"
+    },
+    "works-inside": {
+      "v": ["word", "outlook"],
+      "src": "repository",
+      "note": "Word markups; Outlook listed under 'where you already work'"
+    },
+    "playbook-review": {
+      "v": true,
+      "src": "negotiation"
+    }
+  }
 }

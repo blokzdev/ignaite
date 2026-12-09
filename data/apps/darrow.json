@@ -60,5 +60,24 @@
       "id": "document-qa",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "privacy",
+      "url": "https://www.darrow.ai/privacy-policy",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "trains-on-data": {
+      "v": "yes",
+      "src": "privacy",
+      "note": "Torch add-on activity history used to train the Service's foundation models"
+    },
+    "works-inside": {
+      "v": ["browser-extension"],
+      "src": "privacy",
+      "note": "Torch web-browser add-on; not offered in EEA/UK/CH"
+    }
+  }
 }

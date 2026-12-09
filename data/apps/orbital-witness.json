@@ -64,5 +64,46 @@
       "id": "report-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "security",
+      "url": "https://www.orbital.tech/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "law-firms",
+      "url": "https://www.orbital.tech/solutions/law-firms",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "launch",
+      "url": "https://www.orbital.tech/blog/next-evolution-of-real-estate-ai",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "security"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "security"
+    },
+    "dms-integrations": {
+      "v": ["imanage", "netdocuments", "sharepoint"],
+      "src": "law-firms",
+      "note": "SharePoint per Dec 2026 launch post"
+    },
+    "works-inside": {
+      "v": ["word"],
+      "src": "launch",
+      "note": "Word availability per Dec 3 2026 launch post"
+    }
+  }
 }

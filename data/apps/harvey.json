@@ -64,5 +64,92 @@
       "id": "contract-drafting",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "faq",
+      "url": "https://help.harvey.ai/articles/harvey-faq",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://www.harvey.ai/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "ecosystem",
+      "url": "https://www.harvey.ai/platform/ecosystem",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "contract-intel",
+      "url": "https://www.harvey.ai/platform/contract-intelligence",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.harvey.ai/legal/privacy-policy",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["seat", "enterprise-quote"],
+    "src": "faq"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "faq",
+      "note": "documented at developers.harvey.ai"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "faq",
+      "note": "workspace admins connect their own MCP servers"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "security",
+      "note": "SAML SSO; Harvey is sold only via sales"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "faq"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "faq"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "security",
+      "note": "bespoke customer-only model only on explicit request"
+    },
+    "data-residency": {
+      "v": ["eu", "ch", "us", "au"],
+      "src": "security"
+    },
+    "works-inside": {
+      "v": ["word", "outlook", "slack"],
+      "src": "ecosystem"
+    },
+    "dms-integrations": {
+      "v": ["imanage", "netdocuments", "sharepoint"],
+      "src": "ecosystem"
+    },
+    "playbook-review": {
+      "v": true,
+      "src": "contract-intel"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "security",
+      "note": "hosted on Microsoft Azure"
+    }
+  }
 }

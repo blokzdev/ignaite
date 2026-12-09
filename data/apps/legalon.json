@@ -50,5 +50,65 @@
       "id": "case-management",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.legalontech.com/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://www.legalontech.com/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.legalontech.com/integrations",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "integrations",
+      "note": "REST API: contracts/files, user management, matters"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Contracting Suite and up (quote-based); not Core Review"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "security"
+    },
+    "data-residency": {
+      "v": ["us"],
+      "src": "security",
+      "note": "US site states US hosting on AWS and GCP"
+    },
+    "works-inside": {
+      "v": ["word", "slack", "ms-teams"],
+      "src": "integrations",
+      "note": "Word add-in; Slack/Teams for legal-request intake"
+    },
+    "dms-integrations": {
+      "v": ["sharepoint", "google-drive", "box"],
+      "src": "integrations"
+    },
+    "playbook-review": {
+      "v": true,
+      "src": "pricing"
+    }
+  }
 }

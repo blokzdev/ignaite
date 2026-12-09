@@ -67,5 +67,68 @@
       "id": "document-qa",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://ironcladapp.com/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://ironcladapp.com/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "ai",
+      "url": "https://ironcladapp.com/product/ironclad-ai",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://ironcladapp.com/product/integrations",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://developer.ironcladapp.com/llms.txt",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "CLM REST API"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "data-residency": {
+      "v": ["us"],
+      "src": "pricing"
+    },
+    "works-inside": {
+      "v": ["word"],
+      "src": "integrations"
+    },
+    "dms-integrations": {
+      "v": ["box", "dropbox", "google-drive", "onedrive"],
+      "src": "integrations"
+    },
+    "playbook-review": {
+      "v": true,
+      "src": "ai"
+    }
+  }
 }

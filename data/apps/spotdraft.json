@@ -69,5 +69,64 @@
       "id": "document-parsing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.spotdraft.com/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.spotdraft.com/integrations",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://www.spotdraft.com/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "verifai",
+      "url": "https://www.spotdraft.com/products/verifai",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "privacy",
+      "url": "https://legal.spotdraft.com/signup/privacy-policy",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "integrations"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy"
+    },
+    "data-residency": {
+      "v": ["us", "eu", "in", "me"],
+      "src": "security",
+      "note": "primary/backup servers in EU (Netherlands); regional storage US/EU/India/ME"
+    },
+    "playbook-review": {
+      "v": true,
+      "src": "verifai"
+    },
+    "works-inside": {
+      "v": ["word"],
+      "src": "integrations",
+      "note": "VerifAI runs within Microsoft Word"
+    },
+    "dms-integrations": {
+      "v": ["google-drive", "dropbox", "box", "sharepoint", "onedrive"],
+      "src": "integrations"
+    }
+  }
 }

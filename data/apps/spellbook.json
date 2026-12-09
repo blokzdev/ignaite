@@ -60,5 +60,47 @@
       "id": "cited-answers",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://spellbook.com/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://spellbook.com/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://spellbook.com/integrations",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "playbook-review": {
+      "v": true,
+      "src": "pricing"
+    },
+    "works-inside": {
+      "v": ["word"],
+      "src": "pricing",
+      "note": "Word add-in"
+    },
+    "dms-integrations": {
+      "v": ["dropbox", "google-drive", "imanage", "onedrive", "sharepoint"],
+      "src": "integrations"
+    }
+  }
 }

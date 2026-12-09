@@ -63,5 +63,87 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.gavel.io/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://www.gavel.io/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "facts",
+      "url": "https://www.gavel.io/llm-info",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "exec-facts",
+      "url": "https://www.gavel.io/llm-info/exec",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://helpdocs.gavel.io/workflows/api",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 83,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Gavel Workflows Lite"
+    },
+    "trialDays": 7,
+    "models": ["flat", "seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "Gavel Workflows API"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Scale plan (contact sales)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security",
+      "note": "Gavel Exec"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "security"
+    },
+    "data-residency": {
+      "v": ["us", "eu", "ca", "au"],
+      "src": "security",
+      "note": "US default; other AWS regions on request"
+    },
+    "works-inside": {
+      "v": ["word"],
+      "src": "exec-facts"
+    },
+    "playbook-review": {
+      "v": true,
+      "src": "exec-facts"
+    },
+    "dms-integrations": {
+      "v": ["clio"],
+      "src": "facts",
+      "note": "Gavel Workflows; Exec has no iManage/NetDocuments"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "exec-facts"
+    }
+  }
 }

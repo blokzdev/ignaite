@@ -65,5 +65,42 @@
       "id": "data-analysis",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "trust",
+      "url": "https://trust.evenuplaw.com/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.evenuplaw.com/products/integrations/",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "integrations"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "data-residency": {
+      "v": ["us"],
+      "src": "trust"
+    },
+    "trains-on-data": {
+      "v": "yes",
+      "src": "trust",
+      "note": "case data improves EvenUp's own models; no opt-out stated"
+    },
+    "dms-integrations": {
+      "v": ["litify", "sharepoint", "google-drive", "dropbox"],
+      "src": "integrations",
+      "note": "also SmartAdvocate, CASEpeer"
+    }
+  }
 }

@@ -60,5 +60,60 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "security",
+      "url": "https://legora.com/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://legora.com/product/integrations",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "word",
+      "url": "https://legora.com/product/word-add-in",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "privacy",
+      "url": "https://legora.com/legal/privacy-policy",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "security"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "security",
+      "note": "Security page: will not train or fine-tune any AI models on your data"
+    },
+    "works-inside": {
+      "v": ["word", "outlook"],
+      "src": "word"
+    },
+    "dms-integrations": {
+      "v": ["imanage"],
+      "src": "integrations",
+      "note": "Permission-aware iManage connection; other DMS names not in page text"
+    },
+    "playbook-review": {
+      "v": true,
+      "src": "word"
+    },
+    "data-residency": {
+      "v": ["eu"],
+      "src": "privacy",
+      "note": "Servers in EU/EEA; subscriber selects data region per agreement"
+    }
+  }
 }

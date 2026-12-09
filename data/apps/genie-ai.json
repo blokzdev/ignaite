@@ -64,5 +64,77 @@
       "id": "contract-review",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.genieai.co/en-us/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://www.genieai.co/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "training",
+      "url": "https://www.genieai.co/model-training",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "llms",
+      "url": "https://www.genieai.co/llms.txt",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "'Trial' plan: 1 user, limited AI tokens, no downloads"
+    },
+    "startingPrice": {
+      "amount": 75,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (1 user)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "iso-27001": {
+      "v": true,
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "data-residency": {
+      "v": ["uk", "eu"],
+      "src": "security"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "training"
+    },
+    "works-inside": {
+      "v": ["word"],
+      "src": "llms"
+    },
+    "playbook-review": {
+      "v": true,
+      "src": "pricing"
+    },
+    "dms-integrations": {
+      "v": ["google-drive", "onedrive", "sharepoint"],
+      "src": "llms",
+      "note": "SharePoint in beta"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "security"
+    }
+  }
 }

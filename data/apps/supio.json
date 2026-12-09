@@ -58,5 +58,36 @@
       "id": "case-management",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "security",
+      "url": "https://www.supio.com/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "home",
+      "url": "https://www.supio.com/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.supio.com/integrations",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "data-residency": {
+      "v": ["us", "uk", "ca"],
+      "src": "home"
+    },
+    "dms-integrations": {
+      "v": ["litify", "dropbox", "onedrive", "sharepoint", "box", "google-drive"],
+      "src": "integrations"
+    }
+  }
 }

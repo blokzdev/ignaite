@@ -61,5 +61,64 @@
   ],
   "accentColor": "#1E3A8A",
   "featured": false,
-  "featuredAt": "2026-09-07"
+  "featuredAt": "2026-09-07",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.thomsonreuters.com/en/cocounsel",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "product",
+      "url": "https://legal.thomsonreuters.com/en/products/cocounsel-legal",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "help-review",
+      "url": "https://www.thomsonreuters.com/en-us/help/cocounsel/legal/cocounsel-for-microsoft-word/use-cocounsel-for-contract-review",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "trust",
+      "url": "https://www.thomsonreuters.com/en/trust-center",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "blog",
+      "url": "https://legal.thomsonreuters.com/blog/built-for-law-trusted-by-leaders-the-thomson-reuters-ai-edge/",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "trains-on-data": {
+      "v": "no",
+      "src": "home"
+    },
+    "data-residency": {
+      "v": ["us", "uk", "au", "ca"],
+      "src": "home",
+      "note": "US default; region-based hosting in UK, Australia, Canada"
+    },
+    "works-inside": {
+      "v": ["word", "outlook", "ms-teams"],
+      "src": "product"
+    },
+    "dms-integrations": {
+      "v": ["imanage", "netdocuments", "sharepoint", "box", "litify"],
+      "src": "product"
+    },
+    "playbook-review": {
+      "v": true,
+      "src": "help-review",
+      "note": "custom or Practical Law playbooks in Word add-in"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "trust"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "blog"
+    }
+  }
 }

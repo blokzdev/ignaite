@@ -68,5 +68,65 @@
       "id": "summarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.paxton.ai/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "help-security",
+      "url": "https://help.paxton.ai/help/paxton/troubleshooting/security-and-compliance",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.paxton.ai/legal/privacy-policy",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": false,
+      "note": "7-day free trial converts to paid Individual plan"
+    },
+    "startingPrice": {
+      "amount": 499,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Individual"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "iso-27001": {
+      "v": true,
+      "src": "help-security",
+      "note": "listed under 'Certifications' in help center"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "privacy",
+      "note": "separate BAA required before submitting PHI"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy",
+      "note": "Data Processing Addendum incorporated into Terms"
+    },
+    "works-inside": {
+      "v": ["word", "outlook"],
+      "src": "pricing",
+      "note": "Word and Outlook plugins on Enterprise"
+    },
+    "dms-integrations": {
+      "v": ["box", "dropbox", "onedrive", "sharepoint", "imanage", "netdocuments"],
+      "src": "pricing",
+      "note": "iManage/NetDocuments on Enterprise"
+    }
+  }
 }

@@ -55,5 +55,45 @@
       "id": "legal-research",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "faq",
+      "url": "https://www.ivo.ai/faq",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.ivo.ai/integrations-and-partners",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "review",
+      "url": "https://www.ivo.ai/product/review",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "faq"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "faq"
+    },
+    "works-inside": {
+      "v": ["word", "google-docs", "slack"],
+      "src": "faq",
+      "note": "Word add-in + Google Docs extension; Slack app"
+    },
+    "dms-integrations": {
+      "v": ["box", "google-drive", "netdocuments", "onedrive", "sharepoint"],
+      "src": "integrations"
+    },
+    "playbook-review": {
+      "v": true,
+      "src": "review"
+    }
+  }
 }
