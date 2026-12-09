@@ -64,5 +64,78 @@
       "id": "voice-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.eve.legal/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "pricing",
+      "url": "https://www.eve.legal/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://www.eve.legal/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.eve.legal/dpa",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.eve.legal/integrations",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "dpa",
+      "note": "DPA contemplates a BAA executed by Eve for PHI; site says HIPAA compliant"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "home",
+      "note": "vendor FAQ: case data never used to train shared models"
+    },
+    "data-residency": {
+      "v": ["us"],
+      "src": "security"
+    },
+    "dms-integrations": {
+      "v": [
+        "sharepoint",
+        "onedrive",
+        "dropbox",
+        "box",
+        "google-drive",
+        "netdocuments",
+        "clio",
+        "litify"
+      ],
+      "src": "integrations"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "security"
+    }
+  }
 }

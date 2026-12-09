@@ -66,5 +66,49 @@
       "id": "unified-search",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.draftwise.com/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "playbook",
+      "url": "https://www.draftwise.com/product/playbook-studio",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "mid-law",
+      "url": "https://www.draftwise.com/mid-law",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "home"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "home"
+    },
+    "works-inside": {
+      "v": ["word"],
+      "src": "home"
+    },
+    "playbook-review": {
+      "v": true,
+      "src": "playbook",
+      "note": "Playbook Studio builds playbooks from your precedent and redlines against them"
+    },
+    "dms-integrations": {
+      "v": ["imanage", "netdocuments", "sharepoint"],
+      "src": "mid-law"
+    }
+  }
 }

@@ -60,5 +60,85 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://gc.ai/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://gc.ai/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "llms",
+      "url": "https://gc.ai/llms.txt",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "word",
+      "url": "https://gc.ai/features/word-integration",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "playbooks",
+      "url": "https://gc.ai/features/playbooks",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "contract-intel",
+      "url": "https://gc.ai/contract-intelligence",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 500,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Individual (one seat)"
+    },
+    "trialDays": 14,
+    "models": ["seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "llms",
+      "note": "REST API with API reference and OpenAPI spec"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Team plan (pricing on request)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "security"
+    },
+    "works-inside": {
+      "v": ["word"],
+      "src": "word"
+    },
+    "playbook-review": {
+      "v": true,
+      "src": "playbooks"
+    },
+    "dms-integrations": {
+      "v": ["google-drive", "sharepoint", "onedrive", "dropbox"],
+      "src": "contract-intel"
+    }
+  }
 }

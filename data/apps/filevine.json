@@ -60,5 +60,60 @@
       "id": "legal-research",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.filevine.com/pricing/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://www.filevine.com/security/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.filevine.com/legal/data-protection-agreement/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "word",
+      "url": "https://www.filevine.com/lois/lois-for-word/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "lois",
+      "url": "https://www.filevine.com/lois/",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "works-inside": {
+      "v": ["word", "outlook"],
+      "src": "lois"
+    },
+    "playbook-review": {
+      "v": true,
+      "src": "word",
+      "note": "LOIS for Word enforces team playbooks in drafts and redlines"
+    }
+  }
 }

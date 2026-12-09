@@ -54,5 +54,44 @@
       "id": "document-qa",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://www.lexisnexis.com/en-us/products/lexis-plus-protege.page",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "protege",
+      "url": "https://www.lexisnexis.com/en-us/products/protege.page",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api",
+      "url": "https://www.lexisnexis.com/en-us/products/lexis-api.page",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "trialDays": 2,
+    "src": "product"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Protégé API exposes Ask and Summarize endpoints"
+    },
+    "works-inside": {
+      "v": ["ms-teams"],
+      "src": "protege",
+      "note": "Also a Protégé agent in Microsoft 365 Copilot"
+    },
+    "dms-integrations": {
+      "v": ["imanage", "sharepoint", "netdocuments", "google-drive"],
+      "src": "product"
+    }
+  }
 }

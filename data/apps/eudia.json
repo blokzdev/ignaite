@@ -63,5 +63,49 @@
       "id": "knowledge-base-authoring",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.eudia.com/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "contracting",
+      "url": "https://www.eudia.com/platform/contracting",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "eco-microsoft",
+      "url": "https://www.eudia.com/ecosystem/microsoft",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "eco-netdocuments",
+      "url": "https://www.eudia.com/ecosystem/netdocuments",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "home"
+    },
+    "works-inside": {
+      "v": ["word", "outlook", "powerpoint"],
+      "src": "eco-microsoft"
+    },
+    "dms-integrations": {
+      "v": ["netdocuments", "sharepoint", "google-drive", "box"],
+      "src": "eco-netdocuments"
+    },
+    "playbook-review": {
+      "v": true,
+      "src": "contracting"
+    }
+  }
 }
