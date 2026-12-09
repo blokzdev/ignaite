@@ -68,5 +68,79 @@
       "id": "translation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.wordly.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://www.wordly.ai/wordly-security",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "faq",
+      "url": "https://www.wordly.ai/faq",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "platform",
+      "url": "https://www.wordly.ai/wordly-platform",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 1000,
+      "currency": "USD",
+      "per": "year",
+      "billing": "annual",
+      "note": "Starter: 'about $1,000' for a 10-hour package usable over 12 months"
+    },
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "platform"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO Access checked only in Enterprise column"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "BAA where PHI is in scope"
+    },
+    "translates": {
+      "v": ["live-speech", "video"],
+      "src": "pricing"
+    },
+    "glossary": {
+      "v": true,
+      "src": "pricing"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "security"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "teams", "google-meet", "webex"],
+      "src": "pricing"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "faq",
+      "note": "Presenter app / room audio at in-person events"
+    }
+  }
 }

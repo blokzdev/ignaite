@@ -56,5 +56,83 @@
       "id": "translation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://docs.jotme.io/pricing/individual",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://www.jotme.io/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "privacy",
+      "url": "https://docs.jotme.io/product/privacy-and-data",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "vocabulary",
+      "url": "https://docs.jotme.io/product/custom-vocabulary",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: 20 min live translation, 50 min transcription"
+    },
+    "startingPrice": {
+      "amount": 10,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Pro Annual ($120 billed annually)"
+    },
+    "models": ["flat", "seat", "one-time", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "languages": {
+      "v": 200,
+      "src": "home",
+      "note": "Vendor states 200+; availability varies by feature"
+    },
+    "translates": {
+      "v": ["text", "documents", "images", "audio", "video", "live-speech"],
+      "src": "home"
+    },
+    "glossary": {
+      "v": true,
+      "src": "vocabulary",
+      "note": "Custom vocabulary preserved in translation"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy",
+      "note": "DPA only for enterprise contracts over $50,000/yr"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "capture-method": {
+      "v": "bot-free",
+      "src": "privacy"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet", "teams", "webex", "any-app"],
+      "src": "home"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "home"
+    }
+  }
 }

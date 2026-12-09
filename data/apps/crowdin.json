@@ -65,5 +65,67 @@
       "id": "translation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://crowdin.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "features",
+      "url": "https://crowdin.com/features",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "ai",
+      "url": "https://crowdin.com/features/ai-translation",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://crowdin.com/security",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "privacy",
+      "url": "https://support.crowdin.com/privacy-policy/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan for public projects"
+    },
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "features"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy"
+    },
+    "glossary": {
+      "v": true,
+      "src": "ai"
+    },
+    "human-translation": {
+      "v": true,
+      "src": "pricing",
+      "note": "Crowdin Language Services via Managed Balance; vendors in Crowdin Store"
+    },
+    "translates": {
+      "v": ["software", "websites", "documents", "video"],
+      "src": "pricing"
+    }
+  }
 }

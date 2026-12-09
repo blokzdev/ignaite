@@ -51,5 +51,61 @@
       "id": "localization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.smartcat.com/pricing/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 1200,
+      "currency": "USD",
+      "per": "year",
+      "billing": "annual",
+      "note": "Adapt, starting price, billed annually"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "trialDays": 15,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Anticipate plan and up (custom pricing)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing"
+    },
+    "languages": {
+      "v": 280,
+      "src": "pricing",
+      "note": "stated as 280+"
+    },
+    "translates": {
+      "v": ["documents", "websites", "video", "images", "audio", "software"],
+      "src": "pricing"
+    },
+    "glossary": {
+      "v": true,
+      "src": "pricing"
+    },
+    "human-translation": {
+      "v": true,
+      "src": "pricing",
+      "note": "Marketplace of 500K+ vetted linguists"
+    }
+  }
 }

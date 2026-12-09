@@ -59,5 +59,58 @@
       "id": "subtitle-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.algebras.ai/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://www.algebras.ai/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.algebras.ai/general/getting-started/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free tier for testing (0–1k words)"
+    },
+    "startingPrice": {
+      "amount": 15,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Standard (15k words/month)"
+    },
+    "models": ["flat", "usage", "one-time", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "REST API + CLI; API access on Pro and above"
+    },
+    "glossary": {
+      "v": true,
+      "src": "pricing",
+      "note": "Glossaries on Pro and above"
+    },
+    "human-translation": {
+      "v": true,
+      "src": "pricing",
+      "note": "Optional human proofreading listed in plan comparison"
+    },
+    "translates": {
+      "v": ["text", "documents", "software", "video"],
+      "src": "home"
+    }
+  }
 }

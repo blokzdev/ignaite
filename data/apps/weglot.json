@@ -72,5 +72,81 @@
       "id": "seo-optimization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.weglot.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "languages",
+      "url": "https://www.weglot.com/documentation/available-languages",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://www.weglot.com/security",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "dev",
+      "url": "https://developers.weglot.com/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "2,000 words, 1 translated language"
+    },
+    "startingPrice": {
+      "amount": 15,
+      "currency": "EUR",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter (USD est. $17/mo; plans charged in EUR)"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "dev",
+      "note": "API 2.0 not yet self-serve"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA on Enterprise contracts"
+    },
+    "languages": {
+      "v": 110,
+      "src": "languages",
+      "note": "more than 110"
+    },
+    "translates": {
+      "v": ["websites", "software"],
+      "src": "pricing"
+    },
+    "glossary": {
+      "v": true,
+      "src": "pricing"
+    },
+    "human-translation": {
+      "v": true,
+      "src": "pricing",
+      "note": "external agencies, from €0.13/word"
+    }
+  }
 }

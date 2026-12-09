@@ -81,5 +81,79 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://lilt.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://lilt.com/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "developers",
+      "url": "https://lilt.com/developers",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "languages",
+      "url": "https://support.lilt.com/kb/supported-languages",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "terminology",
+      "url": "https://support.lilt.com/kb/manage-terminology-with-assist",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "multimedia",
+      "url": "https://lilt.com/use-cases/multimedia",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "verify",
+      "url": "https://lilt.com/products/expert-human-verifiers",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote", "usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "developers"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "languages": {
+      "v": 200,
+      "src": "languages",
+      "note": "Vendor states 200+ with Adaptive AI/MT support"
+    },
+    "translates": {
+      "v": ["video", "images", "live-speech"],
+      "src": "multimedia"
+    },
+    "glossary": {
+      "v": true,
+      "src": "terminology",
+      "note": "Termbases in Data Sources"
+    },
+    "human-translation": {
+      "v": true,
+      "src": "verify"
+    }
+  }
 }

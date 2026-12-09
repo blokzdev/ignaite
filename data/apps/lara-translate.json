@@ -63,5 +63,65 @@
       "id": "localization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://app.laratranslate.com/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://laratranslate.com/translate",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "60,000 characters/month"
+    },
+    "startingPrice": {
+      "amount": 9.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Pro, billed yearly (500,000 chars/month)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "API/SDK on all plans; usage billed per character"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "home"
+    },
+    "languages": {
+      "v": 200,
+      "src": "pricing",
+      "note": "Vendor states 200+"
+    },
+    "translates": {
+      "v": ["text", "documents", "images", "audio", "live-speech", "websites", "software"],
+      "src": "pricing"
+    },
+    "glossary": {
+      "v": true,
+      "src": "pricing",
+      "note": "Glossaries on Pro (1) and Team+ (unlimited)"
+    }
+  }
 }

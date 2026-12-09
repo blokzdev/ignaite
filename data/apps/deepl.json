@@ -58,5 +58,77 @@
   ],
   "featured": false,
   "featuredAt": "2026-08-21",
-  "accentColor": "#2563EB"
+  "accentColor": "#2563EB",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.deepl.com/en/pro",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://www.deepl.com/en/products/api",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://www.deepl.com/en/pro-data-security",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.deepl.com/en/privacy",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "translator",
+      "url": "https://www.deepl.com/en/translator",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free version (50,000 characters/month)"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "trialDays": 30,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SAML/OIDC SSO from Team plan; not on Individual"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy"
+    },
+    "languages": {
+      "v": 100,
+      "src": "api",
+      "note": "over 100 languages"
+    },
+    "translates": {
+      "v": ["text", "documents", "websites", "live-speech"],
+      "src": "translator"
+    },
+    "glossary": {
+      "v": true,
+      "src": "api"
+    },
+    "trains-on-data": {
+      "v": "paid-no",
+      "src": "privacy"
+    }
+  }
 }

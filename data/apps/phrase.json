@@ -67,5 +67,61 @@
       "id": "subtitle-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://phrase.com/pricing/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "security",
+      "url": "https://phrase.com/security/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 27,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Freelancer (1 TMS seat), billed annually"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Business plan and up (contact sales)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "translates": {
+      "v": ["software", "websites", "documents", "video"],
+      "src": "pricing"
+    },
+    "glossary": {
+      "v": true,
+      "src": "pricing"
+    },
+    "human-translation": {
+      "v": true,
+      "src": "pricing",
+      "note": "via trusted translation providers"
+    }
+  }
 }

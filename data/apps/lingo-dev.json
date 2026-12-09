@@ -75,5 +75,76 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://lingo.dev/en/pricing",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "home",
+      "url": "https://lingo.dev/en",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "cli",
+      "url": "https://lingo.dev/en/docs/devtools/cli",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "privacy",
+      "url": "https://lingo.dev/en/legal/privacy",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Production base fee; usage billed separately"
+    },
+    "models": ["flat", "usage", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "Translation API + Management API/MCP on all plans"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing",
+      "note": "SOC 2 Type II report provided on Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy"
+    },
+    "languages": {
+      "v": 100,
+      "src": "home",
+      "note": "Vendor states 100+"
+    },
+    "translates": {
+      "v": ["software"],
+      "src": "cli"
+    },
+    "glossary": {
+      "v": true,
+      "src": "pricing"
+    },
+    "human-translation": {
+      "v": true,
+      "src": "pricing",
+      "note": "Enterprise only; per-word provider charges"
+    }
+  }
 }

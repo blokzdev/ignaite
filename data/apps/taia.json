@@ -51,5 +51,74 @@
       "id": "localization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://taia.io/pricing/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "trust",
+      "url": "https://taia.io/trust/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "id": "api",
+      "url": "https://taia.io/product/api/",
+      "asOf": "2026-12-07"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free (Beta): 5,000 credits/month"
+    },
+    "startingPrice": {
+      "amount": 10,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Basic (launch deal; was $22/mo)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "REST API on Pro and Enterprise"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "trust"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "trust"
+    },
+    "languages": {
+      "v": 209,
+      "src": "pricing",
+      "note": "Pro/Enterprise; 50 on Free and Basic"
+    },
+    "translates": {
+      "v": ["documents", "websites", "software", "video"],
+      "src": "pricing",
+      "note": "video = subtitle files (SRT/VTT/SBV)"
+    },
+    "glossary": {
+      "v": true,
+      "src": "pricing"
+    },
+    "human-translation": {
+      "v": true,
+      "src": "pricing"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "trust"
+    }
+  }
 }
