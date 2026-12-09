@@ -57,5 +57,76 @@
       "id": "red-teaming",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "faqs",
+      "url": "https://hamming.ai/faqs",
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://hamming.ai/enterprise",
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "home",
+      "url": "https://hamming.ai",
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "testing",
+      "url": "https://hamming.ai/product/automated-testing",
+      "asOf": "2026-12-08"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "faqs"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "enterprise"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "enterprise"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "enterprise",
+      "note": "SSO listed under Enterprise security controls; no public plan tiers"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "self-host"],
+      "src": "enterprise"
+    },
+    "api": {
+      "v": true,
+      "src": "faqs",
+      "note": "REST API; docs site requires login"
+    },
+    "ci-integration": {
+      "v": true,
+      "src": "testing"
+    },
+    "agent-simulation": {
+      "v": true,
+      "src": "home"
+    },
+    "red-teaming": {
+      "v": true,
+      "src": "home"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "enterprise"
+    }
+  }
 }

@@ -53,5 +53,80 @@
       "id": "llm-observability",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://okareo.com/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "reference",
+      "url": "https://docs.okareo.com/reference/introduction",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "ci-gating",
+      "url": "https://docs.okareo.com/voice-simulation/ci-gating",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "simulation",
+      "url": "https://docs.okareo.com/simulation/introduction",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "red-teaming",
+      "url": "https://docs.okareo.com/red-teaming/introduction",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "otel",
+      "url": "https://docs.okareo.com/monitoring/opentelemetry-tracing",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 199,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "reference"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped"],
+      "src": "pricing",
+      "note": "Standalone self-host (Docker/Helm), incl. air-gapped load"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "reference"
+    },
+    "ci-integration": {
+      "v": true,
+      "src": "ci-gating"
+    },
+    "agent-simulation": {
+      "v": true,
+      "src": "simulation"
+    },
+    "red-teaming": {
+      "v": true,
+      "src": "red-teaming"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otel"
+    }
+  }
 }

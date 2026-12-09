@@ -68,5 +68,63 @@
       "id": "cited-answers",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://iris-eval.com/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "home",
+      "url": "https://iris-eval.com/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "llms",
+      "url": "https://iris-eval.com/llms.txt",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs",
+      "url": "https://iris-eval.com/llms-full.txt",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "MIT-licensed, self-hosted, no limits"
+    },
+    "src": "pricing"
+  },
+  "specs": {
+    "license": {
+      "v": "permissive",
+      "src": "home",
+      "note": "MIT"
+    },
+    "deployment-options": {
+      "v": ["local", "self-host"],
+      "src": "pricing"
+    },
+    "mcp-role": {
+      "v": ["server"],
+      "src": "home"
+    },
+    "mcp-transports": {
+      "v": ["stdio"],
+      "src": "docs",
+      "note": "also an MCP HTTP transport (type unstated)"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "llms"
+    },
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "REST ingest/rules endpoints on the dashboard"
+    }
+  }
 }

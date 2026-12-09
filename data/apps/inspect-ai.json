@@ -76,5 +76,34 @@
       "id": "llm-observability",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://inspect.aisi.org.uk/",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "open-source framework"
+    },
+    "src": "docs"
+  },
+  "specs": {
+    "deployment-options": {
+      "v": ["library", "local"],
+      "src": "docs"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "docs"
+    },
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Python API (eval())"
+    }
+  }
 }

@@ -79,5 +79,103 @@
       "id": "prompt-management",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.braintrust.dev/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://docs.braintrust.dev/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "sdks",
+      "url": "https://docs.braintrust.dev/sdks",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.braintrust.dev/api-reference",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "ci",
+      "url": "https://docs.braintrust.dev/evaluate/run-in-ci",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "prompts",
+      "url": "https://docs.braintrust.dev/evaluate/prompts",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "human-review",
+      "url": "https://docs.braintrust.dev/annotate/human-review",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Starter"
+    },
+    "startingPrice": {
+      "amount": 249,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro"
+    },
+    "models": ["flat", "usage", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sdk-languages": {
+      "v": ["typescript", "python", "go", "java", "ruby", "csharp", "rust"],
+      "src": "sdks",
+      "note": "Rust SDK is alpha with a smaller feature set"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML SSO row: Starter and Pro show a dash, Enterprise a checkmark"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "BAA on Enterprise plans"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc"],
+      "src": "security",
+      "note": "BYOC is Enterprise-only"
+    },
+    "ci-integration": {
+      "v": true,
+      "src": "ci"
+    },
+    "human-annotation": {
+      "v": true,
+      "src": "human-review"
+    },
+    "prompt-management": {
+      "v": true,
+      "src": "prompts"
+    }
+  }
 }

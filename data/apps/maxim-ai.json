@@ -62,5 +62,112 @@
       "id": "prompt-management",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.getmaxim.ai/evals/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "evals",
+      "url": "https://www.getmaxim.ai/evals",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api",
+      "url": "https://www.getmaxim.ai/docs/public-apis/overview",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "selfhost",
+      "url": "https://www.getmaxim.ai/docs/self-hosting/overview",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "cicd",
+      "url": "https://www.getmaxim.ai/docs/offline-evals/via-sdk/prompts/ci-cd-integration",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "simulation",
+      "url": "https://www.getmaxim.ai/docs/simulations/text-simulation/overview",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "otlp",
+      "url": "https://www.getmaxim.ai/docs/tracing/opentelemetry/ingesting-via-otlp",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Developer (up to 3 seats)"
+    },
+    "startingPrice": {
+      "amount": 29,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Professional"
+    },
+    "models": ["seat", "usage", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Custom/SAML SSO on Enterprise only"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "evals"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "Custom BAAs on Enterprise"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc"],
+      "src": "selfhost",
+      "note": "In-VPC (Zero Touch / Data Plane) on Enterprise"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "java", "go"],
+      "src": "evals"
+    },
+    "ci-integration": {
+      "v": true,
+      "src": "cicd"
+    },
+    "agent-simulation": {
+      "v": true,
+      "src": "simulation"
+    },
+    "human-annotation": {
+      "v": true,
+      "src": "evals"
+    },
+    "prompt-management": {
+      "v": true,
+      "src": "evals"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otlp"
+    },
+    "retention-days": {
+      "v": 7,
+      "src": "pricing",
+      "note": "Professional plan log retention"
+    }
+  }
 }

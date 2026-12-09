@@ -61,5 +61,89 @@
       "id": "prompt-management",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.honeyhive.ai/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "ci",
+      "url": "https://docs.honeyhive.ai/v2/evaluation/ci-regression-detection",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "annotation",
+      "url": "https://docs.honeyhive.ai/v2/evaluation/annotation-queues",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "prompts",
+      "url": "https://docs.honeyhive.ai/v2/prompts/overview",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "sdk",
+      "url": "https://docs.honeyhive.ai/v2/sdk-reference/overview",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Developer: 10,000 events/month, up to 5 users"
+    },
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Free plan has social SSO only; SAML on Enterprise"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc"],
+      "src": "pricing",
+      "note": "'Self-hosted' runs in customer AWS but is managed by HoneyHive"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "pricing"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "pricing"
+    },
+    "api": {
+      "v": true,
+      "src": "sdk"
+    },
+    "ci-integration": {
+      "v": true,
+      "src": "ci"
+    },
+    "human-annotation": {
+      "v": true,
+      "src": "annotation"
+    },
+    "prompt-management": {
+      "v": true,
+      "src": "prompts"
+    }
+  }
 }

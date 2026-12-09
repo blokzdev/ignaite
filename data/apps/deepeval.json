@@ -59,5 +59,67 @@
       "id": "llm-observability",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://deepeval.com",
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "quickstart",
+      "url": "https://deepeval.com/docs/getting-started",
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "ci",
+      "url": "https://deepeval.com/docs/evaluation-unit-testing-in-ci-cd",
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "simulator",
+      "url": "https://deepeval.com/docs/conversation-simulator",
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "red-teaming",
+      "url": "https://deepeval.com/docs/red-teaming-introduction",
+      "asOf": "2026-12-08"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Apache-2.0 open-source framework"
+    },
+    "src": "home"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "quickstart",
+      "note": "Python package (pip install deepeval)"
+    },
+    "deployment-options": {
+      "v": ["library", "local"],
+      "src": "home"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "home"
+    },
+    "ci-integration": {
+      "v": true,
+      "src": "ci"
+    },
+    "agent-simulation": {
+      "v": true,
+      "src": "simulator"
+    },
+    "red-teaming": {
+      "v": true,
+      "src": "red-teaming",
+      "note": "Beta"
+    }
+  }
 }

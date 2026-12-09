@@ -64,5 +64,111 @@
       "id": "prompt-management",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.confident-ai.com/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api",
+      "url": "https://www.confident-ai.com/docs/reference/api",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "tracing",
+      "url": "https://www.confident-ai.com/docs/llm-tracing/quickstart",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "otel",
+      "url": "https://www.confident-ai.com/docs/integrations/opentelemetry",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "ci",
+      "url": "https://www.confident-ai.com/docs/llm-evaluation/unit-testing-cicd",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "self-host",
+      "url": "https://www.confident-ai.com/docs/self-hosting",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.confident-ai.com/dpa",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free Forever (2 seats, 1 project)"
+    },
+    "startingPrice": {
+      "amount": 200,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter (per organization)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "tracing"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "Team plan ($2,000/mo) and up"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "self-host",
+      "note": "self-hosting is Enterprise-only"
+    },
+    "ci-integration": {
+      "v": true,
+      "src": "ci",
+      "note": "Python via deepeval + pytest"
+    },
+    "agent-simulation": {
+      "v": true,
+      "src": "pricing"
+    },
+    "red-teaming": {
+      "v": true,
+      "src": "pricing",
+      "note": "Enterprise add-on module"
+    },
+    "human-annotation": {
+      "v": true,
+      "src": "pricing"
+    },
+    "prompt-management": {
+      "v": true,
+      "src": "pricing"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otel"
+    }
+  }
 }
