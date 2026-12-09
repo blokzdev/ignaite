@@ -61,5 +61,125 @@
   ],
   "cons": ["Newer, smaller community", "Broad scope can feel complex", "Docs still maturing"],
   "bestFor": ["AI engineers", "Self-hosting teams", "Agent builders"],
-  "alternatives": ["braintrust", "patronus-ai", "langfuse", "deepeval"]
+  "alternatives": ["braintrust", "patronus-ai", "langfuse", "deepeval"],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://futureagi.com/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "trust",
+      "url": "https://futureagi.com/trust",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "self-host",
+      "url": "https://docs.futureagi.com/docs/self-hosting",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "sdk",
+      "url": "https://docs.futureagi.com/docs/sdk",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "ci",
+      "url": "https://docs.futureagi.com/docs/evaluation/guides/cicd",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "simulation",
+      "url": "https://docs.futureagi.com/docs/simulation/concepts/understanding-simulation",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "annotations",
+      "url": "https://docs.futureagi.com/docs/annotations",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "prompts",
+      "url": "https://docs.futureagi.com/docs/prompt/concepts/versions-and-labels",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "traceai",
+      "url": "https://docs.futureagi.com/docs/observe/concepts/traceai",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "license",
+      "url": "https://raw.githubusercontent.com/future-agi/future-agi/main/LICENSE",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan, monthly-resetting usage allowances"
+    },
+    "models": ["usage", "credits", "flat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "HIPAA BAA on Scale add-on"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "trust",
+      "note": "DPA available on request"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped"],
+      "src": "self-host"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "java", "csharp"],
+      "src": "sdk",
+      "note": "Java and C# cover tracing only"
+    },
+    "ci-integration": {
+      "v": true,
+      "src": "ci"
+    },
+    "agent-simulation": {
+      "v": true,
+      "src": "simulation"
+    },
+    "human-annotation": {
+      "v": true,
+      "src": "annotations"
+    },
+    "prompt-management": {
+      "v": true,
+      "src": "prompts"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "traceai",
+      "note": "traceAI, its own OTel-based instrumentation"
+    },
+    "retention-days": {
+      "v": 30,
+      "src": "pricing",
+      "note": "Pay-as-you-go plan"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "license",
+      "note": "Apache 2.0"
+    }
+  }
 }

@@ -51,5 +51,59 @@
       "id": "eval-suite",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.ragas.io",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "license",
+      "url": "https://raw.githubusercontent.com/vibrantlabsai/ragas/main/LICENSE",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "install",
+      "url": "https://docs.ragas.io/en/stable/getstarted/install/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "evaluate-ref",
+      "url": "https://docs.ragas.io/en/stable/references/evaluate/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "ci",
+      "url": "https://docs.ragas.io/en/stable/howtos/applications/add_to_ci/",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Apache-2.0 open-source library"
+    },
+    "src": "license"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "evaluate-ref",
+      "note": "Python library API (evaluate())"
+    },
+    "deployment-options": {
+      "v": ["library"],
+      "src": "home"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "install"
+    },
+    "ci-integration": {
+      "v": true,
+      "src": "ci",
+      "note": "pytest integration with assertions"
+    }
+  }
 }

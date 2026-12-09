@@ -57,5 +57,93 @@
       "id": "llm-observability",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.cekura.ai/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "intro",
+      "url": "https://docs.cekura.ai/documentation/introduction",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "ci",
+      "url": "https://docs.cekura.ai/documentation/guides/github-actions-ci-cd",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "red-teaming",
+      "url": "https://docs.cekura.ai/documentation/red-teaming/multi-turn",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "otel",
+      "url": "https://docs.cekura.ai/documentation/guides/observability/tracing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "livekit",
+      "url": "https://docs.cekura.ai/documentation/integrations/livekit/tracing",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 500,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Startup Plan; pay-as-you-go also available at $0.25/voice-testing minute"
+    },
+    "models": ["usage", "seat", "flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "ci"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "livekit"
+    },
+    "ci-integration": {
+      "v": true,
+      "src": "ci"
+    },
+    "agent-simulation": {
+      "v": true,
+      "src": "intro"
+    },
+    "red-teaming": {
+      "v": true,
+      "src": "red-teaming"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otel"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML SSO + SCIM on Enterprise"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "Signed BAA on Startup plan and up"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing"
+    },
+    "retention-days": {
+      "v": 90,
+      "src": "pricing",
+      "note": "Startup plan; pay-as-you-go keeps 30 days"
+    }
+  }
 }

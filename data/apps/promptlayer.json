@@ -58,5 +58,92 @@
       "id": "llm-observability",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.promptlayer.com/pricing/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.promptlayer.com/reference/introduction",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "python-sdk",
+      "url": "https://docs.promptlayer.com/sdks/python",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "ci",
+      "url": "https://docs.promptlayer.com/sdks/evals/cli-and-ci",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "scores",
+      "url": "https://docs.promptlayer.com/features/observability/request-logs/scores",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "registry",
+      "url": "https://docs.promptlayer.com/features/prompt-registry/overview",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free"
+    },
+    "startingPrice": {
+      "amount": 49,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA on Enterprise"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "self-host"],
+      "src": "pricing"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "python-sdk"
+    },
+    "ci-integration": {
+      "v": true,
+      "src": "ci"
+    },
+    "human-annotation": {
+      "v": true,
+      "src": "scores",
+      "note": "manual 0-100 request scores from the dashboard"
+    },
+    "prompt-management": {
+      "v": true,
+      "src": "registry"
+    }
+  }
 }

@@ -72,5 +72,118 @@
       "id": "ai-security-scanning",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.giskard.ai/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "home",
+      "url": "https://www.giskard.ai",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "trust",
+      "url": "https://trust.giskard.ai/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "legal",
+      "url": "https://www.giskard.ai/legal",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "comparison",
+      "url": "https://docs.giskard.ai/start/comparison",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "hub-sdk",
+      "url": "https://docs.giskard.ai/hub/sdk",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "ci",
+      "url": "https://docs.giskard.ai/oss/checks/how-to/ci-cd",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "simulate",
+      "url": "https://docs.giskard.ai/oss/checks/how-to/simulate-users",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "red-teaming",
+      "url": "https://docs.giskard.ai/hub/ui/continuous-red-teaming",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "annotate",
+      "url": "https://docs.giskard.ai/hub/ui/annotate",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Open-source Python library"
+    },
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "hub-sdk"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "comparison",
+      "note": "Hub only (sales-led); not in open source"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "legal"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "self-host", "library"],
+      "src": "pricing",
+      "note": "'Private Cloud' not stated to run in customer account"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "hub-sdk"
+    },
+    "ci-integration": {
+      "v": true,
+      "src": "ci"
+    },
+    "agent-simulation": {
+      "v": true,
+      "src": "simulate"
+    },
+    "red-teaming": {
+      "v": true,
+      "src": "red-teaming"
+    },
+    "human-annotation": {
+      "v": true,
+      "src": "annotate"
+    },
+    "threat-frameworks": {
+      "v": ["owasp-llm"],
+      "src": "hub-sdk"
+    },
+    "data-residency": {
+      "v": ["eu", "us"],
+      "src": "home"
+    }
+  }
 }

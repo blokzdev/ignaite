@@ -71,5 +71,82 @@
       "id": "data-labeling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "api",
+      "url": "https://docs.freeplay.ai/openapi/introduction",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "sso",
+      "url": "https://docs.freeplay.ai/account-setup/sso-and-scim",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://docs.freeplay.ai/security-compliance/security-overview",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "gdpr",
+      "url": "https://docs.freeplay.ai/security-compliance/general-data-protection-regulation-gdpr",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "sdks",
+      "url": "https://docs.freeplay.ai/developer-resources/sdks",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "review-queues",
+      "url": "https://docs.freeplay.ai/core-concepts/review-queues",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "prompts",
+      "url": "https://docs.freeplay.ai/core-concepts/prompt-management/managing-prompts",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "sso"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "gdpr",
+      "note": "Data Processing Addendum referenced"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc"],
+      "src": "security"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "java", "kotlin"],
+      "src": "sdks",
+      "note": "one Java/Kotlin SDK (ai.freeplay:client)"
+    },
+    "human-annotation": {
+      "v": true,
+      "src": "review-queues"
+    },
+    "prompt-management": {
+      "v": true,
+      "src": "prompts"
+    }
+  }
 }

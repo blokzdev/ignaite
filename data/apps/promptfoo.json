@@ -62,5 +62,82 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-08-21"
+  "featuredAt": "2026-08-21",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.promptfoo.dev/pricing/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "node-package",
+      "url": "https://www.promptfoo.dev/docs/usage/node-package/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "ci-cd",
+      "url": "https://www.promptfoo.dev/docs/integrations/ci-cd/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "simulated-user",
+      "url": "https://www.promptfoo.dev/docs/providers/simulated-user/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "red-team",
+      "url": "https://www.promptfoo.dev/docs/red-team/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "web-ui",
+      "url": "https://www.promptfoo.dev/docs/usage/web-ui/",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Community (open source)"
+    },
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "node-package",
+      "note": "Node library API (evaluate)"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "local", "library"],
+      "src": "pricing"
+    },
+    "sdk-languages": {
+      "v": ["typescript"],
+      "src": "node-package"
+    },
+    "ci-integration": {
+      "v": true,
+      "src": "ci-cd"
+    },
+    "agent-simulation": {
+      "v": true,
+      "src": "simulated-user"
+    },
+    "red-teaming": {
+      "v": true,
+      "src": "red-team"
+    },
+    "human-annotation": {
+      "v": true,
+      "src": "web-ui",
+      "note": "manual pass/fail/score + comments in eval viewer"
+    }
+  }
 }

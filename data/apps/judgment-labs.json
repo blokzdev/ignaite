@@ -75,5 +75,104 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.judgmentlabs.ai/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "legal",
+      "url": "https://www.judgmentlabs.ai/legal",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "sdk",
+      "url": "https://docs.judgmentlabs.ai/sdk-reference",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "otlp",
+      "url": "https://docs.judgmentlabs.ai/documentation/tracing/integrations/send-otlp-directly",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "ci",
+      "url": "https://docs.judgmentlabs.ai/documentation/tests/set-up-tests-in-your-repo",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "labels",
+      "url": "https://docs.judgmentlabs.ai/documentation/tests/label-a-dataset",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "prompts",
+      "url": "https://docs.judgmentlabs.ai/sdk-reference/python/prompts/prompt",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Beginner: $50 credits/mo, 1 GB ingest, 10k evaluator runs"
+    },
+    "startingPrice": {
+      "amount": 250,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (includes $250 credits/mo, then pay-as-you-go)"
+    },
+    "models": ["flat", "usage", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "legal"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc"],
+      "src": "pricing"
+    },
+    "retention-days": {
+      "v": 180,
+      "src": "pricing",
+      "note": "Pro"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "sdk"
+    },
+    "api": {
+      "v": true,
+      "src": "sdk"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otlp"
+    },
+    "ci-integration": {
+      "v": true,
+      "src": "ci"
+    },
+    "human-annotation": {
+      "v": true,
+      "src": "labels"
+    },
+    "prompt-management": {
+      "v": true,
+      "src": "prompts"
+    }
+  }
 }

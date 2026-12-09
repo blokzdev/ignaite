@@ -66,5 +66,54 @@
       "id": "llm-observability",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "llms",
+      "url": "https://www.trulens.org/llms.txt",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "install",
+      "url": "https://www.trulens.org/getting_started/install/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "license",
+      "url": "https://raw.githubusercontent.com/truera/trulens/main/LICENSE",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "MIT open-source library"
+    },
+    "src": "license"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "llms",
+      "note": "Python library API reference"
+    },
+    "deployment-options": {
+      "v": ["library", "local"],
+      "src": "llms",
+      "note": "library + locally launched Streamlit dashboard"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "install"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "llms"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "license",
+      "note": "MIT"
+    }
+  }
 }

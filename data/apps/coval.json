@@ -53,5 +53,104 @@
       "id": "llm-observability",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.coval.ai/pricing",
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "api-sdks",
+      "url": "https://docs.coval.ai/sdks/api-sdks",
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "ci",
+      "url": "https://docs.coval.ai/getting-started/github-actions-tutorial",
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "otel",
+      "url": "https://docs.coval.ai/concepts/simulations/traces/opentelemetry",
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "human-review",
+      "url": "https://docs.coval.ai/concepts/metrics/human-review/human-review",
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.coval.ai/welcome",
+      "asOf": "2026-12-08"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 100,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA offered on Enterprise"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant"],
+      "src": "pricing",
+      "note": "Enterprise 'Private / VPC'; not stated to run in customer's account"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "api-sdks"
+    },
+    "ci-integration": {
+      "v": true,
+      "src": "ci",
+      "note": "coval-ai/coval-github-action"
+    },
+    "agent-simulation": {
+      "v": true,
+      "src": "docs"
+    },
+    "human-annotation": {
+      "v": true,
+      "src": "human-review"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otel",
+      "note": "OTLP trace ingestion endpoint"
+    },
+    "retention-days": {
+      "v": 30,
+      "src": "pricing",
+      "note": "Starter plan"
+    }
+  }
 }

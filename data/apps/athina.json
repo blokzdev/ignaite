@@ -61,5 +61,64 @@
       "id": "prompt-management",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "prompts",
+      "url": "https://docs.athina.ai/prompts/overview",
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "prompt-versioning",
+      "url": "https://docs.athina.ai/prompts/prompt-versioning",
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "ci",
+      "url": "https://docs.athina.ai/evals/running-evals-ci-cd",
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "annotation",
+      "url": "https://docs.athina.ai/annotations/overview",
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "self-host",
+      "url": "https://docs.athina.ai/self-hosting/on-AWS",
+      "asOf": "2026-12-08"
+    },
+    {
+      "id": "sdk-py",
+      "url": "https://docs.athina.ai/api-reference/logging/log-via-python-sdk",
+      "asOf": "2026-12-08"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "prompts"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "sdk-py"
+    },
+    "ci-integration": {
+      "v": true,
+      "src": "ci",
+      "note": "GitHub Actions guide; script raises on failed evals"
+    },
+    "human-annotation": {
+      "v": true,
+      "src": "annotation"
+    },
+    "prompt-management": {
+      "v": true,
+      "src": "prompt-versioning"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "self-host"
+    }
+  }
 }
