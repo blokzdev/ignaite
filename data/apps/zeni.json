@@ -67,5 +67,54 @@
       "id": "data-analysis",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.zeni.ai/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "home",
+      "url": "https://www.zeni.ai/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.zeni.ai/product/zeni-mcp",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://www.zeni.ai/security",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 549,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "AI Bookkeeping Starter (starting at); $494/mo billed annually"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "erp-integrations": {
+      "v": ["quickbooks", "netsuite"],
+      "src": "home",
+      "note": "runs on top of QuickBooks Online; NetSuite go-live also stated"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "read-only, 20 tools, OAuth"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    }
+  }
 }

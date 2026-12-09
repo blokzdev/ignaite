@@ -54,5 +54,42 @@
       "id": "financial-data-extraction",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "security",
+      "url": "https://accrual.com/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "platform",
+      "url": "https://accrual.com/platform",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "blog-api",
+      "url": "https://accrual.com/insights/how-accrual-fits-into-your-firms-tech-stack",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "security",
+      "note": "Security page FAQ; no dedicated data-usage policy found"
+    },
+    "api": {
+      "v": true,
+      "src": "blog-api",
+      "note": "API + typed SDKs included for every firm"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "platform"
+    }
+  }
 }

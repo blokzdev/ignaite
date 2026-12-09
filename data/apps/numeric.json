@@ -62,5 +62,37 @@
       "id": "data-analysis",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "mcp",
+      "url": "https://www.numeric.io/product/numeric-mcp",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "cms",
+      "url": "https://www.numeric.io/solutions/close-management-software",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "maxima",
+      "url": "https://www.numeric.io/blog/numeric-vs-maxima",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "erp-integrations": {
+      "v": ["netsuite", "workday", "quickbooks", "xero", "sage-intacct"],
+      "src": "cms"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "maxima",
+      "note": "Numeric column of its own comparison table; also SOC 1 Type II"
+    }
+  }
 }

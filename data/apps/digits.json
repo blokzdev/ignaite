@@ -64,5 +64,58 @@
       "id": "data-analysis",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://digits.com/pricing/businessowners/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://digits.com/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api",
+      "url": "https://digits.com/api/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "ai-info",
+      "url": "https://digits.com/ai-info/",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 65,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Essentials (priced per business, unlimited users)"
+    },
+    "models": ["flat"],
+    "trialDays": 30,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "api"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "erp-integrations": {
+      "v": ["quickbooks"],
+      "src": "ai-info",
+      "note": "QuickBooks Online migration via direct connection"
+    }
+  }
 }

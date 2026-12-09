@@ -80,5 +80,73 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://daloopa.com/plans",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api",
+      "url": "https://daloopa.com/products/api",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "mcp",
+      "url": "https://daloopa.com/products/mcp",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.daloopa.com/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "scout-security",
+      "url": "https://docs.daloopa.com/docs/scout-security-and-data-handling",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "mcp-docs",
+      "url": "https://docs.daloopa.com/docs/daloopa-mcp",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: Data Sheets, up to 3"
+    },
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "works-inside": {
+      "v": ["excel"],
+      "src": "docs"
+    },
+    "financial-datasets": {
+      "v": ["filings", "earnings-calls", "expert-calls"],
+      "src": "mcp-docs"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "scout-security",
+      "note": "Stated for Scout workbook content"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "scout-security"
+    }
+  }
 }

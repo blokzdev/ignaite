@@ -67,5 +67,46 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://quartr.com/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "mcp",
+      "url": "https://quartr.com/mcp",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api",
+      "url": "https://quartr.com/products/quartr-api",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "free mobile app (live calls, AI chat, transcripts)"
+    },
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "financial-datasets": {
+      "v": ["filings", "earnings-calls"],
+      "src": "mcp",
+      "note": "first-party IR material only"
+    }
+  }
 }

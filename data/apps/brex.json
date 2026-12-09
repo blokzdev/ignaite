@@ -69,5 +69,66 @@
       "id": "data-analysis",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.brex.com/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "trust",
+      "url": "https://www.brex.com/trust",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.brex.com/product/integrations",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs",
+      "url": "https://developer.brex.com/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "mcp",
+      "url": "https://developer.brex.com/docs/mcp",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Essentials, $0 user/month"
+    },
+    "startingPrice": {
+      "amount": 12,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Premium (billing cadence not stated)"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Hosted at api.brex.com/mcp; beta"
+    },
+    "erp-integrations": {
+      "v": ["netsuite", "quickbooks", "sage-intacct", "xero", "ms-dynamics", "oracle", "workday"],
+      "src": "integrations"
+    }
+  }
 }

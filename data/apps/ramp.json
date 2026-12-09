@@ -75,5 +75,96 @@
       "id": "workflow-orchestration",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://ramp.com/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://ramp.com/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "help-security",
+      "url": "https://support.ramp.com/security-measures-at-ramp-protecting-your-data/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.ramp.com/llms-guides/ramp-mcp.txt",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.ramp.com/llms-guides/getting-started.txt",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "teams",
+      "url": "https://support.ramp.com/how-to-use-ramps-microsoft-teams-integration-for-employees/",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan, $0/mo/user"
+    },
+    "startingPrice": {
+      "amount": 15,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Plus, plus a platform fee based on team size; 20% off annual"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "erp-integrations": {
+      "v": [
+        "quickbooks",
+        "xero",
+        "netsuite",
+        "sage-intacct",
+        "acumatica",
+        "ms-dynamics",
+        "workday",
+        "oracle"
+      ],
+      "src": "pricing",
+      "note": "NetSuite+ on Plus; Workday/Oracle on Enterprise"
+    },
+    "sso": {
+      "v": "all-plans",
+      "src": "pricing",
+      "note": "comparison table checks SSO/SAML row for Free, Plus and Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "help-security",
+      "note": "annual ISO 27001 audits"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "hosted at mcp.ramp.com"
+    },
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "works-inside": {
+      "v": ["ms-teams"],
+      "src": "teams",
+      "note": "Slack app has no AI chat per Ramp help center"
+    }
+  }
 }
