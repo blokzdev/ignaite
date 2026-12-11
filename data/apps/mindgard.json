@@ -66,5 +66,72 @@
       "id": "guardrails",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "redteam",
+      "url": "https://mindgard.ai/automated-ai-red-teaming",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "home",
+      "url": "https://mindgard.ai/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://mindgard.ai/legal/security-overview",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "dpa",
+      "url": "https://mindgard.ai/legal/data-protection-addendum",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "cicd",
+      "url": "https://mindgard.ai/resources/bringing-ai-security-into-your-ci-cd-with-mindgard",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "redteam"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-1",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "data-residency": {
+      "v": ["uk", "us"],
+      "src": "security"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local"],
+      "src": "security",
+      "note": "vendor-hosted SaaS (Azure VPC) plus a pip-installed CLI"
+    },
+    "threat-frameworks": {
+      "v": ["owasp-llm", "mitre-atlas"],
+      "src": "redteam"
+    },
+    "siem-integrations": {
+      "v": ["splunk"],
+      "src": "home"
+    },
+    "ci-integration": {
+      "v": true,
+      "src": "cicd"
+    },
+    "red-teaming": {
+      "v": true,
+      "src": "redteam"
+    }
+  }
 }

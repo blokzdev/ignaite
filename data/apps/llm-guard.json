@@ -60,5 +60,41 @@
   ],
   "featured": false,
   "featuredAt": "2026-07-07",
-  "accentColor": "#4F46E5"
+  "accentColor": "#4F46E5",
+  "sources": [
+    {
+      "id": "license",
+      "url": "https://github.com/protectai/llm-guard/blob/main/LICENSE",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs-api",
+      "url": "https://protectai.github.io/llm-guard/api/overview/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs-deploy",
+      "url": "https://protectai.github.io/llm-guard/api/deployment/",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "MIT-licensed open source"
+    },
+    "src": "license"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs-api",
+      "note": "self-hosted FastAPI REST server"
+    },
+    "deployment-options": {
+      "v": ["library", "self-host"],
+      "src": "docs-deploy",
+      "note": "pip package or self-run API (Docker image)"
+    }
+  }
 }

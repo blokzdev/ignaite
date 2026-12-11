@@ -47,5 +47,51 @@
       "id": "ai-security-scanning",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "core",
+      "url": "https://pentera.io/pentera-core/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "platform",
+      "url": "https://pentera.io/pentera-platform/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "trust",
+      "url": "https://trust.pentera.io/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "legal",
+      "url": "https://pentera.io/legal-hub/",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "threat-frameworks": {
+      "v": ["mitre-attack", "owasp-top10"],
+      "src": "core"
+    },
+    "data-residency": {
+      "v": ["us", "eu"],
+      "src": "platform"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust",
+      "note": "Surface and Resolve SOC 2 Type II reports"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "trust",
+      "note": "ISO 27001:2022 certificate in trust center"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "legal"
+    }
+  }
 }

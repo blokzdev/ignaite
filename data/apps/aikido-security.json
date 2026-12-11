@@ -56,5 +56,101 @@
       "id": "red-teaming",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.aikido.dev/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "trust",
+      "url": "https://www.aikido.dev/trust-center",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api",
+      "url": "https://apidocs.aikido.dev/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "sso",
+      "url": "https://help.aikido.dev/getting-started/automated-user-management/saml-login/okta-login-with-saml",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "siem",
+      "url": "https://help.aikido.dev/miscellaneous-integrations/siem-connectors",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.aikido.dev/legal/dpa",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "hosting",
+      "url": "https://help.aikido.dev/getting-started/setting-up-your-account/aikido-never-stores-your-code",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Developer plan, incl. 2 users"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "sso",
+      "note": "SAML login on all paid plans"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "trust",
+      "note": "ISO 27001:2022"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "siem-integrations": {
+      "v": [
+        "splunk",
+        "sentinel",
+        "elastic",
+        "sumo-logic",
+        "datadog",
+        "crowdstrike",
+        "google-secops"
+      ],
+      "src": "siem",
+      "note": "SIEM connectors available by request"
+    },
+    "data-residency": {
+      "v": ["eu", "us", "au"],
+      "src": "hosting"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local"],
+      "src": "trust",
+      "note": "local = on-prem Local Scanner CLI"
+    },
+    "threat-frameworks": {
+      "v": ["owasp-top10", "owasp-agentic"],
+      "src": "pricing",
+      "note": "compliance reports (OWASP Top 10); pentests (OWASP Agentic)"
+    }
+  }
 }

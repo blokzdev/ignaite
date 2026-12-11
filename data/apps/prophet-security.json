@@ -61,5 +61,69 @@
       "id": "automation-trigger",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "llms",
+      "url": "https://www.prophetsecurity.ai/llms.txt",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://www.prophetsecurity.ai/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "why",
+      "url": "https://www.prophetsecurity.ai/why-prophet-security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "detection",
+      "url": "https://www.prophetsecurity.ai/ai-detection-engineer",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.prophetsecurity.ai/integrations",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "models": ["usage"],
+    "src": "llms"
+  },
+  "specs": {
+    "deployment-options": {
+      "v": ["single-tenant"],
+      "src": "why",
+      "note": "dedicated single-tenant, BYOK option"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "llms",
+      "note": "ISO/IEC 27001:2022"
+    },
+    "threat-frameworks": {
+      "v": ["mitre-attack"],
+      "src": "detection"
+    },
+    "siem-integrations": {
+      "v": [
+        "splunk",
+        "sentinel",
+        "google-secops",
+        "crowdstrike",
+        "cortex",
+        "elastic",
+        "sumo-logic",
+        "datadog"
+      ],
+      "src": "integrations"
+    }
+  }
 }

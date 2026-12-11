@@ -77,5 +77,70 @@
       "id": "app-deployment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.credal.ai/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://www.credal.ai/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.credal.ai/api-reference/v-0/overview",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.credal.ai/user-guide/getting-started/introduction",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "sdk",
+      "url": "https://docs.credal.ai/api-reference/v-0/api-reference/copilots/send-message",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "only plan is Enterprise; SSO/SAML included in every plan"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc", "self-host", "air-gapped"],
+      "src": "security"
+    },
+    "build-interface": {
+      "v": ["visual"],
+      "src": "docs",
+      "note": "agent builder UI; agents can also be created via API"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "sdk",
+      "note": "Python SDK in server-rendered samples; TS SDK appears only in JS tabs"
+    }
+  }
 }

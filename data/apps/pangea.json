@@ -55,5 +55,62 @@
       "id": "content-moderation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "api",
+      "url": "https://pangea.cloud/docs/api/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "deployment",
+      "url": "https://pangea.cloud/docs/deployment-models/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "aidr",
+      "url": "https://pangea.cloud/docs/aidr/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "blog",
+      "url": "https://pangea.cloud/blog/pangea-leads-the-charge-in-ai-security/",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host"],
+      "src": "deployment",
+      "note": "SaaS, Edge (data plane in your cloud), Private Cloud (self-managed)"
+    },
+    "siem-integrations": {
+      "v": ["crowdstrike"],
+      "src": "aidr",
+      "note": "AIDR logs flow to CrowdStrike Falcon Next-Gen SIEM"
+    },
+    "data-residency": {
+      "v": ["us", "eu"],
+      "src": "aidr",
+      "note": "AIDR CrowdStrike clouds US-1, US-2, EU-1"
+    },
+    "threat-frameworks": {
+      "v": ["owasp-llm"],
+      "src": "blog"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "blog",
+      "note": "site footer badge"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "blog",
+      "note": "site footer badge"
+    }
+  }
 }

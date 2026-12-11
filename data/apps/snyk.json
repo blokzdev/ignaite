@@ -70,5 +70,94 @@
       "id": "code-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://snyk.io/plans/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs-sso",
+      "url": "https://docs.snyk.io/platform-administration/user-management/single-sign-on-sso-for-authentication-to-snyk",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs-api",
+      "url": "https://docs.snyk.io/developer-tools/snyk-api/snyk-api",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs-regions",
+      "url": "https://docs.snyk.io/snyk-data-and-governance/regional-hosting-and-data-residency",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs-crowdstrike",
+      "url": "https://docs.snyk.io/developer-tools/integrations/event-forwarding/crowdstrike-falcon-next-gen-siem",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "dpa",
+      "url": "https://snyk.io/policies/dpa/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://snyk.io/security/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "dast",
+      "url": "https://snyk.io/product/dast-api-web/",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan with monthly test limits"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "docs-sso"
+    },
+    "api": {
+      "v": true,
+      "src": "docs-api",
+      "note": "Most API endpoints restricted to Enterprise plans"
+    },
+    "data-residency": {
+      "v": ["us", "eu", "au"],
+      "src": "docs-regions",
+      "note": "Region selection on Enterprise plans"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "local"],
+      "src": "docs-regions",
+      "note": "single-tenant = Snyk Private Cloud; local = Snyk CLI"
+    },
+    "siem-integrations": {
+      "v": ["crowdstrike", "servicenow"],
+      "src": "docs-crowdstrike",
+      "note": "CrowdStrike NG-SIEM is Early Access; ServiceNow = Application Vulnerability Res…"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "threat-frameworks": {
+      "v": ["owasp-top10"],
+      "src": "dast",
+      "note": "Snyk API & Web (DAST) compliance reports"
+    }
+  }
 }

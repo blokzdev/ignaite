@@ -60,5 +60,56 @@
       "id": "ai-security-scanning",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://xbow.com/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api",
+      "url": "https://xbow.com/api",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.xbow.com/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs-residency",
+      "url": "https://docs.xbow.com/console/reference/data-residency/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs-trust",
+      "url": "https://docs.xbow.com/console/get-started/trust-and-safety/",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "siem-integrations": {
+      "v": ["sentinel"],
+      "src": "docs"
+    },
+    "data-residency": {
+      "v": ["us", "au", "ca", "eu", "jp", "sg"],
+      "src": "docs-residency",
+      "note": "US default; other regions in Private preview"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "docs-trust"
+    }
+  }
 }

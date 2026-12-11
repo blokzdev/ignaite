@@ -65,5 +65,46 @@
       "id": "workflow-orchestration",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "aiinfo",
+      "url": "https://www.exaforce.com/ai-info",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.exaforce.com/platform/integrations",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "detect",
+      "url": "https://www.exaforce.com/platform/exabot-detect",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "aiinfo"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "aiinfo"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "aiinfo"
+    },
+    "siem-integrations": {
+      "v": ["splunk", "sentinel", "google-secops", "crowdstrike", "cortex", "elastic"],
+      "src": "integrations"
+    },
+    "threat-frameworks": {
+      "v": ["mitre-attack"],
+      "src": "detect",
+      "note": "each detection shows its MITRE technique"
+    }
+  }
 }

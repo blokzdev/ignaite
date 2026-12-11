@@ -59,5 +59,43 @@
       "id": "llm-observability",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "trust",
+      "url": "https://trust.noma.security/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "spm",
+      "url": "https://noma.security/products/ai-spm",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "mcp",
+      "url": "https://noma.security/solutions/mcp-security",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "trust",
+      "note": "auditor EY"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "trust",
+      "note": "ISO/IEC 27001:2022, certified by SII-QCD"
+    },
+    "threat-frameworks": {
+      "v": ["nist-ai-rmf", "eu-ai-act", "owasp-llm", "mitre-atlas"],
+      "src": "spm"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "mcp",
+      "note": "SaaS or on-prem"
+    }
+  }
 }

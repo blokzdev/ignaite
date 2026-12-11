@@ -56,5 +56,64 @@
       "id": "guardrails",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "security",
+      "url": "https://hiddenlayer.com/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "sdk",
+      "url": "https://docs.hiddenlayer.ai/docs/integrations/sdk",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "regions",
+      "url": "https://docs.hiddenlayer.ai/docs/integrations/sdk/authentication",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "selfhost",
+      "url": "https://docs.hiddenlayer.ai/docs/products/selfhosted/selfhosted_platform_helm_install",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "splunk",
+      "url": "https://docs.hiddenlayer.ai/docs/integrations/splunk",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "news",
+      "url": "https://www.hiddenlayer.com/news/hiddenlayer-adds-ai-detection-amp-response-for-generative-ai",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdk"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped"],
+      "src": "selfhost"
+    },
+    "data-residency": {
+      "v": ["us", "eu"],
+      "src": "regions",
+      "note": "prod-us (default) and prod-eu SaaS environments"
+    },
+    "siem-integrations": {
+      "v": ["splunk", "sentinel"],
+      "src": "splunk"
+    },
+    "threat-frameworks": {
+      "v": ["mitre-atlas", "owasp-llm"],
+      "src": "news"
+    }
+  }
 }

@@ -55,5 +55,43 @@
       "id": "ai-security-scanning",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "soc2",
+      "url": "https://www.lasso.security/blog/lasso-security-certified-with-global-soc2-type-2-compliance",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "adr",
+      "url": "https://www.lasso.security/platform/ai-detection-response",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "crowdstrike",
+      "url": "https://www.lasso.security/blog/ai-agents-discovery-lasso-crowdstrike-falcon",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "soc2",
+      "note": "announced February 2024"
+    },
+    "threat-frameworks": {
+      "v": ["owasp-llm", "mitre-atlas"],
+      "src": "adr"
+    },
+    "siem-integrations": {
+      "v": ["crowdstrike"],
+      "src": "crowdstrike",
+      "note": "ingests CrowdStrike Falcon network signals for AI discovery"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local"],
+      "src": "adr",
+      "note": "runs from the Lasso tenant; browser extension deploy path"
+    }
+  }
 }

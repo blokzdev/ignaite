@@ -66,5 +66,36 @@
       "id": "llm-observability",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "trust",
+      "url": "https://zenity.io/company/trust-center",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "aidr",
+      "url": "https://zenity.io/platform/ai-detection-and-response",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "servicenow",
+      "url": "https://zenity.io/resources/solution-brief/zenity-and-servicenow-secops-integration",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "threat-frameworks": {
+      "v": ["owasp-llm", "mitre-atlas"],
+      "src": "aidr"
+    },
+    "siem-integrations": {
+      "v": ["servicenow"],
+      "src": "servicenow"
+    }
+  }
 }

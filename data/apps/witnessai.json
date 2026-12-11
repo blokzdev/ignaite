@@ -63,5 +63,29 @@
       "id": "regulatory-compliance",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://witness.ai/product/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "soc2",
+      "url": "https://witness.ai/blog/witnessai-completes-soc-2-type-ii-attestation/",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "soc2",
+      "note": "Announced Oct 2025"
+    },
+    "deployment-options": {
+      "v": ["single-tenant"],
+      "src": "product",
+      "note": "Single-tenant isolation, multi-region"
+    }
+  }
 }
