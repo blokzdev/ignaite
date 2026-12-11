@@ -75,5 +75,52 @@
       "id": "browser-automation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.strix.ai/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://www.strix.ai/enterprise",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free for public open-source repos; open-source CLI"
+    },
+    "startingPrice": {
+      "amount": 29,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro (pentests billed separately)"
+    },
+    "models": ["seat", "credits", "usage", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host", "air-gapped", "local"],
+      "src": "enterprise",
+      "note": "VPC/on-prem/air-gapped on Enterprise; local = open-source CLI"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "enterprise"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "enterprise"
+    }
+  }
 }

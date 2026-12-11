@@ -54,5 +54,18 @@
       "id": "ai-security-scanning",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "platform",
+      "url": "https://www.reco.ai/platform",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "iso-27001": {
+      "v": true,
+      "src": "platform"
+    }
+  }
 }

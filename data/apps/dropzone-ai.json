@@ -53,5 +53,65 @@
       "id": "report-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.dropzone.ai/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "trust",
+      "url": "https://www.dropzone.ai/security-privacy-trust",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "eu",
+      "url": "https://www.dropzone.ai/eu/ai-soc-data-residency",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.dropzone.ai/integrations",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.dropzone.ai/api",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "eu"
+    },
+    "deployment-options": {
+      "v": ["single-tenant"],
+      "src": "trust",
+      "note": "dedicated tenant in AWS; optional on-prem connector"
+    },
+    "data-residency": {
+      "v": ["us", "eu"],
+      "src": "trust",
+      "note": "default AWS us-west-2; EU in-region on request"
+    },
+    "siem-integrations": {
+      "v": ["splunk", "crowdstrike", "cortex", "google-secops", "datadog", "elastic", "sumo-logic"],
+      "src": "integrations"
+    }
+  }
 }

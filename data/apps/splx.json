@@ -75,5 +75,59 @@
       "id": "regulatory-compliance",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://splx.ai/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "trust",
+      "url": "https://splx.ai/trust-center",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "probe",
+      "url": "https://splx.ai/platform/probe",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.probe.splx.ai/",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "pricing",
+      "note": "Also 'Hybrid / VPC' on Enterprise (whose account not stated)"
+    },
+    "data-residency": {
+      "v": ["us", "eu"],
+      "src": "pricing"
+    },
+    "threat-frameworks": {
+      "v": ["mitre-atlas", "nist-ai-rmf", "owasp-llm", "eu-ai-act"],
+      "src": "probe"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "trust"
+    }
+  }
 }

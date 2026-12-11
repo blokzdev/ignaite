@@ -63,5 +63,38 @@
       "id": "ai-security-scanning",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "deployment",
+      "url": "https://www.pillar.security/platform/deployment",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "red-teaming",
+      "url": "https://www.pillar.security/platform/red-teaming-risk-detection",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped"],
+      "src": "deployment",
+      "note": "managed cloud, self-hosted (your cloud/data center), hybrid"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "deployment"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "deployment",
+      "note": "ISO/IEC 27001:2022"
+    },
+    "threat-frameworks": {
+      "v": ["mitre-atlas", "eu-ai-act"],
+      "src": "red-teaming",
+      "note": "EU AI Act via audit-ready compliance reports"
+    }
+  }
 }

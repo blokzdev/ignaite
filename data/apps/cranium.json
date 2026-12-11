@@ -59,5 +59,55 @@
       "id": "regulatory-compliance",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "trust",
+      "url": "https://cranium.ai/trust/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.cranium.ai/en/articles/22313-public-api-overview",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "faq",
+      "url": "https://docs.cranium.ai/en/faq",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "privacy",
+      "url": "https://cranium.ai/privacy-policy/",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "faq"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "threat-frameworks": {
+      "v": ["owasp-llm", "owasp-agentic", "eu-ai-act", "nist-ai-rmf"],
+      "src": "trust"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "privacy"
+    },
+    "data-residency": {
+      "v": ["eu"],
+      "src": "faq",
+      "note": "EU production region on request; US default not explicitly stated"
+    }
+  }
 }

@@ -73,5 +73,55 @@
   ],
   "accentColor": "#DC2626",
   "featured": false,
-  "featuredAt": "2026-09-07"
+  "featuredAt": "2026-09-07",
+  "sources": [
+    {
+      "id": "trust",
+      "url": "https://trust.lakera.ai/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs-api",
+      "url": "https://docs.lakera.ai/docs/api",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs-regions",
+      "url": "https://docs.lakera.ai/docs/data-regions",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs-selfhost",
+      "url": "https://docs.lakera.ai/docs/selfhosting",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs-frameworks",
+      "url": "https://docs.lakera.ai/docs/agent-security/framework-mapping",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs-api"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "trust"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped"],
+      "src": "docs-selfhost"
+    },
+    "data-residency": {
+      "v": ["eu", "us"],
+      "src": "docs-regions",
+      "note": "log storage region EU (default) or US"
+    },
+    "threat-frameworks": {
+      "v": ["owasp-llm", "owasp-agentic"],
+      "src": "docs-frameworks"
+    }
+  }
 }
