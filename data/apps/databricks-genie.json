@@ -23,7 +23,7 @@
   ],
   "addedAt": "2026-06-09",
   "addedSeq": 279,
-  "lastVerifiedAt": "2026-06-09",
+  "lastVerifiedAt": "2026-12-13",
   "edge": "No separate license fee; rides the lakehouse and inherits Unity Catalog permissions so answers stay governed.",
   "pros": [
     "Plain-English questions, no SQL needed",

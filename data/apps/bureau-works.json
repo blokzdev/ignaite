@@ -1,13 +1,13 @@
 {
   "slug": "bureau-works",
-  "insight": "Founded by Gabriel Fairman as a Brazilian translation-services firm in 2005; pivoted to a software platform in 2021.",
-  "name": "Bureau Works",
+  "insight": "Founded in 2005 by Gabriel Fairman as a Brazilian translation agency; rebranded from Bureau Works to wxrks in March 2026.",
+  "name": "wxrks",
   "tagline": "AI translation and localization platform for enterprise teams.",
-  "description": "A translation platform built around a Context Sensitive Translate engine that adapts to each project's content and style rather than relying on static translation memory. Handles end-to-end localization workflow — quoting, task assignment, QA, and payments — across 200+ languages and 50+ file types. Positions LLM-driven context as the core differentiator over generic machine translation.",
+  "description": "wxrks (formerly Bureau Works) is a translation platform built around a Context Sensitive Translate engine that adapts to each project's content and style rather than relying on static translation memory. Handles end-to-end localization workflow — quoting, task assignment, QA, and payments — across 200+ languages and 50+ file types. Positions LLM-driven context as the core differentiator over generic machine translation.",
   "category": "translation",
   "pricing": "paid",
   "deployment": "cloud",
-  "vendor": "Bureau Works",
+  "vendor": "wxrks",
   "platforms": ["web", "api"],
   "modelSupport": {
     "kind": "multi-model",
@@ -17,13 +17,22 @@
   "links": [
     {
       "kind": "website",
-      "url": "https://www.bureauworks.com",
+      "url": "https://wxrks.com",
       "primary": true
     }
   ],
   "addedAt": "2026-06-09",
   "addedSeq": 329,
-  "lastVerifiedAt": "2026-06-09",
+  "lastVerifiedAt": "2026-12-13",
+  "changelog": [
+    {
+      "date": "2026-12-13",
+      "kind": "updated",
+      "summary": "Rebranded from Bureau Works to wxrks (primary domain now wxrks.com; bureauworks.com 301-redirects). Updated name, vendor, and primary link.",
+      "asOf": "2026-03-23",
+      "source": "https://wxrks.com/blog/the-end-has-come-for-bureau-works-long-live-wxrks"
+    }
+  ],
   "edge": "Its Context Sensitive engine learns each project's style on the fly rather than leaning on static translation memory.",
   "pros": [
     "Context-aware engine adapts per project",
@@ -38,14 +47,6 @@
   ],
   "bestFor": ["Enterprise localization teams", "Localization engineers"],
   "alternatives": ["smartcat", "lokalise", "smartling", "deepl"],
-  "references": [
-    {
-      "title": "Bureau Works vs Smartcat",
-      "url": "https://wxrks.com/blog/bureau-works-vs-smartcat",
-      "source": "wxrks",
-      "kind": "comparison"
-    }
-  ],
   "capabilities": [
     {
       "id": "translation",

@@ -1,6 +1,6 @@
 {
   "slug": "cresta",
-  "insight": "Spun out of Stanford's AI Lab in 2017; co-founded by self-driving pioneer Sebastian Thrun, valued at $1.6B.",
+  "insight": "Salesforce signed a definitive agreement in Nov 2026 to acquire Cresta, folding its contact-center voice AI into Service Cloud.",
   "name": "Cresta",
   "tagline": "AI agents and real-time agent assist for the contact center.",
   "description": "A contact-center AI platform that combines autonomous AI agents, real-time assistance for human agents, and analytics, coaching, and quality management. It runs omnichannel across voice and digital channels, preserving context between them, and its Agent Operations Center gives supervisors live visibility into both human and AI-led conversations. Used by enterprises including United Airlines and Cox Communications.",
@@ -23,7 +23,16 @@
   ],
   "addedAt": "2026-06-09",
   "addedSeq": 332,
-  "lastVerifiedAt": "2026-06-09",
+  "lastVerifiedAt": "2026-12-13",
+  "changelog": [
+    {
+      "date": "2026-12-13",
+      "kind": "updated",
+      "summary": "Insight updated to the Nov 2, 2026 Salesforce definitive agreement to acquire Cresta (to be paired with Service Cloud; expected to close Q1 FY2028).",
+      "asOf": "2026-11-02",
+      "source": "https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-cresta/"
+    }
+  ],
   "edge": "Supervises human and AI-led conversations in one Agent Operations Center, built for the hybrid contact center.",
   "pros": [
     "Real-time human agent assist",
