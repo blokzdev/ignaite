@@ -1,6 +1,6 @@
 {
   "slug": "brisk-teaching",
-  "insight": "Founded by ex-Chan Zuckerberg Initiative and Seesaw leaders; raised a $15M Series A led by Bessemer in 2025.",
+  "insight": "Founder Arman Jaffer previously worked at the Chan Zuckerberg Initiative; raised a $15M Series A led by Bessemer in 2025.",
   "name": "Brisk Teaching",
   "tagline": "AI Chrome extension that adds teaching tools to the sites teachers already use.",
   "description": "An AI assistant for teachers delivered chiefly as a Chrome extension that overlays tools onto Google Docs, Slides, and common education platforms. It generates presentations, quizzes, lesson plans, rubrics, and feedback in a few clicks, and offers a richer web experience for planning. The core extension is free, with a Pro plan and custom school and district pricing.",
@@ -26,7 +26,15 @@
   ],
   "addedAt": "2026-06-09",
   "addedSeq": 372,
-  "lastVerifiedAt": "2026-06-09",
+  "lastVerifiedAt": "2026-12-13",
+  "changelog": [
+    {
+      "date": "2026-12-13",
+      "kind": "fixed",
+      "summary": "Insight corrected: dropped unverifiable 'Seesaw' co-founder claim; founder Arman Jaffer's Chan Zuckerberg Initiative background and the $15M Bessemer-led Series A verify.",
+      "source": "https://www.bvp.com/news/giving-teachers-their-time-back-our-investment-in-brisk-teaching"
+    }
+  ],
   "edge": "Overlays AI onto the tools teachers already live in, rather than asking them to move work into a separate app.",
   "pros": [
     "Works inside Docs/Slides/YouTube via extension",

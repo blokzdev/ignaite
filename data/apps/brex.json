@@ -1,6 +1,6 @@
 {
   "slug": "brex",
-  "insight": "Capital One agreed to acquire Brex for $5.15B in 2026 — the largest fintech exit to a bank, below its 2022 $12B peak.",
+  "insight": "Capital One completed its $5.15B acquisition of Brex in April 2026 — below Brex's 2022 peak of $12.3B.",
   "name": "Brex",
   "tagline": "AI finance platform for cards, expenses, and accounting.",
   "description": "Brex is a corporate spend platform pairing cards, expense management, and accounting with a fleet of AI agents. Agents file employees' expenses, fetch receipts, audit transactions for compliance, and auto-approve low-risk items. Its Agent Mesh architecture coordinates many specialized agents to automate finance workflows end to end.",
@@ -28,7 +28,16 @@
   ],
   "addedAt": "2026-06-09",
   "addedSeq": 313,
-  "lastVerifiedAt": "2026-06-09",
+  "lastVerifiedAt": "2026-12-13",
+  "changelog": [
+    {
+      "date": "2026-12-13",
+      "kind": "updated",
+      "summary": "Insight updated: Capital One completed (not just agreed to) its $5.15B acquisition of Brex, closed April 7, 2026.",
+      "asOf": "2026-04-07",
+      "source": "https://www.capitalone.com/about/newsroom/capital-one-completes-acquisition-of-brex/"
+    }
+  ],
   "edge": "Built for VC-backed startups going global early — 60+ currencies, 120+ countries, reward multipliers up to 8x.",
   "pros": [
     "Strong international currency/country coverage",
