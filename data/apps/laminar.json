@@ -55,5 +55,86 @@
       "id": "data-labeling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.laminar.sh/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "home",
+      "url": "https://www.laminar.sh",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "api",
+      "url": "https://laminar.sh/docs/api-reference/ingestion/ingest-opentelemetry-traces",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "self-host",
+      "url": "https://laminar.sh/docs/self-hosting/overview",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "sdk",
+      "url": "https://laminar.sh/docs/integrations/openai",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 1 GB data, 7-day data access, 1 seat"
+    },
+    "startingPrice": {
+      "amount": 30,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (3 GB included, then $2/GB)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "byoc"],
+      "src": "self-host",
+      "note": "BYOC = managed self-hosting in your AWS/GCP account (enterprise)"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "api"
+    },
+    "retention-days": {
+      "v": 90,
+      "src": "pricing",
+      "note": "Pro: 3 month data access"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "sdk"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "home",
+      "note": "Apache 2.0"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA listed under Security & compliance"
+    }
+  }
 }

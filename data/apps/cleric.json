@@ -49,5 +49,48 @@
       "id": "automation-trigger",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://cleric.ai/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "security",
+      "url": "https://docs.cleric.ai/security/security-data-privacy",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 700,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Team (1,400 credits/month)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "Okta/custom SAML/OIDC from Pro ($1,500/mo); Team has Google sign-in only"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "negotiated DPA on Enterprise"
+    },
+    "deployment-options": {
+      "v": ["single-tenant"],
+      "src": "security"
+    }
+  }
 }

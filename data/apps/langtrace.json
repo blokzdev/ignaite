@@ -60,5 +60,67 @@
       "id": "prompt-management",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://docs.langtrace.ai/introduction",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "prompts",
+      "url": "https://docs.langtrace.ai/features/manage_prompts",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "hosting",
+      "url": "https://docs.langtrace.ai/hosting/overview",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "readme",
+      "url": "https://raw.githubusercontent.com/Scale3-Labs/langtrace/main/README.md",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Starter: free forever, 1 user, 10K spans/month"
+    },
+    "models": ["seat", "usage", "enterprise-quote"],
+    "src": "docs"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "docs",
+      "note": "listed as a Scale (enterprise) plan feature"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "hosting"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "docs"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "docs"
+    },
+    "license": {
+      "v": "agpl",
+      "src": "readme",
+      "note": "app is AGPL-3.0; SDKs Apache 2.0"
+    },
+    "prompt-management": {
+      "v": true,
+      "src": "prompts"
+    }
+  }
 }

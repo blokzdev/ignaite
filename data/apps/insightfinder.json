@@ -56,5 +56,62 @@
       "id": "automation-trigger",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://insightfinder.com/insightfinder-pricing/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "security",
+      "url": "https://insightfinder.com/company/security/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "sdk",
+      "url": "https://insightfinder.com/aio_resource/insightgateway-sdk/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "tracing",
+      "url": "https://insightfinder.com/aio_resource/multi-agent-trace-observability/",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "trialDays": 30,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdk",
+      "note": "InsightGateway Python SDK"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "pricing",
+      "note": "on-prem on Enterprise"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "tracing",
+      "note": "OTLP trace ingestion"
+    },
+    "retention-days": {
+      "v": 180,
+      "src": "pricing",
+      "note": "AI Reliability Growth: 6 months"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "sdk"
+    }
+  }
 }

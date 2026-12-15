@@ -67,5 +67,93 @@
       "id": "prompt-management",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.langchain.com/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://www.langchain.com/enterprise",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "otel",
+      "url": "https://docs.langchain.com/langsmith/trace-with-opentelemetry",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "hosting",
+      "url": "https://docs.langchain.com/langsmith/platform-setup",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.langchain.com/langsmith/reference",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "prompts",
+      "url": "https://docs.langchain.com/langsmith/prompt-engineering",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Developer: 1 seat, 5k base traces/mo"
+    },
+    "startingPrice": {
+      "amount": 39,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Plus (10k base traces/mo included, then pay as you go)"
+    },
+    "models": ["seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Custom SSO on Enterprise; Developer/Plus have Google/GitHub login only"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "enterprise"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host", "air-gapped"],
+      "src": "hosting",
+      "note": "BYOC and self-hosted are Enterprise-only"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otel"
+    },
+    "retention-days": {
+      "v": 14,
+      "src": "pricing",
+      "note": "base traces; extended traces (180 days) cost extra"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "go", "java"],
+      "src": "api"
+    },
+    "prompt-management": {
+      "v": true,
+      "src": "prompts"
+    }
+  }
 }

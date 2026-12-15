@@ -65,5 +65,76 @@
       "id": "eval-suite",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.agentops.ai/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "readme",
+      "url": "https://raw.githubusercontent.com/AgentOps-AI/agentops/main/README.md",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.agentops.ai/v2/usage/public-api",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "ts-sdk",
+      "url": "https://docs.agentops.ai/v2/usage/typescript-sdk",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "concepts",
+      "url": "https://docs.agentops.ai/v2/concepts/core-concepts",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Basic: free up to 5,000 events"
+    },
+    "startingPrice": {
+      "amount": 40,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (starts at; pay as you go)"
+    },
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "read-only Public API for trace/span data"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Custom SSO listed on Enterprise"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "pricing"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "concepts"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "ts-sdk"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "readme",
+      "note": "app is MIT"
+    }
+  }
 }

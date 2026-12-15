@@ -69,5 +69,77 @@
       "id": "prompt-management",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "license",
+      "url": "https://raw.githubusercontent.com/Arize-ai/phoenix/main/LICENSE",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "readme",
+      "url": "https://raw.githubusercontent.com/Arize-ai/phoenix/main/README.md",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "self-host",
+      "url": "https://arize.com/docs/phoenix/self-hosting",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "prompts",
+      "url": "https://arize.com/docs/phoenix/prompt-engineering/overview-prompts/prompt-management",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "faq",
+      "url": "https://arize.com/docs/phoenix/resources/frequently-asked-questions/what-is-the-difference-between-phoenix-and-arize",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "auth",
+      "url": "https://arize.com/docs/phoenix/self-hosting/features/authentication",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Phoenix OSS is free to self-host, no feature limits"
+    },
+    "src": "self-host"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "readme",
+      "note": "OpenAPI REST interface + Python/TS clients"
+    },
+    "sso": {
+      "v": "all-plans",
+      "src": "auth",
+      "note": "OIDC IdP login in the free self-hosted product"
+    },
+    "deployment-options": {
+      "v": ["self-host", "air-gapped", "local"],
+      "src": "faq"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "readme"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "readme"
+    },
+    "license": {
+      "v": "source-available",
+      "src": "license",
+      "note": "Elastic License 2.0"
+    },
+    "prompt-management": {
+      "v": true,
+      "src": "prompts"
+    }
+  }
 }

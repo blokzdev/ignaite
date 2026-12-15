@@ -41,8 +41,14 @@
   ],
   "bestFor": ["AI product teams", "Agent startups", "Consumer AI apps"],
   "capabilities": [
-    { "id": "llm-observability", "level": "primary" },
-    { "id": "eval-suite", "level": "secondary" }
+    {
+      "id": "llm-observability",
+      "level": "primary"
+    },
+    {
+      "id": "eval-suite",
+      "level": "secondary"
+    }
   ],
   "alternatives": ["langsmith", "langfuse", "braintrust", "arize-phoenix"],
   "references": [
@@ -55,5 +61,71 @@
   ],
   "addedAt": "2026-12-01",
   "addedSeq": 1046,
-  "lastVerifiedAt": "2026-12-01"
+  "lastVerifiedAt": "2026-12-01",
+  "sources": [
+    {
+      "id": "plans",
+      "url": "https://www.raindrop.ai/docs/platform/plans/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "sdk",
+      "url": "https://www.raindrop.ai/docs/sdk/overview/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "otel",
+      "url": "https://www.raindrop.ai/docs/sdk/opentelemetry/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "security",
+      "url": "https://www.raindrop.ai/docs/security/data-security-and-privacy/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "qapi",
+      "url": "https://www.raindrop.ai/docs/query-api/api-reference/",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Hobby: 1,000 events/month"
+    },
+    "startingPrice": {
+      "amount": 299,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (+ $0.003/event to 1M)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "plans"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "qapi",
+      "note": "Query API"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "plans"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otel"
+    },
+    "sdk-languages": {
+      "v": ["typescript", "python", "go", "rust", "java", "swift"],
+      "src": "sdk"
+    }
+  }
 }

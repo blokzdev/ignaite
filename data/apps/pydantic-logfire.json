@@ -52,5 +52,97 @@
       "id": "llm-observability",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://pydantic.dev/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "security",
+      "url": "https://pydantic.dev/security",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "home",
+      "url": "https://pydantic.dev/logfire",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "prompt",
+      "url": "https://pydantic.dev/docs/logfire/prompt-management/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "qapi",
+      "url": "https://pydantic.dev/docs/logfire/manage/query-api/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "docs",
+      "url": "https://pydantic.dev/docs/logfire/get-started/",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Personal: 10M records/month, hard-capped"
+    },
+    "startingPrice": {
+      "amount": 49,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Team (5 seats included; $2/M records over 10M)"
+    },
+    "models": ["flat", "seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "qapi",
+      "note": "SQL query web API"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "boilerplate BAA on Growth; custom on Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "self-host"],
+      "src": "pricing"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "docs"
+    },
+    "retention-days": {
+      "v": 30,
+      "src": "pricing",
+      "note": "Team; Growth up to 90"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "rust"],
+      "src": "home"
+    },
+    "prompt-management": {
+      "v": true,
+      "src": "prompt"
+    }
+  }
 }
