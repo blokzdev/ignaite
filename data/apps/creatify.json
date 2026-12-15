@@ -73,5 +73,68 @@
       "id": "video-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://creatify.ai/pricing",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "integrations",
+      "url": "https://creatify.ai/integrations",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "mcp",
+      "url": "https://creatify.ai/features/mcp",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.creatify.ai/introduction",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://creatify.ai/enterprise",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "10 credits/month, watermarked exports"
+    },
+    "models": ["credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "enterprise"
+    },
+    "languages": {
+      "v": 75,
+      "src": "pricing",
+      "note": "75+ languages"
+    },
+    "ad-platforms": {
+      "v": ["meta", "google-ads", "tiktok", "linkedin", "snapchat", "reddit"],
+      "src": "integrations",
+      "note": "also OpenAI Ads and AppLovin"
+    }
+  }
 }

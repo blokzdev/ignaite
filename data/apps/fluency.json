@@ -49,5 +49,38 @@
       "id": "ad-creative-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "platform",
+      "url": "https://www.fluency.inc/platform",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "blog",
+      "url": "https://www.fluency.inc/blog/unified-media-platform-buyers-checklist",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "platform"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "blog"
+    },
+    "ad-platforms": {
+      "v": ["google-ads", "microsoft-ads", "meta", "amazon-ads", "tiktok", "pinterest"],
+      "src": "platform",
+      "note": "Also DSPs Basis and The Trade Desk"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "blog",
+      "note": "MCP access for agents via governed gateway"
+    }
+  }
 }

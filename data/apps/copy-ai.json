@@ -73,5 +73,52 @@
       "id": "seo-optimization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.copy.ai/prices",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "brand",
+      "url": "https://www.copy.ai/platform/brand-voice",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "soc2",
+      "url": "https://www.copy.ai/blog/soc-2-annoucement",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "salesforce",
+      "url": "https://support.fullcast.com/copy-ai/docs/copy-ai-salesforce-integration",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 29,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Chat (5 seats)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "soc2"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "brand"
+    },
+    "crm-integrations": {
+      "v": ["salesforce"],
+      "src": "salesforce"
+    }
+  }
 }

@@ -41,8 +41,14 @@
   ],
   "bestFor": ["Performance marketers", "Growth teams", "Marketing agencies"],
   "capabilities": [
-    { "id": "ad-creative-generation", "level": "primary" },
-    { "id": "long-form-writing", "level": "secondary" }
+    {
+      "id": "ad-creative-generation",
+      "level": "primary"
+    },
+    {
+      "id": "long-form-writing",
+      "level": "secondary"
+    }
   ],
   "alternatives": ["jasper", "copy-ai", "writesonic", "typeface"],
   "references": [
@@ -55,5 +61,68 @@
   ],
   "addedAt": "2026-12-01",
   "addedSeq": 1049,
-  "lastVerifiedAt": "2026-12-01"
+  "lastVerifiedAt": "2026-12-01",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.anyword.com/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.anyword.com/integrations",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.anyword.com/mcp-server",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.anyword.com/anyword-dpa-agreement",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 49,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter (1 seat)"
+    },
+    "models": ["flat", "seat", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "languages": {
+      "v": 30,
+      "src": "pricing",
+      "note": "30+ languages"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "pricing",
+      "note": "brand voice; 1 on Starter"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "ad-platforms": {
+      "v": ["meta", "linkedin", "google-ads", "x"],
+      "src": "integrations",
+      "note": "connects accounts to pull ad performance data"
+    }
+  }
 }

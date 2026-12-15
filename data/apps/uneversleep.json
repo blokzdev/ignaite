@@ -46,5 +46,24 @@
       "id": "automation-trigger",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.uneversleep.com/",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 15,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Manual jobs responding"
+    },
+    "models": ["flat"],
+    "trialDays": 7,
+    "src": "home"
+  }
 }

@@ -61,5 +61,112 @@
       "id": "report-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.tryprofound.com/pricing",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://www.tryprofound.com/enterprise",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.tryprofound.com/features/mcp",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "brandkits",
+      "url": "https://docs.tryprofound.com/context-manager/knowledge-bases-and-brand-kits",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "google-ads",
+      "url": "https://docs.tryprofound.com/integrations/google-ads/overview",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "research",
+      "url": "https://docs.tryprofound.com/agents/workflows/nodes/research/article-research-report",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "web-search",
+      "url": "https://docs.tryprofound.com/agents/workflows/nodes/perplexity-search",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.tryprofound.com/legal/data-processing-agreement",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote", "credits"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "enterprise"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "enterprise",
+      "note": "Enterprise is the only plan; SAML or OIDC"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "brandkits"
+    },
+    "ai-engines-tracked": {
+      "v": [
+        "chatgpt",
+        "perplexity",
+        "google-ai-mode",
+        "gemini",
+        "grok",
+        "deepseek",
+        "claude",
+        "google-ai-overviews"
+      ],
+      "src": "pricing",
+      "note": "also Exa, Muse Spark, Qwen (not in option list)"
+    },
+    "ad-platforms": {
+      "v": ["google-ads"],
+      "src": "google-ads",
+      "note": "pulls Google Ads performance data into Workflows"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "searches-over": {
+      "v": ["web", "files"],
+      "src": "web-search"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "research",
+      "note": "Article Research Report workflow node"
+    },
+    "own-index": {
+      "v": false,
+      "src": "web-search",
+      "note": "web search is Perplexity-powered"
+    }
+  }
 }

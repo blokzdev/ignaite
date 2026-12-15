@@ -52,5 +52,78 @@
       "id": "seo-optimization",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://scrunch.com/pricing",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "security",
+      "url": "https://scrunch.com/faqs/is-scrunch-soc-2-type-ii-compliant-and-what-security-standards-does-it-meet",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "api",
+      "url": "https://scrunch.com/faqs/what-apis-does-scrunch-offer-and-how-do-they-work",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "sso",
+      "url": "https://scrunch.com/faqs/what-single-sign-on-sso-providers-does-scrunch-support",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "mcp",
+      "url": "https://developers.scrunch.com/mcp/overview",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 250,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Core"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "API keys on Enterprise plan"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "sso"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "ai-engines-tracked": {
+      "v": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "google-ai-overviews",
+        "google-ai-mode",
+        "copilot",
+        "grok",
+        "meta-ai",
+        "claude"
+      ],
+      "src": "pricing",
+      "note": "Claude is an Enterprise add-on"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

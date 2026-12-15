@@ -63,5 +63,40 @@
       "summary": "Removed dead pricing link — /pricing returns 404; pricing is now a homepage anchor with no standalone page.",
       "source": "https://www.adcreative.ai/pricing"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.adcreative.ai/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://www.adcreative.ai/enterprise",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 39,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter (20 credits, 1 brand)"
+    },
+    "models": ["credits", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "brand-kit": {
+      "v": true,
+      "src": "pricing"
+    },
+    "ad-platforms": {
+      "v": ["meta", "google-ads", "linkedin", "pinterest", "microsoft-ads"],
+      "src": "enterprise",
+      "note": "ad-account connections feed performance data to its model"
+    }
+  }
 }

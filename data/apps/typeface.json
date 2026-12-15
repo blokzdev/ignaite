@@ -78,5 +78,40 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "security",
+      "url": "https://www.typeface.ai/security-and-governance",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "fabric",
+      "url": "https://www.typeface.ai/product/arc-fabric",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "brand",
+      "url": "https://www.typeface.ai/product/brand-agent",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "fabric"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "brand"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "fabric"
+    }
+  }
 }

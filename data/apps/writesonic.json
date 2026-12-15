@@ -67,5 +67,81 @@
       "id": "summarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://writesonic.com/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "dpa",
+      "url": "https://writesonic.com/legal/dpa",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "mcp",
+      "url": "https://writesonic.com/mcp",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "api",
+      "url": "https://apidocs.writesonic.com/api-reference/authentication",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "tracker",
+      "url": "https://writesonic.com/ai-visibility-tracker",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "voice",
+      "url": "https://docs.writesonic.com/docs/brand-voice",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 79,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Starter (monthly-billed price not in visible page text)"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "voice",
+      "note": "Writing Style (formerly Brand Voice) trained on your content"
+    },
+    "ai-engines-tracked": {
+      "v": ["chatgpt", "gemini", "google-ai-overviews", "claude"],
+      "src": "tracker",
+      "note": "self-serve plans: ChatGPT, Gemini, AI Overviews; Enterprise tracks 13"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

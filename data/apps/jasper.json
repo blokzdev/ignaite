@@ -69,5 +69,73 @@
       "id": "translation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.jasper.ai/pricing",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "api",
+      "url": "https://developers.jasper.ai/docs/getting-started-1",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.jasper.ai/mcp",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "legal",
+      "url": "https://www.jasper.ai/legal",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 69,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro ($59/seat/mo billed yearly)"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "API on Business plan only"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO on Business (custom-priced) plan, not Pro"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "legal"
+    },
+    "languages": {
+      "v": 30,
+      "src": "pricing",
+      "note": "over 30 languages"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "pricing",
+      "note": "Brand Voices, Style Guide, Visual Guidelines"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }
