@@ -86,6 +86,8 @@ app/                              # Next App Router
     apps/
       [slug]/page.tsx             #   /apps/<slug> — directory-app detail (SSG; renders components/tools/app-detail)
       [slug]/opengraph-image.tsx  #   per-app OG
+      [slug]/alternatives/page.tsx #  /apps/<slug>/alternatives — "N <Name> alternatives compared" (SSG; only where ≥4 graph
+                                  #     neighbours pass the pair-page data gate — lib/tools/comparisons.ts ALT_PAGE_MIN)
     category/[slug]/page.tsx      #   /category/<slug> — 43 SSG category landing pages (pure RSC)
     categories/page.tsx           #   /categories — cluster-grouped category index hub
     compare/                      #   /compare — the Compare TOOL (server-rendered from ?apps=a,b,c, 2–4 apps; noindex for
@@ -111,7 +113,7 @@ app/                              # Next App Router
   manifest.ts                     # PWA manifest (typed)
   robots.ts                       # robots.txt
   sitemap.xml/route.ts            # sitemap INDEX (hand-rolled — Next 15 emits no index) → sitemaps/[type]/route.ts children
-  sitemaps/[type]/route.ts        #   (pages · categories · apps · compare · recipes), built by lib/sitemaps.ts; real content lastmod only
+  sitemaps/[type]/route.ts        #   (pages · categories · apps · compare · alternatives · recipes), built by lib/sitemaps.ts; real content lastmod only
   opengraph-image.tsx             # root OG image (per-route can override)
   icon.tsx / apple-icon.tsx       # dynamic favicons via next/og
   globals.css                     # Tailwind v4 @theme block + base/utility layers

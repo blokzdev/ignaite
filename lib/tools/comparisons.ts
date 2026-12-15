@@ -225,3 +225,69 @@ export function resolvePairRoute(pairSlug: string): PairRoute {
 export function candidatePairCount(): number {
   return GRAPH.size;
 }
+
+// ── Alternatives pages (Iteration 13 · F) ─────────────────────────────────────
+// /apps/<slug>/alternatives — "N <Name> alternatives compared". Built only where
+// the page can carry real comparison data: the app's undirected graph
+// neighbours (its own curated `alternatives` + every app that names it as one),
+// each passing the SAME gate as an indexable pair page against it, and at least
+// ALT_PAGE_MIN of them. Grows automatically as /fill-specs covers categories.
+
+/** Minimum gated alternatives for an app to get its own alternatives page. */
+export const ALT_PAGE_MIN = 4;
+/** Alternatives listed per page (highest-signal first). */
+export const ALT_PAGE_MAX = 8;
+
+const NEIGHBOURS: ReadonlyMap<string, ReadonlyArray<App>> = (() => {
+  const m = new Map<string, App[]>();
+  for (const p of GRAPH.values()) {
+    m.set(p.a.slug, [...(m.get(p.a.slug) ?? []), p.b]);
+    m.set(p.b.slug, [...(m.get(p.b.slug) ?? []), p.a]);
+  }
+  return m;
+})();
+
+/** The app's gated alternatives: its own curated picks first (in their curated
+ *  order), then apps that name it, by shared sourced facts — capped. */
+function gatedAlternatives(app: App): ReadonlyArray<App> {
+  const own = app.alternatives ?? [];
+  const rank = (x: App) => {
+    const i = own.indexOf(x.slug);
+    return i === -1 ? own.length : i;
+  };
+  return (NEIGHBOURS.get(app.slug) ?? [])
+    .filter((alt) => passesPairGate({ a: app, b: alt }))
+    .sort(
+      (x, y) =>
+        rank(x) - rank(y) ||
+        sharedFactCount(app, y) - sharedFactCount(app, x) ||
+        x.slug.localeCompare(y.slug),
+    )
+    .slice(0, ALT_PAGE_MAX);
+}
+
+const ALT_PAGES: ReadonlyMap<string, { app: App; alternatives: ReadonlyArray<App> }> = new Map(
+  apps
+    .filter(isActive)
+    .map((app) => ({ app, alternatives: gatedAlternatives(app) }))
+    .filter((e) => e.alternatives.length >= ALT_PAGE_MIN)
+    .map((e) => [e.app.slug, e] as const),
+);
+
+/** Every app with an alternatives page — drives generateStaticParams + sitemap. */
+export function alternativesPages(): ReadonlyArray<{
+  app: App;
+  alternatives: ReadonlyArray<App>;
+}> {
+  return [...ALT_PAGES.values()];
+}
+
+/** The alternatives page for an app slug (undefined when it doesn't qualify). */
+export function getAlternativesPage(
+  slug: string,
+): { app: App; alternatives: ReadonlyArray<App> } | undefined {
+  return ALT_PAGES.get(slug);
+}
+
+/** The alternatives-page route for an app slug. */
+export const alternativesHref = (slug: string) => `/apps/${slug}/alternatives`;

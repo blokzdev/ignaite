@@ -316,7 +316,11 @@ public methodology.
   (14 must / 35 should fixes applied). Every category is now modelled.
 - **E — Scale**: per-category `/fill-specs` runs, one PR each.
 - **F — Long tail**: gated `/apps/<slug>/alternatives`, an AI App Pricing Index on `/insights`,
-  llms/feed enrichment, routine updates.
+  llms/feed enrichment, routine updates. Shipped: the Pricing Index (#430), dated pricing sentences
+  in llms-full.txt + feed.json (#431), and the **alternatives pages** — an app qualifies when ≥4 of
+  its undirected `alternatives`-graph neighbours pass the same data gate as a pair page (55 apps at
+  launch; the set grows with every `/fill-specs` PR). Own typed sitemap (`/sitemaps/alternatives.xml`),
+  ItemList + BreadcrumbList JSON-LD, linked from the app page's "Compare with" row.
 
 ---
 

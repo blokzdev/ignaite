@@ -8,7 +8,7 @@ import {
 } from "@/lib/sitemaps";
 
 // /sitemaps/<type>.xml — one child sitemap per page type (pages, categories,
-// apps, compare, recipes), listed by the /sitemap.xml index.
+// apps, compare, alternatives, recipes), listed by the /sitemap.xml index.
 export const dynamic = "force-static";
 export const dynamicParams = false;
 

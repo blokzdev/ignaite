@@ -11,11 +11,23 @@ import { siteUrl } from "@/lib/seo";
 import { listRecipes } from "@/lib/recipes";
 import { newestSourceDate } from "@/lib/specs/derive";
 import { activeCategoryApps, categoryLastVerified } from "@/lib/tools/category-stats";
-import { comparisonHref, comparisonPairs } from "@/lib/tools/comparisons";
+import {
+  alternativesHref,
+  alternativesPages,
+  comparisonHref,
+  comparisonPairs,
+} from "@/lib/tools/comparisons";
 import { categoryHref } from "@/lib/tools/facet-links";
 import { APP_CATEGORIES, type App } from "@/types/app";
 
-export const SITEMAP_TYPES = ["pages", "categories", "apps", "compare", "recipes"] as const;
+export const SITEMAP_TYPES = [
+  "pages",
+  "categories",
+  "apps",
+  "compare",
+  "alternatives",
+  "recipes",
+] as const;
 export type SitemapType = (typeof SITEMAP_TYPES)[number];
 
 interface SitemapEntry {
@@ -101,6 +113,15 @@ function compare(): SitemapEntry[] {
   }));
 }
 
+function alternatives(): SitemapEntry[] {
+  return alternativesPages().map(({ app, alternatives: alts }) => ({
+    url: `${siteUrl}${alternativesHref(app.slug)}`,
+    lastModified: newest([app, ...alts].map(appDate)),
+    changeFrequency: "monthly",
+    priority: 0.5,
+  }));
+}
+
 function recipes(): SitemapEntry[] {
   return listRecipes({ includeStale: true }).map((r) => ({
     url: `${siteUrl}/recipes/${r.slug}`,
@@ -115,6 +136,7 @@ const BUILDERS: Record<SitemapType, () => SitemapEntry[]> = {
   categories,
   apps: appPages,
   compare,
+  alternatives,
   recipes,
 };
 
