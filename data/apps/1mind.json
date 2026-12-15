@@ -49,5 +49,59 @@
       "id": "voice-agent",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "security",
+      "url": "https://www.1mind.com/security-privacy-compliance",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.1mind.com/developers/data-api/overview",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "website-inbound",
+      "url": "https://www.1mind.com/use-cases/website-inbound",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "hubspot-docs",
+      "url": "https://docs.1mind.com/configuring/integrations/hubspot",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "Data API (Integration Reports API) for conversation/report data"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "security"
+    },
+    "hipaa": {
+      "v": false,
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "channels": {
+      "v": ["web-chat", "video"],
+      "src": "hubspot-docs",
+      "note": "website Superhuman + RideAlong agent on Zoom/Meet/Teams calls"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "hubspot", "ms-dynamics", "pipedrive"],
+      "src": "website-inbound"
+    }
+  }
 }

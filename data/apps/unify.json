@@ -67,5 +67,79 @@
       "id": "web-research-agent",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.unifygtm.com/pricing",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.unifygtm.com/legal/customer-data-processing-agreement",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.unifygtm.com/getting-started/welcome",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "sequencing",
+      "url": "https://www.unifygtm.com/product/sequencing",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Base"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Open API + webhooks on Business plan"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "add-on on Business (custom, annual) plan"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "channels": {
+      "v": ["email"],
+      "src": "sequencing",
+      "note": "calls via rep dialer; 'social' channel unspecified"
+    },
+    "crm-integrations": {
+      "v": ["hubspot", "salesforce"],
+      "src": "pricing",
+      "note": "read-write sync on Business; read-only on Pro"
+    },
+    "people-database": {
+      "v": 1100000000,
+      "src": "pricing",
+      "note": "aggregated from 40+ data sources"
+    },
+    "email-warmup": {
+      "v": true,
+      "src": "pricing",
+      "note": "managed mailboxes on Business"
+    }
+  }
 }

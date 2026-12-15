@@ -68,5 +68,90 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.apollo.io/pricing",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "api",
+      "url": "https://www.apollo.io/product/api",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "data",
+      "url": "https://www.apollo.io/product/b2b-data",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "privacy-center",
+      "url": "https://www.apollo.io/company/privacy-center",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "deliverability",
+      "url": "https://www.apollo.io/product/email-deliverability",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "chrome-extension",
+      "url": "https://www.apollo.io/product/chrome-extension",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "salesforce",
+      "url": "https://www.apollo.io/product/integrations/partner/salesforce",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan, no time limit"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO listed under the Custom plan"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "data"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "privacy-center"
+    },
+    "channels": {
+      "v": ["email"],
+      "src": "api",
+      "note": "automated email sequences; calls/LinkedIn steps are rep-run"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "hubspot", "pipedrive"],
+      "src": "salesforce"
+    },
+    "people-database": {
+      "v": 240000000,
+      "src": "data"
+    },
+    "email-warmup": {
+      "v": true,
+      "src": "deliverability"
+    },
+    "works-inside": {
+      "v": ["browser-extension"],
+      "src": "chrome-extension"
+    }
+  }
 }

@@ -64,5 +64,73 @@
       "id": "data-analysis",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.gong.io/pricing",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "trust",
+      "url": "https://www.gong.io/platform/trust",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "engage",
+      "url": "https://www.gong.io/platform/sales-engagement-software",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "api",
+      "url": "https://help.gong.io/apidocs",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.gong.io/legal/data-processing-addendum",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "extension",
+      "url": "https://help.gong.io/docs/about-the-gong-extension",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "plans": {
+    "models": ["seat", "flat", "enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "trust"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "channels": {
+      "v": ["email"],
+      "src": "engage",
+      "note": "Gong Engage email flows; dialer is rep-operated"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "hubspot", "ms-dynamics"],
+      "src": "engage"
+    },
+    "works-inside": {
+      "v": ["gmail", "outlook"],
+      "src": "extension"
+    }
+  }
 }

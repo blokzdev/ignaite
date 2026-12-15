@@ -56,5 +56,47 @@
       "id": "lead-enrichment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.nooks.ai/pricing",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "dialer",
+      "url": "https://www.nooks.ai/get-ai-dialer",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.nooks.ai/privacy-policy",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "dialer"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy",
+      "note": "Customer DPAs referenced in privacy policy"
+    },
+    "channels": {
+      "v": ["email", "sms"],
+      "src": "pricing",
+      "note": "AI sequencing email + SMS steps; dialer and social steps are rep-run"
+    },
+    "crm-integrations": {
+      "v": ["hubspot", "salesforce"],
+      "src": "pricing"
+    }
+  }
 }

@@ -58,5 +58,67 @@
       "id": "crm-automation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.smartlead.ai/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "llms",
+      "url": "https://www.smartlead.ai/llms.txt",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api",
+      "url": "https://www.smartlead.ai/powerful-apis-and-automation",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.smartlead.ai/integrations",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.smartlead.ai/dpa",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 39,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Base"
+    },
+    "models": ["flat", "credits"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "channels": {
+      "v": ["email", "linkedin"],
+      "src": "llms",
+      "note": "calling via SmartDialer parallel dialer (rep-operated) not counted"
+    },
+    "crm-integrations": {
+      "v": ["hubspot", "salesforce", "pipedrive", "attio", "zoho"],
+      "src": "integrations"
+    },
+    "email-warmup": {
+      "v": true,
+      "src": "pricing"
+    }
+  }
 }

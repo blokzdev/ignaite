@@ -48,5 +48,77 @@
       "id": "voice-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.trellus.ai/pricing",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "home",
+      "url": "https://www.trellus.ai/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "developers",
+      "url": "https://www.trellus.ai/developers",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "security",
+      "url": "https://www.trellus.ai/security",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "voice-agents",
+      "url": "https://www.trellus.ai/voice-agents",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "hubspot",
+      "url": "https://www.trellus.ai/integrations/hubspot",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": false
+    },
+    "startingPrice": {
+      "amount": 99.99,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Power"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "developers",
+      "note": "Call Data API, Calling Lists API, Dialer SDK"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "channels": {
+      "v": ["voice"],
+      "src": "voice-agents",
+      "note": "AI voice agents (set up with Trellus team); dialer itself is rep-operated"
+    },
+    "crm-integrations": {
+      "v": ["hubspot", "salesforce", "close", "attio"],
+      "src": "hubspot",
+      "note": "call notes/activities logged back"
+    },
+    "works-inside": {
+      "v": ["browser-extension", "google-sheets"],
+      "src": "home",
+      "note": "Chrome extension inside supported CRMs and Google Sheets"
+    }
+  }
 }

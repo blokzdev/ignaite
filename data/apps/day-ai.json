@@ -60,5 +60,57 @@
       "id": "email-assistant",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://day.ai/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "trust",
+      "url": "https://day.ai/trust",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "dpa",
+      "url": "https://day.ai/dpa",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://day.ai/integrations",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 60,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Professional agent (per agent; workspace requires one)"
+    },
+    "models": ["flat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "hubspot"],
+      "src": "integrations",
+      "note": "Read/update connectors; Attio/Affinity are lookup-only"
+    },
+    "works-inside": {
+      "v": ["slack"],
+      "src": "integrations"
+    }
+  }
 }

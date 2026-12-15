@@ -65,5 +65,52 @@
       "id": "conversation-intelligence",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.rox.com/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://www.rox.com/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "outbound",
+      "url": "https://www.rox.com/featured-agent-capabilities/outbound",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 100,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Individual (1 user)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "hubspot"],
+      "src": "pricing",
+      "note": "CRM sync and writeback on Teams plan"
+    },
+    "channels": {
+      "v": ["email", "linkedin"],
+      "src": "outbound"
+    }
+  }
 }

@@ -63,5 +63,73 @@
       "id": "crm-automation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.outreach.ai/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "trust",
+      "url": "https://www.outreach.ai/platform/trust",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "security",
+      "url": "https://www.outreach.ai/platform/security",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "se",
+      "url": "https://www.outreach.ai/platform/features/sales-engagement",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "crm",
+      "url": "https://support.outreach.io/support/solutions/articles/159000426014",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "developers",
+      "url": "https://developers.outreach.io/",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "models": ["seat", "credits", "enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "developers"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "channels": {
+      "v": ["email"],
+      "src": "se",
+      "note": "Email sequences; dialer is rep-operated"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "ms-dynamics"],
+      "src": "crm"
+    },
+    "works-inside": {
+      "v": ["slack"],
+      "src": "pricing"
+    }
+  }
 }

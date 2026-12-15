@@ -53,5 +53,43 @@
       "id": "outbound-prospecting",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://finny.com/pricing/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "compliance",
+      "url": "https://finny.com/compliance/",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 50,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Platform fee, plus 20 bps on AUM from FINNY-sourced clients"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "compliance"
+    },
+    "channels": {
+      "v": ["email"],
+      "src": "pricing",
+      "note": "Also 'social media messaging' (platform unspecified)"
+    },
+    "people-database": {
+      "v": 300000000,
+      "src": "pricing"
+    }
+  }
 }

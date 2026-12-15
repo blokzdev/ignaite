@@ -69,5 +69,79 @@
       "id": "crm-automation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.salesloft.com/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://www.salesloft.com/security-compliance",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "trust",
+      "url": "https://trust.salesloft.com/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api",
+      "url": "https://developers.salesloft.com/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "crm",
+      "url": "https://www.salesloft.com/platform/sales-crm-integration",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.salesloft.com/platform/integrations",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "agents",
+      "url": "https://www.salesloft.com/platform/ai-agents",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "models": ["seat", "enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "trust"
+    },
+    "channels": {
+      "v": ["email"],
+      "src": "agents",
+      "note": "AI email steps in Cadence; calls/texts are rep-operated dialer"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "ms-dynamics", "hubspot"],
+      "src": "crm"
+    },
+    "works-inside": {
+      "v": ["gmail", "outlook"],
+      "src": "integrations",
+      "note": "Salesloft Connect"
+    }
+  }
 }

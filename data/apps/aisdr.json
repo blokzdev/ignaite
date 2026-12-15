@@ -62,5 +62,49 @@
       "id": "calendar-scheduling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://aisdr.com/pricing/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "llm-info",
+      "url": "https://aisdr.com/llm-info/",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "llm-info"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA listed on Team plans"
+    },
+    "channels": {
+      "v": ["email", "linkedin"],
+      "src": "pricing"
+    },
+    "crm-integrations": {
+      "v": ["hubspot", "salesforce"],
+      "src": "pricing"
+    },
+    "email-warmup": {
+      "v": true,
+      "src": "pricing"
+    },
+    "people-database": {
+      "v": 300000000,
+      "src": "pricing",
+      "note": "native lead database; page also cites '2B+ profiles from LinkedIn and more'"
+    }
+  }
 }
