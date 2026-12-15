@@ -58,5 +58,46 @@
       "id": "conversation-intelligence",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.crescendo.ai/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "concierge",
+      "url": "https://www.crescendo.ai/agents/concierge",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "health",
+      "url": "https://www.crescendo.ai/health-wellness",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "home"
+    },
+    "channels": {
+      "v": ["voice", "web-chat", "email", "sms", "whatsapp"],
+      "src": "concierge"
+    },
+    "languages": {
+      "v": 50,
+      "src": "health",
+      "note": "'+50 languages supported'"
+    },
+    "outcome-pricing": {
+      "v": true,
+      "src": "concierge",
+      "note": "pay only when Concierge resolves"
+    }
+  }
 }

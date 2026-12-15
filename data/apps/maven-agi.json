@@ -61,5 +61,79 @@
       "id": "conversation-intelligence",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "api",
+      "url": "https://www.mavenagi.com/apps/openai-compatible-api",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "trust",
+      "url": "https://trust.mavenagi.com/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "legal",
+      "url": "https://www.mavenagi.com/legal-privacy",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "apps",
+      "url": "https://www.mavenagi.com/apps",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "channels",
+      "url": "https://www.mavenagi.com/features/agent-channels",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "voice",
+      "url": "https://www.mavenagi.com/product/maven-voice",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "OpenAI-compatible Chat Completions/Responses endpoints"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "trust"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "legal"
+    },
+    "channels": {
+      "v": ["web-chat", "email", "voice", "sms", "whatsapp", "social-dm"],
+      "src": "channels"
+    },
+    "helpdesk-integrations": {
+      "v": [
+        "freshdesk",
+        "front",
+        "hubspot",
+        "intercom",
+        "kustomer",
+        "salesforce",
+        "servicenow",
+        "zendesk",
+        "zoho-desk"
+      ],
+      "src": "apps"
+    },
+    "languages": {
+      "v": 50,
+      "src": "voice",
+      "note": "Maven Voice; 50+"
+    }
+  }
 }

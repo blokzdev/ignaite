@@ -54,5 +54,37 @@
       "id": "agent-orchestration",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://docs.asapp.com/getting-started/developers",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "security",
+      "url": "https://www.asapp.com/customer-experience-platform/safety-security",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "integrate",
+      "url": "https://docs.asapp.com/generativeagent/integrate",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "channels": {
+      "v": ["voice", "web-chat"],
+      "src": "integrate",
+      "note": "GenerativeAgent voice platforms + web chat SDK"
+    }
+  }
 }

@@ -54,5 +54,91 @@
       "id": "conversation-intelligence",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.lorikeetcx.ai/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "trust",
+      "url": "https://www.lorikeetcx.ai/product/trust",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "faq",
+      "url": "https://www.lorikeetcx.ai/faq",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "product",
+      "url": "https://www.lorikeetcx.ai/product",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "api",
+      "url": "https://www.lorikeetcx.ai/integrations/lorikeet-api",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": false
+    },
+    "startingPrice": {
+      "amount": 2100,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Start (plus per-resolution fees)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "trialDays": 30,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "faq"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "trust"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "trust"
+    },
+    "channels": {
+      "v": ["web-chat", "email", "voice", "sms", "whatsapp"],
+      "src": "product"
+    },
+    "helpdesk-integrations": {
+      "v": ["zendesk", "intercom", "salesforce", "hubspot", "front", "kustomer"],
+      "src": "faq"
+    },
+    "outcome-pricing": {
+      "v": true,
+      "src": "pricing",
+      "note": "annual plan fee plus per-resolved-ticket rate"
+    },
+    "data-residency": {
+      "v": ["us", "au", "eu"],
+      "src": "trust",
+      "note": "Start/Scale US; Signature custom region"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "trust"
+    }
+  }
 }

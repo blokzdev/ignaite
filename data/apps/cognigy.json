@@ -106,6 +106,16 @@
       "id": "dpa",
       "url": "https://www.cognigy.com/hubfs/Quotes/Cognigy_DPA_SaaS_20220117.pdf",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "webchat",
+      "url": "https://docs.cognigy.com/ai/agents/deploy/endpoint-reference/webchat",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "salesforce",
+      "url": "https://docs.cognigy.com/ai/escalate/handover-reference/salesforce",
+      "asOf": "2026-12-15"
     }
   ],
   "plans": {
@@ -132,6 +142,16 @@
       "v": true,
       "src": "dpa",
       "note": "Published SaaS DPA (Jan 2022 version)"
+    },
+    "channels": {
+      "v": ["web-chat", "voice", "whatsapp", "sms", "social-dm", "slack", "ms-teams"],
+      "src": "webchat",
+      "note": "via Cognigy endpoints"
+    },
+    "helpdesk-integrations": {
+      "v": ["salesforce", "zendesk", "intercom"],
+      "src": "salesforce",
+      "note": "Salesforce handover; Zendesk via Sunshine; Intercom endpoint"
     }
   }
 }

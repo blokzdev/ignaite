@@ -56,5 +56,82 @@
       "id": "ticket-deflection",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://forethought.ai/pricing",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "security",
+      "url": "https://forethought.ai/platform/security",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "integrations",
+      "url": "https://forethought.ai/integrations",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "solve",
+      "url": "https://forethought.ai/platform/solve",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "headless",
+      "url": "https://forethought.ai/channels/headless",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": false
+    },
+    "models": ["usage", "enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "headless",
+      "note": "Solve API is listed on the Enterprise plan"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "channels": {
+      "v": ["web-chat", "email", "voice", "sms", "slack"],
+      "src": "solve"
+    },
+    "helpdesk-integrations": {
+      "v": [
+        "zendesk",
+        "salesforce",
+        "intercom",
+        "hubspot",
+        "gorgias",
+        "kustomer",
+        "servicenow",
+        "front"
+      ],
+      "src": "integrations"
+    },
+    "languages": {
+      "v": 100,
+      "src": "solve",
+      "note": "stated as 100+"
+    },
+    "outcome-pricing": {
+      "v": true,
+      "src": "pricing",
+      "note": "platform fee plus outcome-based cost"
+    }
+  }
 }

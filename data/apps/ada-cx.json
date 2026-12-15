@@ -58,5 +58,48 @@
       "id": "translation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "api",
+      "url": "https://docs.ada.cx/reference/introduction/overview",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "channels",
+      "url": "https://docs.ada.cx/docs/channels",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "languages",
+      "url": "https://docs.ada.cx/docs/setup/languages/about-multilingual-support",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "zendesk",
+      "url": "https://docs.ada.cx/docs/handoffs/zendesk",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "channels": {
+      "v": ["web-chat", "email", "voice", "sms", "whatsapp", "social-dm"],
+      "src": "channels",
+      "note": "WhatsApp/Messenger/Instagram/SMS per social-channel docs"
+    },
+    "languages": {
+      "v": 60,
+      "src": "languages",
+      "note": "Voice supports a subset"
+    },
+    "helpdesk-integrations": {
+      "v": ["zendesk", "salesforce", "servicenow", "gorgias", "kustomer"],
+      "src": "zendesk",
+      "note": "handoff integrations"
+    }
+  }
 }

@@ -66,5 +66,31 @@
       "id": "localization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "os",
+      "url": "https://www.wonderful.ai/ai-os",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "agents",
+      "url": "https://www.wonderful.ai/agents",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "os"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "os"
+    },
+    "channels": {
+      "v": ["voice", "web-chat", "email"],
+      "src": "agents"
+    }
+  }
 }

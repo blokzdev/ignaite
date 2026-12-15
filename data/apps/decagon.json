@@ -64,5 +64,46 @@
       "id": "email-assistant",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "security",
+      "url": "https://decagon.ai/security",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "integrations",
+      "url": "https://decagon.ai/product/integrations",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "chat",
+      "url": "https://decagon.ai/product/chat",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "voice",
+      "url": "https://decagon.ai/product/voice",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "channels": {
+      "v": ["web-chat", "sms", "whatsapp", "voice", "email"],
+      "src": "chat"
+    },
+    "languages": {
+      "v": 70,
+      "src": "voice",
+      "note": "'70+ languages' (voice page)"
+    },
+    "helpdesk-integrations": {
+      "v": ["salesforce", "intercom", "zendesk"],
+      "src": "integrations"
+    }
+  }
 }
