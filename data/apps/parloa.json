@@ -62,5 +62,65 @@
       "id": "translation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.parloa.com/platform/pricing/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "security",
+      "url": "https://www.parloa.com/platform/enterprise-security-governance/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.parloa.com/platform/integrations/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "infra",
+      "url": "https://www.parloa.com/platform/conversation-infrastructure/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "legal",
+      "url": "https://www.parloa.com/terms-policies/",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "outcome-pricing": {
+      "v": true,
+      "src": "pricing",
+      "note": "offered in custom deals 'when it makes sense'"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "legal",
+      "note": "BAA for US customers"
+    },
+    "channels": {
+      "v": ["voice", "web-chat"],
+      "src": "infra"
+    },
+    "helpdesk-integrations": {
+      "v": ["zendesk", "salesforce", "servicenow", "freshdesk"],
+      "src": "integrations"
+    }
+  }
 }

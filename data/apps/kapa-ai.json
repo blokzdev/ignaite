@@ -74,5 +74,59 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.kapa.ai/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "security",
+      "url": "https://www.kapa.ai/security",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.kapa.ai/retrieval/http-api/",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security",
+      "note": "DPA offered to enterprise customers"
+    },
+    "channels": {
+      "v": ["web-chat", "slack"],
+      "src": "pricing",
+      "note": "also Discord"
+    },
+    "helpdesk-integrations": {
+      "v": ["zendesk"],
+      "src": "pricing"
+    },
+    "data-residency": {
+      "v": ["us", "eu"],
+      "src": "security",
+      "note": "EU hosting on Enterprise plan"
+    }
+  }
 }

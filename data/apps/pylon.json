@@ -64,5 +64,73 @@
       "id": "document-qa",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.usepylon.com/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "security",
+      "url": "https://www.usepylon.com/security",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "chat",
+      "url": "https://www.usepylon.com/integrations/chat-widget",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "models": ["seat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "REST API on all plans"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "Advanced (min. annual contract) and Enterprise"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "$250/mo add-on on Advanced; included on Enterprise"
+    },
+    "data-residency": {
+      "v": ["us", "eu"],
+      "src": "security"
+    },
+    "outcome-pricing": {
+      "v": false,
+      "src": "pricing",
+      "note": "seats + AI credits, never per ticket"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "security"
+    },
+    "channels": {
+      "v": ["web-chat", "email", "slack", "whatsapp", "ms-teams"],
+      "src": "chat",
+      "note": "MS Teams on Advanced+"
+    }
+  }
 }

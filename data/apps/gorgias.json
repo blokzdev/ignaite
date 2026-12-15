@@ -48,5 +48,56 @@
       "id": "ticket-deflection",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.gorgias.com/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "security",
+      "url": "https://www.gorgias.com/security",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "ai-agent",
+      "url": "https://www.gorgias.com/ai-agent",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.gorgias.com/legal/data-processing-agreement",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML on custom plan; Google/Microsoft sign-in on all plans"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "channels": {
+      "v": ["email", "web-chat", "sms", "social-dm", "voice"],
+      "src": "ai-agent",
+      "note": "AI Agent on Voice is early access"
+    },
+    "outcome-pricing": {
+      "v": true,
+      "src": "pricing",
+      "note": "billed per automated interaction"
+    }
+  }
 }

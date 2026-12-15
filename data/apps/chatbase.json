@@ -79,5 +79,84 @@
       "id": "translation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "security",
+      "url": "https://www.chatbase.co/security",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.chatbase.co/legal/dpa",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "docs",
+      "url": "https://www.chatbase.co/docs/api-reference/v2/overview",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "channels",
+      "url": "https://www.chatbase.co/docs/user-guides/chatbot/channels",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.chatbase.co/docs/user-guides/integrations/integrations-overview",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "sso",
+      "url": "https://www.chatbase.co/docs/user-guides/workspace/sso",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "hipaa",
+      "url": "https://www.chatbase.co/docs/user-guides/workspace/hipaa-compliance",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "API v2 from Basic plan"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "sso"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "hipaa",
+      "note": "BAA on Enterprise only"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "channels": {
+      "v": ["web-chat", "whatsapp", "social-dm", "sms", "email", "slack", "voice"],
+      "src": "channels"
+    },
+    "helpdesk-integrations": {
+      "v": ["zendesk", "salesforce", "freshdesk", "gorgias", "zoho-desk", "intercom", "hubspot"],
+      "src": "integrations"
+    },
+    "outcome-pricing": {
+      "v": false,
+      "src": "integrations",
+      "note": "replies use message credits; Enterprise per conversation"
+    },
+    "data-residency": {
+      "v": ["us"],
+      "src": "dpa",
+      "note": "primary processing in the United States"
+    }
+  }
 }

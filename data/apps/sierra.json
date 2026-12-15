@@ -85,5 +85,37 @@
   ],
   "featured": false,
   "featuredAt": "2026-11-07",
-  "accentColor": "#FB7185"
+  "accentColor": "#FB7185",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://sierra.ai/product",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "trust",
+      "url": "https://sierra.ai/product/trust-and-reliability",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "channels",
+      "url": "https://sierra.ai/product/channels",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "specs": {
+    "outcome-pricing": {
+      "v": true,
+      "src": "product"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "trust"
+    },
+    "channels": {
+      "v": ["web-chat", "sms", "whatsapp", "email", "voice"],
+      "src": "channels",
+      "note": "also Apple Business Chat, ChatGPT"
+    }
+  }
 }

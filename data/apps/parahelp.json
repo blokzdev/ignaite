@@ -56,5 +56,56 @@
       "id": "tool-calling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://parahelp.com/pricing",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "security",
+      "url": "https://parahelp.com/security",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "api",
+      "url": "https://parahelp.com/docs/api",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "agents",
+      "url": "https://parahelp.com/docs/customer-agents",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "plans": {
+    "models": ["usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "outcome-pricing": {
+      "v": true,
+      "src": "pricing",
+      "note": "$1 per auto-resolved request"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "channels": {
+      "v": ["web-chat", "email", "slack"],
+      "src": "agents",
+      "note": "live chat/Slack/email via custom channels on the API"
+    },
+    "helpdesk-integrations": {
+      "v": ["intercom", "zendesk", "front"],
+      "src": "agents",
+      "note": "also Plain and Pylon"
+    }
+  }
 }

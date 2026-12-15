@@ -53,5 +53,79 @@
       "id": "text-classification",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://sapling.ai/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "home",
+      "url": "https://sapling.ai/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "security",
+      "url": "https://sapling.ai/security",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "integrations",
+      "url": "https://sapling.ai/integrations",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "plagiarism",
+      "url": "https://sapling.ai/plagiarism-checker",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "data",
+      "url": "https://sapling.ai/docs/data/",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "5,000 chars/check, 10 checks a day"
+    },
+    "startingPrice": {
+      "amount": 25,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro ($12/mo billed annually)"
+    },
+    "models": ["flat", "seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "home"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "data-residency": {
+      "v": ["us"],
+      "src": "data",
+      "note": "default AWS us-west; self-hosting for other regions"
+    },
+    "works-inside": {
+      "v": ["browser-extension", "desktop-overlay", "google-docs", "word", "outlook"],
+      "src": "integrations"
+    },
+    "originality-check": {
+      "v": ["ai-detection", "plagiarism"],
+      "src": "plagiarism"
+    }
+  }
 }

@@ -82,5 +82,85 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://docs.inkeep.com/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "security",
+      "url": "https://inkeep.com/security",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "integrations",
+      "url": "https://inkeep.com/integrations",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.inkeep.com/talk-to-your-agents/chat-api",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "models",
+      "url": "https://docs.inkeep.com/typescript-sdk/models",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Open Source (self-hosted, ELv2)"
+    },
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA listed on Enterprise"
+    },
+    "channels": {
+      "v": ["web-chat", "slack", "ms-teams"],
+      "src": "pricing"
+    },
+    "helpdesk-integrations": {
+      "v": ["zendesk", "intercom", "freshdesk", "front", "salesforce"],
+      "src": "integrations"
+    },
+    "models": {
+      "v": ["Claude", "GPT", "Gemini", "Llama"],
+      "src": "models",
+      "note": "any provider"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "pricing"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "pricing"
+    },
+    "byok": {
+      "v": true,
+      "src": "security"
+    }
+  }
 }

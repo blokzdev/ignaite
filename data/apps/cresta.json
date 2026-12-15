@@ -71,6 +71,11 @@
       "id": "ai-agent",
       "url": "https://cresta.com/ai-agent",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "omnichannel",
+      "url": "https://cresta.com/ai-agent-omnichannel",
+      "asOf": "2026-12-15"
     }
   ],
   "specs": {
@@ -92,6 +97,11 @@
       "v": true,
       "src": "ai-agent",
       "note": "tempo, pitch and emotion tuning for AI agent voices"
+    },
+    "channels": {
+      "v": ["voice", "web-chat"],
+      "src": "omnichannel",
+      "note": "AI Agent across voice and digital (chat)"
     }
   }
 }

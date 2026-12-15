@@ -62,5 +62,56 @@
       "id": "recommendation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.siena.cx/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "trust",
+      "url": "https://sienaai.trust.site/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.siena.cx/integrations",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "social",
+      "url": "https://www.siena.cx/social-agent",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "outcome-pricing": {
+      "v": false,
+      "src": "pricing",
+      "note": "priced per ticket across full volume + per agent work"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "trust"
+    },
+    "helpdesk-integrations": {
+      "v": ["gorgias", "zendesk", "kustomer", "intercom"],
+      "src": "integrations",
+      "note": "also Gladly, Dixa"
+    },
+    "channels": {
+      "v": ["social-dm", "voice"],
+      "src": "social"
+    }
+  }
 }

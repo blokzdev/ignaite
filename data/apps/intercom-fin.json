@@ -64,5 +64,82 @@
       "id": "conversation-intelligence",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://fin.ai/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "trust",
+      "url": "https://fin.ai/trust-reliability",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "integrations",
+      "url": "https://fin.ai/integrations",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "api",
+      "url": "https://fin.ai/api-platform",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "hipaa",
+      "url": "https://www.intercom.com/blog/intercom-hipaa-2021",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.intercom.com/legal/data-processing-agreement",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "seat", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "hipaa",
+      "note": "HIPAA support on Intercom Expert plan"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "channels": {
+      "v": ["voice", "web-chat", "email", "whatsapp", "social-dm", "sms", "slack", "ms-teams"],
+      "src": "integrations"
+    },
+    "helpdesk-integrations": {
+      "v": ["zendesk", "freshdesk", "salesforce", "hubspot"],
+      "src": "integrations",
+      "note": "plus Intercom (vendor's own helpdesk)"
+    },
+    "outcome-pricing": {
+      "v": true,
+      "src": "pricing"
+    },
+    "data-residency": {
+      "v": ["us", "eu", "au"],
+      "src": "trust"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "trust"
+    }
+  }
 }

@@ -64,5 +64,18 @@
       "id": "knowledge-graph",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://developer.devrev.ai/about/for-developers",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    }
+  }
 }

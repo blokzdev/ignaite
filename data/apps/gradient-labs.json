@@ -53,5 +53,54 @@
       "id": "ticket-deflection",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://gradient-labs.ai/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "product",
+      "url": "https://gradient-labs.ai/product",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "integrations",
+      "url": "https://gradient-labs.ai/integrations",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "channels": {
+      "v": ["voice", "web-chat", "email", "sms", "whatsapp"],
+      "src": "product"
+    },
+    "helpdesk-integrations": {
+      "v": [
+        "zendesk",
+        "salesforce",
+        "intercom",
+        "freshdesk",
+        "hubspot",
+        "gorgias",
+        "kustomer",
+        "front"
+      ],
+      "src": "integrations"
+    },
+    "outcome-pricing": {
+      "v": true,
+      "src": "pricing"
+    }
+  }
 }
