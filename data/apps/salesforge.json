@@ -61,5 +61,81 @@
       "id": "calendar-scheduling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.salesforge.ai/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.salesforge.ai/integrations",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.salesforge.ai/legal/dpa",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "trust",
+      "url": "https://trust.salesforge.ai/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "linkedin-finder",
+      "url": "https://www.salesforge.ai/linkedin-email-finder",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 48,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (1 user, 1 LinkedIn sender)"
+    },
+    "models": ["flat", "credits"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "Growth plan"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "channels": {
+      "v": ["email", "linkedin"],
+      "src": "pricing"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "hubspot", "pipedrive", "attio"],
+      "src": "integrations"
+    },
+    "people-database": {
+      "v": 500000000,
+      "src": "pricing",
+      "note": "500M+ contacts search engine (Agent Frank / Leadsforge)"
+    },
+    "email-warmup": {
+      "v": true,
+      "src": "pricing"
+    },
+    "works-inside": {
+      "v": ["linkedin"],
+      "src": "linkedin-finder",
+      "note": "LinkedIn Email Finder Chrome extension"
+    }
+  }
 }

@@ -70,5 +70,112 @@
   ],
   "featured": false,
   "featuredAt": "2026-08-21",
-  "accentColor": "#F59E0B"
+  "accentColor": "#F59E0B",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.clay.com/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "sequencer",
+      "url": "https://www.clay.com/sequencer",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.clay.com/integrations",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.clay.com/mcp",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "soc2",
+      "url": "https://www.clay.com/blog/clay-is-soc-2-type-2-compliant",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.clay.com/legal/dpa",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "developers",
+      "url": "https://developers.clay.com/quickstart",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "extension",
+      "url": "https://university.clay.com/docs/clay-chrome-extensions",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: 500 actions + 100 data credits/mo"
+    },
+    "startingPrice": {
+      "amount": 50,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Flex"
+    },
+    "models": ["flat", "credits", "usage", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "developers"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "soc2"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "channels": {
+      "v": ["email"],
+      "src": "sequencer",
+      "note": "Clay Sequencer cold email"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "hubspot", "ms-dynamics", "pipedrive"],
+      "src": "integrations"
+    },
+    "email-warmup": {
+      "v": true,
+      "src": "sequencer"
+    },
+    "data-types": {
+      "v": ["web"],
+      "src": "pricing"
+    },
+    "pricing-units": {
+      "v": ["token"],
+      "src": "pricing",
+      "note": "Variable-priced AI models billed on token consumption"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "extension",
+      "note": "Clay for Chrome extracts custom-defined structures"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

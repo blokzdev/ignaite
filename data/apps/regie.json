@@ -51,5 +51,39 @@
       "id": "crm-automation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://regie.ai/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "integrations",
+      "url": "https://regie.ai/integrations",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 49,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "RegieGO Pro (one person; $41/mo billed annually)"
+    },
+    "models": ["flat", "seat", "credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "channels": {
+      "v": ["email"],
+      "src": "integrations",
+      "note": "Sends from the user's connected Gmail/Outlook; dialer is rep-operated"
+    },
+    "crm-integrations": {
+      "v": ["hubspot", "salesforce"],
+      "src": "integrations"
+    }
+  }
 }

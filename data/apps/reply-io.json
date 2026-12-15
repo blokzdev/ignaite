@@ -63,5 +63,72 @@
       "id": "calendar-scheduling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://reply.io/pricing/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "features",
+      "url": "https://reply.io/features/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "dpa",
+      "url": "https://reply.io/data-processing-agreement/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.reply.io/api-reference/introduction",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 59,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Email Volume (1,000 active contacts)"
+    },
+    "models": ["seat", "flat", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "channels": {
+      "v": ["email", "linkedin", "sms"],
+      "src": "pricing",
+      "note": "WhatsApp is semi-automated tasks only; calls via human dialer"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "hubspot", "pipedrive", "copper", "close"],
+      "src": "pricing"
+    },
+    "people-database": {
+      "v": 1000000000,
+      "src": "pricing",
+      "note": "1 billion B2B contacts (real-time data)"
+    },
+    "email-warmup": {
+      "v": true,
+      "src": "pricing"
+    },
+    "works-inside": {
+      "v": ["linkedin", "gmail"],
+      "src": "features",
+      "note": "Findy (LinkedIn) and Name2Email (Gmail) Chrome extensions"
+    }
+  }
 }

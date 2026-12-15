@@ -60,5 +60,64 @@
       "id": "calendar-scheduling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.artisan.co/pricing",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "home",
+      "url": "https://www.artisan.co",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://www.artisan.co/solutions/enterprise",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "ava",
+      "url": "https://www.artisan.co/ai-sales-agent",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "crm-docs",
+      "url": "https://support.artisan.co/intro-to-crm",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO/SAML is an enterprise add-on"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "home"
+    },
+    "channels": {
+      "v": ["email", "linkedin", "web-chat"],
+      "src": "pricing"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "hubspot"],
+      "src": "crm-docs"
+    },
+    "people-database": {
+      "v": 300000000,
+      "src": "ava"
+    }
+  }
 }

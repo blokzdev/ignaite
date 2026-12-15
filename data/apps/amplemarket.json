@@ -56,5 +56,75 @@
       "id": "email-assistant",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.amplemarket.com/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://www.amplemarket.com/legal/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.amplemarket.com/integrations",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.amplemarket.com/home",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "searcher",
+      "url": "https://www.amplemarket.com/searcher",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "deliverability",
+      "url": "https://www.amplemarket.com/email-deliverability-booster",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 600,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Startup (2 users included, annual term)"
+    },
+    "models": ["flat", "seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "channels": {
+      "v": ["email", "linkedin", "whatsapp"],
+      "src": "integrations"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "hubspot"],
+      "src": "integrations",
+      "note": "Pipedrive via Zapier only"
+    },
+    "email-warmup": {
+      "v": true,
+      "src": "deliverability"
+    },
+    "people-database": {
+      "v": 200000000,
+      "src": "searcher"
+    }
+  }
 }

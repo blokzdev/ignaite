@@ -51,5 +51,51 @@
       "id": "crm-automation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.topo.io/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "trust",
+      "url": "https://trust.topo.io/",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "deliverability",
+      "url": "https://www.topo.io/products/email-deliverability",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "models": ["seat", "credits", "enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "channels": {
+      "v": ["email", "linkedin"],
+      "src": "pricing",
+      "note": "call steps are tasks for reps to dial"
+    },
+    "crm-integrations": {
+      "v": ["hubspot", "salesforce", "pipedrive"],
+      "src": "pricing",
+      "note": "Salesforce on Enterprise"
+    },
+    "email-warmup": {
+      "v": true,
+      "src": "deliverability"
+    }
+  }
 }

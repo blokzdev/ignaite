@@ -67,5 +67,73 @@
       "id": "calendar-scheduling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.11x.ai/products/alice/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://www.11x.ai/security",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.11x.ai/introduction",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "crm",
+      "url": "https://www.11x.ai/platform/integrations/crm-integration",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "deliverability",
+      "url": "https://www.11x.ai/platform/analytics-deliverability/ai-deliverability-mailbox-health",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "outbound",
+      "url": "https://www.11x.ai/outbound",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO listed on Enterprise only; SAML/OIDC protocol not publicly documented"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "channels": {
+      "v": ["email", "voice", "linkedin", "sms", "whatsapp", "web-chat"],
+      "src": "docs"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "hubspot", "pipedrive", "zoho"],
+      "src": "crm"
+    },
+    "email-warmup": {
+      "v": true,
+      "src": "deliverability"
+    },
+    "people-database": {
+      "v": 400000000,
+      "src": "outbound"
+    }
+  }
 }
