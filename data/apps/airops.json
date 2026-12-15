@@ -52,5 +52,49 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "about",
+      "url": "https://www.airops.com/ai-instructions",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "security",
+      "url": "https://docs.airops.com/about/security-and-compliance",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.airops.com/api-reference",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.airops.com/mcp-server",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "about"
+    },
+    "ai-engines-tracked": {
+      "v": ["chatgpt", "claude", "gemini", "perplexity", "google-ai-overviews", "google-ai-mode"],
+      "src": "about"
+    }
+  }
 }

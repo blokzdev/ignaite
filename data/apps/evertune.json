@@ -54,5 +54,51 @@
       "id": "seo-optimization",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.evertune.ai/pricing",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "faq",
+      "url": "https://www.evertune.ai/resources/faq",
+      "asOf": "2026-12-09"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.evertune.ai/en/articles/16976238-using-evertune-mcp",
+      "asOf": "2026-12-09"
+    }
+  ],
+  "plans": {
+    "models": ["flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "ai-engines-tracked": {
+      "v": [
+        "chatgpt",
+        "gemini",
+        "google-ai-mode",
+        "google-ai-overviews",
+        "meta-ai",
+        "claude",
+        "copilot",
+        "perplexity",
+        "deepseek"
+      ],
+      "src": "faq"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Remote MCP at mcp.evertune.ai (read-only)"
+    }
+  }
 }

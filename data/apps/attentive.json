@@ -56,5 +56,56 @@
       "id": "automation-trigger",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.attentive.com/pricing",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.attentive.com/mcp",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.attentive.com/docs/introduction",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "aipro",
+      "url": "https://www.attentive.com/ai-pro",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.attentive.com/legal/msa-dpa",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "flat", "enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "aipro",
+      "note": "Brand voice AI (AI Pro add-on)"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    }
+  }
 }

@@ -59,5 +59,77 @@
       "id": "report-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://peec.ai/pricing",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://peec.ai/for-enterprise",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "mcp",
+      "url": "https://peec.ai/mcp",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "dpa",
+      "url": "https://peec.ai/legal/data-processing-agreement/v2026-10-19",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 95,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter (brands): 50 prompts, 3 models, unlimited users"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "Data access API on Pro and above"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Included on every paid plan"
+    },
+    "ai-engines-tracked": {
+      "v": [
+        "chatgpt",
+        "perplexity",
+        "google-ai-overviews",
+        "google-ai-mode",
+        "gemini",
+        "meta-ai",
+        "claude",
+        "deepseek",
+        "grok"
+      ],
+      "src": "pricing",
+      "note": "Claude/DeepSeek/Grok via API models on Enterprise; also Qwen, Naver, ERNIE, Mis…"
+    }
+  }
 }

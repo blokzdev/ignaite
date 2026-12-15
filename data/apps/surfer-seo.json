@@ -50,5 +50,58 @@
   ],
   "featured": false,
   "featuredAt": "2026-08-21",
-  "accentColor": "#F97316"
+  "accentColor": "#F97316",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://surferseo.com/pricing/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "mcp",
+      "url": "https://surferseo.com/mcp/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "voice",
+      "url": "https://docs.surferseo.com/en/articles/12944177-custom-voice",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 49,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Discovery (monthly billing exists via toggle; monthly figure not in server-rend…"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "API Access on Peace of Mind plan"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "protocol (SAML/OIDC) not stated"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "voice",
+      "note": "Custom Voice from a reference text; plus Brand Knowledge"
+    },
+    "ai-engines-tracked": {
+      "v": ["chatgpt", "gemini", "perplexity", "google-ai-overviews", "google-ai-mode"],
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

@@ -63,5 +63,71 @@
       "id": "email-assistant",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.klaviyo.com/pricing",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "trust",
+      "url": "https://trust.klaviyo.com/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "gdpr",
+      "url": "https://www.klaviyo.com/gdpr",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "api",
+      "url": "https://developers.klaviyo.com/en/reference",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "mcp",
+      "url": "https://developers.klaviyo.com/en/docs/klaviyo_mcp_server",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "250 active profiles, 500 emails/mo"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Email plan, 500 active profiles; scales with list size"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Only on custom-priced plan (150,000+ profiles)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "gdpr"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Remote-hosted or local server"
+    }
+  }
 }
