@@ -129,3 +129,34 @@ export function pairDescription(
     `${a.name} vs ${b.name} on price, free plan and features — ${side(a)}; ${side(b)}. Every fact sourced from the vendor and dated.`,
   );
 }
+
+/** "5 Cursor Alternatives Compared (Dec 2026)" — N is the gated alternatives
+ *  shown; the month is the newest pricing-source date on the page. */
+export function alternativesTitle(
+  app: Pick<App, "name">,
+  count: number,
+  pricesAsOf: string | null,
+): string {
+  const when = pricesAsOf ? ` (${monthYear(pricesAsOf)})` : "";
+  const candidates = [
+    `${count} ${app.name} Alternatives Compared${when}`,
+    `${app.name} Alternatives Compared${when}`,
+    `${app.name} Alternatives${when}`,
+    `${app.name} Alternatives`,
+  ];
+  return brandTitle(candidates.find((t) => t.length <= TITLE_MAX) ?? `${app.name} Alternatives`);
+}
+
+/** "The best Cursor alternatives — Windsurf, Zed, Cline and 2 more — compared on
+ *  price, free plan and features. Every fact sourced from the vendor and dated." */
+export function alternativesDescription(
+  app: Pick<App, "name">,
+  alternatives: ReadonlyArray<Pick<App, "name">>,
+): string {
+  const named = alternatives.slice(0, 3).map((a) => a.name);
+  const more = alternatives.length - named.length;
+  const list = more > 0 ? `${named.join(", ")} and ${more} more` : named.join(", ");
+  return clampDescription(
+    `${app.name} alternatives — ${list} — compared on price, free plan and features. Every fact sourced from the vendor and dated.`,
+  );
+}

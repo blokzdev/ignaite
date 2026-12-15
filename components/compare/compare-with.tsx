@@ -2,17 +2,24 @@ import Link from "next/link";
 import { ArrowRight, GitCompareArrows } from "lucide-react";
 import type { App } from "@/types/app";
 import { COMPARE_MAX, compareHref } from "@/lib/compare/compare-model";
-import { comparisonHref, curatedPair } from "@/lib/tools/comparisons";
+import {
+  alternativesHref,
+  comparisonHref,
+  curatedPair,
+  getAlternativesPage,
+} from "@/lib/tools/comparisons";
 
 /**
  * "Compare Cursor with …" — one-tap head-to-heads from a listing page. Each chip
  * goes to the curated "X vs Y" page when one exists, otherwise straight into the
- * /compare tool; "Compare all" opens the tool with the app + its alternatives.
+ * /compare tool; "Compare all" opens the tool with the app + its alternatives,
+ * and — where the app has one — a link to its gated alternatives page.
  * Pure RSC.
  */
 export function CompareWith({ app, others }: Readonly<{ app: App; others: ReadonlyArray<App> }>) {
   if (others.length === 0) return null;
   const all = [app.slug, ...others.map((o) => o.slug)].slice(0, COMPARE_MAX);
+  const altPage = getAlternativesPage(app.slug);
   return (
     <section aria-labelledby="compare-with-heading" className="mt-16">
       <h2
@@ -46,6 +53,17 @@ export function CompareWith({ app, others }: Readonly<{ app: App; others: Readon
               className="inline-flex h-10 items-center gap-1.5 rounded-full px-4 font-mono text-[11px] tracking-[0.08em] text-[var(--color-accent)] uppercase transition-colors hover:text-[var(--color-ink)] focus-visible:ring-2 focus-visible:ring-[var(--color-accent-hot)] focus-visible:outline-none"
             >
               Compare all {all.length}
+              <ArrowRight aria-hidden className="size-3.5" />
+            </Link>
+          </li>
+        ) : null}
+        {altPage ? (
+          <li>
+            <Link
+              href={alternativesHref(app.slug)}
+              className="inline-flex h-10 items-center gap-1.5 rounded-full px-4 font-mono text-[11px] tracking-[0.08em] text-[var(--color-accent)] uppercase transition-colors hover:text-[var(--color-ink)] focus-visible:ring-2 focus-visible:ring-[var(--color-accent-hot)] focus-visible:outline-none"
+            >
+              {altPage.alternatives.length} {app.name} alternatives compared
               <ArrowRight aria-hidden className="size-3.5" />
             </Link>
           </li>
