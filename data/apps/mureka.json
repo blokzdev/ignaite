@@ -54,5 +54,61 @@
       "id": "voice-cloning",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "faq",
+      "url": "https://www.mureka.ai/faq",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "subscribe",
+      "url": "https://www.mureka.ai/subscribe",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "features",
+      "url": "https://www.mureka.ai/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "docs",
+      "url": "https://platform.mureka.ai/docs/",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "50 free Gold/day (up to 4 songs on basic model); downloads require a subscripti…"
+    },
+    "models": ["flat", "credits"],
+    "src": "faq"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Mureka API Platform (lyrics-to-song, prompt-to-song, stems, etc.)"
+    },
+    "vocals": {
+      "v": true,
+      "src": "features"
+    },
+    "max-stems": {
+      "v": 12,
+      "src": "subscribe",
+      "note": "12-stem Splitter on Premier"
+    },
+    "input-types": {
+      "v": ["text", "audio", "url"],
+      "src": "faq",
+      "note": "prompt/lyrics; audio reference or vocal upload; YouTube link for vocal"
+    },
+    "export-formats": {
+      "v": ["mp3", "wav", "mp4", "midi"],
+      "src": "features",
+      "note": "MIDI/WAV exports on Premier"
+    }
+  }
 }

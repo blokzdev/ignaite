@@ -43,5 +43,74 @@
       "id": "music-generation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://soundraw.io/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "home",
+      "url": "https://soundraw.io",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "api",
+      "url": "https://soundraw.io/api",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "help-length",
+      "url": "https://docs.channel.io/soundraw-faq/en/articles/Can-I-make-a-song-longer-than-5-minutes-1e787a47",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "help-formats",
+      "url": "https://docs.channel.io/soundraw-faq/en/categories/Downloads-and-Formats-bb5deab7",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "help-features",
+      "url": "https://docs.channel.io/soundraw-faq/en/categories/Features-ced55f63",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 16.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Creator ($11.04/mo billed annually)"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Music API from $29.99/mo (API Starter)"
+    },
+    "vocals": {
+      "v": false,
+      "src": "help-features",
+      "note": "instrumental tracks only"
+    },
+    "max-stems": {
+      "v": 5,
+      "src": "home",
+      "note": "drums, bass, melody, vocals (if any), FX; Artist Pro+"
+    },
+    "max-duration": {
+      "v": 300,
+      "src": "help-length"
+    },
+    "export-formats": {
+      "v": ["mp3", "wav"],
+      "src": "help-formats",
+      "note": "WAV/stems on Artist Pro+; no MIDI"
+    }
+  }
 }

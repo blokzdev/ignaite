@@ -48,5 +48,36 @@
       "id": "sound-effects",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "features",
+      "url": "https://cassetteai.com/",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "models": ["usage"],
+    "src": "features"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "features",
+      "note": "Music + SFX models served via fal SDK (JS, Python, cURL)"
+    },
+    "max-duration": {
+      "v": 180,
+      "src": "features",
+      "note": "Music Generator API: 10s–180s per call"
+    },
+    "export-formats": {
+      "v": ["wav"],
+      "src": "features"
+    },
+    "input-types": {
+      "v": ["text"],
+      "src": "features"
+    }
+  }
 }

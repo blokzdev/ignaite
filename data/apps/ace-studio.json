@@ -95,6 +95,26 @@
       "id": "verify-voice-library",
       "url": "https://acestudio.ai/pricing/",
       "asOf": "2026-12-02"
+    },
+    {
+      "id": "docs-export",
+      "url": "https://docs.acestudio.ai/export",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "docs-import",
+      "url": "https://docs.acestudio.ai/import",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "docs-lyrics",
+      "url": "https://docs.acestudio.ai/ai-vocal-synth/creating-ai-vocals/editing-lyrics",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "license",
+      "url": "https://docs.acestudio.ai/appendix/license-and-copyright",
+      "asOf": "2026-12-15"
     }
   ],
   "plans": {
@@ -128,6 +148,25 @@
       "v": true,
       "src": "vocal-synth",
       "note": "Pitch curves, phoneme editing, vibrato, emotion controls"
+    },
+    "vocals": {
+      "v": true,
+      "src": "docs-lyrics",
+      "note": "AI singing vocals synthesized from melody + lyrics"
+    },
+    "export-formats": {
+      "v": ["wav", "mp3", "midi"],
+      "src": "docs-export"
+    },
+    "input-types": {
+      "v": ["text", "midi"],
+      "src": "docs-import",
+      "note": "lyrics (text) + MIDI/MusicXML notes on vocal tracks"
+    },
+    "commercial-free": {
+      "v": true,
+      "src": "license",
+      "note": "general terms, not plan-specific; some 3rd-party voices excepted"
     }
   }
 }

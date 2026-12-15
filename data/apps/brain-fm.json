@@ -43,5 +43,23 @@
     "Reported effect varies by individual"
   ],
   "bestFor": ["Knowledge workers", "People with ADHD", "Students"],
-  "alternatives": ["endel"]
+  "alternatives": ["endel"],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.brain.fm/pricing",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 14.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Monthly plan"
+    },
+    "models": ["flat"],
+    "src": "pricing"
+  }
 }

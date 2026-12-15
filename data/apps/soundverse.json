@@ -63,5 +63,58 @@
       "id": "model-fine-tuning",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "v8",
+      "url": "https://www.soundverse.ai/features/soundverse-v8",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "api",
+      "url": "https://www.soundverse.ai/api",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "stems",
+      "url": "https://www.soundverse.ai/features/stem-separator",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 12.49,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Creator ($9.99/mo billed yearly)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "v8"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "vocals": {
+      "v": true,
+      "src": "v8"
+    },
+    "max-stems": {
+      "v": 14,
+      "src": "stems",
+      "note": "'14+ stems' maximum split (with MIDI) on Creator+"
+    },
+    "input-types": {
+      "v": ["text", "audio", "midi"],
+      "src": "v8",
+      "note": "lyrics/description, hummed melody or reference song, MIDI file"
+    },
+    "export-formats": {
+      "v": ["wav", "flac", "mp3", "midi"],
+      "src": "stems",
+      "note": "MP3 on Free; WAV/stems from Creator"
+    }
+  }
 }

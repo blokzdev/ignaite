@@ -61,5 +61,40 @@
       "id": "unified-search",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://splice.com/plans",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "variations",
+      "url": "https://support.splice.com/en/articles/17747453-what-are-variations",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 12.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Sounds+ (~100 credits/mo), shown as billed yearly"
+    },
+    "models": ["flat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "input-types": {
+      "v": ["audio"],
+      "src": "variations",
+      "note": "Variations generates from a licensed Splice sample"
+    },
+    "export-formats": {
+      "v": ["wav", "midi"],
+      "src": "pricing",
+      "note": "WAV song/stem export in Splice Create; MIDI patterns via credits"
+    }
+  }
 }

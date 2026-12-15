@@ -47,5 +47,48 @@
       "id": "music-generation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.aiva.ai/pricing",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free, Forever: 3 downloads/month, non-commercial, credit AIVA"
+    },
+    "startingPrice": {
+      "amount": 11,
+      "currency": "EUR",
+      "per": "month",
+      "billing": "annual",
+      "note": "Standard (+ VAT); monthly-billed price not in server-rendered page"
+    },
+    "models": ["flat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "commercial-free": {
+      "v": false,
+      "src": "pricing",
+      "note": "Free plan is non-commercial only, credit to AIVA required"
+    },
+    "max-duration": {
+      "v": 330,
+      "src": "pricing",
+      "note": "Pro plan: durations up to 5 mins 30 secs"
+    },
+    "export-formats": {
+      "v": ["mp3", "midi", "wav"],
+      "src": "pricing",
+      "note": "WAV on Pro"
+    },
+    "input-types": {
+      "v": ["audio", "midi"],
+      "src": "pricing"
+    }
+  }
 }

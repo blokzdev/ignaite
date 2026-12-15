@@ -63,5 +63,32 @@
       "summary": "Removed dead pricing link — /pricing returns 404; pricing is now in-app only with no standalone page.",
       "source": "https://www.beatoven.ai/pricing"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "features",
+      "url": "https://www.beatoven.ai/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "docs",
+      "url": "https://raw.githubusercontent.com/Beatoven/public-api/main/docs/api-spec.md",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Track composition REST API (public-api.beatoven.ai)"
+    },
+    "export-formats": {
+      "v": ["mp3", "wav"],
+      "src": "features"
+    },
+    "input-types": {
+      "v": ["text"],
+      "src": "features"
+    }
+  }
 }
