@@ -82,5 +82,77 @@
       "id": "text-to-speech",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.topview.ai/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "home",
+      "url": "https://www.topview.ai/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.topview.ai/mcp",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.topview.ai/docs/getting-started",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 36,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Plus (monthly-billed price not shown in server-rendered page)"
+    },
+    "models": ["credits", "seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Team plan: SSO add-on via sales; Enterprise: SSO / SAML"
+    },
+    "languages": {
+      "v": 30,
+      "src": "home",
+      "note": "voice, captions and versions; '30+'"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "input-types": {
+      "v": ["text", "image", "video", "url"],
+      "src": "home"
+    },
+    "max-video-res": {
+      "v": "4k",
+      "src": "pricing",
+      "note": "via Google Veo 3.1 Fast 4K"
+    },
+    "max-duration": {
+      "v": 6000,
+      "src": "pricing",
+      "note": "Avatar 5: up to 100 min per video, depends on voiceover model"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "pricing",
+      "note": "e.g. Veo 3.1 Fast w/ audio, Kling 2.6 w/audio"
+    }
+  }
 }

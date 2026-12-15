@@ -63,5 +63,57 @@
       "id": "dubbing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.arcads.ai/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "pricing",
+      "url": "https://help.arcads.ai/en/articles/17595066-how-does-arcads-pricing-work",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "api",
+      "url": "https://help.arcads.ai/en/articles/10538922-arcads-ai-api-documentation",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "mcp",
+      "url": "https://help.arcads.ai/en/articles/15655699-arcads-mcp",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "connect",
+      "url": "https://help.arcads.ai/en/articles/17759531-how-to-connect-meta-tiktok-and-x-accounts-to-mark",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "plans": {
+    "models": ["credits", "usage", "enterprise-quote"],
+    "trialDays": 3,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "public API on Pro and above"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "languages": {
+      "v": 30,
+      "src": "home",
+      "note": "'more than 30 languages' (translation)"
+    },
+    "ad-platforms": {
+      "v": ["meta", "tiktok", "x"],
+      "src": "connect"
+    }
+  }
 }

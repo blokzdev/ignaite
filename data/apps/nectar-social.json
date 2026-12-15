@@ -54,5 +54,47 @@
       "id": "automation-trigger",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.nectarsocial.com/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.nectarsocial.com/mcp/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "int",
+      "url": "https://www.nectarsocial.com/integrations/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.nectarsocial.com/legal/dpa/",
+      "asOf": "2026-12-11"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Read-only today; mcp.nectarsocial.com"
+    },
+    "ad-platforms": {
+      "v": ["tiktok"],
+      "src": "int",
+      "note": "TikTok ad data; Facebook ad creatives also synced"
+    }
+  }
 }
