@@ -55,5 +55,41 @@
       "id": "text-to-speech",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "faq",
+      "url": "https://musicgpt.com/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.musicgpt.com/",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "10+ songs/month, personal non-commercial use"
+    },
+    "src": "faq"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "MusicGPT Public API (20+ audio endpoints)"
+    },
+    "commercial-free": {
+      "v": false,
+      "src": "faq",
+      "note": "free plan is personal, non-commercial; commercial use on paid plans"
+    },
+    "input-types": {
+      "v": ["text", "audio", "image"],
+      "src": "faq",
+      "note": "prompt/lyrics; audio upload to remix; Image to Song"
+    }
+  }
 }

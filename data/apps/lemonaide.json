@@ -54,5 +54,35 @@
       "id": "music-generation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.lemonaide.ai/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "features",
+      "url": "https://www.lemonaide.ai/",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 9.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Seeds (150 monthly credits)"
+    },
+    "models": ["flat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "export-formats": {
+      "v": ["midi", "wav"],
+      "src": "features",
+      "note": "Audio + MIDI loops, drag-and-drop into DAW"
+    }
+  }
 }

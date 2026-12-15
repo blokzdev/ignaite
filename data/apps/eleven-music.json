@@ -65,5 +65,59 @@
       "id": "music-generation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://elevenlabs.io/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "features",
+      "url": "https://elevenlabs.io/music",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "docs",
+      "url": "https://elevenlabs.io/docs/capabilities/music",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "10k credits/month; music personal use only, no downloads"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Music API for paid subscribers"
+    },
+    "vocals": {
+      "v": true,
+      "src": "docs"
+    },
+    "max-stems": {
+      "v": 6,
+      "src": "features",
+      "note": "Up to 6 stems on Pro; 2 and 4 stems on Starter/Creator"
+    },
+    "max-duration": {
+      "v": 300,
+      "src": "docs"
+    },
+    "input-types": {
+      "v": ["text", "audio"],
+      "src": "docs",
+      "note": "Audio Reference (~30s) on paid plans"
+    },
+    "export-formats": {
+      "v": ["mp3", "wav"],
+      "src": "docs"
+    }
+  }
 }

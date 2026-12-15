@@ -55,5 +55,74 @@
       "id": "audio-mastering",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "faq",
+      "url": "https://www.loudly.com/faq",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "features",
+      "url": "https://www.loudly.com/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "text-to-music",
+      "url": "https://www.loudly.com/text-to-music",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "api",
+      "url": "https://www.loudly.com/music-api",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "stems",
+      "url": "https://www.loudly.com/stem-splitter",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "daily allowance; free tracks limited to 30 seconds"
+    },
+    "src": "faq"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Music API with developer portal + API key"
+    },
+    "commercial-free": {
+      "v": false,
+      "src": "text-to-music",
+      "note": "commercial license on paid plans only"
+    },
+    "vocals": {
+      "v": true,
+      "src": "text-to-music"
+    },
+    "max-stems": {
+      "v": 9,
+      "src": "stems",
+      "note": "Stem Splitter: vocals, bass, synth, wind, piano, brass, drums, guitars, strings"
+    },
+    "max-duration": {
+      "v": 1800,
+      "src": "features",
+      "note": "AI Music Generator duration setting max 30:00"
+    },
+    "input-types": {
+      "v": ["text", "audio"],
+      "src": "text-to-music",
+      "note": "prompt/lyrics; audio clip reference + remixer upload"
+    },
+    "export-formats": {
+      "v": ["wav", "mp3"],
+      "src": "text-to-music"
+    }
+  }
 }

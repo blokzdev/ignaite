@@ -55,5 +55,69 @@
       "id": "music-generation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://mubert.com/render/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "features",
+      "url": "https://mubert.com/render",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "api",
+      "url": "https://mubert.com/api",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Ambassador: 25 tracks/mo, 5 MP3 downloads/mo, non-commercial, attribution requi…"
+    },
+    "startingPrice": {
+      "amount": 14,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Creator (non-commercial); $11.67/mo billed annually"
+    },
+    "models": ["flat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "REST API, MCP server; API plans from $49/mo"
+    },
+    "commercial-free": {
+      "v": false,
+      "src": "pricing",
+      "note": "commercial usage from Pro plan up"
+    },
+    "max-stems": {
+      "v": 6,
+      "src": "pricing",
+      "note": "6-stem split on Pro/Ultra; 4 stems on Free/Creator"
+    },
+    "max-duration": {
+      "v": 3600,
+      "src": "pricing",
+      "note": "Ultra plan: generated tracks up to 60 min"
+    },
+    "input-types": {
+      "v": ["text", "image", "url"],
+      "src": "features",
+      "note": "url = YouTube link as reference"
+    },
+    "export-formats": {
+      "v": ["mp3", "wav"],
+      "src": "pricing",
+      "note": "WAV from Creator up"
+    }
+  }
 }

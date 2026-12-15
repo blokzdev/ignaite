@@ -82,5 +82,27 @@
       "level": "primary",
       "note": "Sound-based similarity search over a catalog"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "faq",
+      "url": "https://cyanite.ai/faq/",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Web App: 5 song uploads free per month"
+    },
+    "models": ["credits", "enterprise-quote"],
+    "src": "faq"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "faq",
+      "note": "GraphQL API; docs at api-docs.cyanite.ai"
+    }
+  }
 }
