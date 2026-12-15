@@ -80,5 +80,98 @@
       "id": "app-deployment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "self-host",
+      "url": "https://mlflow.org/docs/latest/self-hosting/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "license",
+      "url": "https://raw.githubusercontent.com/mlflow/mlflow/master/LICENSE.txt",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "api",
+      "url": "https://mlflow.org/docs/latest/api_reference/index.html",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "otel",
+      "url": "https://mlflow.org/docs/latest/genai/tracing/opentelemetry/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "prompts",
+      "url": "https://mlflow.org/docs/latest/genai/prompt-registry/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "ci",
+      "url": "https://mlflow.org/docs/latest/genai/eval-monitor/regression-testing/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "simulation",
+      "url": "https://mlflow.org/docs/latest/genai/eval-monitor/running-evaluation/conversation-simulation/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "review",
+      "url": "https://mlflow.org/docs/latest/genai/assessments/review-queues/",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "open source (Apache 2.0), self-hosted"
+    },
+    "src": "self-host"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "deployment-options": {
+      "v": ["self-host", "local"],
+      "src": "self-host",
+      "note": "managed offerings are run by third parties"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otel"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "java"],
+      "src": "api",
+      "note": "also an R API"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "license",
+      "note": "Apache 2.0"
+    },
+    "prompt-management": {
+      "v": true,
+      "src": "prompts"
+    },
+    "ci-integration": {
+      "v": true,
+      "src": "ci",
+      "note": "pytest tests via @mlflow.test with asserts"
+    },
+    "agent-simulation": {
+      "v": true,
+      "src": "simulation",
+      "note": "experimental since 3.10.0"
+    },
+    "human-annotation": {
+      "v": true,
+      "src": "review",
+      "note": "review queues, experimental since 3.14.0"
+    }
+  }
 }

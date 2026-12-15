@@ -69,5 +69,92 @@
       "id": "guardrails",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.comet.com/site/pricing/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "readme",
+      "url": "https://raw.githubusercontent.com/comet-ml/opik/main/README.md",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "license",
+      "url": "https://raw.githubusercontent.com/comet-ml/opik/main/LICENSE",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "sim",
+      "url": "https://www.comet.com/docs/opik/evaluation/evaluate_multi_turn_agents",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free Cloud: 25k spans/month; OSS self-host free"
+    },
+    "startingPrice": {
+      "amount": 19,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro Cloud (up to 50 team members, 100k spans)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "readme"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "pricing"
+    },
+    "retention-days": {
+      "v": 60,
+      "src": "pricing",
+      "note": "Pro Cloud span retention"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "pricing"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "license",
+      "note": "Apache-2.0"
+    },
+    "prompt-management": {
+      "v": true,
+      "src": "pricing"
+    },
+    "ci-integration": {
+      "v": true,
+      "src": "readme",
+      "note": "PyTest integration"
+    },
+    "agent-simulation": {
+      "v": true,
+      "src": "sim",
+      "note": "SimulatedUser for multi-turn tests"
+    },
+    "human-annotation": {
+      "v": true,
+      "src": "pricing"
+    }
+  }
 }

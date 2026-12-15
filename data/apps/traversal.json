@@ -59,5 +59,60 @@
       "id": "automation-trigger",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "api",
+      "url": "https://docs.traversal.com/api/overview",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "arch",
+      "url": "https://docs.traversal.com/architecture/intro",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "privacy",
+      "url": "https://docs.traversal.com/responsible-use/data-privacy",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "security",
+      "url": "https://www.traversal.com/security",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.traversal.com/integrations/mcp-servers",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "arch"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "privacy",
+      "note": "BAA required for PHI"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc"],
+      "src": "arch"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp"
+    },
+    "byok": {
+      "v": true,
+      "src": "security",
+      "note": "Bring Your Own Model, e.g. Bedrock in your own AWS account"
+    }
+  }
 }

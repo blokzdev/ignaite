@@ -63,5 +63,60 @@
       "id": "content-moderation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.fiddler.ai/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "security",
+      "url": "https://www.fiddler.ai/security",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "docs-security",
+      "url": "https://docs.fiddler.ai/reference/administration/security-and-compliance",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "docs-index",
+      "url": "https://docs.fiddler.ai/llms.txt",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs-index",
+      "note": "REST API + Python client"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SSO on Developer ($0.002/trace) and up"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host"],
+      "src": "docs-security"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "docs-index",
+      "note": "Fiddler OTel SDK (Python + JS)"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "docs-index"
+    }
+  }
 }

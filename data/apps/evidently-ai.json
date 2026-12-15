@@ -63,5 +63,74 @@
       "id": "red-teaming",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.evidentlyai.com/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "license",
+      "url": "https://raw.githubusercontent.com/evidentlyai/evidently/main/LICENSE",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.evidentlyai.com/introduction",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "oss-vs-cloud",
+      "url": "https://docs.evidentlyai.com/faq/oss_vs_cloud",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "ci",
+      "url": "https://docs.evidentlyai.com/examples/GitHub_actions",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "tracing",
+      "url": "https://docs.evidentlyai.com/docs/platform/tracing_overview",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "open-source library and platform (Apache 2.0)"
+    },
+    "src": "home"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "oss-vs-cloud",
+      "note": "API access in open-source edition"
+    },
+    "deployment-options": {
+      "v": ["self-host", "library"],
+      "src": "docs"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "tracing",
+      "note": "via its own Tracely library"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "docs"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "license",
+      "note": "Apache 2.0"
+    },
+    "ci-integration": {
+      "v": true,
+      "src": "ci",
+      "note": "GitHub Actions; failing tests fail the job"
+    }
+  }
 }

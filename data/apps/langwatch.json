@@ -59,5 +59,77 @@
       "id": "prompt-management",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://langwatch.ai/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "security",
+      "url": "https://langwatch.ai/security",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "api",
+      "url": "https://langwatch.ai/docs/api-reference/traces/overview",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "readme",
+      "url": "https://raw.githubusercontent.com/langwatch/langwatch/main/README.md",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Developer: 50k events/month, 14-day data access, 2 users"
+    },
+    "models": ["seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security",
+      "note": "DPA available for enterprise"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "byoc", "air-gapped"],
+      "src": "security",
+      "note": "byoc = Hybrid: LLM data on your infra, LangWatch Cloud monitors"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "pricing"
+    },
+    "retention-days": {
+      "v": 90,
+      "src": "pricing",
+      "note": "Growth: 90-day retention included"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "go"],
+      "src": "pricing"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "readme",
+      "note": "Apache 2.0; enterprise/ modules commercial"
+    },
+    "prompt-management": {
+      "v": true,
+      "src": "pricing"
+    }
+  }
 }

@@ -52,5 +52,66 @@
       "id": "llm-observability",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.traceloop.com/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "docs",
+      "url": "https://www.traceloop.com/docs",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "api",
+      "url": "https://www.traceloop.com/docs/api-reference/introduction",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "selfhost",
+      "url": "https://www.traceloop.com/docs/self-host/introduction",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "registry",
+      "url": "https://www.traceloop.com/docs/prompts/registry",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free Forever: up to 50K spans/month, 5 seats"
+    },
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host", "air-gapped"],
+      "src": "selfhost",
+      "note": "byoc = Hybrid (data in your infra, Traceloop-managed pipelines)"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "docs",
+      "note": "via its own OpenLLMetry SDK"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "go", "ruby"],
+      "src": "docs",
+      "note": "Go and Ruby in beta"
+    },
+    "prompt-management": {
+      "v": true,
+      "src": "registry"
+    }
+  }
 }

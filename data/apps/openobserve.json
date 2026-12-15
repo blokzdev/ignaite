@@ -71,5 +71,98 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://openobserve.ai/pricing/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "readme",
+      "url": "https://raw.githubusercontent.com/openobserve/openobserve/main/README.md",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "license",
+      "url": "https://raw.githubusercontent.com/openobserve/openobserve/main/LICENSE",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "security",
+      "url": "https://openobserve.ai/legal/security-compliance/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "api",
+      "url": "https://openobserve.ai/docs/reference/api/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "mcp",
+      "url": "https://openobserve.ai/mcp-server/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "traces",
+      "url": "https://openobserve.ai/docs/ingestion/traces/",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Open Source self-hosted edition free forever; Cloud is a 14-day trial"
+    },
+    "models": ["usage", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "Cloud Pay As You Go; also free Self-Hosted Enterprise (<=50 GB/day)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "readme",
+      "note": "BAA with Enterprise contracts"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc", "self-host"],
+      "src": "security"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "traces"
+    },
+    "retention-days": {
+      "v": 30,
+      "src": "pricing",
+      "note": "Cloud PAYG non-metrics (logs, traces); metrics 15 months"
+    },
+    "license": {
+      "v": "agpl",
+      "src": "license",
+      "note": "AGPL-3.0"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Preview"
+    }
+  }
 }

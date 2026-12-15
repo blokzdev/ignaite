@@ -68,5 +68,102 @@
       "id": "eval-suite",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.respan.ai/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "red",
+      "url": "https://www.respan.ai/red",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "gw",
+      "url": "https://www.respan.ai/docs/ai-gateway/quickstart",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "api",
+      "url": "https://www.respan.ai/docs/apis/gateway/create-chat-completion",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 100k logs, 1k scores, 10 prompts"
+    },
+    "startingPrice": {
+      "amount": 249,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Team ($199/mo billed yearly; 5 members)"
+    },
+    "models": ["flat", "seat", "usage", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML on Enterprise; Google sign-in on all plans"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "red",
+      "note": "BAA on Enterprise; HIPAA add-on $500/mo on Team"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA on Team and Enterprise"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "pricing",
+      "note": "self-host on Enterprise"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "pricing"
+    },
+    "retention-days": {
+      "v": 30,
+      "src": "pricing",
+      "note": "Team default retention"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "pricing"
+    },
+    "prompt-management": {
+      "v": true,
+      "src": "pricing"
+    },
+    "pricing-units": {
+      "v": ["token", "item"],
+      "src": "pricing",
+      "note": "model tokens on credits; per-log and per-score overages"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "gw"
+    },
+    "red-teaming": {
+      "v": true,
+      "src": "red"
+    },
+    "human-annotation": {
+      "v": true,
+      "src": "pricing"
+    }
+  }
 }
