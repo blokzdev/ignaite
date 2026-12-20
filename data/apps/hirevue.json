@@ -55,5 +55,61 @@
       "id": "calendar-scheduling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "security",
+      "url": "https://www.hirevue.com/platform/enterprise-security-compliance",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.hirevue.com/integrations",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "dpa",
+      "url": "https://legal.hirevue.com/legal-center/dpa",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "bias-audit",
+      "url": "https://www.hirevue.com/press-release/hirevue-leads-industry-in-fair-and-ethical-hiring-practice-engaging-external-auditor-dci-consulting-group-for-external-bias-audit-of-algorithms",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "automation",
+      "url": "https://www.hirevue.com/platform/automation",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "security",
+      "note": "ISO/IEC 27001:2022 + ISO/IEC 27701:2019"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "bias-audit": {
+      "v": true,
+      "src": "bias-audit",
+      "note": "DCI Consulting Group NYC LL144 audit (announced Jan 2023)"
+    },
+    "ats-integrations": {
+      "v": ["workday", "sap-successfactors", "oracle", "smartrecruiters", "icims", "greenhouse"],
+      "src": "integrations"
+    },
+    "channels": {
+      "v": ["web-chat", "email", "sms"],
+      "src": "automation",
+      "note": "email/SMS invitations; web chat via Match and Apply"
+    }
+  }
 }

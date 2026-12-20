@@ -63,5 +63,36 @@
       "id": "data-analysis",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "responsible-ai",
+      "url": "https://www.findem.ai/why-findem/responsible-ai",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "data",
+      "url": "https://www.findem.ai/why-findem/3d-data",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "responsible-ai"
+    },
+    "bias-audit": {
+      "v": true,
+      "src": "responsible-ai",
+      "note": "Third-party audit by Warden AI; summary public"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "responsible-ai"
+    },
+    "people-database": {
+      "v": 850000000,
+      "src": "data"
+    }
+  }
 }

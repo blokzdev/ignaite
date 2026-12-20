@@ -73,5 +73,54 @@
       "id": "data-analysis",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.ashbyhq.com/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "security",
+      "url": "https://www.ashbyhq.com/security",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "gdpr",
+      "url": "https://www.ashbyhq.com/resources/gdpr",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "models": ["flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SAML/OIDC; $100/mo add-on on Foundations, included on Plus/Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "gdpr"
+    },
+    "channels": {
+      "v": ["email", "linkedin", "sms"],
+      "src": "pricing"
+    },
+    "ats-integrations": {
+      "v": ["workday"],
+      "src": "pricing",
+      "note": "Ashby is itself an ATS; Workday two-way requisition sync"
+    }
+  }
 }

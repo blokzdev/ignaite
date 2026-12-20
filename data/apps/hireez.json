@@ -63,5 +63,81 @@
       "id": "calendar-scheduling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://hireez.com/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "trust",
+      "url": "https://hireez.com/trust/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "gdpr",
+      "url": "https://hireez.com/gdpr/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "partners",
+      "url": "https://hireez.com/partners/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "campaigns",
+      "url": "https://hireez.com/automated-campaigns/",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "trialDays": 7,
+    "models": ["seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "trust",
+      "note": "ISO 27001 + ISO 27701, valid to Apr 10, 2029"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "gdpr"
+    },
+    "bias-audit": {
+      "v": true,
+      "src": "trust",
+      "note": "Monthly Warden AI audit of candidate sourcing"
+    },
+    "people-database": {
+      "v": 1000000000,
+      "src": "pricing",
+      "note": "1B+ candidate profiles"
+    },
+    "ats-integrations": {
+      "v": [
+        "workday",
+        "oracle",
+        "bullhorn",
+        "greenhouse",
+        "lever",
+        "icims",
+        "sap-successfactors",
+        "smartrecruiters",
+        "ukg",
+        "ashby"
+      ],
+      "src": "partners"
+    },
+    "channels": {
+      "v": ["email", "sms", "linkedin", "voice"],
+      "src": "campaigns"
+    }
+  }
 }

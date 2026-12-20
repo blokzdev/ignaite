@@ -55,5 +55,74 @@
       "id": "recommendation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "security",
+      "url": "https://eightfold.ai/trust/security/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "integrations",
+      "url": "https://eightfold.ai/app-platform/integrations/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "bias-audit",
+      "url": "https://eightfold.ai/trust/ai-interviewer-bias-audit-results/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "concierge",
+      "url": "https://eightfold.ai/products/ai-candidate-concierge/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "api",
+      "url": "https://apidocs.eightfold.ai/",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "bias-audit": {
+      "v": true,
+      "src": "bias-audit",
+      "note": "BABL AI independent NYC LL144 audit of AI Interviewer, results published"
+    },
+    "ats-integrations": {
+      "v": [
+        "workday",
+        "sap-successfactors",
+        "oracle",
+        "ukg",
+        "greenhouse",
+        "smartrecruiters",
+        "icims",
+        "lever",
+        "jobvite"
+      ],
+      "src": "integrations"
+    },
+    "channels": {
+      "v": ["sms", "whatsapp", "web-chat", "voice"],
+      "src": "concierge",
+      "note": "AI Candidate Concierge"
+    }
+  }
 }

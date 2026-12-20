@@ -47,5 +47,53 @@
       "id": "calendar-scheduling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "platform",
+      "url": "https://www.alex.com/platform",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.alex.com/integrations",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "platform"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "platform"
+    },
+    "bias-audit": {
+      "v": true,
+      "src": "platform",
+      "note": "Monthly independent audits by Warden AI (NYC LL144-aligned)"
+    },
+    "channels": {
+      "v": ["video", "voice", "sms", "whatsapp"],
+      "src": "platform"
+    },
+    "ats-integrations": {
+      "v": [
+        "workday",
+        "greenhouse",
+        "lever",
+        "icims",
+        "sap-successfactors",
+        "ashby",
+        "smartrecruiters",
+        "bullhorn",
+        "jobvite",
+        "oracle",
+        "ukg",
+        "bamboohr"
+      ],
+      "src": "integrations"
+    }
+  }
 }

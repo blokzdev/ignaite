@@ -61,5 +61,79 @@
       "id": "data-analysis",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://seekout.com/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "home",
+      "url": "https://seekout.com",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "partners",
+      "url": "https://seekout.com/partners",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "rai",
+      "url": "https://seekout.com/responsible-ai",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 179,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Self-Serve (one seat); $360/yr less on annual"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "people-database": {
+      "v": 1000000000,
+      "src": "pricing"
+    },
+    "ats-integrations": {
+      "v": [
+        "workday",
+        "icims",
+        "greenhouse",
+        "bullhorn",
+        "lever",
+        "smartrecruiters",
+        "ashby",
+        "sap-successfactors",
+        "jobvite",
+        "oracle"
+      ],
+      "src": "partners"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO starts on Standalone ($8,500/license/yr, sales-led)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "bias-audit": {
+      "v": true,
+      "src": "rai",
+      "note": "Third-party AI bias audit by FairNow"
+    },
+    "channels": {
+      "v": ["email", "video"],
+      "src": "pricing",
+      "note": "AI email campaigns; live AI video screening"
+    }
+  }
 }

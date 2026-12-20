@@ -58,5 +58,74 @@
       "id": "data-analysis",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://goodtime.io/pricing/hire/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "security",
+      "url": "https://goodtime.io/security/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "integrations",
+      "url": "https://goodtime.io/integrations/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "automation",
+      "url": "https://goodtime.io/products/hire/recruiting-automation/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "responsible-ai",
+      "url": "https://goodtime.io/human-centric-ai/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "mcp",
+      "url": "https://goodtime.io/products/hire/mcp/",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "ats-integrations": {
+      "v": [
+        "workday",
+        "greenhouse",
+        "sap-successfactors",
+        "smartrecruiters",
+        "lever",
+        "icims",
+        "ashby",
+        "jobvite"
+      ],
+      "src": "integrations"
+    },
+    "channels": {
+      "v": ["sms", "whatsapp", "email"],
+      "src": "automation"
+    },
+    "bias-audit": {
+      "v": true,
+      "src": "responsible-ai",
+      "note": "NYC Local Law 144 bias report available on request"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

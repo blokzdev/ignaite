@@ -80,5 +80,46 @@
       "id": "crm-automation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "integrations",
+      "url": "https://www.phenom.com/use-cases/hr-tech-stack-integration",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "ethics",
+      "url": "https://www.phenom.com/ai-ethics",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "voice",
+      "url": "https://www.phenom.com/products/voice-screening-agent",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "ukg",
+      "url": "https://www.phenom.com/marketplace/partners/ukg",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "integrations"
+    },
+    "bias-audit": {
+      "v": true,
+      "src": "ethics",
+      "note": "Phenom Fit Score independently audited yearly; results published"
+    },
+    "channels": {
+      "v": ["voice", "sms", "email", "web-chat"],
+      "src": "voice"
+    },
+    "ats-integrations": {
+      "v": ["ukg", "sap-successfactors"],
+      "src": "ukg"
+    }
+  }
 }
