@@ -1,6 +1,6 @@
 {
   "slug": "harvey",
-  "insight": "Was the OpenAI Startup Fund's first investment; it grew from a cold email to Sam Altman to an $11B valuation by March 2026.",
+  "insight": "Was the OpenAI Startup Fund's first investment; it grew from a cold email to Sam Altman to a $15.5B valuation by late 2026.",
   "name": "Harvey",
   "tagline": "Domain-specific AI for legal and professional services.",
   "description": "Harvey is an AI platform built for law firms and corporate legal teams to research, analyze documents, and draft. It pairs an assistant and a secure document vault with purpose-built agents that execute complex legal work end to end. Sold through enterprise contracts rather than self-serve.",
@@ -28,7 +28,16 @@
   ],
   "addedAt": "2026-06-09",
   "addedSeq": 290,
-  "lastVerifiedAt": "2026-06-09",
+  "lastVerifiedAt": "2026-12-20",
+  "changelog": [
+    {
+      "date": "2026-12-20",
+      "kind": "updated",
+      "summary": "Updated insight valuation — Harvey raised $550M at a $15.5B valuation in 2026, up from the $11B figure (Mar 2026).",
+      "asOf": "2026-09-09",
+      "source": "https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence"
+    }
+  ],
   "edge": "The default general-purpose legal AI at scale: Vault analyzes up to ~100K-doc collections, used across AmLaw 100 firms.",
   "pros": [
     "Adopted by most AmLaw 100 firms",

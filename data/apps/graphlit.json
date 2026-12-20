@@ -31,7 +31,7 @@
   ],
   "addedAt": "2026-06-09",
   "addedSeq": 325,
-  "lastVerifiedAt": "2026-06-09",
+  "lastVerifiedAt": "2026-12-20",
   "edge": "Graph-native context layer that links ingested content into an entity graph plus stateful memory, not just vector chunks.",
   "pros": [
     "One API for ingest, extract, store, retrieve",
