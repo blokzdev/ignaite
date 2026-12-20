@@ -66,5 +66,60 @@
       "id": "calendar-scheduling",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "security",
+      "url": "https://www.paradox.ai/legal/security",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "faqs",
+      "url": "https://www.paradox.ai/faqs",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "home",
+      "url": "https://www.paradox.ai",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "cea",
+      "url": "https://www.paradox.ai/products/candidate-experience-agent",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "api",
+      "url": "https://readme.paradox.ai/reference/overview",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "security"
+    },
+    "languages": {
+      "v": 100,
+      "src": "faqs",
+      "note": "Conversational AI answers candidates in 100+ languages"
+    },
+    "channels": {
+      "v": ["sms", "whatsapp", "social-dm", "web-chat", "email"],
+      "src": "cea"
+    },
+    "ats-integrations": {
+      "v": ["workday", "sap-successfactors"],
+      "src": "home",
+      "note": "Others shown only as logos on integrations page"
+    },
+    "api": {
+      "v": true,
+      "src": "api"
+    }
+  }
 }

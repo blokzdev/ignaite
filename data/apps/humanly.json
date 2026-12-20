@@ -70,5 +70,60 @@
       "id": "outbound-prospecting",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.humanly.io",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "screen",
+      "url": "https://www.humanly.io/solutions/screen",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "source",
+      "url": "https://www.humanly.io/solutions/source",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "home",
+      "note": "Stated in homepage FAQ"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "home"
+    },
+    "ats-integrations": {
+      "v": [
+        "workday",
+        "sap-successfactors",
+        "greenhouse",
+        "icims",
+        "lever",
+        "oracle",
+        "jobvite",
+        "ukg"
+      ],
+      "src": "home"
+    },
+    "channels": {
+      "v": ["web-chat", "sms", "email", "voice", "video"],
+      "src": "screen"
+    },
+    "languages": {
+      "v": 37,
+      "src": "screen",
+      "note": "English, Spanish and 35+ other languages"
+    },
+    "people-database": {
+      "v": 600000000,
+      "src": "source",
+      "note": "600M+ candidate profiles"
+    }
+  }
 }

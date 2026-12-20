@@ -74,5 +74,59 @@
       "id": "data-analysis",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.gem.com/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "security",
+      "url": "https://www.gem.com/security",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "crm",
+      "url": "https://www.gem.com/product/crm",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "sourcing",
+      "url": "https://www.gem.com/product/ai-sourcing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "api",
+      "url": "https://api.gem.com/",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "models": ["flat", "seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "ats-integrations": {
+      "v": ["greenhouse", "workday", "lever", "icims"],
+      "src": "crm"
+    },
+    "channels": {
+      "v": ["email", "sms", "linkedin"],
+      "src": "sourcing",
+      "note": "Outreach sequences; recruiter approves before send"
+    },
+    "people-database": {
+      "v": 800000000,
+      "src": "pricing"
+    }
+  }
 }

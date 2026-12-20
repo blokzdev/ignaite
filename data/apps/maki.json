@@ -59,5 +59,51 @@
       "id": "calendar-scheduling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.makipeople.com/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "security",
+      "url": "https://www.makipeople.com/security",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.makipeople.com/integrations",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "security"
+    },
+    "bias-audit": {
+      "v": true,
+      "src": "security",
+      "note": "Holistic AI, NYC LL144 (Mochi & Shiro, March 2026)"
+    },
+    "ats-integrations": {
+      "v": ["sap-successfactors", "icims", "workday"],
+      "src": "integrations",
+      "note": "Featured native integrations; 30+ ATS overall"
+    },
+    "channels": {
+      "v": ["voice"],
+      "src": "pricing"
+    }
+  }
 }

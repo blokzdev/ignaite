@@ -65,5 +65,70 @@
       "id": "resume-screening",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.heymilo.ai",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://www.heymilo.ai/product-feature/enterprise-services",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.heymilo.ai/data-processing-agreement",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.heymilo.ai/integrations",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "responsible-ai",
+      "url": "https://www.heymilo.ai/responsible-ai",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "ats-integrations": {
+      "v": [
+        "greenhouse",
+        "lever",
+        "icims",
+        "ashby",
+        "smartrecruiters",
+        "sap-successfactors",
+        "bullhorn",
+        "ukg",
+        "workday"
+      ],
+      "src": "integrations"
+    },
+    "channels": {
+      "v": ["sms", "voice", "video"],
+      "src": "home"
+    },
+    "languages": {
+      "v": 20,
+      "src": "home",
+      "note": "20+ languages"
+    },
+    "bias-audit": {
+      "v": true,
+      "src": "responsible-ai",
+      "note": "Monthly bias audits by Warden AI (NYC LL144)"
+    }
+  }
 }

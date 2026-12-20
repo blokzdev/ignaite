@@ -62,5 +62,38 @@
       "id": "voice-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "aop-api",
+      "url": "https://docs.leena.ai/docs/external-aop-api-authentication-usage-guide.md",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "channels",
+      "url": "https://docs.leena.ai/docs/supported-channels.md",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "servicenow",
+      "url": "https://docs.leena.ai/docs/servicenow.md",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "aop-api",
+      "note": "External AOP API (beta), OAuth client credentials"
+    },
+    "channels": {
+      "v": ["web-chat", "ms-teams", "slack", "whatsapp", "sms", "voice"],
+      "src": "channels",
+      "note": "Employee-facing assistant channels"
+    },
+    "helpdesk-integrations": {
+      "v": ["servicenow", "zendesk"],
+      "src": "servicenow"
+    }
+  }
 }

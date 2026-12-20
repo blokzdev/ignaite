@@ -71,5 +71,88 @@
       "id": "report-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.metaview.ai/pricing?product=notes",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "notes",
+      "url": "https://www.metaview.ai/interview-notes",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "integrations",
+      "url": "https://www.metaview.ai/integrations",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "mcp",
+      "url": "https://support.metaview.ai/integrations/mcp-integration/mcp-overview",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "outreach",
+      "url": "https://www.metaview.ai/outreach",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Notetaker Free: 25 calls/user/month; Sourcing Free also offered"
+    },
+    "startingPrice": {
+      "amount": 60,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Notetaker Pro (Sourcing Pro is $100, $60 intro for 12 months)"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "ats-integrations": {
+      "v": [
+        "workday",
+        "greenhouse",
+        "lever",
+        "icims",
+        "sap-successfactors",
+        "ashby",
+        "smartrecruiters",
+        "bullhorn",
+        "jobvite",
+        "oracle",
+        "ukg",
+        "bamboohr"
+      ],
+      "src": "integrations"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet", "teams", "webex"],
+      "src": "notes"
+    },
+    "capture-method": {
+      "v": "both",
+      "src": "notes",
+      "note": "Bot notetaker or botless desktop app"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "notes"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "channels": {
+      "v": ["email", "voice"],
+      "src": "outreach",
+      "note": "Automated email sequences; voice AI screening agent"
+    }
+  }
 }

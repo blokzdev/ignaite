@@ -73,5 +73,73 @@
       "id": "crm-automation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.pin.com/pricing/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "ats",
+      "url": "https://docs.pin.com/ats-and-crm-integrations",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "trust",
+      "url": "https://trust.pin.com",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "texting",
+      "url": "https://docs.pin.com/custom-tasks-texting-and-calling-including-phone-number-lookups",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 100,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "annual",
+      "note": "Solo (annual only, $1,200/yr); Professional $179/user/mo monthly or $135 annual"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "people-database": {
+      "v": 850000000,
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "ats-integrations": {
+      "v": [
+        "greenhouse",
+        "lever",
+        "ashby",
+        "bullhorn",
+        "icims",
+        "jobvite",
+        "smartrecruiters",
+        "ukg",
+        "workday",
+        "bamboohr"
+      ],
+      "src": "ats",
+      "note": "Many are paid 'premium' add-ons; ATS sync is an add-on below Enterprise"
+    },
+    "channels": {
+      "v": ["email"],
+      "src": "texting",
+      "note": "Automated email sequences; texts, calls and LinkedIn steps are manual tasks"
+    }
+  }
 }

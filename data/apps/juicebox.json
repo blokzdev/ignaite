@@ -49,5 +49,58 @@
       "id": "candidate-sourcing",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://juicebox.ai/pricing",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "trust",
+      "url": "https://trust.juicebox.ai",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML/SSO only on the Business (custom) plan column"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "trust"
+    },
+    "bias-audit": {
+      "v": true,
+      "src": "trust",
+      "note": "NYC LL144 AI bias audit; links to Warden AI audit center"
+    },
+    "people-database": {
+      "v": 800000000,
+      "src": "pricing",
+      "note": "800M profiles"
+    },
+    "ats-integrations": {
+      "v": [
+        "greenhouse",
+        "lever",
+        "ashby",
+        "workday",
+        "bamboohr",
+        "oracle",
+        "jobvite",
+        "sap-successfactors",
+        "smartrecruiters",
+        "ukg",
+        "icims"
+      ],
+      "src": "pricing"
+    }
+  }
 }

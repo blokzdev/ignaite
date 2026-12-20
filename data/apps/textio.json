@@ -62,5 +62,50 @@
       "id": "interview-assistance",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "security",
+      "url": "https://textio.com/security",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "recruiting",
+      "url": "https://textio.com/products/recruiting",
+      "asOf": "2026-12-15"
+    },
+    {
+      "id": "trial",
+      "url": "https://textio.com/try-textio",
+      "asOf": "2026-12-15"
+    }
+  ],
+  "plans": {
+    "trialDays": 14,
+    "src": "trial"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "recruiting",
+      "note": "Programmable brand guidance + own brand voice in generated content"
+    },
+    "works-inside": {
+      "v": ["browser-extension", "linkedin"],
+      "src": "recruiting",
+      "note": "Chrome extension across ATS/HRIS sites; LinkedIn named on product page"
+    }
+  }
 }
