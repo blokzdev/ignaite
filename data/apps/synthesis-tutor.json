@@ -46,5 +46,48 @@
       "id": "voice-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "tutor",
+      "url": "https://www.synthesis.com/tutor",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.synthesis.com/privacy",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 119,
+      "currency": "USD",
+      "per": "year",
+      "billing": "annual",
+      "note": "Annual / Basic family plan (up to 7 children)"
+    },
+    "trialDays": 7,
+    "models": ["flat"],
+    "src": "tutor"
+  },
+  "specs": {
+    "edu-subjects": {
+      "v": ["math"],
+      "src": "tutor"
+    },
+    "grade-levels": {
+      "v": ["elementary"],
+      "src": "tutor",
+      "note": "K-5 math, ages 5-11"
+    },
+    "edu-audience": {
+      "v": ["parents", "students", "teachers", "admins"],
+      "src": "tutor"
+    },
+    "student-privacy": {
+      "v": ["coppa", "ferpa"],
+      "src": "privacy"
+    }
+  }
 }

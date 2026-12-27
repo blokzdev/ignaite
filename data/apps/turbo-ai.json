@@ -67,5 +67,25 @@
       "id": "summarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.turbo.ai/",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "note generation, flashcards, quizzes"
+    },
+    "src": "home"
+  },
+  "specs": {
+    "grade-levels": {
+      "v": ["college"],
+      "src": "home"
+    }
+  }
 }

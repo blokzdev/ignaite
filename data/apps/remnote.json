@@ -56,5 +56,66 @@
       "id": "summarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.remnote.com/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "home",
+      "url": "https://www.remnote.com",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://help.remnote.com/en/articles/16424066-connecting-ai-agents-to-remnote-with-mcp",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "privacy-notes",
+      "url": "https://help.remnote.com/en/articles/7974260-privacy-of-your-notes",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "offline",
+      "url": "https://help.remnote.com/en/articles/6752029-offline-mode",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan"
+    },
+    "startingPrice": {
+      "amount": 8,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Pro ($96 billed yearly)"
+    },
+    "models": ["flat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "edu-audience": {
+      "v": ["students"],
+      "src": "home"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Built into the desktop app; runs locally"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy-notes"
+    },
+    "offline-mode": {
+      "v": true,
+      "src": "offline"
+    }
+  }
 }

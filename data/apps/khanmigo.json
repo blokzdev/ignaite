@@ -53,5 +53,48 @@
       "id": "lesson-planning",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.khanmigo.ai/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "home",
+      "url": "https://www.khanmigo.ai",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free for teachers"
+    },
+    "startingPrice": {
+      "amount": 4,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "For you (learners)"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "edu-audience": {
+      "v": ["students", "teachers", "parents", "admins"],
+      "src": "pricing"
+    },
+    "grade-levels": {
+      "v": ["elementary", "middle", "high", "college"],
+      "src": "home",
+      "note": "\"elementary school through college\""
+    },
+    "edu-subjects": {
+      "v": ["math", "science", "coding", "social-studies"],
+      "src": "home",
+      "note": "history mapped to social-studies"
+    }
+  }
 }

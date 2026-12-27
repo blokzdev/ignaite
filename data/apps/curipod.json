@@ -63,5 +63,41 @@
       "id": "presentation-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://curipod.com/pricing",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free — for every teacher, weekly session allowance"
+    },
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "edu-audience": {
+      "v": ["students", "teachers", "admins"],
+      "src": "pricing"
+    },
+    "grade-levels": {
+      "v": ["elementary", "middle", "high"],
+      "src": "pricing",
+      "note": "K-12"
+    },
+    "edu-subjects": {
+      "v": ["science", "social-studies"],
+      "src": "pricing",
+      "note": "vendor also lists ELA writing"
+    },
+    "student-privacy": {
+      "v": ["ferpa", "coppa"],
+      "src": "pricing"
+    }
+  }
 }
