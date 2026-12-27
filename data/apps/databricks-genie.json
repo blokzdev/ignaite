@@ -47,5 +47,67 @@
       "id": "data-analysis",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "compliance",
+      "url": "https://www.databricks.com/trust/compliance",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "hipaa",
+      "url": "https://docs.databricks.com/aws/en/security/privacy/hipaa",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.databricks.com/trust/privacy",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "genie-api",
+      "url": "https://docs.databricks.com/aws/en/genie-agents/conversation-api",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.databricks.com/aws/en/agents/mcp-tools/built-in-mcp-services",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "genie-setup",
+      "url": "https://docs.databricks.com/aws/en/genie-agents/set-up",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "genie-api",
+      "note": "Genie Conversation (Chat mode) and Agent mode REST APIs"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "compliance"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "hipaa",
+      "note": "BAA via the compliance security profile"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy"
+    },
+    "semantic-layer": {
+      "v": true,
+      "src": "genie-setup",
+      "note": "Unity Catalog metric views as Genie context"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Databricks-managed Genie Agent / Genie One MCP servers"
+    }
+  }
 }

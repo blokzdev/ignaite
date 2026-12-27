@@ -70,5 +70,147 @@
       "id": "data-analysis",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://posthog.com/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://posthog.com/docs/api",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "security",
+      "url": "https://posthog.com/handbook/company/security",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "hipaa",
+      "url": "https://posthog.com/docs/privacy/hipaa-compliance",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "dpa",
+      "url": "https://posthog.com/dpa",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sources",
+      "url": "https://posthog.com/docs/data-pipelines/sources",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sql",
+      "url": "https://posthog.com/docs/sql",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "self-host",
+      "url": "https://posthog.com/docs/self-host",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://posthog.com/docs/model-context-protocol",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "logs",
+      "url": "https://posthog.com/docs/logs",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sdks",
+      "url": "https://posthog.com/docs/libraries",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "license",
+      "url": "https://raw.githubusercontent.com/PostHog/posthog/master/LICENSE",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "prompts",
+      "url": "https://posthog.com/docs/prompt-management",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "monthly free allowance on every product"
+    },
+    "models": ["usage", "flat", "enterprise-quote"],
+    "enterpriseOnly": false,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "hipaa",
+      "note": "BAA with Boost, Scale or Enterprise package"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "data-connectors": {
+      "v": [
+        "postgres",
+        "mysql",
+        "sql-server",
+        "snowflake",
+        "bigquery",
+        "redshift",
+        "clickhouse",
+        "databricks",
+        "google-sheets",
+        "csv-excel"
+      ],
+      "src": "sources",
+      "note": "built-in managed warehouse sources"
+    },
+    "code-languages": {
+      "v": ["sql"],
+      "src": "sql",
+      "note": "HogQL"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "self-host"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "logs"
+    },
+    "sdk-languages": {
+      "v": ["python", "go", "rust", "kotlin"],
+      "src": "sdks",
+      "note": "partial: only SDKs named as languages in the docs' official list"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "license",
+      "note": "MIT outside ee/"
+    },
+    "prompt-management": {
+      "v": true,
+      "src": "prompts"
+    }
+  }
 }

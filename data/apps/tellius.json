@@ -56,5 +56,93 @@
       "id": "presentation-generation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.tellius.com/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "trust",
+      "url": "https://www.tellius.com/trust",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://help.tellius.com/api",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "connectors",
+      "url": "https://help.tellius.com/settings/analytics/data/data-connectors",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "context",
+      "url": "https://www.tellius.com/context-layer",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "everywhere",
+      "url": "https://www.tellius.com/platform/kaiya-everywhere",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "trialDays": 30,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "REST APIs; Enterprise plan per pricing"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "trust"
+    },
+    "data-connectors": {
+      "v": [
+        "csv-excel",
+        "snowflake",
+        "redshift",
+        "bigquery",
+        "mysql",
+        "postgres",
+        "sql-server",
+        "databricks"
+      ],
+      "src": "connectors"
+    },
+    "semantic-layer": {
+      "v": true,
+      "src": "context",
+      "note": "Builds on dbt Semantic Layer / Snowflake semantic views or its own"
+    },
+    "code-languages": {
+      "v": ["python", "sql"],
+      "src": "pricing",
+      "note": "Python/SQL transformation scripts in data prep"
+    },
+    "deployment-options": {
+      "v": ["single-tenant", "self-host"],
+      "src": "pricing",
+      "note": "Hosted customers run in dedicated environments; customer cloud or on-prem"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "everywhere"
+    }
+  }
 }

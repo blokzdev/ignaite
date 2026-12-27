@@ -63,5 +63,74 @@
       "id": "presentation-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://zenlytic.com",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "integrations",
+      "url": "https://docs.zenlytic.com/data-sources/integrations",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "dbt",
+      "url": "https://docs.zenlytic.com/data-modeling/dbt_metricflow",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.zenlytic.com/mcp/connecting-to-zenlytic",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.zenlytic.com/developers/api-reference/getting-started",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "legal",
+      "url": "https://docs.zenlytic.com/legal-and-support/legal",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "REST API with personal access tokens (OpenAPI spec)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "legal"
+    },
+    "data-connectors": {
+      "v": [
+        "snowflake",
+        "bigquery",
+        "redshift",
+        "postgres",
+        "mysql",
+        "databricks",
+        "sql-server",
+        "csv-excel"
+      ],
+      "src": "integrations"
+    },
+    "semantic-layer": {
+      "v": true,
+      "src": "dbt",
+      "note": "Own data model (dimensions/measures) plus dbt MetricFlow import"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

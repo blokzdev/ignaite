@@ -52,5 +52,99 @@
       "id": "data-analysis",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.basedash.com/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "security",
+      "url": "https://www.basedash.com/security",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.basedash.com/data-processing-addendum",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.basedash.com/features/mcp-server",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "models",
+      "url": "https://www.basedash.com/features/models",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "developers",
+      "url": "https://www.basedash.com/docs/developers/overview",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sql-editor",
+      "url": "https://www.basedash.com/docs/features/sql-editor",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "data-sources",
+      "url": "https://www.basedash.com/docs/data-sources/introduction",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "models": ["flat", "usage", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "developers"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "data-connectors": {
+      "v": [
+        "bigquery",
+        "clickhouse",
+        "databricks",
+        "redshift",
+        "snowflake",
+        "mysql",
+        "postgres",
+        "sql-server"
+      ],
+      "src": "data-sources"
+    },
+    "semantic-layer": {
+      "v": true,
+      "src": "models"
+    },
+    "code-languages": {
+      "v": ["sql"],
+      "src": "sql-editor"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host", "air-gapped"],
+      "src": "security"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

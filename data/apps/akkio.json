@@ -52,5 +52,42 @@
       "id": "report-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "security",
+      "url": "https://www.akkio.com/security",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "connectors",
+      "url": "https://www.akkio.com/connectors",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "context",
+      "url": "https://www.akkio.com/context",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "data-connectors": {
+      "v": ["snowflake", "bigquery", "databricks", "redshift", "postgres"],
+      "src": "connectors"
+    },
+    "deployment-options": {
+      "v": ["byoc"],
+      "src": "security",
+      "note": "dedicated deployment in the customer's cloud, managed by Akkio"
+    },
+    "semantic-layer": {
+      "v": true,
+      "src": "context",
+      "note": "organization-level metric definitions and taxonomies ground answers"
+    }
+  }
 }
