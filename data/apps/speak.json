@@ -59,5 +59,22 @@
       "id": "speech-to-text",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.speak.com/",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "trialDays": 7,
+    "src": "home"
+  },
+  "specs": {
+    "edu-subjects": {
+      "v": ["languages"],
+      "src": "home"
+    }
+  }
 }

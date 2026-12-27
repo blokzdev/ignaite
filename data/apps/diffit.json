@@ -65,5 +65,56 @@
       "id": "summarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://web.diffit.me/individual-teacher-subscription",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "school-pricing",
+      "url": "https://web.diffit.me/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "math",
+      "url": "https://web.diffit.me/diffit-for-math",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Basic (free)"
+    },
+    "startingPrice": {
+      "amount": 14.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Individual teacher subscription — Monthly Premium Access"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "edu-audience": {
+      "v": ["teachers", "admins"],
+      "src": "school-pricing"
+    },
+    "grade-levels": {
+      "v": ["elementary", "middle", "high"],
+      "src": "math",
+      "note": "K-12 (stated on Diffit for Math page)"
+    },
+    "edu-subjects": {
+      "v": ["all-subjects"],
+      "src": "pricing"
+    },
+    "student-privacy": {
+      "v": ["ferpa", "coppa"],
+      "src": "school-pricing"
+    }
+  }
 }

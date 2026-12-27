@@ -52,5 +52,43 @@
       "id": "ai-tutoring",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://photomath.com",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Basic $0"
+    },
+    "startingPrice": {
+      "amount": 9.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Paid tier, billed monthly"
+    },
+    "models": ["flat"],
+    "src": "home"
+  },
+  "specs": {
+    "edu-audience": {
+      "v": ["students"],
+      "src": "home",
+      "note": "\"learners\""
+    },
+    "grade-levels": {
+      "v": ["elementary", "middle", "high", "college"],
+      "src": "home",
+      "note": "\"elementary through college\""
+    },
+    "edu-subjects": {
+      "v": ["math"],
+      "src": "home"
+    }
+  }
 }

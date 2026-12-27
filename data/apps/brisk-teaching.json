@@ -63,5 +63,51 @@
       "id": "text-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.briskteaching.com/plans",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "home",
+      "url": "https://www.briskteaching.com/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.briskteaching.com/privacy/privacy-center",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "For Teachers — Free"
+    },
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "edu-audience": {
+      "v": ["students", "teachers", "admins"],
+      "src": "pricing"
+    },
+    "grade-levels": {
+      "v": ["elementary", "middle", "high"],
+      "src": "home",
+      "note": "K-12"
+    },
+    "edu-subjects": {
+      "v": ["math", "science"],
+      "src": "home",
+      "note": "vendor also lists English"
+    },
+    "student-privacy": {
+      "v": ["ferpa", "coppa"],
+      "src": "privacy"
+    }
+  }
 }

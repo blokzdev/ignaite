@@ -55,5 +55,27 @@
       "id": "summarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "terms",
+      "url": "https://gizmo.ai/terms-and-conditions/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "home",
+      "url": "https://gizmo.ai/",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "models": ["flat"],
+    "src": "terms"
+  },
+  "specs": {
+    "edu-audience": {
+      "v": ["students"],
+      "src": "home"
+    }
+  }
 }
