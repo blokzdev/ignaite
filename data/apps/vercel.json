@@ -64,5 +64,95 @@
       "id": "multi-model-access",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://vercel.com/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "compliance",
+      "url": "https://vercel.com/docs/security/compliance",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "dpa",
+      "url": "https://vercel.com/legal/dpa",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "rest-api",
+      "url": "https://vercel.com/docs/rest-api",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sdk",
+      "url": "https://vercel.com/docs/rest-api/sdk",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://vercel.com/docs/agent-resources/vercel-mcp",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "functions-pricing",
+      "url": "https://vercel.com/docs/functions/usage-and-pricing",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Hobby"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (1 developer seat incl.; extra developer seats $20/month; + usage)"
+    },
+    "models": ["seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "rest-api"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SAML SSO is a $300/month add-on on Pro; included on Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "compliance"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "compliance",
+      "note": "BAA for eligible Pro (paid add-on) and Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa",
+      "note": "DPA covers Pro and Enterprise customers"
+    },
+    "sdk-languages": {
+      "v": ["typescript"],
+      "src": "sdk"
+    },
+    "billing-increment": {
+      "v": "per-ms",
+      "src": "functions-pricing",
+      "note": "Functions Active CPU measured in milliseconds, priced per CPU-hour"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

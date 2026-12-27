@@ -62,5 +62,103 @@
       "id": "model-inference",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://developers.cloudflare.com/workers/platform/pricing/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "platform",
+      "url": "https://www.cloudflare.com/developer-platform/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sdks",
+      "url": "https://developers.cloudflare.com/fundamentals/api/reference/sdks/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sso",
+      "url": "https://developers.cloudflare.com/fundamentals/manage-members/dashboard-sso/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "compliance",
+      "url": "https://www.cloudflare.com/trust-hub/compliance-resources/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "privacy-compliance",
+      "url": "https://www.cloudflare.com/trust-hub/us-privacy-compliance/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.cloudflare.com/cloudflare-customer-dpa/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Workers Free plan"
+    },
+    "startingPrice": {
+      "amount": 5,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Workers Paid (minimum charge per account, plus usage)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdks"
+    },
+    "sso": {
+      "v": "all-plans",
+      "src": "sso",
+      "note": "Dashboard SSO, free on all plans"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "compliance"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "privacy-compliance",
+      "note": "BAA for enterprise customers only"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "platform"
+    },
+    "sdk-languages": {
+      "v": ["go", "typescript", "python"],
+      "src": "sdks"
+    },
+    "billing-increment": {
+      "v": "per-ms",
+      "src": "pricing",
+      "note": "Workers CPU time metered in CPU milliseconds"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

@@ -57,5 +57,112 @@
       "id": "app-deployment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://supabase.com/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "security",
+      "url": "https://supabase.com/security",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sso",
+      "url": "https://supabase.com/docs/guides/platform/sso",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "self-host",
+      "url": "https://supabase.com/docs/guides/self-hosting",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "reference",
+      "url": "https://supabase.com/docs/reference",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://supabase.com/docs/guides/ai-tools/mcp",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "vector-indexes",
+      "url": "https://supabase.com/docs/guides/ai/vector-indexes",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "hybrid",
+      "url": "https://supabase.com/docs/guides/ai/hybrid-search",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: 2 active projects; paused after 1 week of inactivity"
+    },
+    "startingPrice": {
+      "amount": 25,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (from; plus usage, includes $10/mo compute credits)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "reference"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "sso",
+      "note": "Dashboard SAML SSO on Team ($599/mo) and Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "BAA for Team and Enterprise (HIPAA paid add-on)"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "local"],
+      "src": "self-host",
+      "note": "local = Supabase CLI local dev stack"
+    },
+    "sdk-languages": {
+      "v": ["typescript", "python", "dart", "swift", "kotlin", "csharp"],
+      "src": "reference",
+      "note": "typescript = isomorphic JavaScript/TypeScript supabase-js"
+    },
+    "billing-increment": {
+      "v": "per-hour",
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "index-types": {
+      "v": ["hnsw", "ivf"],
+      "src": "vector-indexes"
+    },
+    "hybrid-search": {
+      "v": true,
+      "src": "hybrid"
+    }
+  }
 }

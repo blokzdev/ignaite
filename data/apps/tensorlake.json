@@ -56,5 +56,93 @@
       "id": "schema-extraction",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.tensorlake.ai/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "billing",
+      "url": "https://docs.tensorlake.ai/platform/billing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.tensorlake.ai/sandboxes/introduction",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.tensorlake.ai/api-reference/v2/introduction",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sdk",
+      "url": "https://docs.tensorlake.ai/sandboxes/sdk-reference",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "byoc",
+      "url": "https://docs.tensorlake.ai/platform/self-hosted-compute/aws",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 1 sandbox at a time, 1 vCPU / 1 GB RAM, sessions up to 2 hours"
+    },
+    "startingPrice": {
+      "amount": 250,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (+ usage; includes 25,000 CU = $250 of usage)"
+    },
+    "models": ["flat", "credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "docs"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "Enterprise plan"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA listed on Enterprise"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc"],
+      "src": "byoc"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "sdk"
+    },
+    "billing-increment": {
+      "v": "per-second",
+      "src": "billing"
+    },
+    "gpu-types": {
+      "v": ["h100"],
+      "src": "pricing",
+      "note": "Reserved GPU capacity"
+    }
+  }
 }

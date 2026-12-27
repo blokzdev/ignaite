@@ -59,5 +59,46 @@
       "id": "workflow-orchestration",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "rest-api",
+      "url": "https://docs.skypilot.ai/en/latest/reference/rest-api.html",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sdk",
+      "url": "https://docs.skypilot.ai/en/latest/reference/api.html",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "deploy",
+      "url": "https://docs.skypilot.ai/en/latest/reference/api-server/api-server-admin-deploy.html",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "platform",
+      "url": "https://skypilot.ai/platform",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "rest-api"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "sdk"
+    },
+    "deployment-options": {
+      "v": ["local", "self-host"],
+      "src": "deploy"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "platform",
+      "note": "Stated for SkyPilot Platform (the managed offering)"
+    }
+  }
 }
