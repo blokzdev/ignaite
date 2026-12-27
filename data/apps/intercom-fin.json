@@ -1,17 +1,17 @@
 {
   "slug": "intercom-fin",
-  "insight": "Grew from $1M to $100M+ ARR resolving over a million support tickets a week for 8,000 businesses — including Anthropic and DoorDash.",
+  "insight": "Renamed from Intercom to Fin in 2026, then acquired by Salesforce for ~$3.6B (closed Sept 2026) — folded into Agentforce.",
   "name": "Fin",
-  "tagline": "Intercom's AI support agent, billed per resolution across any helpdesk.",
-  "description": "An AI customer-service agent from Intercom that answers and resolves support conversations across chat, email, voice, and social. It plugs into existing helpdesks including Zendesk, Salesforce, HubSpot, and Freshdesk rather than requiring Intercom's own suite. Pricing is outcome-based at $0.99 per successful resolution, with a 50-resolution monthly minimum.",
+  "tagline": "AI support agent, billed per resolution across any helpdesk.",
+  "description": "An AI customer-service agent from Fin (formerly Intercom, acquired by Salesforce in 2026) that answers and resolves support conversations across chat, email, voice, and social. It plugs into existing helpdesks including Zendesk, Salesforce, HubSpot, and Freshdesk rather than requiring Fin's own suite. Pricing is outcome-based at $0.99 per successful resolution, with a 50-resolution monthly minimum.",
   "category": "support",
   "pricing": "paid",
   "deployment": "cloud",
-  "vendor": "Intercom",
+  "vendor": "Fin (Salesforce)",
   "platforms": ["web", "api"],
   "modelSupport": {
     "kind": "multi-model",
-    "notes": "Runs on Intercom's Fin AI Engine, which orchestrates frontier LLMs behind the agent."
+    "notes": "Runs on the Fin AI Engine, which orchestrates frontier LLMs behind the agent."
   },
   "tags": ["customer-support", "deflection", "helpdesk", "agents"],
   "links": [
@@ -27,7 +27,16 @@
   ],
   "addedAt": "2026-06-09",
   "addedSeq": 318,
-  "lastVerifiedAt": "2026-06-09",
+  "lastVerifiedAt": "2026-12-27",
+  "changelog": [
+    {
+      "date": "2026-12-27",
+      "kind": "updated",
+      "summary": "Intercom renamed to Fin (May 2026) and was acquired by Salesforce for ~$3.6B (closed Sept 2026); updated vendor and insight.",
+      "asOf": "2026-09-10",
+      "source": "https://www.hpcwire.com/bigdatawire/this-just-in/salesforce-completes-acquisition-of-fin/"
+    }
+  ],
   "edge": "Outcome pricing — $0.99 only when it resolves — and runs on top of Zendesk, Salesforce, or Freshdesk, not just Intercom.",
   "pros": [
     "Pay per resolution, not per seat",

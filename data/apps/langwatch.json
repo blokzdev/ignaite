@@ -31,7 +31,7 @@
   ],
   "addedAt": "2026-06-09",
   "addedSeq": 389,
-  "lastVerifiedAt": "2026-06-09",
+  "lastVerifiedAt": "2026-12-27",
   "edge": "Bundles trace observability with Scenario agent-simulation testing, not just passive production monitoring.",
   "pros": [
     "Agent simulation testing built in",

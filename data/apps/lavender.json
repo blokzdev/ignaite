@@ -1,6 +1,6 @@
 {
   "slug": "lavender",
-  "insight": "Founded in 2020 by the team behind personality-marketing tool Sorter; raised $13.2M led by Norwest.",
+  "insight": "Acquired by ZoomInfo in Dec 2026; the standalone email coach retires Dec 31, 2026, folding into ZoomInfo's GTM agents.",
   "name": "Lavender",
   "tagline": "Real-time AI email coach that scores and improves sales emails as you write.",
   "description": "Lavender is an email intelligence tool that grades sales emails in real time and suggests edits to lift reply rates, drawing on analysis of billions of emails. It runs as a browser extension alongside your inbox and adds Ora, an AI agent that drafts cold emails modeled on top-performing patterns.",
@@ -8,7 +8,8 @@
   "secondaryCategories": ["sales"],
   "pricing": "freemium",
   "deployment": "cloud",
-  "vendor": "Lavender",
+  "status": "archived",
+  "vendor": "Lavender (ZoomInfo)",
   "platforms": ["web", "browser-extension"],
   "tags": ["sales-email", "cold-email", "coaching", "outreach", "reply-rate"],
   "links": [
@@ -24,7 +25,16 @@
   ],
   "addedAt": "2026-06-09",
   "addedSeq": 359,
-  "lastVerifiedAt": "2026-06-09",
+  "lastVerifiedAt": "2026-12-27",
+  "changelog": [
+    {
+      "date": "2026-12-27",
+      "kind": "archived",
+      "summary": "Acquired by ZoomInfo (announced Dec 2026); no longer standalone and the email coach retires Dec 31, 2026 — archived.",
+      "asOf": "2026-12-11",
+      "source": "https://thenextweb.com/news/zoominfo-acquires-lavender-ai-sales-email"
+    }
+  ],
   "edge": "Real-time inbox coaching scoring drafts against billions of emails — improves your writing, not just generates copy.",
   "pros": [
     "Real-time scoring as you write",
