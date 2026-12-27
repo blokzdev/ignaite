@@ -73,5 +73,84 @@
       "id": "browser-automation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://e2b.dev/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "security",
+      "url": "https://e2b.dev/security",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.e2b.dev/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "docs-index",
+      "url": "https://e2b.dev/docs/llms.txt",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "byoc",
+      "url": "https://docs.e2b.dev/byoc",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Hobby (free, $100 one-time usage credit, usage billed after)"
+    },
+    "startingPrice": {
+      "amount": 150,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (+usage costs)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs-index"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "Pro via $300/month SSO add-on; included on Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "BAA on Enterprise plans"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host"],
+      "src": "byoc",
+      "note": "E2B Cloud; BYOC (Enterprise); E2B Embed self-hosted"
+    },
+    "sdk-languages": {
+      "v": ["typescript", "python"],
+      "src": "docs"
+    },
+    "billing-increment": {
+      "v": "per-second",
+      "src": "pricing"
+    }
+  }
 }

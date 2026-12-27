@@ -63,5 +63,55 @@
       "id": "embeddings",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.anyscale.com/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "trust",
+      "url": "https://trust.anyscale.com/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.anyscale.com/reference",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sdk-docs",
+      "url": "https://docs.anyscale.com/reference/quickstart-sdk",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc"],
+      "src": "pricing",
+      "note": "Hosted or BYOC (your own cloud/VPC)"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "sdk-docs"
+    },
+    "gpu-types": {
+      "v": ["l4", "a100", "other"],
+      "src": "pricing",
+      "note": "T4 and A10G listed (other); H/B/GB families via sales"
+    }
+  }
 }

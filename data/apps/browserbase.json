@@ -71,5 +71,106 @@
   ],
   "featured": false,
   "featuredAt": "2026-08-21",
-  "accentColor": "#FB923C"
+  "accentColor": "#FB923C",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.browserbase.com/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "security",
+      "url": "https://docs.browserbase.com/account/enterprise/security",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.browserbase.com/reference/introduction",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.browserbase.com/mcp",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "model-gateway",
+      "url": "https://docs.browserbase.com/platform/model-gateway/overview",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.browserbase.com/privacy-policy",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free Plan: 3 concurrent browsers, 1 browser hour"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Developer Plan"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA listed under Enterprise"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "pricing"
+    },
+    "sdk-languages": {
+      "v": ["typescript", "python"],
+      "src": "api-docs",
+      "note": "Node.js and Python SDKs"
+    },
+    "billing-increment": {
+      "v": "per-ms",
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini"],
+      "src": "model-gateway",
+      "note": "Via Model Gateway (OpenAI, Anthropic, Google)"
+    },
+    "byok": {
+      "v": true,
+      "src": "model-gateway"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy",
+      "note": "Not without affirmative consent"
+    }
+  }
 }

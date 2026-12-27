@@ -78,5 +78,59 @@
       "id": "eval-suite",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "compute",
+      "url": "https://www.primeintellect.ai/compute",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.primeintellect.ai/dpa",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.primeintellect.ai/api-reference/introduction",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sdk-docs",
+      "url": "https://docs.primeintellect.ai/sandboxes/sdk",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "compute"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "sdk-docs"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "billing-increment": {
+      "v": "per-hour",
+      "src": "compute",
+      "note": "on-demand GPUs"
+    },
+    "gpu-types": {
+      "v": ["b300", "h200", "h100", "a100", "rtx-pro-6000"],
+      "src": "compute"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant"],
+      "src": "compute",
+      "note": "single-tenant = dedicated clusters"
+    }
+  }
 }

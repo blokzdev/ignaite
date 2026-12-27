@@ -58,5 +58,93 @@
       "id": "web-scraping",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://steel.dev/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "docs-pricing",
+      "url": "https://steel.dev/docs/platform/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "security",
+      "url": "https://steel.dev/docs/platform/security-and-compliance",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://steel.dev/docs/control/mcp-server",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api",
+      "url": "https://steel.dev/docs/reference/api",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "self-host",
+      "url": "https://steel.dev/docs/self-hosting/steel-browser",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sdk-ts",
+      "url": "https://steel.dev/docs/reference/sdks/typescript",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 250,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Scale (+ usage; includes $100 of credits every month)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "HIPAA-ready BAA on Scale and Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "self-host",
+      "note": "self-host = open-source Steel Browser (single browser)"
+    },
+    "sdk-languages": {
+      "v": ["typescript", "python", "go", "rust"],
+      "src": "sdk-ts"
+    },
+    "billing-increment": {
+      "v": "per-second",
+      "src": "docs-pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

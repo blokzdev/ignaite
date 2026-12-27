@@ -80,5 +80,69 @@
       "id": "app-deployment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.truefoundry.com/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "gateway",
+      "url": "https://www.truefoundry.com/docs/ai-gateway/intro-to-llm-gateway",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "deploy",
+      "url": "https://www.truefoundry.com/docs/ai-deployment-overview",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sdk",
+      "url": "https://www.truefoundry.com/docs/truefoundry_sdk",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 25,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro (20K requests & tool calls / user / month included)"
+    },
+    "models": ["seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdk"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "Pro ($25/user/mo) and up"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host", "air-gapped"],
+      "src": "deploy"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "sdk"
+    },
+    "pricing-units": {
+      "v": ["request"],
+      "src": "pricing"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "gateway"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "deploy"
+    }
+  }
 }

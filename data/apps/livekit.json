@@ -104,6 +104,31 @@
       "id": "expressive",
       "url": "https://docs.livekit.io/agents/models/tts/expressive/",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "sdk-ref",
+      "url": "https://docs.livekit.io/reference/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp-docs",
+      "url": "https://docs.livekit.io/agents/logic/tools/mcp/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "billing",
+      "url": "https://docs.livekit.io/deploy/admin/billing/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "self-hosting",
+      "url": "https://docs.livekit.io/transport/self-hosting/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "models-docs",
+      "url": "https://docs.livekit.io/agents/models/",
+      "asOf": "2026-12-27"
     }
   ],
   "plans": {
@@ -160,6 +185,34 @@
       "v": true,
       "src": "expressive",
       "note": "Expressive mode: emotion, pacing, non-verbal sounds"
+    },
+    "sdk-languages": {
+      "v": ["typescript", "python", "go", "rust", "ruby", "kotlin", "swift", "dart", "cpp"],
+      "src": "sdk-ref",
+      "note": "JS/Node = typescript; Flutter = dart; PHP SDK is third-party"
+    },
+    "billing-increment": {
+      "v": "per-second",
+      "src": "billing",
+      "note": "agent session time, 10-second minimum per session"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "self-hosting"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp-docs"
+    },
+    "byok": {
+      "v": true,
+      "src": "models-docs",
+      "note": "via open-source provider plugins"
+    },
+    "models": {
+      "v": ["DeepSeek", "Gemini", "Gemma", "Muse", "Kimi", "GPT", "Grok"],
+      "src": "pricing",
+      "note": "LiveKit Inference LLMs; any provider via plugins"
     }
   }
 }

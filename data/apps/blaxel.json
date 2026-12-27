@@ -69,5 +69,70 @@
       "id": "llm-gateway",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://blaxel.ai/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.blaxel.ai/api-reference/introduction",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sdk-docs",
+      "url": "https://docs.blaxel.ai/sdk-reference/introduction",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp-docs",
+      "url": "https://docs.blaxel.ai/skills-mcp",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "metering-blog",
+      "url": "https://blaxel.ai/blog/stop-paying-for-idle-how-we-built-per-second-metering-for-blaxel-sandboxes",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML via $1,600/month Dedicated support add-on"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA via $250/month HIPAA add-on"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc"],
+      "src": "pricing",
+      "note": "Managed cloud; bring-your-own-metal in your VPC"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "go"],
+      "src": "sdk-docs"
+    },
+    "billing-increment": {
+      "v": "per-second",
+      "src": "metering-blog"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp-docs",
+      "note": "Resource management MCP server"
+    }
+  }
 }

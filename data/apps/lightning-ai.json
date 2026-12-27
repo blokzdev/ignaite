@@ -63,5 +63,82 @@
       "id": "app-deployment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://lightning.ai/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "docs",
+      "url": "https://lightning.ai/docs",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sdk",
+      "url": "https://lightning.ai/docs/platform/developers",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "dpa",
+      "url": "https://lightning.ai/docs/platform/security/compliance/data-processing-addendum",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "deployment",
+      "url": "https://lightning.ai/docs/platform/security/privacy/deployment-options",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 1 CPU Studio, pay-as-you-go GPUs"
+    },
+    "startingPrice": {
+      "amount": 50,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro ($20/mo billed annually)"
+    },
+    "models": ["flat", "seat", "usage", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "go"],
+      "src": "sdk"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "billing-increment": {
+      "v": "per-second",
+      "src": "pricing"
+    },
+    "gpu-types": {
+      "v": ["b200", "h200", "h100", "a100", "l40s", "l4", "rtx-pro-6000", "tpu", "other"],
+      "src": "pricing",
+      "note": "other = T4"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc"],
+      "src": "deployment"
+    }
+  }
 }
