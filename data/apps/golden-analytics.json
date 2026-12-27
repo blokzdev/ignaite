@@ -58,5 +58,44 @@
       "id": "report-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://goldenanalytics.com/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "product",
+      "url": "https://goldenanalytics.com/product",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 30,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Team ($24/user/month billed annually)"
+    },
+    "models": ["seat"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "data-connectors": {
+      "v": ["snowflake", "databricks", "bigquery", "redshift", "clickhouse", "postgres"],
+      "src": "product"
+    },
+    "semantic-layer": {
+      "v": true,
+      "src": "product",
+      "note": "reads Snowflake Semantic Views and Databricks Metric Views"
+    },
+    "code-languages": {
+      "v": ["sql"],
+      "src": "product"
+    }
+  }
 }

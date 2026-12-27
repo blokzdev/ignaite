@@ -67,5 +67,63 @@
       "id": "speech-to-text",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://powerdrill.ai/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.powerdrill.ai/api-reference/v2/overview",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "db",
+      "url": "https://powerdrill.ai/features/chat-with-database",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://docs.powerdrill.ai/enterprise/introduction",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan, 1,000 daily refreshed credits"
+    },
+    "startingPrice": {
+      "amount": 199,
+      "currency": "USD",
+      "per": "year",
+      "billing": "annual",
+      "note": "Pro (list; first-year promo $159.20)"
+    },
+    "models": ["flat", "seat", "credits"],
+    "enterpriseOnly": false,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "Powerdrill Enterprise Open API V2"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "data-connectors": {
+      "v": ["mysql", "postgres", "csv-excel"],
+      "src": "db"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc"],
+      "src": "enterprise",
+      "note": "SaaS Team + Dedicated Cloud in customer's cloud"
+    }
+  }
 }

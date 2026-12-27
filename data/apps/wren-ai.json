@@ -89,5 +89,90 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.getwren.ai/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "connectors",
+      "url": "https://docs.getwren.ai/cp/guide/connect/overview",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "modeling",
+      "url": "https://docs.getwren.ai/cp/guide/modeling/overview",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.getwren.ai/cp/guide/api-access/overview",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp-docs",
+      "url": "https://docs.getwren.ai/cp/guide/integrations/wrenai-mcp",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Open Source (self-hosted, open core)"
+    },
+    "startingPrice": {
+      "amount": 259,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Essential Cloud ($179/mo billed annually)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Enterprise Plus; paid add-on for Enterprise Cloud"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "data-connectors": {
+      "v": [
+        "csv-excel",
+        "bigquery",
+        "snowflake",
+        "databricks",
+        "redshift",
+        "postgres",
+        "mysql",
+        "sql-server",
+        "clickhouse"
+      ],
+      "src": "connectors"
+    },
+    "semantic-layer": {
+      "v": true,
+      "src": "modeling",
+      "note": "Models with relationships, calculated fields and semantic context (MDL)"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped"],
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp-docs"
+    }
+  }
 }

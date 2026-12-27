@@ -52,5 +52,103 @@
       "id": "document-parsing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.quadratichq.com/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.quadratichq.com/developer-api",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "hipaa",
+      "url": "https://www.quadratichq.com/hipaa-compliant-spreadsheet",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "connections",
+      "url": "https://www.quadratichq.com/connections",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "python",
+      "url": "https://www.quadratichq.com/python",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "self-host",
+      "url": "https://docs.quadratichq.com/self-hosting/getting-started",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.quadratichq.com/connect-via-mcp",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Personal plan"
+    },
+    "startingPrice": {
+      "amount": 18,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "annual",
+      "note": "Pro"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "enterpriseOnly": false,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "hipaa"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "hipaa"
+    },
+    "data-connectors": {
+      "v": [
+        "bigquery",
+        "clickhouse",
+        "databricks",
+        "sql-server",
+        "mysql",
+        "postgres",
+        "redshift",
+        "snowflake",
+        "csv-excel",
+        "google-sheets"
+      ],
+      "src": "connections"
+    },
+    "code-languages": {
+      "v": ["python", "sql", "javascript"],
+      "src": "python"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "local"],
+      "src": "self-host"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

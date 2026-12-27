@@ -63,5 +63,122 @@
   ],
   "featured": false,
   "featuredAt": "2026-08-21",
-  "accentColor": "#7C3AED"
+  "accentColor": "#7C3AED",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://hex.tech/pricing/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://learn.hex.tech/docs/api-integrations/api/overview",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sso-docs",
+      "url": "https://learn.hex.tech/docs/administration/sso",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "trust",
+      "url": "https://trust.hex.tech/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "security",
+      "url": "https://hex.tech/security/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "connections",
+      "url": "https://learn.hex.tech/docs/connect-to-data/data-connections/introduction",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "semantic",
+      "url": "https://learn.hex.tech/docs/connect-to-data/semantic-models/intro-to-semantic-models",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "python-cells",
+      "url": "https://learn.hex.tech/docs/explore-data/cells/python-cells",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://learn.hex.tech/docs/api-integrations/mcp-server",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Community plan"
+    },
+    "startingPrice": {
+      "amount": 36,
+      "currency": "USD",
+      "per": "user-month",
+      "note": "Professional (per Editor)"
+    },
+    "models": ["seat", "usage", "credits", "enterprise-quote"],
+    "trialDays": 14,
+    "enterpriseOnly": false,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "sso-docs",
+      "note": "OIDC only; SAML not supported"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "HIPAA add-on on Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "trust"
+    },
+    "data-connectors": {
+      "v": [
+        "snowflake",
+        "bigquery",
+        "databricks",
+        "redshift",
+        "postgres",
+        "mysql",
+        "sql-server",
+        "clickhouse",
+        "csv-excel"
+      ],
+      "src": "connections"
+    },
+    "semantic-layer": {
+      "v": true,
+      "src": "semantic"
+    },
+    "code-languages": {
+      "v": ["sql", "python"],
+      "src": "python-cells"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant"],
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

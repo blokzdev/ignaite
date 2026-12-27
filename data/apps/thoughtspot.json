@@ -51,5 +51,105 @@
       "id": "text-to-sql",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.thoughtspot.com/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "security-portal",
+      "url": "https://security.thoughtspot.com/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.thoughtspot.com/trust/privacy",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://developers.thoughtspot.com/docs/rest-apiv2-reference",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "connections",
+      "url": "https://docs.thoughtspot.com/cloud/26.12.0.cl/connections",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "deployment",
+      "url": "https://docs.thoughtspot.com/cloud/26.12.0.cl/deployment-options",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 25,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "annual",
+      "note": "Essentials (starting as low as; 10-50 users)"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "Pro and Enterprise; not on Essentials"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security-portal"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "privacy"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy"
+    },
+    "data-connectors": {
+      "v": [
+        "redshift",
+        "clickhouse",
+        "databricks",
+        "bigquery",
+        "mysql",
+        "postgres",
+        "snowflake",
+        "sql-server",
+        "csv-excel"
+      ],
+      "src": "connections"
+    },
+    "semantic-layer": {
+      "v": true,
+      "src": "pricing"
+    },
+    "code-languages": {
+      "v": ["sql", "r", "python"],
+      "src": "pricing",
+      "note": "Analyst Studio add-on"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc", "self-host"],
+      "src": "deployment",
+      "note": "VPT = single-tenant; customer-hosted = byoc (limited); Software = on-prem"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "pricing",
+      "note": "Add-on on Pro and Enterprise"
+    }
+  }
 }

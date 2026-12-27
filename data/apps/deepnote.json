@@ -77,5 +77,104 @@
       "id": "etl-pipeline",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://deepnote.com/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "security",
+      "url": "https://deepnote.com/security",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://deepnote.com/enterprise",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api",
+      "url": "https://deepnote.com/docs/deepnote-api",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://deepnote.com/docs/deepnote-mcp",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "notebooks",
+      "url": "https://deepnote.com/docs/notebooks",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "ai-answers",
+      "url": "https://deepnote.com/docs/playbook-trustworthy-ai-answers",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free — up to 3 editors, 5 projects, limited AI"
+    },
+    "startingPrice": {
+      "amount": 49,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Team — per editor"
+    },
+    "models": ["seat", "usage", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "public REST API on Team and Enterprise plans"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "data-connectors": {
+      "v": [
+        "postgres",
+        "mysql",
+        "clickhouse",
+        "bigquery",
+        "snowflake",
+        "redshift",
+        "sql-server",
+        "databricks",
+        "csv-excel"
+      ],
+      "src": "pricing"
+    },
+    "semantic-layer": {
+      "v": true,
+      "src": "ai-answers",
+      "note": "published metric-definition modules + dbt metadata as AI context"
+    },
+    "code-languages": {
+      "v": ["sql", "python", "r"],
+      "src": "notebooks"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "self-host", "local"],
+      "src": "enterprise"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

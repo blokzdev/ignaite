@@ -53,5 +53,109 @@
       "id": "text-to-sql",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.holistics.io/pricing/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.holistics.io/api",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "security",
+      "url": "https://docs.holistics.io/docs/security-compliance/intro",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "dpa",
+      "url": "https://docs.holistics.io/legal/dpa",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "databases",
+      "url": "https://docs.holistics.io/docs/connect/databases-supported",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "semantic",
+      "url": "https://docs.holistics.io/docs/ai/context/semantic-and-reporting-layers",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sql-editor",
+      "url": "https://docs.holistics.io/docs/query-editor",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "data-centers",
+      "url": "https://docs.holistics.io/docs/security-compliance/data-centers",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.holistics.io/docs/ai/mcp-server",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 960,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Entry (first 10 users; $800/mo billed yearly)"
+    },
+    "models": ["flat", "seat", "enterprise-quote"],
+    "trialDays": 14,
+    "enterpriseOnly": false,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "data-connectors": {
+      "v": [
+        "postgres",
+        "bigquery",
+        "snowflake",
+        "databricks",
+        "redshift",
+        "sql-server",
+        "mysql",
+        "clickhouse",
+        "csv-excel"
+      ],
+      "src": "databases"
+    },
+    "semantic-layer": {
+      "v": true,
+      "src": "semantic"
+    },
+    "code-languages": {
+      "v": ["sql"],
+      "src": "sql-editor"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "data-centers"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }
