@@ -47,5 +47,39 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "api",
+      "url": "https://www.pulsemcp.com/api",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://www.pulsemcp.com/api/docs",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free catalog, REST API and MCP server; no account or key"
+    },
+    "src": "api"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "mcp-role": {
+      "v": ["registry", "server"],
+      "src": "api-docs"
+    },
+    "mcp-transports": {
+      "v": ["streamable-http"],
+      "src": "api-docs",
+      "note": "Official PulseMCP MCP server"
+    }
+  }
 }

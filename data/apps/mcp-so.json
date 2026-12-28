@@ -48,5 +48,18 @@
       "id": "mcp-gateway",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://mcp.so/",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "specs": {
+    "mcp-role": {
+      "v": ["registry"],
+      "src": "home"
+    }
+  }
 }

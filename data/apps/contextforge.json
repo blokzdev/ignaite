@@ -65,5 +65,61 @@
       "id": "prompt-management",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://ibm.github.io/mcp-context-forge/latest/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api",
+      "url": "https://ibm.github.io/mcp-context-forge/latest/manage/api-usage/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sso",
+      "url": "https://ibm.github.io/mcp-context-forge/latest/manage/sso/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "oauth",
+      "url": "https://ibm.github.io/mcp-context-forge/latest/manage/oauth/",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "all-plans",
+      "src": "sso",
+      "note": "Free open source; OAuth2/OIDC SSO built in"
+    },
+    "mcp-role": {
+      "v": ["gateway", "registry", "server", "client"],
+      "src": "docs",
+      "note": "Federating proxy + server catalog; virtual MCP servers; integrated LLM Chat M…"
+    },
+    "mcp-transports": {
+      "v": ["stdio", "streamable-http", "sse"],
+      "src": "docs"
+    },
+    "mcp-oauth": {
+      "v": true,
+      "src": "oauth",
+      "note": "Gateway acts as OAuth client toward upstream MCP servers per the MCP authoriz…"
+    },
+    "deployment-options": {
+      "v": ["self-host", "local"],
+      "src": "docs"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "docs",
+      "note": "Apache-2.0"
+    }
+  }
 }

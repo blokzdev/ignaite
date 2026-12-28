@@ -45,5 +45,53 @@
       "id": "mcp-gateway",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://docs.metamcp.com/en",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "servers-docs",
+      "url": "https://docs.metamcp.com/en/concepts/mcp-servers",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "oauth-docs",
+      "url": "https://docs.metamcp.com/en/integrations/general-stdio-with-oauth",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "API reference + OpenAPI endpoints per namespace"
+    },
+    "sso": {
+      "v": "all-plans",
+      "src": "docs",
+      "note": "OIDC SSO in the free open-source self-hosted app"
+    },
+    "mcp-role": {
+      "v": ["server", "gateway", "hosting", "client"],
+      "src": "docs",
+      "note": "client = built-in MCP inspector"
+    },
+    "mcp-transports": {
+      "v": ["stdio", "sse", "streamable-http"],
+      "src": "servers-docs",
+      "note": "Upstream STDIO/SSE/HTTP servers; endpoints served over SSE + Streamable HTTP"
+    },
+    "mcp-oauth": {
+      "v": true,
+      "src": "oauth-docs"
+    },
+    "deployment-options": {
+      "v": ["self-host"],
+      "src": "docs",
+      "note": "Docker Compose; legacy cloud version marked outdated"
+    }
+  }
 }

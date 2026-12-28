@@ -59,5 +59,60 @@
       "id": "mcp-gateway",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.docker.com/pricing/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "gateway",
+      "url": "https://docs.docker.com/ai/mcp-catalog-and-toolkit/mcp-gateway/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "catalog",
+      "url": "https://docs.docker.com/ai/mcp-catalog-and-toolkit/catalog/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "gateway-run",
+      "url": "https://docs.docker.com/reference/cli/docker/mcp/gateway/run/",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "MCP Toolkit ships in Docker Desktop (Individual: Free)"
+    },
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Docker account SSO on the Custom (large organizations) plan"
+    },
+    "mcp-role": {
+      "v": ["gateway", "registry", "hosting"],
+      "src": "gateway",
+      "note": "MCP Gateway; Docker MCP Catalog; runs servers as local containers"
+    },
+    "mcp-transports": {
+      "v": ["stdio", "sse", "streamable-http"],
+      "src": "gateway-run"
+    },
+    "mcp-oauth": {
+      "v": true,
+      "src": "catalog"
+    },
+    "deployment-options": {
+      "v": ["local"],
+      "src": "catalog"
+    }
+  }
 }

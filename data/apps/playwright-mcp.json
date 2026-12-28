@@ -58,5 +58,41 @@
       "id": "web-scraping",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://playwright.dev/docs/getting-started-mcp",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "options",
+      "url": "https://playwright.dev/mcp/configuration/options",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "specs": {
+    "mcp-role": {
+      "v": ["server"],
+      "src": "docs"
+    },
+    "mcp-transports": {
+      "v": ["stdio", "streamable-http"],
+      "src": "options",
+      "note": "stdio via npx; standalone HTTP server at /mcp with --port"
+    },
+    "deployment-options": {
+      "v": ["local"],
+      "src": "docs",
+      "note": "Runs via npx on the user's machine (Docker image also available)"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "docs"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "docs"
+    }
+  }
 }

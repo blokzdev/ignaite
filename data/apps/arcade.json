@@ -59,5 +59,69 @@
   ],
   "accentColor": "#F97316",
   "featured": false,
-  "featuredAt": "2026-08-07"
+  "featuredAt": "2026-08-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.arcade.dev/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "refs",
+      "url": "https://docs.arcade.dev/en/references",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "deploy",
+      "url": "https://docs.arcade.dev/en/operate/deploy",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "gateways",
+      "url": "https://docs.arcade.dev/en/operate/governance/mcp-gateways",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 2,000 tool calls / month"
+    },
+    "startingPrice": {
+      "amount": 25,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Team ($25/month platform fee + $0.01 per tool call)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "refs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "mcp-role": {
+      "v": ["server", "gateway", "hosting", "framework", "registry"],
+      "src": "deploy",
+      "note": "Pre-built MCP servers, MCP Gateways, Arcade Deploy, Arcade MCP framework, reg…"
+    },
+    "mcp-transports": {
+      "v": ["stdio", "streamable-http"],
+      "src": "gateways"
+    },
+    "mcp-oauth": {
+      "v": true,
+      "src": "gateways"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host", "air-gapped"],
+      "src": "deploy"
+    }
+  }
 }

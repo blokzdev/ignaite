@@ -15,10 +15,22 @@
     "kind": "model-agnostic"
   },
   "capabilities": [
-    { "id": "mcp-gateway", "level": "primary" },
-    { "id": "mcp-server", "level": "primary" },
-    { "id": "tool-calling", "level": "primary" },
-    { "id": "app-deployment", "level": "secondary" }
+    {
+      "id": "mcp-gateway",
+      "level": "primary"
+    },
+    {
+      "id": "mcp-server",
+      "level": "primary"
+    },
+    {
+      "id": "tool-calling",
+      "level": "primary"
+    },
+    {
+      "id": "app-deployment",
+      "level": "secondary"
+    }
   ],
   "tags": ["mcp", "integrations", "open-source", "agents", "tool-calling"],
   "links": [
@@ -44,5 +56,86 @@
   ],
   "cons": ["Very new (founded 2025)", "Small community", "MCP-centric workflow"],
   "bestFor": ["Agent developers", "AI platform teams"],
-  "alternatives": ["composio", "nango", "smithery", "klavis-ai"]
+  "alternatives": ["composio", "nango", "smithery", "klavis-ai"],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://metorial.com/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "security",
+      "url": "https://metorial.com/security",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "dpa",
+      "url": "https://metorial.com/legal/data-processing-agreement",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://metorial.com/docs/build/api",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "gateway",
+      "url": "https://metorial.com/mcp-gateway",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "clients-docs",
+      "url": "https://metorial.com/docs/platform/clients/headless-and-ci",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Metorial Dev: 500K tool calls/mo, 2 team members, 10 integrations"
+    },
+    "models": ["flat", "seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML SSO on Metorial for Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "BAAs via sales"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "mcp-role": {
+      "v": ["gateway", "hosting"],
+      "src": "gateway"
+    },
+    "mcp-transports": {
+      "v": ["streamable-http"],
+      "src": "clients-docs"
+    },
+    "mcp-oauth": {
+      "v": true,
+      "src": "clients-docs"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "pricing",
+      "note": "Metorial Cloud (EU/US), self-host via Docker Compose, on-prem for Enterprise"
+    }
+  }
 }
