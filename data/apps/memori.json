@@ -61,5 +61,73 @@
       "id": "vector-search",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://memorilabs.ai/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "faq",
+      "url": "https://memorilabs.ai/docs/memori-cloud/support/faq/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "trust",
+      "url": "https://memori-labs.trust.site/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://memorilabs.ai/docs/memori-cloud/mcp/overview/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "arch",
+      "url": "https://memorilabs.ai/docs/memori-byodb/concepts/architecture/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free API key: 5,000 memories created + 15,000 recalled/month; open-source BYODB"
+    },
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "faq",
+      "note": "official Python/TypeScript SDKs"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SSO / SCIM in every production plan (all contact-sales)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "storage-model": {
+      "v": ["relational", "knowledge-graph", "vector"],
+      "src": "arch"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "self-host", "library"],
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "faq"
+    }
+  }
 }

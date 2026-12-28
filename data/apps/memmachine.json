@@ -60,5 +60,51 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://memmachine.ai/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.memmachine.ai/api_reference/intro",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "config",
+      "url": "https://docs.memmachine.ai/open_source/configuration",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "REST API + Python/TypeScript SDKs"
+    },
+    "storage-model": {
+      "v": ["knowledge-graph", "relational", "vector", "profile"],
+      "src": "home",
+      "note": "episodic memory in graph DB; profile memory in SQL; vector store for long-term"
+    },
+    "deployment-options": {
+      "v": ["self-host", "local"],
+      "src": "home"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "home"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "api"
+    },
+    "local-models": {
+      "v": true,
+      "src": "config",
+      "note": "Ollama language model + embedder config"
+    }
+  }
 }

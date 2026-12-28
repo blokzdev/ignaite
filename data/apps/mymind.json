@@ -66,5 +66,30 @@
       "id": "summarization",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://mymind.com/pricing",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 4.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "The Bookmarker (basic plan, no AI features)"
+    },
+    "models": ["flat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "deployment-options": {
+      "v": ["cloud", "local"],
+      "src": "pricing",
+      "note": "Hosted web app + macOS app/browser extension, synced"
+    }
+  }
 }

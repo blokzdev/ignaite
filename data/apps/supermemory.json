@@ -68,5 +68,97 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://supermemory.ai/pricing/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "security",
+      "url": "https://supermemory.ai/security/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "graph",
+      "url": "https://supermemory.ai/docs/concepts/graph-memory",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "local",
+      "url": "https://supermemory.ai/docs/self-hosting/overview",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "sdk",
+      "url": "https://supermemory.ai/docs/integrations/supermemory-sdk",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://supermemory.ai/docs/supermemory-mcp/mcp",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: $5 of credits every month"
+    },
+    "startingPrice": {
+      "amount": 19,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro ($20 of credits included monthly)"
+    },
+    "models": ["flat", "credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "BAA on Scale and Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "storage-model": {
+      "v": ["knowledge-graph", "vector", "profile"],
+      "src": "graph"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "self-host", "air-gapped", "local"],
+      "src": "pricing",
+      "note": "Own-cloud/dedicated on Scale+; air-gapped on Enterprise; free local binary"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "sdk-languages": {
+      "v": ["typescript", "python"],
+      "src": "sdk"
+    },
+    "local-models": {
+      "v": true,
+      "src": "local",
+      "note": "Self-hosted binary with Ollama/LM Studio/vLLM"
+    }
+  }
 }

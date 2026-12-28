@@ -68,5 +68,110 @@
       "id": "unified-search",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://screenpipe.com/onboarding",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "home",
+      "url": "https://screenpipe.com",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "security",
+      "url": "https://screenpipe.com/security",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "dpa",
+      "url": "https://screenpipe.com/dpa",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "arch",
+      "url": "https://screenpipe.com/security/architecture",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "license",
+      "url": "https://screenpipe.com/commercial-license",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "ollama",
+      "url": "https://docs.screenpipe.com/ollama",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.screenpipe.com/mcp-server",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: one device, recent activity"
+    },
+    "startingPrice": {
+      "amount": 250,
+      "currency": "USD",
+      "per": "year",
+      "billing": "annual",
+      "note": "Personal ($21/mo shown, billed annually)"
+    },
+    "models": ["flat", "seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "home",
+      "note": "Local REST API"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO (custom setup) on Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA available on request (Enterprise)"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "storage-model": {
+      "v": ["relational", "files"],
+      "src": "arch",
+      "note": "Local SQLite (FTS5) + media files"
+    },
+    "deployment-options": {
+      "v": ["local", "cloud"],
+      "src": "pricing",
+      "note": "Desktop app; hosted sync/team API on Business+"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "license": {
+      "v": "source-available",
+      "src": "license",
+      "note": "Commercial use of source builds needs Enterprise license"
+    },
+    "local-models": {
+      "v": true,
+      "src": "ollama"
+    }
+  }
 }

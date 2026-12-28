@@ -79,5 +79,75 @@
       "id": "email-assistant",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://twinmind.com/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "home",
+      "url": "https://twinmind.com",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "privacy",
+      "url": "https://twinmind.com/legal/privacy-policy",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan, no card, doesn't expire"
+    },
+    "startingPrice": {
+      "amount": 11.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Pro (billed annually)"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy",
+      "note": "DPA for enterprise customers"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local"],
+      "src": "pricing",
+      "note": "Desktop/phone apps + Chrome extension; cloud storage, on-device mode optional"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "pricing"
+    },
+    "capture-method": {
+      "v": "bot-free",
+      "src": "pricing"
+    },
+    "languages": {
+      "v": 140,
+      "src": "pricing",
+      "note": "140+ transcription languages"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "pricing"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet", "teams"],
+      "src": "pricing"
+    }
+  }
 }
