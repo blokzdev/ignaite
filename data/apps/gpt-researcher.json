@@ -71,5 +71,63 @@
       "id": "agent-orchestration",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://gptr.dev/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Apache-2.0 open source; you pay your own LLM and search providers"
+    },
+    "src": "home"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "home",
+      "note": "Python package + FastAPI server (OpenAPI spec)"
+    },
+    "searches-over": {
+      "v": ["web", "academic", "files"],
+      "src": "home",
+      "note": "web + scholarly retrievers (arXiv, PubMed); your own documents"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "home"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini", "Mistral", "DeepSeek"],
+      "src": "home",
+      "note": "any provider; vendor names OpenAI, Anthropic, Google, Mistral, DeepSeek"
+    },
+    "deployment-options": {
+      "v": ["library", "self-host", "local"],
+      "src": "home"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "home",
+      "note": "MCP servers usable as a retriever (RETRIEVER=mcp)"
+    },
+    "byok": {
+      "v": true,
+      "src": "home"
+    },
+    "own-index": {
+      "v": false,
+      "src": "home",
+      "note": "third-party retrievers (Tavily, Bing, Google, DuckDuckGo, SearXNG)"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "home",
+      "note": "official gptr-mcp server"
+    }
+  }
 }

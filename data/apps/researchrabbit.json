@@ -68,5 +68,41 @@
       "id": "recommendation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.researchrabbit.ai/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "ai",
+      "url": "https://learn.researchrabbit.ai/en/articles/13545485-how-researchrabbit-uses-ai-and-where-we-don-t",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "export",
+      "url": "https://learn.researchrabbit.ai/en/articles/18438313-how-to-export-your-papers-bibtex-ris-csv",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free Forever"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "searches-over": {
+      "v": ["academic"],
+      "src": "ai"
+    },
+    "reference-export": {
+      "v": ["zotero", "bibtex", "ris"],
+      "src": "export",
+      "note": "Zotero import free; two-way Zotero sync on RR+"
+    }
+  }
 }

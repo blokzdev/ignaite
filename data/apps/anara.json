@@ -75,5 +75,54 @@
       "id": "document-parsing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://anara.com/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "home",
+      "url": "https://anara.com/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.anara.com/api",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan, limited daily AI usage"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "paper-corpus": {
+      "v": 300000000,
+      "src": "pricing",
+      "note": "over 300 million academic papers"
+    },
+    "searches-over": {
+      "v": ["web", "academic", "files", "apps"],
+      "src": "pricing"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "pricing",
+      "note": "Deep Search on Max plans"
+    },
+    "reference-export": {
+      "v": ["zotero", "mendeley", "bibtex", "ris"],
+      "src": "home"
+    }
+  }
 }

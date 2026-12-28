@@ -60,5 +60,41 @@
       "id": "schema-extraction",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.undermind.ai/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free — for exploratory research"
+    },
+    "models": ["flat", "seat", "enterprise-quote"],
+    "src": "home"
+  },
+  "specs": {
+    "searches-over": {
+      "v": ["academic", "files"],
+      "src": "home",
+      "note": "scientific literature + uploaded PDFs in paper library"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "home",
+      "note": "Deep literature search → written report"
+    },
+    "availability": {
+      "v": "self-serve",
+      "src": "home"
+    },
+    "tech-paper": {
+      "v": true,
+      "src": "home",
+      "note": "whitepaper.pdf 'Benchmarking the Undermind Search Assistant' (2024)"
+    }
+  }
 }

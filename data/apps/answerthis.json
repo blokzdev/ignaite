@@ -62,5 +62,58 @@
       "id": "long-form-writing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://answerthis.io/our-pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "home",
+      "url": "https://answerthis.io/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "guide-lit-review",
+      "url": "https://answerthis.io/guide/steps-to-generate-a-literature-review-using-answerthis",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "guide-find-papers",
+      "url": "https://answerthis.io/guide/steps-to-find-papers-using-answerthis",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 35,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (Academia plans)"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "paper-corpus": {
+      "v": 300000000,
+      "src": "home",
+      "note": "over 300 million research papers"
+    },
+    "searches-over": {
+      "v": ["academic", "web", "files"],
+      "src": "guide-lit-review"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "guide-lit-review",
+      "note": "Literature review agent runs many searches, writes cited review"
+    },
+    "reference-export": {
+      "v": ["zotero", "mendeley", "endnote", "bibtex"],
+      "src": "guide-find-papers"
+    }
+  }
 }

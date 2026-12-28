@@ -70,5 +70,76 @@
       "id": "schema-extraction",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "plans",
+      "url": "https://help.consensus.app/en/articles/10087865-subscription-plans",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api",
+      "url": "https://help.consensus.app/en/articles/16516328-the-consensus-api",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "database",
+      "url": "https://help.consensus.app/en/articles/10055108-consensus-research-database",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "upload",
+      "url": "https://help.consensus.app/en/articles/10911197-how-to-upload-and-chat-with-documents",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "max-effort",
+      "url": "https://help.consensus.app/en/articles/18949577-how-to-use-max-effort-in-consensus",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "export",
+      "url": "https://help.consensus.app/en/articles/9922811-how-to-export-consensus-results-to-reference-managers-endnote-zotero-paperpile",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free tier with limited usage"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "plans"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "paper-corpus": {
+      "v": 400000000,
+      "src": "database",
+      "note": "over 400 million peer-reviewed research papers"
+    },
+    "searches-over": {
+      "v": ["academic", "files"],
+      "src": "upload"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "max-effort",
+      "note": "High/Max effort multi-round research"
+    },
+    "reference-export": {
+      "v": ["zotero", "ris", "bibtex"],
+      "src": "export"
+    }
+  }
 }

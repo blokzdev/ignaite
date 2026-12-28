@@ -56,5 +56,43 @@
       "id": "document-qa",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.scholarcy.com/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "features",
+      "url": "https://www.scholarcy.com/scholarcy-features",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "export-refs",
+      "url": "https://www.scholarcy.com/help/can-scholarcy-export-the-references-from-my-flashcards",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free Article Summarizer (limited summaries)"
+    },
+    "models": ["flat"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "searches-over": {
+      "v": ["files"],
+      "src": "features",
+      "note": "Q&A/prompting over imported articles (Dig Deeper)"
+    },
+    "reference-export": {
+      "v": ["zotero", "bibtex", "ris"],
+      "src": "export-refs",
+      "note": "Zotero = library import; references export as .ris + .bib"
+    }
+  }
 }

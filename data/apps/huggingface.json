@@ -63,5 +63,101 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-07-07"
+  "featuredAt": "2026-07-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://huggingface.co/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "security",
+      "url": "https://huggingface.co/docs/hub/security",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api",
+      "url": "https://huggingface.co/docs/hub/api",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "spaces-gpus",
+      "url": "https://huggingface.co/docs/hub/spaces-gpus",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "endpoints-pricing",
+      "url": "https://huggingface.co/docs/inference-endpoints/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://huggingface.co/docs/hub/agents-mcp",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free account/org (Hub; CPU Basic Spaces free)"
+    },
+    "startingPrice": {
+      "amount": 9,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "PRO (personal account)"
+    },
+    "models": ["flat", "seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Hub API endpoints (OpenAPI spec)"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SAML & OIDC from the Team plan ($20/user/month); not on PRO"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "Business Associate Addendum via an Enterprise Plan"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security",
+      "note": "GDPR DPA via an Enterprise Plan"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "pricing"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "api",
+      "note": "huggingface_hub (Python), huggingface.js (JS/TS)"
+    },
+    "billing-increment": {
+      "v": "per-minute",
+      "src": "spaces-gpus",
+      "note": "Spaces and Inference Endpoints both bill by the minute"
+    },
+    "gpu-types": {
+      "v": ["h200", "h100", "a100", "l40s", "l4", "rtx-pro-6000", "tpu", "other"],
+      "src": "endpoints-pricing",
+      "note": "other = T4, A10G, AWS Inferentia2"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }
