@@ -65,5 +65,76 @@
       "id": "llm-observability",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://pydantic.dev/docs/ai/overview/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "install",
+      "url": "https://pydantic.dev/docs/ai/overview/install/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "models",
+      "url": "https://pydantic.dev/docs/ai/models/overview/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "openai",
+      "url": "https://pydantic.dev/docs/ai/models/openai/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "durable",
+      "url": "https://pydantic.dev/docs/ai/capabilities/durable_execution/overview/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://pydantic.dev/docs/ai/mcp/client/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "install"
+    },
+    "build-interface": {
+      "v": ["code", "declarative"],
+      "src": "docs",
+      "note": "Python API; YAML/JSON agent specs"
+    },
+    "deployment-options": {
+      "v": ["library"],
+      "src": "install"
+    },
+    "durable-execution": {
+      "v": true,
+      "src": "durable",
+      "note": "Via Temporal, DBOS, Prefect, Restate and other engines"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "docs",
+      "note": "Built-in Instrumentation emits OTel spans"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini", "Qwen", "DeepSeek", "Mistral", "Kimi"],
+      "src": "models",
+      "note": "any provider"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp"
+    },
+    "byok": {
+      "v": true,
+      "src": "openai",
+      "note": "Uses your own provider API keys"
+    }
+  }
 }

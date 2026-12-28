@@ -72,5 +72,51 @@
       "id": "embeddings",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://ai-sdk.dev/docs/introduction",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "nodejs",
+      "url": "https://ai-sdk.dev/docs/getting-started/nodejs",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "telemetry",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/telemetry",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "workflow-agent",
+      "url": "https://ai-sdk.dev/docs/agents/workflow-agent",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "sdk-languages": {
+      "v": ["typescript"],
+      "src": "docs"
+    },
+    "build-interface": {
+      "v": ["code"],
+      "src": "docs"
+    },
+    "deployment-options": {
+      "v": ["library"],
+      "src": "nodejs"
+    },
+    "durable-execution": {
+      "v": true,
+      "src": "workflow-agent",
+      "note": "Via official @ai-sdk/workflow WorkflowAgent"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "telemetry",
+      "note": "Official @ai-sdk/otel package"
+    }
+  }
 }

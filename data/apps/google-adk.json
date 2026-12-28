@@ -83,5 +83,90 @@
       "id": "voice-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://adk.dev/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api-server",
+      "url": "https://adk.dev/runtime/api-server/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "deploy",
+      "url": "https://adk.dev/deploy/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "resume",
+      "url": "https://adk.dev/runtime/resume/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "traces",
+      "url": "https://adk.dev/observability/traces/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://adk.dev/tools-custom/mcp-tools/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "models",
+      "url": "https://adk.dev/agents/models/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "models-claude",
+      "url": "https://adk.dev/agents/models/anthropic/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-server",
+      "note": "ADK API server exposes agents over REST"
+    },
+    "sdk-languages": {
+      "v": ["python", "go", "typescript", "java", "kotlin"],
+      "src": "home"
+    },
+    "build-interface": {
+      "v": ["code", "declarative"],
+      "src": "home",
+      "note": "SDKs + YAML Agent Config"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped", "library"],
+      "src": "deploy",
+      "note": "Agent Runtime/Cloud Run (Google Cloud), GKE or any container host incl. offline"
+    },
+    "durable-execution": {
+      "v": true,
+      "src": "resume",
+      "note": "Resumable workflows (ADK Python 1.16+)"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "traces"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp"
+    },
+    "byok": {
+      "v": true,
+      "src": "models-claude"
+    },
+    "models": {
+      "v": ["Gemini", "Claude", "GPT", "Gemma"],
+      "src": "models",
+      "note": "any provider (LiteLLM, Ollama, vLLM connectors)"
+    }
+  }
 }

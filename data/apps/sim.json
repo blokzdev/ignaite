@@ -79,5 +79,99 @@
       "id": "app-deployment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.sim.ai/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "home",
+      "url": "https://www.sim.ai/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.sim.ai/api-reference/getting-started",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "models",
+      "url": "https://docs.sim.ai/models",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.sim.ai/agents/mcp",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: $0, 1,000 one-time credits, models run on your own keys"
+    },
+    "startingPrice": {
+      "amount": 25,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "trialDays": 14,
+    "enterpriseOnly": false,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "v2 REST API (OpenAPI 3.1)"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "home",
+      "note": "Security criterion"
+    },
+    "build-interface": {
+      "v": ["visual", "code"],
+      "src": "home",
+      "note": "Visual workflow builder; workflows as TypeScript files"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "local"],
+      "src": "home",
+      "note": "Sim Cloud; Docker/Kubernetes self-host; Sim Desktop (macOS)"
+    },
+    "models": {
+      "v": [
+        "MiniMax",
+        "Qwen",
+        "GPT",
+        "Claude",
+        "Gemini",
+        "DeepSeek",
+        "Grok",
+        "Kimi",
+        "GLM",
+        "Mistral"
+      ],
+      "src": "models",
+      "note": "205 models across 32 providers"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp"
+    },
+    "byok": {
+      "v": true,
+      "src": "pricing"
+    }
+  }
 }

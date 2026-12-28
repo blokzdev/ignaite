@@ -74,5 +74,101 @@
       "id": "tool-calling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.copilotkit.ai/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "oss",
+      "url": "https://docs.copilotkit.ai/concepts/oss-vs-enterprise",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "runtime",
+      "url": "https://docs.copilotkit.ai/backend/copilot-runtime",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "memories",
+      "url": "https://docs.copilotkit.ai/intelligence/memories",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.copilotkit.ai/mcp-servers",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "models",
+      "url": "https://docs.copilotkit.ai/model-selection",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "otel",
+      "url": "https://docs.copilotkit.ai/intelligence/self-hosting-observability",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free hosted Intelligence: 1,000 interactions/month"
+    },
+    "startingPrice": {
+      "amount": 49,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pay as you go (10,000 interactions included, then graduated rates)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "memories",
+      "note": "Intelligence REST routes (e.g. memories); open-source SDKs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO comes with the Annual (custom-priced) plan"
+    },
+    "sdk-languages": {
+      "v": ["typescript", "python", "go", "ruby", "csharp"],
+      "src": "runtime",
+      "note": "TypeScript runtime + frontends; Python/Go/Ruby/.NET runtimes need Intelligence"
+    },
+    "build-interface": {
+      "v": ["code"],
+      "src": "oss"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped", "local", "library"],
+      "src": "pricing",
+      "note": "Offline deployment on Annual; Developer Edition runs locally via Docker"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp"
+    },
+    "byok": {
+      "v": true,
+      "src": "models"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini", "MiniMax"],
+      "src": "models",
+      "note": "any provider (any Vercel AI SDK model)"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otel",
+      "note": "Self-hosted Intelligence exports OTLP traces/metrics/logs"
+    }
+  }
 }

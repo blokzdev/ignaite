@@ -60,5 +60,81 @@
       "id": "llm-observability",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "overview",
+      "url": "https://learn.microsoft.com/en-us/agent-framework/overview/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "openai",
+      "url": "https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/model-providers/openai",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "declarative",
+      "url": "https://learn.microsoft.com/en-us/agent-framework/workflows/declarative",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "checkpoints",
+      "url": "https://learn.microsoft.com/en-us/agent-framework/workflows/checkpoints",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "observability",
+      "url": "https://learn.microsoft.com/en-us/agent-framework/agents/observability",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://learn.microsoft.com/en-us/agent-framework/agents/tools/local-mcp-tools",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "hosting",
+      "url": "https://learn.microsoft.com/en-us/agent-framework/hosting/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "sdk-languages": {
+      "v": ["csharp", "python", "go"],
+      "src": "openai",
+      "note": "Go in public preview"
+    },
+    "build-interface": {
+      "v": ["code", "declarative"],
+      "src": "declarative",
+      "note": "C#/Python/Go APIs plus YAML declarative workflows"
+    },
+    "deployment-options": {
+      "v": ["library", "cloud", "self-host"],
+      "src": "hosting",
+      "note": "Cloud = Microsoft Foundry Hosted Agents"
+    },
+    "durable-execution": {
+      "v": true,
+      "src": "checkpoints",
+      "note": "Workflow checkpoints with resume"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "observability"
+    },
+    "models": {
+      "v": ["Claude", "GPT"],
+      "src": "overview",
+      "note": "any provider (Foundry, Azure OpenAI, Ollama, and more)"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp"
+    },
+    "byok": {
+      "v": true,
+      "src": "openai"
+    }
+  }
 }

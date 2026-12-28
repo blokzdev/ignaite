@@ -62,5 +62,100 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-08-07"
+  "featuredAt": "2026-08-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://crewai.com/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.crewai.com/v1.15.56/en/api-reference/introduction",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "install",
+      "url": "https://docs.crewai.com/v1.15.56/en/installation",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "llms",
+      "url": "https://docs.crewai.com/v1.15.56/en/concepts/llms",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "checkpointing",
+      "url": "https://docs.crewai.com/v1.15.56/en/concepts/checkpointing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "otel",
+      "url": "https://docs-platform.crewai.com/platform/en/guides/capture_telemetry_logs",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.crewai.com/v1.15.56/en/mcp/overview",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Basic: 50 workflow executions/month"
+    },
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "CrewAI AMP REST API for deployed crews/flows"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO (MS Entra, Okta) on Enterprise only"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "install"
+    },
+    "build-interface": {
+      "v": ["code", "visual", "declarative"],
+      "src": "llms",
+      "note": "Python; Crew Studio visual editor; agents/tasks in YAML"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc", "self-host", "library"],
+      "src": "pricing",
+      "note": "CrewAI cloud, dedicated VPC (CrewAI or customer), on-prem K8s; OSS framework"
+    },
+    "durable-execution": {
+      "v": true,
+      "src": "checkpointing",
+      "note": "Checkpointing resumes crews/flows/agents after failure"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otel",
+      "note": "AMP exports OTel traces and logs to your collector"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini", "Llama", "Mistral", "Qwen", "DeepSeek"],
+      "src": "llms",
+      "note": "any provider (native SDKs + LiteLLM)"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp"
+    },
+    "byok": {
+      "v": true,
+      "src": "llms"
+    }
+  }
 }

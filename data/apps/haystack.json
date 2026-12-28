@@ -68,5 +68,91 @@
       "id": "vector-search",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://docs.haystack.deepset.ai/docs/intro",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "install",
+      "url": "https://docs.haystack.deepset.ai/docs/installation",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "deploy",
+      "url": "https://docs.haystack.deepset.ai/docs/deployment",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "breakpoints",
+      "url": "https://docs.haystack.deepset.ai/docs/pipeline-breakpoints",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "otel",
+      "url": "https://docs.haystack.deepset.ai/docs/tracing-opentelemetry",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.haystack.deepset.ai/docs/mcptoolset",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "generators",
+      "url": "https://docs.haystack.deepset.ai/docs/generators",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "secrets",
+      "url": "https://docs.haystack.deepset.ai/docs/secret-management",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "deploy",
+      "note": "Hayhooks serves pipelines as REST endpoints; Enterprise Platform REST API"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "install"
+    },
+    "build-interface": {
+      "v": ["code", "visual"],
+      "src": "docs",
+      "note": "Python pipelines; visual Pipeline Builder on Haystack Enterprise Platform"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "library"],
+      "src": "deploy",
+      "note": "Docker/Kubernetes self-host; managed Haystack Enterprise Platform"
+    },
+    "durable-execution": {
+      "v": true,
+      "src": "breakpoints",
+      "note": "Error-recovery snapshots of last valid state; resume from checkpoint"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otel",
+      "note": "Official opentelemetry integration package (not in core)"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp"
+    },
+    "byok": {
+      "v": true,
+      "src": "secrets"
+    },
+    "models": {
+      "v": ["Claude", "GPT", "Gemini", "Mistral"],
+      "src": "generators",
+      "note": "any provider (LiteLLM, OpenRouter, Ollama, vLLM, HF…)"
+    }
+  }
 }

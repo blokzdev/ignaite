@@ -66,5 +66,37 @@
       "id": "rag-pipeline",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://dspy.ai/current/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://dspy.ai/current/api/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "Python library API reference"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "home"
+    },
+    "build-interface": {
+      "v": ["code"],
+      "src": "home"
+    },
+    "deployment-options": {
+      "v": ["library"],
+      "src": "home",
+      "note": "pip-installed Python framework"
+    }
+  }
 }

@@ -69,5 +69,98 @@
       "id": "browser-automation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://trigger.dev/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "how",
+      "url": "https://trigger.dev/docs/how-it-works",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api",
+      "url": "https://trigger.dev/docs/management/overview",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://trigger.dev/docs/mcp-introduction",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "security",
+      "url": "https://trigger.dev/security",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: $0/month with $5/month usage credits"
+    },
+    "startingPrice": {
+      "amount": 10,
+      "currency": "USD",
+      "per": "month",
+      "note": "Hobby ($10/month credits included)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "enterpriseOnly": false,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Management API via @trigger.dev/sdk"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA as a $500/month add-on"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA applies automatically at sign-up"
+    },
+    "sdk-languages": {
+      "v": ["typescript"],
+      "src": "how"
+    },
+    "build-interface": {
+      "v": ["code"],
+      "src": "pricing"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "pricing"
+    },
+    "durable-execution": {
+      "v": true,
+      "src": "how",
+      "note": "Checkpoint-Resume System"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "how"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "CLI MCP server + remote MCP server"
+    }
+  }
 }
