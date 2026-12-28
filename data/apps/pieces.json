@@ -60,5 +60,62 @@
       "id": "ide-integration",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://pieces.app/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "home",
+      "url": "https://pieces.app",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "privacy",
+      "url": "https://pieces.app/legal/privacy",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 18.99,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro"
+    },
+    "models": ["seat"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "privacy",
+      "note": "SSO for Enterprise deployments"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "privacy"
+    },
+    "deployment-options": {
+      "v": ["local"],
+      "src": "home",
+      "note": "Desktop app; memories stored on-device"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "pricing"
+    },
+    "local-models": {
+      "v": true,
+      "src": "pricing"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy"
+    }
+  }
 }

@@ -71,5 +71,117 @@
       "id": "vector-search",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.cognee.ai/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "home",
+      "url": "https://www.cognee.ai",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.cognee.ai",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "trust",
+      "url": "https://www.cognee.ai/trust",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "arch",
+      "url": "https://docs.cognee.ai/core-concepts/architecture",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.cognee.ai/api-reference/introduction",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.cognee.ai/cognee-mcp/mcp-overview",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "llm",
+      "url": "https://docs.cognee.ai/setup-configuration/llm-providers",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "vec",
+      "url": "https://docs.cognee.ai/setup-configuration/vector-stores",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "pypi",
+      "url": "https://pypi.org/project/cognee/",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Open-source SDK free; Cloud Standard is $0/month + usage"
+    },
+    "startingPrice": {
+      "amount": 99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Premium (Standard is $0/month pay-as-you-go)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "Business ($499/mo) and Enterprise; not Standard/Premium"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "trust"
+    },
+    "storage-model": {
+      "v": ["knowledge-graph", "vector"],
+      "src": "arch"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host", "air-gapped", "local", "library"],
+      "src": "home"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "docs"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "pypi",
+      "note": "Apache-2.0 (PyPI license expression; vendor pages silent)"
+    },
+    "local-models": {
+      "v": true,
+      "src": "llm"
+    },
+    "index-types": {
+      "v": ["hnsw", "flat"],
+      "src": "vec",
+      "note": "pgvector HNSW; Turso exact cosine scan"
+    }
+  }
 }

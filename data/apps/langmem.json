@@ -60,5 +60,42 @@
       "id": "prompt-management",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://langchain-ai.github.io/langmem/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "concepts",
+      "url": "https://langchain-ai.github.io/langmem/concepts/conceptual_guide/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "reference",
+      "url": "https://langchain-ai.github.io/langmem/reference/",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "reference",
+      "note": "Python library API reference"
+    },
+    "storage-model": {
+      "v": ["vector", "profile"],
+      "src": "concepts",
+      "note": "LangGraph BaseStore semantic search; schema-bound profiles"
+    },
+    "deployment-options": {
+      "v": ["library"],
+      "src": "home"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "home"
+    }
+  }
 }

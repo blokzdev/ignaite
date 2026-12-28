@@ -47,5 +47,56 @@
       "id": "rag-pipeline",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "api",
+      "url": "https://docs.hyperspell.com/api-reference/introduction",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "gloss",
+      "url": "https://docs.hyperspell.com/resources/glossary",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "res",
+      "url": "https://docs.hyperspell.com/resources/data-residency",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.hyperspell.com/agents/mcp",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.hyperspell.com/dpa",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "storage-model": {
+      "v": ["knowledge-graph", "vector"],
+      "src": "gloss",
+      "note": "'Memory network' graph; embeddings stored per region"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "res",
+      "note": "US and EU regions"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

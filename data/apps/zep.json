@@ -65,5 +65,83 @@
       "id": "knowledge-graph",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.getzep.com/pricing/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "docs",
+      "url": "https://help.getzep.com/overview",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "sdks",
+      "url": "https://help.getzep.com/install-sdks",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://help.getzep.com/context-mcp-server",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 10,000 credits a month"
+    },
+    "startingPrice": {
+      "amount": 125,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Flex (50,000 credits/month included)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA with Enterprise plan"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing"
+    },
+    "storage-model": {
+      "v": ["knowledge-graph", "vector", "profile"],
+      "src": "docs",
+      "note": "Temporal context graph; hybrid semantic+BM25 search; user summary node"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc"],
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Context MCP Server"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "go"],
+      "src": "sdks"
+    }
+  }
 }

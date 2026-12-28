@@ -69,5 +69,76 @@
       "id": "note-taking",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://basicmemory.com/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "security",
+      "url": "https://basicmemory.com/security",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "tech",
+      "url": "https://docs.basicmemory.com/reference/technical-information",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "config",
+      "url": "https://docs.basicmemory.com/reference/configuration",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Open-source app, free on your own machine"
+    },
+    "startingPrice": {
+      "amount": 19,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Cloud (per workspace, 1,900 credits included)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "paid-plans",
+      "src": "security",
+      "note": "Paid add-on on the Business plan, not Cloud/Pro"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA as a paid add-on"
+    },
+    "storage-model": {
+      "v": ["files", "knowledge-graph", "vector"],
+      "src": "tech"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local", "self-host"],
+      "src": "security"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "tech"
+    },
+    "license": {
+      "v": "agpl",
+      "src": "tech"
+    },
+    "local-models": {
+      "v": true,
+      "src": "config",
+      "note": "Local embeddings (FastEmbed default; Ollama/LM Studio endpoints)"
+    }
+  }
 }
