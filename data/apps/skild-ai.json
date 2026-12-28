@@ -65,5 +65,29 @@
       "id": "autonomous-navigation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "blog",
+      "url": "https://www.skild.ai/blogs",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "zebra",
+      "url": "https://www.skild.ai/blogs/skild-zebra",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "robotics-offering": {
+      "v": ["foundation-model", "simulation"],
+      "src": "blog",
+      "note": "Skild Brain / S1 foundation model; Steel GPU physics solver for Newton"
+    },
+    "availability": {
+      "v": "sales",
+      "src": "zebra",
+      "note": "Contact/sign-up for deployments; S1 early access via sign-up"
+    }
+  }
 }

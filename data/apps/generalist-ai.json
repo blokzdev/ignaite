@@ -63,5 +63,29 @@
       "id": "dexterous-manipulation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://generalistai.com/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "waitlist",
+      "url": "https://generalistai.com/waitlist",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "robotics-offering": {
+      "v": ["foundation-model", "hardware"],
+      "src": "waitlist",
+      "note": "GEN-1.x embodied foundation models; also provides robots"
+    },
+    "availability": {
+      "v": "limited",
+      "src": "home",
+      "note": "GEN-1.6 via waitlist / Early Access Partners"
+    }
+  }
 }

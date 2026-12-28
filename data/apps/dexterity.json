@@ -75,5 +75,34 @@
       "id": "autonomous-navigation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "platform",
+      "url": "https://www.dexterity.ai/platform",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "home",
+      "url": "https://www.dexterity.ai",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "home"
+  },
+  "specs": {
+    "robotics-offering": {
+      "v": ["hardware", "foundation-model"],
+      "src": "platform",
+      "note": "Mech robot + Foresight world model / agent stack"
+    },
+    "availability": {
+      "v": "sales",
+      "src": "home",
+      "note": "Deployments via contact"
+    }
+  }
 }

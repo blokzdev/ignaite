@@ -69,5 +69,58 @@
       "id": "world-model",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "about",
+      "url": "https://www.unitree.com/about/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "go2",
+      "url": "https://www.unitree.com/go2/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "booking",
+      "url": "https://www.unitree.com/booking/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "h2d",
+      "url": "https://www.unitree.com/H2-D/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "b2ex",
+      "url": "https://www.unitree.com/B2-Ex/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "models": ["one-time"],
+    "src": "go2"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "h2d",
+      "note": "SDKs/APIs + secondary-development manuals"
+    },
+    "robotics-offering": {
+      "v": ["hardware", "foundation-model", "dev-framework"],
+      "src": "about",
+      "note": "Quadrupeds/humanoids/arms; UnifoLM models; open-sourced datasets"
+    },
+    "availability": {
+      "v": "self-serve",
+      "src": "booking",
+      "note": "Consumer 'Buy Now' online store; industry purchases via sales"
+    },
+    "payload-kg": {
+      "v": 40,
+      "src": "b2ex",
+      "note": "B2-Ex continuous walking payload (max payload 70 kg)"
+    }
+  }
 }
