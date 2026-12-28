@@ -74,5 +74,106 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://dify.ai/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://dify.ai/dify-enterprise",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.dify.ai/en/api-reference/guides/get-started",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "workflow-docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/build/workflow-chatflow",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "otel",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/monitor/integrations/integrate-opentelemetry",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "tools",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/workspace/tools",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "model-providers",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/workspace/model-providers",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "privacy",
+      "url": "https://dify.ai/legal/privacy-policy",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Sandbox: 500 app runs/month, 5 apps"
+    },
+    "startingPrice": {
+      "amount": 590,
+      "currency": "USD",
+      "per": "year",
+      "billing": "annual",
+      "note": "Professional (per workspace; monthly price not shown in page text)"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing",
+      "note": "Type I on Professional; Type I + II reports on Team"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing"
+    },
+    "build-interface": {
+      "v": ["visual"],
+      "src": "workflow-docs"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped"],
+      "src": "enterprise",
+      "note": "Dify Cloud; Community/Enterprise self-host (Docker, Helm); air-gapped Enterprise"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otel"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "tools"
+    },
+    "byok": {
+      "v": true,
+      "src": "model-providers"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy"
+    }
+  }
 }

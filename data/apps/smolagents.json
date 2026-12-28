@@ -65,5 +65,56 @@
       "id": "browser-automation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://huggingface.co/docs/smolagents/index",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "tour",
+      "url": "https://huggingface.co/docs/smolagents/guided_tour",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "tools",
+      "url": "https://huggingface.co/docs/smolagents/tutorials/tools",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Apache 2.0 open-source library"
+    },
+    "src": "docs"
+  },
+  "specs": {
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "docs"
+    },
+    "build-interface": {
+      "v": ["code"],
+      "src": "docs"
+    },
+    "deployment-options": {
+      "v": ["library"],
+      "src": "docs"
+    },
+    "models": {
+      "v": ["Qwen", "Llama", "Claude", "GPT"],
+      "src": "tour",
+      "note": "any provider / any HF model"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "tools"
+    },
+    "byok": {
+      "v": true,
+      "src": "tour"
+    }
+  }
 }

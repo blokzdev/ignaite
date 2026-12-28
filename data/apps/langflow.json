@@ -81,5 +81,71 @@
       "id": "tool-calling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://docs.langflow.org/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "install",
+      "url": "https://docs.langflow.org/get-started-installation",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp-client",
+      "url": "https://docs.langflow.org/mcp-client",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "models",
+      "url": "https://docs.langflow.org/components-models",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "otel",
+      "url": "https://docs.langflow.org/observability-opentelemetry",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Open-source (MIT) Langflow, self-hosted or Desktop"
+    },
+    "src": "docs"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "docs",
+      "note": "Python-based framework; official TypeScript client @datastax/langflow-client"
+    },
+    "build-interface": {
+      "v": ["visual"],
+      "src": "docs"
+    },
+    "deployment-options": {
+      "v": ["self-host", "local"],
+      "src": "install",
+      "note": "Desktop app, Docker, Kubernetes"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otel"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp-client"
+    },
+    "byok": {
+      "v": true,
+      "src": "models"
+    }
+  }
 }

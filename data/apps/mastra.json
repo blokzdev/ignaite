@@ -78,5 +78,93 @@
       "id": "llm-observability",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://mastra.ai/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "dpa",
+      "url": "https://mastra.ai/legal/dpa",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "docs",
+      "url": "https://mastra.ai/docs",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "client-sdk",
+      "url": "https://mastra.ai/reference/client-js/mastra-client",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "deploy",
+      "url": "https://mastra.ai/docs/deployment/overview",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "snapshots",
+      "url": "https://mastra.ai/docs/workflows/snapshots",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "otel",
+      "url": "https://mastra.ai/integrations/observability/opentelemetry",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free ($0/month; unlimited agents, 100K observability events)"
+    },
+    "startingPrice": {
+      "amount": 25,
+      "currency": "USD",
+      "per": "month",
+      "note": "Starter (per workspace; usage billed beyond allowances)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "enterpriseOnly": false,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "client-sdk",
+      "note": "Mastra Server HTTP API + @mastra/client-js"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "sdk-languages": {
+      "v": ["typescript"],
+      "src": "docs"
+    },
+    "build-interface": {
+      "v": ["code"],
+      "src": "docs"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "library"],
+      "src": "deploy"
+    },
+    "durable-execution": {
+      "v": true,
+      "src": "snapshots",
+      "note": "Persisted workflow snapshots; restart from last active step"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otel"
+    }
+  }
 }
