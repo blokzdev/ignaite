@@ -64,5 +64,28 @@
       "id": "eval-suite",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.capitol.ai/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "features",
+      "url": "https://www.capitol.ai/features",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "home"
+  },
+  "specs": {
+    "searches-over": {
+      "v": ["web", "files"],
+      "src": "features"
+    }
+  }
 }

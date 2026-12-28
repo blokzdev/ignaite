@@ -70,5 +70,44 @@
       "id": "recommendation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.litmaps.com/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "features",
+      "url": "https://www.litmaps.com/features",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "export",
+      "url": "https://docs.litmaps.com/en/articles/9092828-export-articles-from-litmaps",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free (basic search, up to 20 inputs, 2 Litmaps)"
+    },
+    "src": "pricing"
+  },
+  "specs": {
+    "paper-corpus": {
+      "v": 270000000,
+      "src": "features"
+    },
+    "searches-over": {
+      "v": ["academic"],
+      "src": "features"
+    },
+    "reference-export": {
+      "v": ["zotero", "bibtex", "ris"],
+      "src": "export",
+      "note": "BibTeX/RIS/CSV export; Zotero Sync is a Pro feature"
+    }
+  }
 }

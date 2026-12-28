@@ -49,5 +49,43 @@
       "id": "report-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.cypris.ai/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "corporate-rd",
+      "url": "https://www.cypris.ai/solutions/corporate-r-d",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "home"
+  },
+  "specs": {
+    "paper-corpus": {
+      "v": 341000000,
+      "src": "home",
+      "note": "341M+ searchable papers"
+    },
+    "searches-over": {
+      "v": ["academic", "web", "files"],
+      "src": "home"
+    },
+    "science-domain": {
+      "v": ["materials", "general"],
+      "src": "corporate-rd",
+      "note": "Cross-industry R&D: materials & chemicals, industrial, life sciences"
+    },
+    "availability": {
+      "v": "sales",
+      "src": "home",
+      "note": "Demo-led; no self-serve signup or pricing"
+    }
+  }
 }
