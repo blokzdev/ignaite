@@ -59,5 +59,44 @@
       "id": "autonomous-navigation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "spot",
+      "url": "https://bostondynamics.com/products/spot/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "faq",
+      "url": "https://bostondynamics.com/faq/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "faq"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "spot",
+      "note": "Spot SDK + API for apps and payloads"
+    },
+    "robotics-offering": {
+      "v": ["hardware"],
+      "src": "faq",
+      "note": "Spot, Stretch, Atlas robots"
+    },
+    "availability": {
+      "v": "sales",
+      "src": "faq",
+      "note": "Spot/Stretch via sales; Atlas early commercial"
+    },
+    "payload-kg": {
+      "v": 20.4,
+      "src": "spot",
+      "note": "Spot payload mounting max 20.43 kg (45 lbs)"
+    }
+  }
 }

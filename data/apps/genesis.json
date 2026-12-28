@@ -70,5 +70,41 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-07-07"
+  "featuredAt": "2026-07-07",
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://genesis-world.readthedocs.io/en/latest/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "intro",
+      "url": "https://genesis-world.readthedocs.io/en/latest/user_guide/overview/what_is_genesis.html",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Open-source engine; pip install genesis-world"
+    },
+    "src": "intro"
+  },
+  "specs": {
+    "robotics-offering": {
+      "v": ["simulation"],
+      "src": "intro",
+      "note": "Multi-physics simulation platform for physical AI"
+    },
+    "availability": {
+      "v": "self-serve",
+      "src": "docs",
+      "note": "Open source, installable from PyPI"
+    },
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Pythonic API with published API reference"
+    }
+  }
 }

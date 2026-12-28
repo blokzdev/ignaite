@@ -82,5 +82,56 @@
       "id": "sim-to-real",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "hub",
+      "url": "https://huggingface.co/lerobot",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api-ref",
+      "url": "https://huggingface.co/docs/lerobot/api/robots",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "install",
+      "url": "https://huggingface.co/docs/lerobot/installation",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "smolvla-card",
+      "url": "https://huggingface.co/lerobot/smolvla_base",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Open-source library (pip install lerobot); free notebooks"
+    },
+    "src": "hub"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-ref",
+      "note": "Python SDK with generated API reference (Robot, Policy, Dataset...)"
+    },
+    "robotics-offering": {
+      "v": ["dev-framework", "foundation-model", "simulation"],
+      "src": "hub",
+      "note": "Library + datasets, SmolVLA VLA, Gymnasium sim envs/benchmarks"
+    },
+    "availability": {
+      "v": "self-serve",
+      "src": "install",
+      "note": "Open source, installable from PyPI"
+    },
+    "open-weights": {
+      "v": true,
+      "src": "smolvla-card",
+      "note": "smolvla_base (450M) on HF Hub, Apache-2.0"
+    }
+  }
 }

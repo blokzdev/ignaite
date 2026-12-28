@@ -64,5 +64,40 @@
       "id": "voice-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "order",
+      "url": "https://www.1x.tech/order",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 499,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "NEO Standard monthly subscription"
+    },
+    "models": ["flat", "one-time"],
+    "src": "order"
+  },
+  "specs": {
+    "robotics-offering": {
+      "v": ["hardware", "foundation-model"],
+      "src": "order",
+      "note": "NEO humanoid + Redwood AI VLA"
+    },
+    "availability": {
+      "v": "self-serve",
+      "src": "order",
+      "note": "Online pre-order, $200 refundable deposit"
+    },
+    "payload-kg": {
+      "v": 8.2,
+      "src": "order",
+      "note": "NEO arm payload 18 lbs (carry 55 lbs)"
+    }
+  }
 }
