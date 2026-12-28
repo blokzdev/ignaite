@@ -87,5 +87,48 @@
       "id": "data-analysis",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://azure.microsoft.com/en-us/pricing/details/microsoft-discovery/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "rest",
+      "url": "https://learn.microsoft.com/en-us/rest/api/discovery/operation-groups",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "overview",
+      "url": "https://learn.microsoft.com/en-us/rest/api/discovery/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "app",
+      "url": "https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-discovery-and-discovery-app",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "models": ["usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "rest",
+      "note": "Azure REST API reference (+ Azure CLI, PowerShell)"
+    },
+    "science-domain": {
+      "v": ["general", "materials", "small-molecules", "biologics", "biology"],
+      "src": "overview",
+      "note": "Chemistry/materials, biology/pharma, semiconductors, engineering"
+    },
+    "availability": {
+      "v": "self-serve",
+      "src": "app",
+      "note": "Free desktop app download; cloud service via Azure subscription"
+    }
+  }
 }

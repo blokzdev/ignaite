@@ -56,5 +56,49 @@
       "id": "drug-target-discovery",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "tech",
+      "url": "https://www.lila.ai/tech",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "solutions",
+      "url": "https://www.lila.ai/solutions",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "contact",
+      "url": "https://www.lila.ai/contact",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "news",
+      "url": "https://www.lila.ai/news",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "solutions"
+  },
+  "specs": {
+    "science-domain": {
+      "v": ["general", "materials", "small-molecules", "biologics", "genomics", "biology"],
+      "src": "tech",
+      "note": "Domain-general; materials, chemicals, therapeutics, biotech"
+    },
+    "availability": {
+      "v": "sales",
+      "src": "contact",
+      "note": "Engagements via Get in Touch / partnerships team"
+    },
+    "tech-paper": {
+      "v": true,
+      "src": "news",
+      "note": "arXiv preprint on its AI-guided closed-loop catalyst platform"
+    }
+  }
 }

@@ -55,5 +55,33 @@
       "id": "molecular-design",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "tech",
+      "url": "https://www.isomorphiclabs.com/our-tech",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "partnerships",
+      "url": "https://www.isomorphiclabs.com/partnerships",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "science-domain": {
+      "v": ["small-molecules", "biologics"],
+      "src": "partnerships"
+    },
+    "availability": {
+      "v": "limited",
+      "src": "tech",
+      "note": "IsoDDE used in internal and partnered pharma programs only"
+    },
+    "tech-paper": {
+      "v": true,
+      "src": "tech",
+      "note": "IsoDDE technical paper; AlphaFold 3 paper"
+    }
+  }
 }

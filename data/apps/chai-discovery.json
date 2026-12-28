@@ -60,5 +60,44 @@
   ],
   "accentColor": "#0D9488",
   "featured": false,
-  "featuredAt": "2026-09-21"
+  "featuredAt": "2026-09-21",
+  "sources": [
+    {
+      "id": "chai-1",
+      "url": "https://www.chaidiscovery.com/news/introducing-chai-1",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "lab",
+      "url": "https://lab.chaidiscovery.com/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "product",
+      "url": "https://www.chaidiscovery.com/product",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "science-domain": {
+      "v": ["biologics", "small-molecules"],
+      "src": "product",
+      "note": "De novo antibody/miniprotein design; Chai-1 protein–ligand structures"
+    },
+    "availability": {
+      "v": "self-serve",
+      "src": "lab",
+      "note": "Chai-1 open weights to self-run; Chai-2 via access form"
+    },
+    "open-weights": {
+      "v": true,
+      "src": "chai-1",
+      "note": "Chai-1 weights + inference code (Apache 2.0)"
+    },
+    "tech-paper": {
+      "v": true,
+      "src": "chai-1",
+      "note": "Chai-1 technical report (Chai-2 report also published)"
+    }
+  }
 }

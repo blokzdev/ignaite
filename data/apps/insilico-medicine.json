@@ -72,5 +72,39 @@
       "id": "protein-design",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "chemistry42",
+      "url": "https://pharma.ai/chemistry42",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "nach01",
+      "url": "https://pharma.ai/nach01",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "hf-precious3",
+      "url": "https://huggingface.co/insilicomedicine/precious3-gpt",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "science-domain": {
+      "v": ["small-molecules", "biologics", "biology"],
+      "src": "chemistry42",
+      "note": "Chemistry42, Generative Biologics, PandaOmics target discovery"
+    },
+    "open-weights": {
+      "v": true,
+      "src": "hf-precious3",
+      "note": "Precious3-GPT on Hugging Face (CC-BY-NC-4.0)"
+    },
+    "tech-paper": {
+      "v": true,
+      "src": "nach01",
+      "note": "Nach0 and PreciousGPT papers"
+    }
+  }
 }
