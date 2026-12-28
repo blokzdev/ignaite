@@ -68,5 +68,48 @@
       "id": "drug-target-discovery",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "demo",
+      "url": "https://www.causaly.com/request-a-demo",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "sirs",
+      "url": "https://www.causaly.com/ai-platform/scientific-rag",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "agentic",
+      "url": "https://www.causaly.com/products/agentic-research",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "src": "demo"
+  },
+  "specs": {
+    "science-domain": {
+      "v": ["biology"],
+      "src": "demo",
+      "note": "Targets, biomarkers, mechanisms and disease biology"
+    },
+    "availability": {
+      "v": "sales",
+      "src": "demo",
+      "note": "Request a demo only; no self-serve signup"
+    },
+    "searches-over": {
+      "v": ["academic", "web", "files"],
+      "src": "sirs",
+      "note": "Internal documents via Private Data deployments (on request)"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "agentic",
+      "note": "Agentic Research: planning + research agents, cited report"
+    }
+  }
 }

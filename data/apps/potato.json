@@ -57,5 +57,38 @@
       "id": "automation-trigger",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.potato.ai/pricing/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "home",
+      "url": "https://www.potato.ai/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "models": ["flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "science-domain": {
+      "v": ["biology"],
+      "src": "home",
+      "note": "Biological assay design/optimization for pharma, biotech, CROs"
+    },
+    "availability": {
+      "v": "limited",
+      "src": "pricing",
+      "note": "Free tools on request; paid plans via Request Early Access / beta"
+    },
+    "searches-over": {
+      "v": ["academic", "files"],
+      "src": "pricing",
+      "note": "Literature exploration + private document uploads"
+    }
+  }
 }

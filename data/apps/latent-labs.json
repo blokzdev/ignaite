@@ -57,5 +57,41 @@
       "id": "antibody-design",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "latent-x",
+      "url": "https://www.latentlabs.com/latent-x/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "home",
+      "url": "https://www.latentlabs.com/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free tier, user credits renew daily"
+    },
+    "src": "latent-x"
+  },
+  "specs": {
+    "science-domain": {
+      "v": ["biologics"],
+      "src": "home",
+      "note": "Antibodies, binders, enzymes"
+    },
+    "availability": {
+      "v": "limited",
+      "src": "latent-x",
+      "note": "Early-access sign-up; users selected by intended use"
+    },
+    "tech-paper": {
+      "v": true,
+      "src": "latent-x",
+      "note": "Technical reports for Latent-X, X2, X3, Latent-Y"
+    }
+  }
 }

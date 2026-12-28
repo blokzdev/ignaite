@@ -56,5 +56,49 @@
       "id": "molecular-design",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.profluent.bio/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "platform",
+      "url": "https://www.profluent.bio/platform",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "progen3",
+      "url": "https://www.profluent.bio/showcase/progen3",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "hf-progen3",
+      "url": "https://huggingface.co/Profluent-Bio/progen3-3b",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "progen3"
+  },
+  "specs": {
+    "science-domain": {
+      "v": ["biologics"],
+      "src": "home",
+      "note": "Protein design: gene editors, antibodies, enzymes"
+    },
+    "open-weights": {
+      "v": true,
+      "src": "hf-progen3",
+      "note": "ProGen3 models on vendor's HF org, CC-BY-NC-SA-4.0"
+    },
+    "tech-paper": {
+      "v": true,
+      "src": "platform",
+      "note": "Nature paper on CRISPR–Cas design; ProGen3 preprint"
+    }
+  }
 }

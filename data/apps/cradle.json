@@ -52,5 +52,48 @@
       "id": "model-fine-tuning",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "licensing",
+      "url": "https://www.cradle.bio/licensing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "get-started",
+      "url": "https://www.cradle.bio/get-started",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "home",
+      "url": "https://www.cradle.bio/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "whitepaper",
+      "url": "https://www.cradle.bio/whitepaper",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "licensing"
+  },
+  "specs": {
+    "science-domain": {
+      "v": ["biologics"],
+      "src": "home",
+      "note": "Antibodies, enzymes, peptides, vaccines"
+    },
+    "availability": {
+      "v": "sales",
+      "src": "get-started"
+    },
+    "tech-paper": {
+      "v": true,
+      "src": "whitepaper",
+      "note": "CRADLE-1 paper on bioRxiv"
+    }
+  }
 }
