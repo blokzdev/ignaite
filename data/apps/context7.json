@@ -76,6 +76,21 @@
       "id": "upstash-privacy",
       "url": "https://upstash.com/trust/privacy",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "overview",
+      "url": "https://context7.com/docs/overview",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "oauth",
+      "url": "https://context7.com/docs/howto/oauth",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "onprem",
+      "url": "https://context7.com/docs/enterprise/on-premise",
+      "asOf": "2026-12-27"
     }
   ],
   "plans": {
@@ -117,6 +132,38 @@
       "v": true,
       "src": "upstash-privacy",
       "note": "Upstash DPA (Context7 is an Upstash project)"
+    },
+    "mcp-role": {
+      "v": ["server"],
+      "src": "overview"
+    },
+    "mcp-transports": {
+      "v": ["stdio", "streamable-http"],
+      "src": "oauth"
+    },
+    "mcp-oauth": {
+      "v": true,
+      "src": "oauth"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped", "local"],
+      "src": "onprem",
+      "note": "Hosted MCP; On-Premise (Docker/Kubernetes) on Enterprise; local stdio server"
+    },
+    "byok": {
+      "v": true,
+      "src": "onprem",
+      "note": "On-Premise: your own AI provider credentials"
+    },
+    "local-models": {
+      "v": true,
+      "src": "onprem",
+      "note": "On-Premise via custom OpenAI-compatible endpoint (Ollama, vLLM)"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini"],
+      "src": "onprem",
+      "note": "On-Premise AI provider: OpenAI, Anthropic, Google, Bedrock or any provider"
     }
   }
 }

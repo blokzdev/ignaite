@@ -60,5 +60,49 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://desktopcommander.app/pricing/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "home",
+      "url": "https://desktopcommander.app",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://desktopcommander.app/mcp/",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 10,000 tool calls/month (Remote MCP); local MCP server free & open source"
+    },
+    "src": "pricing"
+  },
+  "specs": {
+    "mcp-role": {
+      "v": ["server"],
+      "src": "mcp"
+    },
+    "mcp-transports": {
+      "v": ["streamable-http"],
+      "src": "home",
+      "note": "Remote endpoint at /mcp; local server's transport not named"
+    },
+    "mcp-oauth": {
+      "v": true,
+      "src": "home"
+    },
+    "deployment-options": {
+      "v": ["local", "cloud"],
+      "src": "mcp",
+      "note": "Local MCP on your machine; vendor-hosted Remote MCP relay (tools run on your…"
+    }
+  }
 }

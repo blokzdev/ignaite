@@ -69,5 +69,59 @@
       "id": "agent-memory",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://toolhouse.ai/en/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp-docs",
+      "url": "https://docs.toolhouse.ai/toolhouse/toolhouse/mcp-servers",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.toolhouse.ai/toolhouse/developers/workers-api",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "Workers API: each worker callable as an API"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "Ready-to-sign DPA on Business plan"
+    },
+    "mcp-role": {
+      "v": ["client"],
+      "src": "mcp-docs"
+    },
+    "mcp-transports": {
+      "v": ["sse", "streamable-http"],
+      "src": "mcp-docs"
+    },
+    "mcp-oauth": {
+      "v": true,
+      "src": "mcp-docs"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp-docs"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant"],
+      "src": "pricing",
+      "note": "Private Cloud Deployments on Business (customer-account hosting not stated)"
+    }
+  }
 }

@@ -13,9 +13,18 @@
     "kind": "model-agnostic"
   },
   "capabilities": [
-    { "id": "mcp-server", "level": "primary" },
-    { "id": "tool-calling", "level": "primary" },
-    { "id": "etl-pipeline", "level": "secondary" }
+    {
+      "id": "mcp-server",
+      "level": "primary"
+    },
+    {
+      "id": "tool-calling",
+      "level": "primary"
+    },
+    {
+      "id": "etl-pipeline",
+      "level": "secondary"
+    }
   ],
   "tags": ["integrations", "unified-api", "mcp", "self-hostable", "agents"],
   "links": [
@@ -45,5 +54,84 @@
     "Integrations need maintenance"
   ],
   "bestFor": ["Developers", "SaaS product teams", "Agent builders"],
-  "alternatives": ["composio", "metorial", "arcade", "klavis-ai"]
+  "alternatives": ["composio", "metorial", "arcade", "klavis-ai"],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://nango.dev/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "security-docs",
+      "url": "https://nango.dev/docs/guides/platform/security",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "management-mcp",
+      "url": "https://nango.dev/docs/reference/backend/management-mcp",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "self-hosting",
+      "url": "https://nango.dev/docs/guides/platform/self-hosting/self-hosting",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan, up to monthly usage caps"
+    },
+    "startingPrice": {
+      "amount": 50,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pay-as-you-go ($50 in usage credits each month)"
+    },
+    "models": ["usage", "credits", "flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "management-mcp"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SAML/OIDC SSO in the $450/mo Growth add-on"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security-docs",
+      "note": "BAA with the Growth add-on"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security-docs"
+    },
+    "mcp-role": {
+      "v": ["server"],
+      "src": "management-mcp",
+      "note": "Session MCP for agents + Management MCP"
+    },
+    "mcp-transports": {
+      "v": ["streamable-http"],
+      "src": "management-mcp"
+    },
+    "mcp-oauth": {
+      "v": true,
+      "src": "management-mcp"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host"],
+      "src": "self-hosting",
+      "note": "BYOC and self-managed on Enterprise plan"
+    }
+  }
 }

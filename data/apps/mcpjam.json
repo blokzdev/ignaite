@@ -65,5 +65,53 @@
       "id": "llm-observability",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.mcpjam.com/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.mcpjam.com/",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 200 credits/day, unlimited seats"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "enterpriseOnly": false,
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA on Enterprise"
+    },
+    "mcp-role": {
+      "v": ["client", "server"],
+      "src": "docs"
+    },
+    "mcp-transports": {
+      "v": ["stdio", "streamable-http"],
+      "src": "docs"
+    },
+    "mcp-oauth": {
+      "v": true,
+      "src": "docs"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local"],
+      "src": "docs"
+    }
+  }
 }

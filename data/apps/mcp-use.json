@@ -56,5 +56,58 @@
       "id": "tool-calling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://docs.mcp-use.com/typescript/getting-started/welcome",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "docs-client",
+      "url": "https://docs.mcp-use.com/typescript/client/index",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "docs-client-auth",
+      "url": "https://docs.mcp-use.com/typescript/client/authentication",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "docs-llm",
+      "url": "https://docs.mcp-use.com/typescript/agent/llm-providers",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "specs": {
+    "mcp-role": {
+      "v": ["framework", "client"],
+      "src": "docs"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "docs-client"
+    },
+    "mcp-transports": {
+      "v": ["stdio", "streamable-http"],
+      "src": "docs-client"
+    },
+    "mcp-oauth": {
+      "v": true,
+      "src": "docs-client-auth"
+    },
+    "deployment-options": {
+      "v": ["library"],
+      "src": "docs-client"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini"],
+      "src": "docs-llm",
+      "note": "any provider (OpenRouter, Ollama, OpenAI-compatible)"
+    },
+    "byok": {
+      "v": true,
+      "src": "docs-llm"
+    }
+  }
 }

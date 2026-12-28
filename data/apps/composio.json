@@ -67,5 +67,83 @@
       "id": "mcp-gateway",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://composio.dev/pricing/platform",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.composio.dev/reference",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "gateway",
+      "url": "https://composio.dev/mcp-gateway",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://composio.dev/enterprise",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "retention",
+      "url": "https://docs.composio.dev/docs/security/data-retention",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Hobby: 100,000 tool calls / mo"
+    },
+    "startingPrice": {
+      "amount": 29,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (Platform; includes $29 usage credit)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Platform pricing; For You 'Standard' (coming soon) also lists SSO"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA add-on on Pro, included on Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing"
+    },
+    "mcp-role": {
+      "v": ["server", "gateway"],
+      "src": "gateway"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host"],
+      "src": "enterprise"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "retention"
+    }
+  }
 }
