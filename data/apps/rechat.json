@@ -52,5 +52,34 @@
       "id": "email-assistant",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://rechat.ai/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "developers",
+      "url": "https://rechat.ai/developer-docs/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "home"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "developers",
+      "note": "REST API, SDK and webhooks; API docs flag it as experimental"
+    },
+    "mls-integration": {
+      "v": true,
+      "src": "home",
+      "note": "MLS listing data syncs into marketing; MLS autofill in Deals"
+    }
+  }
 }

@@ -64,5 +64,39 @@
       "id": "calendar-scheduling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.ylopo.com/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "idx",
+      "url": "https://www.ylopo.com/idx-home-search",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "ai2",
+      "url": "https://www.ylopo.com/ai2",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "mls-integration": {
+      "v": true,
+      "src": "idx",
+      "note": "Branded IDX home-search website"
+    },
+    "channels": {
+      "v": ["sms", "voice", "email"],
+      "src": "ai2",
+      "note": "AI Text + AI Voice; automated email listing alerts"
+    }
+  }
 }

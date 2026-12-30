@@ -74,5 +74,28 @@
       "id": "property-data-api",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "agents",
+      "url": "https://cherre.com/marketplace/ai-agents/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "security",
+      "url": "https://cherre.com/security/",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "models": ["flat", "usage"],
+    "src": "agents"
+  },
+  "specs": {
+    "soc2": {
+      "v": "type-2",
+      "src": "security",
+      "note": "SOC 2 Type 2 (Security and Confidentiality)"
+    }
+  }
 }

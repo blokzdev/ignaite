@@ -65,5 +65,44 @@
       "id": "etl-pipeline",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.attomdata.com/solutions/delivery/property-data-api/pricing/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api",
+      "url": "https://www.attomdata.com/solutions/delivery/property-data-api/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.attomdata.com/solutions/delivery/mcp-server/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "models": ["flat", "enterprise-quote"],
+    "trialDays": 30,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Property Data API (REST, JSON/XML) + ATTOM Developer Platform docs"
+    },
+    "properties-covered": {
+      "v": 160000000,
+      "src": "api",
+      "note": "160+ million U.S. properties"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "ATTOM MCP Server (AI-native access to ATTOM property data)"
+    }
+  }
 }

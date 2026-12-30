@@ -60,5 +60,35 @@
       "id": "image-upscaling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://collov.ai/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://collov.ai/API/docs",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 19,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Standard (60 photo credits/mo), billed $228 yearly"
+    },
+    "models": ["flat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "Enterprise API (virtual staging, enhancement…); API key auth"
+    }
+  }
 }

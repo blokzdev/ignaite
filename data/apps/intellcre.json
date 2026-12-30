@@ -70,5 +70,40 @@
       "id": "presentation-generation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://intellcre.com/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://intellcre.com/help-center/connections/mcp-connection-claude-or-chatgpt",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 149,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (1 broker); $124/mo billed yearly"
+    },
+    "models": ["flat", "seat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO only on the contact-sales Enterprise plan"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Hosted at api.intellcre.com/mcp; OAuth sign-in"
+    }
+  }
 }

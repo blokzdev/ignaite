@@ -51,5 +51,68 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.realie.ai/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "api-ref",
+      "url": "https://docs.realie.ai/api-reference/v3/overview",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "coverage",
+      "url": "https://www.realie.ai/property-data",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "data-api",
+      "url": "https://www.realie.ai/real-estate-data-api",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.realie.ai/mcp",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 25 tokens/month"
+    },
+    "startingPrice": {
+      "amount": 50,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Tier 1 (1,250 tokens/mo)"
+    },
+    "models": ["credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-ref"
+    },
+    "properties-covered": {
+      "v": 164000000,
+      "src": "coverage",
+      "note": "164M+ U.S. parcels"
+    },
+    "mls-integration": {
+      "v": false,
+      "src": "data-api",
+      "note": "County public records only; MLS listings excluded"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Hosted at app.realie.ai/api/mcp (OAuth); 25 free calls/mo"
+    }
+  }
 }
