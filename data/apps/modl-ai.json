@@ -46,5 +46,17 @@
       "id": "object-detection",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "contact",
+      "url": "https://modl.ai/contact",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "contact"
+  }
 }

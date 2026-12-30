@@ -53,5 +53,49 @@
       "id": "roleplay-characters",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://beta.voyage.io/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "home",
+      "url": "https://beta.voyage.io/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "api",
+      "url": "https://blog.voyage.io/voyage-creator-api",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: join public multiplayer worlds; limited Starter Usage for solo"
+    },
+    "startingPrice": {
+      "amount": 14.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Journey (USD 140.04 billed once per year)"
+    },
+    "models": ["flat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Creator API keys let external tools fetch, edit and publish Studio worlds"
+    },
+    "game-content": {
+      "v": ["story", "npc", "2d-art", "audio", "playable-game"],
+      "src": "home",
+      "note": "Audio = TTS voice narration; worlds built by conversation in Studio"
+    }
+  }
 }

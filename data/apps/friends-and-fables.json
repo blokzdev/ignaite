@@ -70,5 +70,49 @@
       "id": "text-to-image",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://fables.gg/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "home",
+      "url": "https://fables.gg",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "terms",
+      "url": "https://fables.gg/terms-of-service",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: up to 25 turns per day"
+    },
+    "startingPrice": {
+      "amount": 19.95,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter (yearly billing: 2 months free)"
+    },
+    "models": ["flat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "game-content": {
+      "v": ["story", "npc", "2d-art", "audio"],
+      "src": "home",
+      "note": "Audio = text-to-speech narration and character voices"
+    },
+    "commercial-free": {
+      "v": false,
+      "src": "terms",
+      "note": "Terms license Service and Output for personal, non-commercial use"
+    }
+  }
 }
