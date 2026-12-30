@@ -59,5 +59,54 @@
       "id": "model-fine-tuning",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://docs.axolotl.ai/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "api-ref",
+      "url": "https://docs.axolotl.ai/docs/api/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "export",
+      "url": "https://docs.axolotl.ai/docs/export.html",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free and open-source fine-tuning framework"
+    },
+    "src": "docs"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-ref",
+      "note": "Python API reference (core training modules)"
+    },
+    "tuning-methods": {
+      "v": ["full", "lora", "qlora", "preference", "rl"],
+      "src": "docs"
+    },
+    "models": {
+      "v": ["GPT", "Llama", "Mistral", "Pythia"],
+      "src": "docs",
+      "note": "any HF model"
+    },
+    "deployment-options": {
+      "v": ["local", "self-host", "air-gapped"],
+      "src": "docs"
+    },
+    "weights-export": {
+      "v": true,
+      "src": "export",
+      "note": "Writes checkpoints locally; GGUF export via axolotl export"
+    }
+  }
 }
