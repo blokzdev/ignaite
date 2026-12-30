@@ -55,5 +55,47 @@
       "id": "companion-chat",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "privacy",
+      "url": "https://privacy.chai-research.com/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "eula",
+      "url": "https://www.chai-research.com/app-eula",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Ad-supported free plan; paid required in some regions"
+    },
+    "models": ["flat"],
+    "src": "privacy"
+  },
+  "specs": {
+    "min-age": {
+      "v": 18,
+      "src": "eula",
+      "note": "Age assurance via selfie estimation or ID"
+    },
+    "character-creation": {
+      "v": true,
+      "src": "privacy",
+      "note": "Create chatbots, private or public"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "privacy",
+      "note": "Images and videos"
+    },
+    "trains-on-data": {
+      "v": "yes",
+      "src": "privacy",
+      "note": "De-identified chats + preferences fine-tune models"
+    }
+  }
 }

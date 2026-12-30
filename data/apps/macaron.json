@@ -51,5 +51,51 @@
       "id": "task-management",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "faq",
+      "url": "https://macaron.im/qa",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "terms",
+      "url": "https://macaron.im/terms-of-service",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "privacy",
+      "url": "https://macaron.im/privacy-policy",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free app; core features free"
+    },
+    "models": ["flat", "credits"],
+    "src": "faq"
+  },
+  "specs": {
+    "min-age": {
+      "v": 18,
+      "src": "terms"
+    },
+    "voice-mode": {
+      "v": true,
+      "src": "faq",
+      "note": "Voice chat for subscribers only"
+    },
+    "memory": {
+      "v": true,
+      "src": "faq",
+      "note": "Deep Memory"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "privacy",
+      "note": "De-identified inputs/outputs; users can object"
+    }
+  }
 }

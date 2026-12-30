@@ -79,5 +79,70 @@
       "id": "calendar-scheduling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pro",
+      "url": "https://bee.computer/bee-pro",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.bee.computer/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.bee.computer/docs/api",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.bee.computer/docs/mcp",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "terms",
+      "url": "https://bee.computer/terms",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 11.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Bee Pro (or $99.99/year); needs a Bee device"
+    },
+    "models": ["flat", "one-time"],
+    "trialDays": 30,
+    "src": "pro"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Developer API over HTTP for your Bee data"
+    },
+    "min-age": {
+      "v": 18,
+      "src": "terms"
+    },
+    "memory": {
+      "v": true,
+      "src": "docs",
+      "note": "Learns facts about you from captured conversations"
+    },
+    "email-calendar": {
+      "v": ["google", "microsoft"],
+      "src": "pro",
+      "note": "Gmail, Google Calendar, Outlook on Bee Pro"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Bee CLI runs as a local MCP server"
+    }
+  }
 }

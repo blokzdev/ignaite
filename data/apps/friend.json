@@ -66,5 +66,42 @@
       "id": "ambient-life-capture",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://friend.com",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "terms",
+      "url": "https://friend.com/terms/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "privacy",
+      "url": "https://friend.com/privacy/",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "models": ["flat"],
+    "src": "home"
+  },
+  "specs": {
+    "min-age": {
+      "v": 18,
+      "src": "terms"
+    },
+    "memory": {
+      "v": true,
+      "src": "privacy",
+      "note": "Keeps chats and memories so it can know you"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy",
+      "note": "Training only with your permission"
+    }
+  }
 }
