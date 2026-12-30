@@ -67,5 +67,75 @@
       "id": "multi-model-access",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://thinkingmachines.ai/tinker/pricing/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "home",
+      "url": "https://thinkingmachines.ai/tinker/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs",
+      "url": "https://tinker-docs.thinkingmachines.ai/tinker/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "models",
+      "url": "https://tinker-docs.thinkingmachines.ai/tinker/models/models_and_pricing/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "terms",
+      "url": "https://thinkingmachines.ai/legal/terms/",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "models": ["usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Tinker Training API + Python SDK"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "terms",
+      "note": "DPA is Exhibit B of the Terms (EU SCCs)"
+    },
+    "tuning-methods": {
+      "v": ["lora", "preference", "rl"],
+      "src": "docs",
+      "note": "LoRA only, not full fine-tuning"
+    },
+    "models": {
+      "v": ["Inkling", "Nemotron", "GLM", "Kimi", "Qwen", "GPT", "DeepSeek"],
+      "src": "models"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "home"
+    },
+    "weights-export": {
+      "v": true,
+      "src": "docs"
+    },
+    "hosted-inference": {
+      "v": true,
+      "src": "docs",
+      "note": "Tinker Serving (beta) serves trained LoRA checkpoints"
+    },
+    "pricing-units": {
+      "v": ["token", "gb"],
+      "src": "models",
+      "note": "Per 1M tokens; checkpoint storage per GB-month"
+    }
+  }
 }
