@@ -65,5 +65,59 @@
       "id": "document-parsing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.topk.io/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "faq",
+      "url": "https://www.topk.io/faq",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.topk.io/quickstart",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "arch",
+      "url": "https://docs.topk.io/architecture",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "hybrid",
+      "url": "https://docs.topk.io/guides/true-hybrid-search",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "models": ["usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc", "self-host"],
+      "src": "arch",
+      "note": "self-host = stated on-prem option"
+    },
+    "hybrid-search": {
+      "v": true,
+      "src": "hybrid"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "faq"
+    },
+    "searches-over": {
+      "v": ["files"],
+      "src": "faq"
+    }
+  }
 }

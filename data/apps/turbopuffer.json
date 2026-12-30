@@ -60,5 +60,90 @@
       "id": "vector-search",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://turbopuffer.com/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "security",
+      "url": "https://turbopuffer.com/docs/security",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "docs",
+      "url": "https://turbopuffer.com/docs",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "quickstart",
+      "url": "https://turbopuffer.com/docs/quickstart",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "arch",
+      "url": "https://turbopuffer.com/docs/architecture",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "hybrid",
+      "url": "https://turbopuffer.com/docs/hybrid",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 16,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Launch plan: $16/month minimum usage"
+    },
+    "models": ["usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "quickstart"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "security",
+      "note": "Dashboard SSO on Scale ($256/mo min) and Enterprise; not Launch"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "BAA on request; listed on Scale and Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc"],
+      "src": "docs"
+    },
+    "index-types": {
+      "v": ["spann", "flat"],
+      "src": "arch",
+      "note": "SPFresh ANN index + exhaustive exact kNN"
+    },
+    "hybrid-search": {
+      "v": true,
+      "src": "hybrid",
+      "note": "Server-side RRF over a multi-query"
+    },
+    "sdk-languages": {
+      "v": ["csharp", "go", "java", "python", "ruby", "rust", "typescript"],
+      "src": "quickstart"
+    }
+  }
 }

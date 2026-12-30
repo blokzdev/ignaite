@@ -55,5 +55,64 @@
       "id": "rag-pipeline",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://deeplake.ai/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "pricing",
+      "url": "https://deeplake.ai/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "rest",
+      "url": "https://docs.deeplake.ai/latest/reference/rest-api/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "quickstart",
+      "url": "https://docs.deeplake.ai/latest/guide/quickstart/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "search",
+      "url": "https://docs.deeplake.ai/latest/guide/search/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "self-hosted",
+      "url": "https://docs.deeplake.ai/latest/self-hosted/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "rest"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "quickstart"
+    },
+    "hybrid-search": {
+      "v": true,
+      "src": "search"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host", "library"],
+      "src": "self-hosted"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML SSO on Enterprise tier"
+    }
+  }
 }

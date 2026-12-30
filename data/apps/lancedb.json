@@ -69,5 +69,83 @@
       "id": "rag-pipeline",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "embedded",
+      "url": "https://docs.lancedb.com/enterprise/v1-17-0/basics/lancedb-embedded",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "editions",
+      "url": "https://docs.lancedb.com/enterprise/v1-17-0/basics/embedded-vs-enterprise",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "sdks",
+      "url": "https://docs.lancedb.com/enterprise/v1-17-0/basics/sdk",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "rest",
+      "url": "https://docs.lancedb.com/enterprise/v1-17-0/api-reference/rest/index",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "vector-index",
+      "url": "https://docs.lancedb.com/enterprise/v1-17-0/indexing/vector-index",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "hybrid",
+      "url": "https://docs.lancedb.com/enterprise/v1-17-0/search/hybrid-search",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "security",
+      "url": "https://docs.lancedb.com/enterprise/v1-17-0/enterprise/security",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Open-source LanceDB Embedded library"
+    },
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "embedded"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "rest"
+    },
+    "deployment-options": {
+      "v": ["library", "byoc"],
+      "src": "editions",
+      "note": "Enterprise also as a LanceDB-managed deployment"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "rust"],
+      "src": "sdks"
+    },
+    "index-types": {
+      "v": ["ivf", "hnsw", "flat"],
+      "src": "vector-index"
+    },
+    "quantization": {
+      "v": true,
+      "src": "vector-index",
+      "note": "PQ, SQ and RaBitQ"
+    },
+    "hybrid-search": {
+      "v": true,
+      "src": "hybrid"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    }
+  }
 }

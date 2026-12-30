@@ -55,5 +55,53 @@
       "id": "rag-pipeline",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "billing",
+      "url": "https://myscale.com/docs/en/account-management/billing/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "https-api",
+      "url": "https://myscale.com/docs/en/https-interface",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "vector-search",
+      "url": "https://myscale.com/docs/en/vector-search",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "hybrid-search",
+      "url": "https://myscale.com/docs/en/hybrid-search",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "models": ["usage"],
+    "src": "billing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "https-api",
+      "note": "ClickHouse-compatible HTTPS interface"
+    },
+    "index-types": {
+      "v": ["flat", "scann", "ivf", "hnsw"],
+      "src": "vector-search",
+      "note": "plus proprietary MSTG (recommended default)"
+    },
+    "hybrid-search": {
+      "v": true,
+      "src": "hybrid-search",
+      "note": "HybridSearch() SQL function, RSF/RRF fusion of BM25 + vector"
+    },
+    "quantization": {
+      "v": true,
+      "src": "vector-search",
+      "note": "SQ and PQ index variants (IVFSQ/IVFPQ, HNSWSQ/HNSWPQ)"
+    }
+  }
 }

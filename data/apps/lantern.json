@@ -60,5 +60,50 @@
       "id": "rag-pipeline",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://lantern.dev/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "docs",
+      "url": "https://lantern.dev/docs",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "indexing",
+      "url": "https://lantern.dev/docs/develop/indexing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "quantization",
+      "url": "https://lantern.dev/docs/develop/quantization",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free forever multi-tenant tier (0.25 vCPU, 0.5 GB RAM)"
+    },
+    "models": ["flat", "usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "docs"
+    },
+    "index-types": {
+      "v": ["hnsw"],
+      "src": "indexing"
+    },
+    "quantization": {
+      "v": true,
+      "src": "quantization",
+      "note": "Binary, scalar and product quantization"
+    }
+  }
 }

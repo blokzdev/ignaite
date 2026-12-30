@@ -56,5 +56,53 @@
       "id": "embeddings",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://docs.trychroma.com/docs/overview/introduction",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "sdks",
+      "url": "https://docs.trychroma.com/reference/overview",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "configure",
+      "url": "https://docs.trychroma.com/docs/collections/configure",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "oss",
+      "url": "https://docs.trychroma.com/docs/overview/oss",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdks"
+    },
+    "deployment-options": {
+      "v": ["self-host", "local", "library"],
+      "src": "docs",
+      "note": "Chroma Cloud wound down Dec 2026; open-source only"
+    },
+    "index-types": {
+      "v": ["hnsw", "spann"],
+      "src": "configure",
+      "note": "HNSW single-node; SPANN in distributed Chroma"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "rust", "kotlin", "swift"],
+      "src": "sdks",
+      "note": "Kotlin and Swift SDKs are beta"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "oss",
+      "note": "Apache 2.0"
+    }
+  }
 }
