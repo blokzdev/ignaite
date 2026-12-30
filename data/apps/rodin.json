@@ -44,5 +44,63 @@
       "id": "text-to-3d",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://hyper3d.ai/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "home",
+      "url": "https://hyper3d.ai/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "api",
+      "url": "https://hyper3d.ai/features/api",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: previews for some models, export from legacy models"
+    },
+    "startingPrice": {
+      "amount": 30,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Creator ($24/mo billed yearly)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Full API access on Business plan and up"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image"],
+      "src": "api"
+    },
+    "export-formats": {
+      "v": ["stl", "fbx", "obj", "glb", "usdz"],
+      "src": "home",
+      "note": "Also GLTF"
+    },
+    "pbr-textures": {
+      "v": true,
+      "src": "api"
+    },
+    "quad-mesh": {
+      "v": true,
+      "src": "pricing",
+      "note": "High-Poly Quads on Business plan"
+    }
+  }
 }

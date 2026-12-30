@@ -66,5 +66,57 @@
       "id": "image-to-3d",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://getcartwheel.com/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "capture",
+      "url": "https://getcartwheel.com/product/performance-capture",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "plugins",
+      "url": "https://getcartwheel.com/plugins",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "api-blog",
+      "url": "https://getcartwheel.com/blog/api-announcement",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 16,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Individual Standard"
+    },
+    "models": ["flat", "credits", "usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-blog"
+    },
+    "input-types": {
+      "v": ["text", "video"],
+      "src": "capture"
+    },
+    "export-formats": {
+      "v": ["fbx"],
+      "src": "capture",
+      "note": "Motion also exports as .gltf, .usd, .bvh, .mb (not in vocab)"
+    },
+    "auto-rigging": {
+      "v": true,
+      "src": "plugins"
+    }
+  }
 }

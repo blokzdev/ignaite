@@ -48,5 +48,66 @@
       "id": "image-to-3d",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.tripo3d.ai/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "developers",
+      "url": "https://developers.tripo3d.ai/en",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "smart-mesh",
+      "url": "https://www.tripo3d.ai/features/smart-mesh",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "texturing",
+      "url": "https://www.tripo3d.ai/features/ai-texturing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "rigging",
+      "url": "https://www.tripo3d.ai/features/ai-auto-rigging",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: 200 monthly credits; outputs public by default"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "developers"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "sketch"],
+      "src": "smart-mesh"
+    },
+    "export-formats": {
+      "v": ["fbx", "glb", "obj", "usdz", "stl", "3mf"],
+      "src": "smart-mesh"
+    },
+    "pbr-textures": {
+      "v": true,
+      "src": "texturing"
+    },
+    "auto-rigging": {
+      "v": true,
+      "src": "rigging"
+    },
+    "quad-mesh": {
+      "v": true,
+      "src": "smart-mesh"
+    }
+  }
 }
