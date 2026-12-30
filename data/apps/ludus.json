@@ -69,5 +69,46 @@
       "id": "code-documentation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://ludusengine.com/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "home",
+      "url": "https://ludusengine.com/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.ludusengine.com/",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 25,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (70,000 credits/mo); $20/mo billed yearly"
+    },
+    "models": ["flat", "seat", "credits", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "game-content": {
+      "v": ["code", "3d-assets", "animation", "audio", "2d-art", "video"],
+      "src": "home",
+      "note": "C++/Blueprints, VFX, sound, images; video gen on Studio+"
+    },
+    "game-engines": {
+      "v": ["unreal"],
+      "src": "docs",
+      "note": "Unreal Editor plugin, UE 5.5–5.9"
+    }
+  }
 }

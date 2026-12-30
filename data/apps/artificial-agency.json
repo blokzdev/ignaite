@@ -60,5 +60,39 @@
       "id": "roleplay-characters",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "how-it-works",
+      "url": "https://www.artificial.agency/how-it-works",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "contact",
+      "url": "https://www.artificial.agency/get-in-touch",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "contact"
+  },
+  "specs": {
+    "game-content": {
+      "v": ["npc"],
+      "src": "how-it-works",
+      "note": "AI-driven characters (Virtual Players/Coaches/Testers)"
+    },
+    "game-engines": {
+      "v": ["unreal", "unity"],
+      "src": "how-it-works",
+      "note": "Plug-ins for Unreal and Unity; custom engines supported"
+    },
+    "custom-training": {
+      "v": "enterprise",
+      "src": "how-it-works",
+      "note": "Vendor trains a compact model on your game's data (sales-led)"
+    }
+  }
 }

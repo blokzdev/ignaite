@@ -67,5 +67,55 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://layer.ai/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "docs",
+      "url": "https://layer.ai/docs",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "godot",
+      "url": "https://layer.ai/integrations/godot",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 30,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter (500 Creative Units/mo); annual 10% less"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "REST API, TypeScript SDK, CLI, webhooks and MCP server"
+    },
+    "game-content": {
+      "v": ["2d-art", "3d-assets", "animation", "video", "audio", "playable-game"],
+      "src": "docs",
+      "note": "Playable = HTML5 playable ads built by an agent"
+    },
+    "game-engines": {
+      "v": ["unity", "unreal", "godot", "roblox", "web"],
+      "src": "godot",
+      "note": "Godot plugin; Unity/Unreal via export + API; HTML5 playables"
+    },
+    "custom-training": {
+      "v": "self-serve",
+      "src": "pricing",
+      "note": "LoRA/style, voice and motion training on every plan"
+    }
+  }
 }

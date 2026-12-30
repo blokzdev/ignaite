@@ -68,5 +68,55 @@
   ],
   "featured": false,
   "featuredAt": "2026-08-21",
-  "accentColor": "#8B5CF6"
+  "accentColor": "#8B5CF6",
+  "sources": [
+    {
+      "id": "plans",
+      "url": "https://docs.convai.com/credits-and-billing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.convai.com",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "engines",
+      "url": "https://docs.convai.com/engines-and-platforms",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.convai.com/api",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 29,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Indie Dev ($264 a year paid yearly; 30,000 credits/month)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "plans"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "Convai API (Interactions, Characters, Knowledge Bank, TTS…)"
+    },
+    "game-content": {
+      "v": ["npc", "audio", "animation"],
+      "src": "docs",
+      "note": "Talking AI characters with TTS voice and animation generation"
+    },
+    "game-engines": {
+      "v": ["unity", "unreal", "web"],
+      "src": "engines",
+      "note": "Unity SDK, Unreal plugin, Web SDK; Roblox integration discontinued"
+    }
+  }
 }
