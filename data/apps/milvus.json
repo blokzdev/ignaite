@@ -64,5 +64,63 @@
       "id": "recommendation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://milvus.io",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "docs",
+      "url": "https://milvus.io/docs/overview.md",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "index-docs",
+      "url": "https://milvus.io/docs/index-explained.md",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Apache 2.0 open source; managed Zilliz Cloud billed separately"
+    },
+    "src": "docs"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "library"],
+      "src": "docs",
+      "note": "cloud = Zilliz Cloud; Lite = Python library; Standalone/Distributed"
+    },
+    "index-types": {
+      "v": ["hnsw", "ivf", "flat", "scann", "diskann"],
+      "src": "docs"
+    },
+    "hybrid-search": {
+      "v": true,
+      "src": "home"
+    },
+    "sdk-languages": {
+      "v": ["python", "go", "java", "typescript", "cpp"],
+      "src": "docs",
+      "note": "Node.js SDK; C# contributed by Microsoft, Rust under development"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "docs",
+      "note": "Apache 2.0"
+    },
+    "quantization": {
+      "v": true,
+      "src": "index-docs",
+      "note": "SQ8, PQ (also RaBitQ index variants)"
+    }
+  }
 }

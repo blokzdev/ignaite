@@ -66,5 +66,86 @@
       "id": "rag-pipeline",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://developers.cloudflare.com/vectorize/platform/pricing/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "docs",
+      "url": "https://developers.cloudflare.com/vectorize/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api",
+      "url": "https://developers.cloudflare.com/api/resources/vectorize/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api-home",
+      "url": "https://developers.cloudflare.com/api/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "compliance",
+      "url": "https://www.cloudflare.com/trust-hub/compliance-resources/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.cloudflare.com/cloudflare-customer-dpa/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "sso",
+      "url": "https://developers.cloudflare.com/fundamentals/manage-members/dashboard-sso/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Workers Free: 30M queried / 5M stored dimensions"
+    },
+    "startingPrice": {
+      "amount": 5,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Workers Paid plan (minimum charge per account) + usage"
+    },
+    "models": ["flat", "usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "docs"
+    },
+    "sdk-languages": {
+      "v": ["typescript", "python", "go"],
+      "src": "api-home",
+      "note": "Cloudflare API client libraries"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "compliance",
+      "note": "Cloudflare-wide; per-product scope not listed"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "sso": {
+      "v": "all-plans",
+      "src": "sso",
+      "note": "Cloudflare Dashboard SSO"
+    }
+  }
 }

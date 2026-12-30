@@ -69,5 +69,84 @@
       "level": "secondary"
     }
   ],
-  "featuredAt": "2026-09-07"
+  "featuredAt": "2026-09-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.pinecone.io/pricing/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "security",
+      "url": "https://www.pinecone.io/security/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "legal",
+      "url": "https://www.pinecone.io/legal/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.pinecone.io/reference/api/introduction",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "hybrid-docs",
+      "url": "https://docs.pinecone.io/guides/search/hybrid-search",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Starter: free, for trying out and small applications"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Builder (flat); Standard is $50/month minimum usage"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SSO (SAML 2.0) listed from the Standard plan up"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "BAA on request; HIPAA add-on on Standard, included on Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "legal"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc"],
+      "src": "pricing"
+    },
+    "hybrid-search": {
+      "v": true,
+      "src": "hybrid-docs",
+      "note": "server-side RRF fusion of full-text/sparse + dense in one request"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "java", "go"],
+      "src": "api-docs"
+    }
+  }
 }

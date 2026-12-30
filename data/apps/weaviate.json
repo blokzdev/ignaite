@@ -64,5 +64,99 @@
       "id": "recommendation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://weaviate.io/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "dpa",
+      "url": "https://weaviate.io/dpa",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "deploy",
+      "url": "https://docs.weaviate.io/deploy",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "clients",
+      "url": "https://docs.weaviate.io/weaviate/client-libraries",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "index",
+      "url": "https://docs.weaviate.io/weaviate/concepts/vector-index",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "quantization",
+      "url": "https://docs.weaviate.io/weaviate/concepts/vector-quantization",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "hybrid",
+      "url": "https://docs.weaviate.io/weaviate/search/hybrid",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free Forever: 1 database, 100,000 objects"
+    },
+    "startingPrice": {
+      "amount": 45,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Flex: pay-as-you-go, $45/month minimum"
+    },
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "clients",
+      "note": "REST, gRPC (GraphQL deprecated)"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO/SAML on Premium (contact-sales prepaid contract) only"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc", "self-host", "local"],
+      "src": "deploy"
+    },
+    "index-types": {
+      "v": ["hnsw", "flat"],
+      "src": "index",
+      "note": "Also dynamic (flat->HNSW) and cluster-based HFresh"
+    },
+    "hybrid-search": {
+      "v": true,
+      "src": "hybrid"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "go", "java", "csharp"],
+      "src": "clients"
+    },
+    "quantization": {
+      "v": true,
+      "src": "quantization",
+      "note": "BQ, PQ, SQ and RQ"
+    }
+  }
 }

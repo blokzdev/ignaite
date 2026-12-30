@@ -73,5 +73,104 @@
       "id": "recommendation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://qdrant.tech/pricing/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "home",
+      "url": "https://qdrant.tech/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "security",
+      "url": "https://qdrant.tech/security/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "interfaces",
+      "url": "https://qdrant.tech/documentation/interfaces/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "indexing",
+      "url": "https://qdrant.tech/documentation/manage-data/indexing/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "quantization",
+      "url": "https://qdrant.tech/documentation/manage-data/quantization/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "hybrid",
+      "url": "https://qdrant.tech/documentation/search/hybrid-queries/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Managed Free Tier, free forever: single node 0.5 vCPU / 1 GB RAM / 4 GB disk"
+    },
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "interfaces",
+      "note": "REST and gRPC APIs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Premium tier (minimum spend, talk to sales)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "BAA available for Qdrant Managed Cloud"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host", "air-gapped", "library"],
+      "src": "home",
+      "note": "Hybrid Cloud = byoc; Private Cloud air-gapped; Edge (beta) in-process"
+    },
+    "index-types": {
+      "v": ["hnsw", "flat"],
+      "src": "indexing",
+      "note": "HNSW only dense index; exact search scans all vectors"
+    },
+    "hybrid-search": {
+      "v": true,
+      "src": "hybrid",
+      "note": "Query API prefetch + RRF/DBSF fusion of sparse/BM25 and dense"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "rust", "go", "csharp", "java"],
+      "src": "interfaces"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "home",
+      "note": "Apache 2.0"
+    },
+    "quantization": {
+      "v": true,
+      "src": "quantization",
+      "note": "TurboQuant, scalar, binary, product"
+    }
+  }
 }

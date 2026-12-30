@@ -48,5 +48,66 @@
       "id": "vector-search",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://alexgarcia.xyz/sqlite-vec/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api-ref",
+      "url": "https://alexgarcia.xyz/sqlite-vec/api-reference.html",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "install",
+      "url": "https://alexgarcia.xyz/sqlite-vec/installation.html",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "binary-quant",
+      "url": "https://alexgarcia.xyz/sqlite-vec/guides/binary-quant.html",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "MIT/Apache-2 open-source SQLite extension"
+    },
+    "src": "docs"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-ref",
+      "note": "SQL function/virtual-table API reference + language bindings"
+    },
+    "deployment-options": {
+      "v": ["library"],
+      "src": "install",
+      "note": "SQLite loadable extension; no server"
+    },
+    "index-types": {
+      "v": ["flat"],
+      "src": "binary-quant",
+      "note": "currently brute-force only"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "ruby", "rust", "go"],
+      "src": "install",
+      "note": "Node.js npm package mapped to typescript; core is C"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "docs",
+      "note": "dual MIT / Apache-2.0 (docs-site footer)"
+    },
+    "quantization": {
+      "v": true,
+      "src": "binary-quant",
+      "note": "binary (vec_quantize_binary) and int8 scalar quantization"
+    }
+  }
 }
