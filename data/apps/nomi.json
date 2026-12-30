@@ -55,5 +55,66 @@
       "id": "text-to-image",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "terms",
+      "url": "https://nomi.ai/terms-of-service/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "home",
+      "url": "https://nomi.ai/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://api.nomi.ai/docs/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "knowledge",
+      "url": "https://nomi.ai/nomi-knowledge/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free features; paid upgrades"
+    },
+    "models": ["flat", "credits"],
+    "src": "terms"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "REST API at api.nomi.ai; key from Profile > Integration"
+    },
+    "min-age": {
+      "v": 18,
+      "src": "terms"
+    },
+    "voice-mode": {
+      "v": true,
+      "src": "home",
+      "note": "Hands-free voice calls"
+    },
+    "memory": {
+      "v": true,
+      "src": "home",
+      "note": "Short, medium and long-term memory"
+    },
+    "character-creation": {
+      "v": true,
+      "src": "home",
+      "note": "Custom backstory; multiple Nomis per account"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "knowledge",
+      "note": "AI art and selfies (V5 image system)"
+    }
+  }
 }

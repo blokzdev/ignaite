@@ -38,5 +38,38 @@
       "id": "companion-chat",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://dataing.io",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "developers",
+      "url": "https://dataing.io/developers",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "child-safety",
+      "url": "https://dataing.io/child-safety",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "developers",
+      "note": "Read-only user API with personal dtok_ tokens"
+    },
+    "min-age": {
+      "v": 18,
+      "src": "child-safety"
+    },
+    "memory": {
+      "v": true,
+      "src": "home",
+      "note": "Cupid remembers user-shared context, editable"
+    }
+  }
 }

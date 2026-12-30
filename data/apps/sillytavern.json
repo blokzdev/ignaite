@@ -83,5 +83,36 @@
       "id": "rag-pipeline",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://docs.sillytavern.app/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "image-gen",
+      "url": "https://docs.sillytavern.app/extensions/stable-diffusion/",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "AGPL-3.0 open source; bring your own LLM backend/API key"
+    },
+    "src": "docs"
+  },
+  "specs": {
+    "character-creation": {
+      "v": true,
+      "src": "docs",
+      "note": "Character cards authored from scratch"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "image-gen",
+      "note": "Via connected Stable Diffusion/FLUX/DALL-E backends"
+    }
+  }
 }
