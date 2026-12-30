@@ -65,5 +65,54 @@
   ],
   "accentColor": "#10B981",
   "featured": false,
-  "featuredAt": "2026-09-21"
+  "featuredAt": "2026-09-21",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://eliseai.com/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "languages",
+      "url": "https://support.meetelise.com/hc/about-eliseai/eliseai-overview/what-languages-does-eliseai-support",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "hc-privacy",
+      "url": "https://eliseai.com/hcpolicy",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "privacy",
+      "url": "https://docs.google.com/document/d/e/2PACX-1vThUeJveIFKR8dXvpBCls-i2YegcX4xqDonZOaGqbee7UF22m05nS116K0n5zPrXj81gtCdKA80HhPe/pub?embedded=true",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "specs": {
+    "channels": {
+      "v": ["web-chat", "email", "sms", "voice"],
+      "src": "home",
+      "note": "AI assistant across text, email, web chat and voice (inbound + outbound)"
+    },
+    "languages": {
+      "v": 51,
+      "src": "languages",
+      "note": "51 written languages; VoiceAI speaks fewer (35 per help center)"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "hc-privacy",
+      "note": "Healthcare privacy policy: PHI handled under business associate agreements"
+    },
+    "data-residency": {
+      "v": ["us"],
+      "src": "hc-privacy",
+      "note": "Services US-only; data stored and processed in the United States"
+    },
+    "trains-on-data": {
+      "v": "yes",
+      "src": "privacy",
+      "note": "Housing privacy policy: data used to train the Services' algorithms/models"
+    }
+  }
 }

@@ -10,7 +10,13 @@
   "platforms": ["web", "ios", "android"],
   "insight": "CoStar Group, owner of Homes.com and LoopNet, closed its acquisition of Matterport in February 2025.",
   "tags": ["digital-twin", "3d-tours", "property-marketing", "computer-vision"],
-  "links": [{ "kind": "website", "url": "https://matterport.com", "primary": true }],
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://matterport.com",
+      "primary": true
+    }
+  ],
   "addedAt": "2026-12-01",
   "addedSeq": 1045,
   "lastVerifiedAt": "2026-12-01",
@@ -42,5 +48,49 @@
       "kind": "analysis"
     }
   ],
-  "accentColor": "#FF3158"
+  "accentColor": "#FF3158",
+  "sources": [
+    {
+      "id": "plans",
+      "url": "https://matterport.com/plans",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "developers",
+      "url": "https://matterport.com/developers",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "trust",
+      "url": "https://matterport.com/trust",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free Plan: 1 Active Space, 2 users"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "src": "plans"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "developers"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "plans",
+      "note": "SSO/SAML listed among Enterprise (contact sales) features"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "trust"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "trust"
+    }
+  }
 }

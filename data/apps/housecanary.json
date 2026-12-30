@@ -47,5 +47,62 @@
       "id": "data-analysis",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.housecanary.com/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "dev",
+      "url": "https://www.housecanary.com/resources/developer-tools",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "data",
+      "url": "https://www.housecanary.com/resources/our-data-and-avm",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.housecanary.com/blog/housecanary-mcp-server",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 19,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Basic (1 user)"
+    },
+    "models": ["flat", "usage", "seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "dev"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "Configurable SSO on Teams ($199/mo) and Enterprise; not Basic/Pro"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "data"
+    },
+    "mls-integration": {
+      "v": true,
+      "src": "data"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "pip package housecanary-mcp; uses existing API credentials"
+    }
+  }
 }

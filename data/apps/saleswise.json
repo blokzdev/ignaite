@@ -42,5 +42,24 @@
       "id": "graphic-design",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.saleswise.ai/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 39,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Unlimited"
+    },
+    "models": ["flat"],
+    "trialDays": 7,
+    "src": "home"
+  }
 }
