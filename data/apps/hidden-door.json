@@ -51,11 +51,6 @@
   ],
   "sources": [
     {
-      "id": "pricing",
-      "url": "https://www.hiddendoor.co/pricing",
-      "asOf": "2026-12-28"
-    },
-    {
       "id": "faq",
       "url": "https://www.hiddendoor.co/help/faq",
       "asOf": "2026-12-28"
@@ -66,14 +61,6 @@
       "asOf": "2026-12-28"
     }
   ],
-  "plans": {
-    "freeTier": {
-      "available": true,
-      "note": "Free: unlimited play of every catalog world; Creator to build worlds"
-    },
-    "models": ["flat"],
-    "src": "pricing"
-  },
   "specs": {
     "game-content": {
       "v": ["story", "npc"],

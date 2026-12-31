@@ -65,23 +65,11 @@
       "asOf": "2026-12-27"
     },
     {
-      "id": "router",
-      "url": "https://glama.ai/router",
-      "asOf": "2026-12-27"
-    },
-    {
       "id": "api-docs",
       "url": "https://glama.ai/mcp/reference",
       "asOf": "2026-12-27"
     }
   ],
-  "plans": {
-    "freeTier": {
-      "available": true,
-      "note": "Free account; Router toolkits and free tools cost nothing"
-    },
-    "src": "router"
-  },
   "specs": {
     "api": {
       "v": true,
