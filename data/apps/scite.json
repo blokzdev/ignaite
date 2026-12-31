@@ -51,45 +51,5 @@
       "id": "literature-search",
       "level": "secondary"
     }
-  ],
-  "sources": [
-    {
-      "id": "pricing",
-      "url": "https://scite.ai/pricing",
-      "asOf": "2026-12-28"
-    },
-    {
-      "id": "features",
-      "url": "https://scite.ai/features",
-      "asOf": "2026-12-28"
-    }
-  ],
-  "plans": {
-    "startingPrice": {
-      "amount": 12,
-      "currency": "USD",
-      "per": "month",
-      "billing": "annual",
-      "note": "Basic (billed yearly)"
-    },
-    "models": ["flat", "credits", "usage", "enterprise-quote"],
-    "trialDays": 7,
-    "src": "pricing"
-  },
-  "specs": {
-    "api": {
-      "v": true,
-      "src": "pricing",
-      "note": "API access on Pro and Team; some public endpoints need no key"
-    },
-    "searches-over": {
-      "v": ["academic"],
-      "src": "features"
-    },
-    "reference-export": {
-      "v": ["zotero", "mendeley"],
-      "src": "features",
-      "note": "Collections import from Zotero/Mendeley; Zotero plugin shows tallies"
-    }
-  }
+  ]
 }

@@ -82,11 +82,6 @@
       "asOf": "2026-12-03"
     },
     {
-      "id": "trust",
-      "url": "https://trust.avoma.com/",
-      "asOf": "2026-12-03"
-    },
-    {
       "id": "api",
       "url": "https://dev.avoma.com/openapi.yml",
       "asOf": "2026-12-03"
@@ -136,11 +131,6 @@
       "v": true,
       "src": "pricing",
       "note": "Mutually signed DPAs on Enterprise"
-    },
-    "iso-27001": {
-      "v": true,
-      "src": "trust",
-      "note": "ISO/IEC 27001:2022"
     },
     "capture-method": {
       "v": "both",

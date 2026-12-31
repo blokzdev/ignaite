@@ -65,11 +65,6 @@
   "featuredAt": "2026-08-21",
   "sources": [
     {
-      "id": "home",
-      "url": "https://unsloth.ai/",
-      "asOf": "2026-12-30"
-    },
-    {
       "id": "docs",
       "url": "https://unsloth.ai/docs",
       "asOf": "2026-12-30"
@@ -85,13 +80,6 @@
       "asOf": "2026-12-30"
     }
   ],
-  "plans": {
-    "freeTier": {
-      "available": true,
-      "note": "Free open-source desktop app and framework, runs locally"
-    },
-    "src": "home"
-  },
   "specs": {
     "api": {
       "v": true,
