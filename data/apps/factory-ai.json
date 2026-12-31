@@ -113,6 +113,21 @@
       "id": "byok",
       "url": "https://docs.factory.com/model-independence/byok",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "deploy",
+      "url": "https://docs.factory.com/enterprise/network-and-deployment",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.factory.com/harness/mcp",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "security",
+      "url": "https://factory.com/security",
+      "asOf": "2026-12-30"
     }
   ],
   "plans": {
@@ -171,6 +186,21 @@
       "v": true,
       "src": "pricing",
       "note": "ZDR on Business/Enterprise (sales-led)"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local", "byoc", "self-host", "air-gapped"],
+      "src": "deploy",
+      "note": "Factory Private (VPC sandboxes) in Private Preview; airgap = Custom Deployment"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp",
+      "note": "stdio, Streamable HTTP and legacy SSE"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "security",
+      "note": "Security page: code not used as training data"
     }
   }
 }

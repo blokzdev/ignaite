@@ -52,5 +52,92 @@
       "id": "tool-calling",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://pokee.ai/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "home",
+      "url": "https://pokee.ai/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "security",
+      "url": "https://pokee.ai/security",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "privacy",
+      "url": "https://pokee.ai/legal/privacy-policy",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.pokee.ai/docs",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs-models",
+      "url": "https://docs.pokee.ai/docs/models",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 500 credits per month"
+    },
+    "startingPrice": {
+      "amount": 19.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Lite (2,000 credits/month; yearly billing 30% off)"
+    },
+    "models": ["credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Enterprise Responses REST API (per-tenant endpoint)"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy",
+      "note": "Data Processing Addendum on request for business customers"
+    },
+    "models": {
+      "v": ["Pokee Isaac", "Kimi", "GPT", "Gemini"],
+      "src": "docs-models",
+      "note": "Kimi/GPT/Gemini backends per-tenant by contract"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc", "self-host", "air-gapped", "local"],
+      "src": "home",
+      "note": "on-prem and air-gapped on request"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy",
+      "note": "PokeeClaw files and API prompts not used for training (privacy policy)"
+    },
+    "integrations": {
+      "v": 90,
+      "src": "home",
+      "note": "90+ one-click OAuth integrations"
+    }
+  }
 }

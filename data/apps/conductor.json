@@ -61,5 +61,82 @@
       "id": "code-review",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "harnesses",
+      "url": "https://www.conductor.build/docs/reference/harnesses",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "home",
+      "url": "https://www.conductor.build/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "api",
+      "url": "https://www.conductor.build/docs/api",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "cloud-faq",
+      "url": "https://www.conductor.build/docs/cloud/faq",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "security",
+      "url": "https://www.conductor.build/docs/reference/security-and-permissions",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.conductor.build/docs/reference/mcp",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.conductor.build/privacy",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "free to use; model usage billed by your provider"
+    },
+    "src": "harnesses"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Conductor API (beta) for cloud workspaces"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "models": {
+      "v": ["Claude", "GPT", "Composer", "Muse", "Gemini"],
+      "src": "harnesses",
+      "note": "plus any OpenCode provider model"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local"],
+      "src": "security",
+      "note": "Mac app; Cloud workspaces in Vercel sandboxes"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp"
+    },
+    "byok": {
+      "v": true,
+      "src": "cloud-faq"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy"
+    }
+  }
 }

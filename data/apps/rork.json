@@ -55,5 +55,49 @@
       "id": "code-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://rork.com/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs-mcp",
+      "url": "https://docs.rork.com/features/mcp",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs-faq-general",
+      "url": "https://docs.rork.com/faq/general",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: design only, 35 design credits a month"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter (100 credits/month; yearly = 2 months free)"
+    },
+    "models": ["credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "docs-faq-general",
+      "note": "runs in the browser; builds on Rork's machines"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "docs-mcp",
+      "note": "custom HTTPS MCP servers on paid plans; curated ones on any plan"
+    }
+  }
 }

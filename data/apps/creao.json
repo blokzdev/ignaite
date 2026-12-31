@@ -74,5 +74,109 @@
       "id": "workflow-orchestration",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://creao.ai/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "models",
+      "url": "https://docs.creao.ai/features/models",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.creao.ai/pro/api-trigger",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "security",
+      "url": "https://docs.creao.ai/trust-and-safety/security",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "privacy",
+      "url": "https://docs.creao.ai/trust-and-safety/privacy",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "device",
+      "url": "https://docs.creao.ai/features/device-connect/index",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "browser",
+      "url": "https://docs.creao.ai/features/browser-use",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "connector",
+      "url": "https://docs.creao.ai/features/connected-apps",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 1 member, 5 daily credits (+30 one-time)"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (up to 3 people, 200 credits/month)"
+    },
+    "models": ["flat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "API Trigger runs an agent with an app-scoped key"
+    },
+    "models": {
+      "v": [
+        "Claude",
+        "Gemini",
+        "GPT",
+        "Muse",
+        "Fugu",
+        "MiniMax",
+        "GLM",
+        "Kimi",
+        "Qwen",
+        "DeepSeek"
+      ],
+      "src": "models",
+      "note": "hand-picking a model needs a paid plan"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy",
+      "note": "enterprise customers on request"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "device",
+      "note": "MCP servers installed on a paired Mac via CREAO Connect"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "browser",
+      "note": "paid plans; hosted browser acting as the signed-in user"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "connector",
+      "note": "CREAO connector for Claude/ChatGPT/Codex; rolling out"
+    }
+  }
 }

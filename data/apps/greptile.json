@@ -96,6 +96,16 @@
       "id": "docs-cli",
       "url": "https://www.greptile.com/docs/code-review/greptile-cli",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "api",
+      "url": "https://www.greptile.com/docs/api-reference/authentication",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "deploy",
+      "url": "https://www.greptile.com/docs/self-hosting/deployment-options",
+      "asOf": "2026-12-30"
     }
   ],
   "plans": {
@@ -133,6 +143,21 @@
       "v": "opt-out",
       "src": "security",
       "note": "de-identified data; org admin can opt out"
+    },
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "REST API v1 (beta) with organization API keys"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped", "local"],
+      "src": "security",
+      "note": "Self-host via Docker Compose or Helm; CLI for local reviews"
+    },
+    "models": {
+      "v": ["Claude", "GPT"],
+      "src": "deploy",
+      "note": "Self-hosted: configure smart/fast models; cloud picks the model"
     }
   }
 }

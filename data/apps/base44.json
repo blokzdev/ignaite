@@ -62,5 +62,94 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://base44.com/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "security",
+      "url": "https://base44.com/resources/security",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "privacy",
+      "url": "https://docs.base44.com/Community-and-support/Privacy-and-security",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://docs.base44.com/Enterprise/Base44-for-enterprises",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.base44.com/documentation/account-and-billing/setting-up-a-custom-mcp",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.base44.com/developers/references/apis/overview",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "ai-provider",
+      "url": "https://docs.base44.com/Integrations/AI-integrations",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 25 message credits/mo, up to 5 apps"
+    },
+    "startingPrice": {
+      "amount": 16,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Starter"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "enterprise",
+      "note": "Business (self-serve) and Enterprise plans"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": false,
+      "src": "privacy"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp"
+    },
+    "byok": {
+      "v": true,
+      "src": "ai-provider",
+      "note": "For in-app AI features via an app secret, not the builder chat"
+    },
+    "trains-on-data": {
+      "v": "yes",
+      "src": "privacy",
+      "note": "All plans except Enterprise; no opt-out setting"
+    }
+  }
 }

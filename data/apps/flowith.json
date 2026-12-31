@@ -67,5 +67,60 @@
       "id": "workflow-orchestration",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "subscriptions",
+      "url": "https://flowith.io/help/articles/how-subscriptions-work/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "models",
+      "url": "https://flowith.io/ai-models/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "privacy",
+      "url": "https://flowith.io/compliance/privacy-policy/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "security",
+      "url": "https://flowith.io/compliance/security/",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "models": ["flat", "credits"],
+    "src": "subscriptions"
+  },
+  "specs": {
+    "models": {
+      "v": [
+        "Seedance",
+        "Kling",
+        "Muse Video",
+        "Gemini",
+        "Seedream",
+        "GPT Image",
+        "GPT",
+        "Claude",
+        "DeepSeek",
+        "Grok",
+        "MiniMax"
+      ],
+      "src": "models",
+      "note": "Vendor's compare list; also Veo, Wan, Sora, FLUX, Midjourney and more"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local"],
+      "src": "security",
+      "note": "Web app; Flowith for Mac (beta, Apple silicon)"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy",
+      "note": "No training on prompts/inputs/outputs without explicit (opt-in) consent"
+    }
+  }
 }

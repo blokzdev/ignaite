@@ -99,6 +99,11 @@
       "id": "account",
       "url": "https://docs.replit.com/legal-and-security-info/deleting-your-data",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "docs-mcp",
+      "url": "https://docs.replit.com/features/mcp/overview",
+      "asOf": "2026-12-30"
     }
   ],
   "plans": {
@@ -145,6 +150,16 @@
       "v": "opt-out",
       "src": "training",
       "note": "opt-out on Pro only; Core has no opt-out; Enterprise never used"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc"],
+      "src": "pricing",
+      "note": "single-tenant and BYOC are Enterprise; Full BYOC in private preview"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "docs-mcp",
+      "note": "curated one-click servers plus custom MCP servers"
     }
   }
 }
