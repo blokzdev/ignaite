@@ -56,5 +56,92 @@
       "id": "document-parsing",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://beam.ai/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "home",
+      "url": "https://beam.ai/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "platform",
+      "url": "https://beam.ai/platform",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "security",
+      "url": "https://beam.ai/legal/security",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "dpa",
+      "url": "https://beam.ai/legal/data-security",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "privacy",
+      "url": "https://beam.ai/legal/privacy-policy",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.beam.ai/08-reference/api/overview/overview",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.beam.ai/08-reference/api/mcp-connection/mcp-connection",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "sso",
+      "url": "https://docs.beam.ai/05-resources/team-management-sso/team-management-sso",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "models": ["flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "sso",
+      "note": "Azure Entra ID SSO from the Pro plan"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy"
+    },
+    "deployment-options": {
+      "v": ["self-host"],
+      "src": "platform",
+      "note": "On-prem stated; Azure/AWS cloud fit also offered (who hosts unstated)"
+    },
+    "integrations": {
+      "v": 1000,
+      "src": "home"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

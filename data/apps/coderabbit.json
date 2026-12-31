@@ -66,5 +66,74 @@
       "id": "code-documentation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.coderabbit.ai/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.coderabbit.ai/privacy-policy",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.coderabbit.ai/legal/dpa",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs-selfhost",
+      "url": "https://docs.coderabbit.ai/self-hosted/overview",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs-mcp",
+      "url": "https://docs.coderabbit.ai/knowledge-base/mcp-context",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Individual Developer: 50 Carrot credits ($50) each month"
+    },
+    "models": ["usage", "credits", "enterprise-quote"],
+    "trialDays": 14,
+    "enterpriseOnly": false,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "privacy"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "docs-selfhost",
+      "note": "self-host: Enterprise customers with 500+ seats"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "docs-mcp"
+    },
+    "byok": {
+      "v": true,
+      "src": "docs-selfhost",
+      "note": "self-hosted Enterprise: your own LLM provider or account"
+    }
+  }
 }

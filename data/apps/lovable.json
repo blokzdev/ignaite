@@ -56,5 +56,100 @@
       "id": "code-generation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://lovable.dev/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "security",
+      "url": "https://lovable.dev/security",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "privacy",
+      "url": "https://lovable.dev/privacy",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.lovable.dev/api-reference/introduction",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "sso-docs",
+      "url": "https://docs.lovable.dev/features/business/sso",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "enterprise-docs",
+      "url": "https://docs.lovable.dev/introduction/lovable-for-enterprise",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp-docs",
+      "url": "https://docs.lovable.dev/integrations/custom-mcp",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "byoc-docs",
+      "url": "https://docs.lovable.dev/features/deploy-in-your-cloud",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "5 build credits/day (up to 30/month) + 20 Cloud credits/month"
+    },
+    "startingPrice": {
+      "amount": 25,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (100 monthly credits)"
+    },
+    "models": ["credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "Lovable API; workspace API keys need Business or Enterprise"
+    },
+    "sso": {
+      "v": "all-plans",
+      "src": "sso-docs"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": false,
+      "src": "enterprise-docs"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "enterprise-docs",
+      "note": "DPA included on Business and Enterprise"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc"],
+      "src": "byoc-docs",
+      "note": "Deploy on AWS/Azure (byoc) is beta, Enterprise, on request"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp-docs"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "privacy",
+      "note": "opt-out on any plan; Business/Enterprise excluded by default"
+    }
+  }
 }

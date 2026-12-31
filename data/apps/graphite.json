@@ -96,6 +96,11 @@
       "id": "docs-agents",
       "url": "https://graphite.com/docs/agents",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "ghes",
+      "url": "https://graphite.com/docs/github-enterprise-server",
+      "asOf": "2026-12-30"
     }
   ],
   "plans": {
@@ -140,6 +145,11 @@
     "trains-on-data": {
       "v": "no",
       "src": "docs-ai-privacy"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local"],
+      "src": "ghes",
+      "note": "Hosted service only (no self-host); gt CLI installs locally"
     }
   }
 }

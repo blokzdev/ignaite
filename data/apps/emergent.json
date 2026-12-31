@@ -63,5 +63,50 @@
       "id": "agent-orchestration",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://emergent.sh/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://emergent.sh/enterprise",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "glossary",
+      "url": "https://help.emergent.sh/glossary-of-emergent-terms",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Standard (100 monthly credits; $17/mo billed annually)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "Business tier (Book a demo) and up"
+    },
+    "soc2": {
+      "v": "type-1",
+      "src": "enterprise",
+      "note": "Also ISO 27001"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "glossary",
+      "note": "JSON mcpServers config in Account Settings; Wingman: hosted HTTP only"
+    }
+  }
 }

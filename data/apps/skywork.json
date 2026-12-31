@@ -60,5 +60,34 @@
       "id": "app-builder",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "privacy",
+      "url": "https://static.skywork.ai/fe/skywork-site-assets/html/agreement/web-20250923/PrivacyPolicy.html",
+      "asOf": "2026-12-31"
+    },
+    {
+      "id": "about",
+      "url": "https://skywork.ai/home",
+      "asOf": "2026-12-31"
+    }
+  ],
+  "specs": {
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "about",
+      "note": "cloud-native AI workspace (web + mobile apps)"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy",
+      "note": "uploaded sources, queries and inputs not used for model training"
+    },
+    "email-calendar": {
+      "v": ["google", "microsoft"],
+      "src": "privacy",
+      "note": "Gmail/Google Calendar and Microsoft 365/Outlook connections"
+    }
+  }
 }

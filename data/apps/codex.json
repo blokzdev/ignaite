@@ -68,5 +68,102 @@
       "id": "code-generation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://learn.chatgpt.com/docs/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "hipaa",
+      "url": "https://learn.chatgpt.com/docs/hipaa-configuration",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "ent-privacy",
+      "url": "https://openai.com/enterprise-privacy/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "self-managed",
+      "url": "https://learn.chatgpt.com/docs/enterprise/self-managed-overview",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp",
+      "url": "https://learn.chatgpt.com/docs/extend/mcp?surface=cli",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "sdk",
+      "url": "https://learn.chatgpt.com/docs/codex-sdk",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "auth",
+      "url": "https://learn.chatgpt.com/docs/auth",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: Codex for quick coding tasks"
+    },
+    "startingPrice": {
+      "amount": 8,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Go"
+    },
+    "models": ["flat", "seat", "usage", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdk",
+      "note": "Codex SDK and app server"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SAML SSO from ChatGPT Business; not on Plus/Pro"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "ent-privacy"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "hipaa",
+      "note": "under an applicable OpenAI BAA"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "ent-privacy",
+      "note": "for ChatGPT Business, Enterprise and the API"
+    },
+    "models": {
+      "v": ["GPT"],
+      "src": "pricing",
+      "note": "any provider via custom model providers (Ollama, LM Studio, Bedrock)"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local"],
+      "src": "self-managed",
+      "note": "local CLI/IDE/desktop app; Codex Cloud tasks"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp"
+    },
+    "byok": {
+      "v": true,
+      "src": "auth",
+      "note": "OpenAI API key, billed at API rates"
+    }
+  }
 }

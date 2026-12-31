@@ -57,5 +57,95 @@
       "id": "ui-design",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://bolt.new/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "privacy",
+      "url": "https://stackblitz.com/privacy-policy",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp",
+      "url": "https://support.bolt.new/integrations/mcp",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "collab",
+      "url": "https://support.bolt.new/collaboration/collaborate",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "design-system",
+      "url": "https://support.bolt.new/design-system",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "uploads",
+      "url": "https://support.bolt.new/building/upload-files",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "projects",
+      "url": "https://support.bolt.new/managing-projects/projects-files",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 1M tokens/month, 300K daily limit"
+    },
+    "startingPrice": {
+      "amount": 25,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro"
+    },
+    "models": ["flat", "seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "Teams and Enterprise; not Pro"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "privacy",
+      "note": "Outside EEA/UK/CH; also licenses de-identified datasets"
+    },
+    "input-types": {
+      "v": ["text", "image", "document"],
+      "src": "uploads"
+    },
+    "export-formats": {
+      "v": ["code"],
+      "src": "projects",
+      "note": "Project download as a zip"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "design-system",
+      "note": "Design systems (Teams plan)"
+    },
+    "realtime-collab": {
+      "v": true,
+      "src": "collab"
+    }
+  }
 }

@@ -70,5 +70,65 @@
       "id": "eval-suite",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://cua.ai/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs",
+      "url": "https://cua.ai/docs",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "driver",
+      "url": "https://cua.ai/docs/cua-driver",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp",
+      "url": "https://cua.ai/docs/cua-cli/guides/mcp-server",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: up to 2 computers in use at once, 20 remote hours/month"
+    },
+    "startingPrice": {
+      "amount": 18,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro ($180/year if billed yearly)"
+    },
+    "models": ["flat", "seat", "enterprise-quote"],
+    "enterpriseOnly": false,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Cua SDK (Python, TypeScript, Rust)"
+    },
+    "deployment-options": {
+      "v": ["single-tenant", "self-host", "local"],
+      "src": "pricing",
+      "note": "Spaces on your Mac/own computers/own cloud VMs; Cua Cloud dedicated Macs"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "driver",
+      "note": "Cua Driver computer use on native desktop apps"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "cua mcp (Spaces/sandbox tools) and cua-driver MCP server"
+    }
+  }
 }

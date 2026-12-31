@@ -62,5 +62,70 @@
       "id": "code-generation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.openinterpreter.com/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs",
+      "url": "https://www.openinterpreter.com/docs/terminal",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp-docs",
+      "url": "https://www.openinterpreter.com/docs/terminal/mcp",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.openinterpreter.com/privacy",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free app; use a local model or your own provider"
+    },
+    "src": "home"
+  },
+  "specs": {
+    "models": {
+      "v": ["DeepSeek", "Kimi", "Qwen", "GLM", "GPT", "Claude", "Gemini"],
+      "src": "home",
+      "note": "any provider (OpenRouter, own keys, local models)"
+    },
+    "deployment-options": {
+      "v": ["local"],
+      "src": "home"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp-docs"
+    },
+    "byok": {
+      "v": true,
+      "src": "home"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy"
+    },
+    "form-factor": {
+      "v": ["terminal"],
+      "src": "docs",
+      "note": "Interpreter Code CLI; also a desktop app (Interpreter Work)"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "docs"
+    },
+    "local-models": {
+      "v": true,
+      "src": "home"
+    }
+  }
 }

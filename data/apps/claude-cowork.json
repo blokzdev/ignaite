@@ -80,5 +80,93 @@
       "id": "document-parsing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://claude.com/product/cowork",
+      "asOf": "2026-12-31"
+    },
+    {
+      "id": "start",
+      "url": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork",
+      "asOf": "2026-12-31"
+    },
+    {
+      "id": "team-ent",
+      "url": "https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans",
+      "asOf": "2026-12-31"
+    },
+    {
+      "id": "sso",
+      "url": "https://support.claude.com/en/articles/13132885-set-up-single-sign-on-sso",
+      "asOf": "2026-12-31"
+    },
+    {
+      "id": "certs",
+      "url": "https://support.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained",
+      "asOf": "2026-12-31"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.anthropic.com/legal/data-processing-addendum",
+      "asOf": "2026-12-31"
+    },
+    {
+      "id": "training",
+      "url": "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings",
+      "asOf": "2026-12-31"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Claude Pro ($17/mo billed annually)"
+    },
+    "models": ["flat", "seat", "usage"],
+    "src": "product"
+  },
+  "specs": {
+    "sso": {
+      "v": "paid-plans",
+      "src": "sso",
+      "note": "Team and Enterprise plans; not Pro/Max/Ultra"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "certs"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "team-ent",
+      "note": "BAA covers local Cowork on HIPAA-configured Enterprise plans"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local"],
+      "src": "team-ent",
+      "note": "Cloud sessions, or local sessions in a VM via Claude Desktop"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "start",
+      "note": "Custom connectors (MCP) and plugins with local MCP servers"
+    },
+    "byok": {
+      "v": true,
+      "src": "product",
+      "note": "Via your own Amazon Bedrock, Gemini Enterprise Agent Platform or Foundry"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "training",
+      "note": "Pro/Max/Ultra toggle; Team/Enterprise not used by default"
+    }
+  }
 }

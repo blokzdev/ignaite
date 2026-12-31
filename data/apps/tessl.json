@@ -58,5 +58,77 @@
       "source": "Tech.eu",
       "kind": "analysis"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://tessl.io/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "sso-docs",
+      "url": "https://docs.tessl.io/administrators/sso",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp-gateway",
+      "url": "https://docs.tessl.io/reference/mcp-gateway",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "dpa",
+      "url": "https://tessl.io/policies/dpa",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "usage-data",
+      "url": "https://docs.tessl.io/legal/sharing-usage-data",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "1,000 credits each month"
+    },
+    "startingPrice": {
+      "amount": 100,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Team"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "sso-docs"
+    },
+    "byok": {
+      "v": true,
+      "src": "pricing",
+      "note": "Enterprise, upon request; own Amazon Bedrock account also supported"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "self-host", "local"],
+      "src": "pricing",
+      "note": "single-tenant and self-hosted on Enterprise; CLI runs locally"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp-gateway",
+      "note": "org-registered external MCP servers via the MCP gateway"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "usage-data",
+      "note": "reserves right to train on free-tier data; usage-data collection opt-out"
+    }
+  }
 }

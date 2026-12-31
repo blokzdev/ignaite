@@ -71,5 +71,84 @@
       "id": "terminal-cli-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.qodo.ai/pricing/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "home",
+      "url": "https://www.qodo.ai/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs-cli",
+      "url": "https://docs.qodo.ai/agentic-toolbox/cli",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs-architecture",
+      "url": "https://docs.qodo.ai/core-concepts/qodo-platform-architecture",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.qodo.ai/data-processing-addendum/",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 30,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro Team (2,000 pooled credits; no annual commitment)"
+    },
+    "models": ["credits", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "home",
+      "note": "SSO/SAML on Enterprise plans"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "home"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa",
+      "note": "published Data Processing Addendum"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "self-host", "air-gapped", "local"],
+      "src": "pricing",
+      "note": "single-tenant, on-prem, air-gapped are Enterprise; Agentic Toolbox CLI local"
+    },
+    "byok": {
+      "v": true,
+      "src": "pricing",
+      "note": "Enterprise plans only"
+    },
+    "form-factor": {
+      "v": ["terminal"],
+      "src": "docs-cli",
+      "note": "Agentic Toolbox CLI; IDE plugins retired Oct 30, 2026"
+    },
+    "codebase-indexing": {
+      "v": true,
+      "src": "docs-architecture"
+    },
+    "privacy-mode": {
+      "v": true,
+      "src": "home",
+      "note": "zero data retention (ZDR agreement; 48-hour log retention)"
+    }
+  }
 }
