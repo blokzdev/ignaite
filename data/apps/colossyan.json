@@ -91,11 +91,11 @@
       "note": "Starter: 20 video min/mo, 1 editor"
     },
     "startingPrice": {
-      "amount": 89,
+      "amount": 59,
       "currency": "USD",
       "per": "month",
-      "billing": "monthly",
-      "note": "Professional (1 editor; $59/mo billed yearly)"
+      "billing": "annual",
+      "note": "Professional, 1 editor"
     },
     "models": ["seat", "enterprise-quote"],
     "src": "pricing"
