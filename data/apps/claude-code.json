@@ -6,7 +6,7 @@
   "description": "Anthropic's agentic coding tool. It reads the spec, drafts the diff, runs the tests, and opens the PR — across the CLI, IDE extensions, the desktop app, and the web.",
   "category": "ide",
   "secondaryCategories": ["agent"],
-  "pricing": "freemium",
+  "pricing": "paid",
   "deployment": "local",
   "vendor": "Anthropic",
   "platforms": ["macos", "windows", "linux", "cli", "vscode-extension", "web"],
@@ -42,6 +42,12 @@
       "kind": "updated",
       "summary": "Updated docs link to the canonical code.claude.com/docs (the old docs.anthropic.com path now redirects there).",
       "source": "https://code.claude.com/docs"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fixed",
+      "summary": "Corrected pricing from freemium to paid: the free Claude plan does not include Claude Code.",
+      "source": "https://claude.com/pricing"
     }
   ],
   "edge": "Ships the same agent across CLI, IDE, desktop, and web — reads the spec, writes the diff, runs tests, opens the PR.",
@@ -87,7 +93,7 @@
     {
       "id": "pricing",
       "url": "https://claude.com/pricing",
-      "asOf": "2026-12-01"
+      "asOf": "2027-01-01"
     },
     {
       "id": "overview",
@@ -131,6 +137,10 @@
     }
   ],
   "plans": {
+    "freeTier": {
+      "available": false,
+      "note": "Needs a paid Claude plan or an API account"
+    },
     "startingPrice": {
       "amount": 20,
       "currency": "USD",

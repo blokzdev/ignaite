@@ -5,7 +5,7 @@
   "tagline": "Image generator specialized in rendering legible text inside images.",
   "description": "Hosted image generator built for typography rendering — actually readable text inside images. Strong for logos, posters, social cards, and any composition where letterforms matter.",
   "category": "image-gen",
-  "pricing": "freemium",
+  "pricing": "paid",
   "deployment": "cloud",
   "vendor": "Ideogram",
   "platforms": ["web", "api"],
@@ -33,7 +33,7 @@
   "pros": [
     "Typography and layout controls",
     "Strong for logos, posters, social cards",
-    "Free tier to try"
+    "Pay-as-you-go credits, no subscription"
   ],
   "cons": [
     "Closed source, hosted only",
@@ -76,12 +76,7 @@
     {
       "id": "pricing",
       "url": "https://ideogram.ai/pricing/",
-      "asOf": "2026-12-03"
-    },
-    {
-      "id": "tos",
-      "url": "https://ideogram.ai/legal/tos/",
-      "asOf": "2026-12-03"
+      "asOf": "2027-01-01"
     },
     {
       "id": "upscale",
@@ -111,15 +106,15 @@
   ],
   "plans": {
     "freeTier": {
-      "available": true,
-      "note": "Free plan; generated images are public"
+      "available": false,
+      "note": "Weekly free credits only for some existing and creator accounts"
     },
     "startingPrice": {
       "amount": 20,
       "currency": "USD",
       "per": "month",
       "billing": "monthly",
-      "note": "Plus ($15/mo billed $180 yearly); pay-as-you-go credits 1¢ each"
+      "note": "Plus ($16/mo billed $192 yearly); pay-as-you-go credits from $10"
     },
     "models": ["flat", "seat", "credits", "usage", "enterprise-quote"],
     "src": "pricing"
@@ -128,11 +123,6 @@
     "api": {
       "v": true,
       "src": "api"
-    },
-    "commercial-free": {
-      "v": true,
-      "src": "tos",
-      "note": "ToS places no plan limit on commercial use of output"
     },
     "max-image-res": {
       "v": "8k",
@@ -154,5 +144,13 @@
       "src": "home",
       "note": "video = reference videos for Kling 4.0"
     }
-  }
+  },
+  "changelog": [
+    {
+      "date": "2027-01-01",
+      "kind": "updated",
+      "summary": "Free plan ended for new accounts; pricing changed from freemium to paid (credits from $10 or a subscription).",
+      "source": "https://docs.ideogram.ai/plans-and-billing/available-plans"
+    }
+  ]
 }
