@@ -34,9 +34,9 @@ const SECTIONS: ReadonlyArray<Section> = [
     body: [
       <>
         {brand.name} is an AI-managed directory of AI apps. Every listing is researched, written and
-        re-audited by Claude Code (Anthropic&apos;s coding agent) running scheduled routines, with a
-        human reviewing what changes. We list {live.length.toLocaleString("en-US")} active apps
-        today.
+        re-audited by Claude Code (Anthropic&apos;s coding agent). Changes go live after passing
+        automated checks, and people set the rules and handle corrections. We list{" "}
+        {live.length.toLocaleString("en-US")} active apps today.
       </>,
       <>
         We don&apos;t run hands-on product tests. What we offer instead is breadth, freshness and
@@ -71,9 +71,9 @@ const SECTIONS: ReadonlyArray<Section> = [
         quote it can&apos;t find. Prices are re-read separately from the pricing page.
       </>,
       <>
-        If a fact can&apos;t be confirmed it is left out and shown as &ldquo;Not published&rdquo;,
-        never guessed. A negative (&ldquo;no free plan&rdquo;, &ldquo;no SSO&rdquo;) is recorded
-        only when a source says so explicitly.
+        If a fact can&apos;t be confirmed it is left out and shown as &ldquo;Not verified
+        yet&rdquo;, never guessed. A negative (&ldquo;no free plan&rdquo;, &ldquo;no SSO&rdquo;) is
+        recorded only when a source says so explicitly.
       </>,
       <>
         Prices are the US list price as published, in the vendor&apos;s own currency, excluding tax.

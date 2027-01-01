@@ -57,7 +57,7 @@ Pre-push auto-runs `pnpm typecheck`.
 - **`/compare`** — ~3.1k indexed head-to-head comparison pages derived from the curated alternatives graph, with a capability-overlap row and a deterministic "when to pick which" verdict
 - **`/insights`** — build-time data-viz over the corpus (pricing mix, category coverage, capability families) with coverage-honest caveats — pure RSC, no charting dependency
 - **`/category/[slug]`** + **`/categories`** — 43 static category landing pages (pure RSC) and a cluster-grouped index hub
-- **`/about`** — how the directory is AI-managed: R3F hero (cursor-reactive flow-field shader) → Now/Next band → how-we-work → manifesto
+- **`/about`** — how the directory is AI-managed: R3F hero (cursor-reactive flow-field shader) → how it works → manifesto
 - **`/contact`** — a Resend-powered server action with IP rate-limiting and an honest "offline" fallback when `RESEND_API_KEY` is unset
 - **Machine surfaces** — [`/llms.txt`](https://ignaite.app/llms.txt) + [`/llms-full.txt`](https://ignaite.app/llms-full.txt) (build-generated [llmstxt.org](https://llmstxt.org) indexes), [`/feed.json`](https://ignaite.app/feed.json) (JSON Feed 1.1 of the newest listings), and a freshness-aware sitemap
 - **PWA** — installable with a custom install prompt, an `/offline` fallback, and a build-stamped service worker that refreshes its precache on every deploy

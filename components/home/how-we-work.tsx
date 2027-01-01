@@ -1,21 +1,26 @@
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import { GlowOrb } from "@/components/effects/glow-orb";
+import { apps } from "@/.velite";
+
+const liveCount = apps.filter((a) => (a.status ?? "active") === "active").length;
 
 // High-level positioning only — this is the public-facing "how we work"
-// touch, deliberately not a process playbook. The detailed agentic-
-// engineering walkthrough (stages + transcripts + artifacts) is retained
-// in the repo but kept off the live site.
+// touch, deliberately not a process playbook. The detail lives on /methodology,
+// so each pillar stays to one or two sentences and says something the hero and
+// the manifesto don't.
 const pillars: ReadonlyArray<{ label: string; body: string }> = [
   {
-    label: "AI-researched",
-    body: "Claude Code reads each app's own site and docs, then writes the listing and its insight.",
+    label: "Researched",
+    body: "Claude Code reads each app's own site and docs, then writes the listing.",
   },
   {
-    label: "Human-reviewed",
-    body: "Every entry lands as a pull request a human approves before it goes live.",
+    label: "Checked",
+    body: "Automated checks run on every change before it goes live.",
   },
   {
-    label: "Always current",
-    body: "Weekly routines re-verify links, pricing, and licenses so listings don't rot.",
+    label: "Maintained",
+    body: "A weekly audit starts with the oldest listings. Each one shows when it was last verified.",
   },
 ];
 
@@ -26,15 +31,13 @@ export function HowWeWork() {
 
       <div className="relative mx-auto max-w-5xl">
         <header className="max-w-2xl">
-          <p className="text-eyebrow text-[var(--color-accent)]">{"// How it's managed"}</p>
+          <p className="text-eyebrow text-[var(--color-accent)]">{"// About"}</p>
           <h2 className="mt-4 text-3xl sm:text-4xl md:text-5xl">
-            <span className="text-display text-[var(--color-ink)]">Researched by AI.</span>{" "}
-            <span className="text-display text-[var(--color-accent)]">Reviewed by humans.</span>
+            <span className="text-display text-[var(--color-ink)]">How it works.</span>
           </h2>
           <p className="mt-6 text-base text-[var(--color-ink-dim)] sm:text-lg">
-            Every listing is researched, written, and audited by Claude Code against each app&apos;s
-            official source — then a human reviews the pull request before it ships. No fabrication,
-            no pay-to-list, no crowd-sourced noise.
+            Ignaite (ignite + AI) lists {liveCount.toLocaleString("en-US")} AI apps, agents, and
+            tools. It is built and operated by Ignaite Labs.
           </p>
         </header>
 
@@ -44,13 +47,21 @@ export function HowWeWork() {
               key={pillar.label}
               className="flex flex-col gap-2 bg-[var(--color-canvas)]/85 p-7 sm:p-8"
             >
-              <p className="font-mono text-[11px] tracking-[0.08em] text-[var(--color-accent)] uppercase">
+              <h3 className="font-mono text-[11px] tracking-[0.08em] text-[var(--color-accent)] uppercase">
                 {pillar.label}
-              </p>
+              </h3>
               <p className="text-sm text-[var(--color-ink-dim)]">{pillar.body}</p>
             </li>
           ))}
         </ul>
+
+        <Link
+          href="/methodology"
+          className="mt-8 inline-flex items-center gap-2 rounded font-mono text-[11px] tracking-[0.08em] text-[var(--color-accent)] uppercase transition-colors hover:text-[var(--color-ink)] focus-visible:ring-2 focus-visible:ring-[var(--color-accent-hot)] focus-visible:outline-none"
+        >
+          Read the methodology
+          <ArrowRight aria-hidden className="h-3 w-3" />
+        </Link>
       </div>
     </section>
   );

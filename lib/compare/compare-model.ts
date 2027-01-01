@@ -58,7 +58,7 @@ export interface CompareCell {
   best?: boolean;
   /** The attribute doesn't apply to this app's categories. */
   na?: boolean;
-  /** Not published / not yet sourced. */
+  /** No sourced value yet (not the same as "the app lacks it"). */
   missing?: boolean;
   source?: { url: string; asOf: string; stale: boolean };
   note?: string;
@@ -140,7 +140,7 @@ function overviewGroup(apps: ReadonlyArray<App>): CompareGroup {
     }
     if (a.plans?.enterpriseOnly) return { text: "Contact sales", source: sourced(a, a.plans.src) };
     if (a.pricing === "free") return { text: "Free" };
-    return { text: "Not published", missing: true };
+    return { text: "Not verified yet", missing: true };
   });
   markBest(
     price,
@@ -154,10 +154,10 @@ function overviewGroup(apps: ReadonlyArray<App>): CompareGroup {
       return { text: f.available ? "Yes" : "No", note: f.note, source: sourced(a, a.plans?.src) };
     // Sourced pricing exists but research couldn't confirm a free plan (often
     // because the coarse tier has drifted) — don't fall back to the tier's guess.
-    if (a.plans) return { text: "Not published", missing: true };
+    if (a.plans) return { text: "Not verified yet", missing: true };
     if (a.pricing === "free" || a.pricing === "freemium") return { text: "Yes" };
     if (a.pricing === "byo-key") return { text: "Free (bring your own key)" };
-    return { text: "Not published", missing: true };
+    return { text: "Not verified yet", missing: true };
   });
 
   const rows = [
@@ -212,7 +212,7 @@ function overviewGroup(apps: ReadonlyArray<App>): CompareGroup {
 
 /** Spec rows: every registry attribute compared by ANY of the apps' categories
  *  that at least one app has filled. Cells for apps whose categories don't
- *  compare that attribute read "n/a"; unfilled ones "Not published". */
+ *  compare that attribute read "n/a"; unfilled ones "Not verified yet". */
 function specGroups(apps: ReadonlyArray<App>): CompareGroup[] {
   const ids: SpecAttributeId[] = [];
   const seen = new Set<SpecAttributeId>();
@@ -239,7 +239,7 @@ function specGroups(apps: ReadonlyArray<App>): CompareGroup[] {
       const fact = a.specs?.[id];
       // No license fact on a closed-source listing → it's proprietary, not unknown.
       if (!fact && id === "license" && a.openSource === false) return { text: "Proprietary" };
-      if (!fact) return { text: "Not published", missing: true };
+      if (!fact) return { text: "Not verified yet", missing: true };
       return {
         text: formatSpecValue(attribute, fact.v),
         note: fact.note,

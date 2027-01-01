@@ -34,10 +34,4 @@ export const principles: ReadonlyArray<Principle> = [
     title: "Honest about openness.",
     body: "Open source, open core, or proprietary — and the licensing nuance behind it — stated plainly, never blurred to flatter a tool.",
   },
-  {
-    id: "always-current",
-    number: "05",
-    title: "Always current.",
-    body: "An AI directory that goes stale is worse than none. Scheduled routines re-audit the catalog every week so it stays alive.",
-  },
 ];

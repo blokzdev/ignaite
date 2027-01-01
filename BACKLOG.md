@@ -39,7 +39,7 @@ These gate a clean v2 launch. Everything else can ship without.
 Things that would make the site feel more "us" before the world sees it.
 
 - [ ] **[user]** Provide a vector SVG Ignaite logo (wordmark + monogram). Replace the legacy `cdn.glitch.global` PNG referenced in `data/brand.ts` with `/public/brand/logo.svg`. Affects nav, footer, manifest icon, OG.
-- [ ] **[user]** Rewrite manifesto principles in `content/manifesto/principles.ts` to your voice. Five-card grid; ≤ 2 short sentences per principle.
+- [ ] **[user]** Rewrite manifesto principles in `content/manifesto/principles.ts` to your voice. Four-card grid; ≤ 2 short sentences per principle.
 - [ ] **[user]** Rewrite the hero headline block in `data/brand.ts` (`brand.headline.eyebrow / title / titleAccent / sub`) if the current copy doesn't ring true.
 - [ ] **[user]** Workflow **artifact** copy — voice/tone polish. The narrative transcripts in `content/workflow/stages.ts` were revoiced to the founder register in K-3 (see Resolved); the 12 MDX artifacts under `content/workflow/artifacts/<product>/<type>.mdx` are still in their first-draft voice. Read them through and tune to your personal voice before launch (the structure + depth are done).
 - [ ] **[user]** Decide on a real Cal.com (or alternative) scheduling URL and set the `SCHEDULE_URL` constant in `components/contact/contact-success.tsx` to render the "Book a call" button on form-success.
@@ -410,8 +410,7 @@ to-text`/`summarization`/`document-qa`/`eval-suite` (axes already covered by exi
 >    entry to `PAGES`.
 > 4. `app/sitemap.ts` → re-add the `/workflow` static route entry.
 > 5. `components/effects/lenis-provider.tsx` → add `"/workflow"` back to `SMOOTH_ROUTES`.
-> 6. Repoint the CTAs if desired: hero (`components/hero/hero-copy.tsx`) and Now/Next
->    (`components/home/now-next-band.tsx`) currently link to `#how-we-work` on `/about`; the footer
+> 6. Repoint the CTAs if desired: the hero (`components/hero/hero-copy.tsx`) currently links to `#how-we-work` on `/about`; the footer
 >    badge (`components/footer/site-footer.tsx`) links to `/about#how-we-work`. Consider whether the
 >    new `components/home/how-we-work.tsx` `/about` band should stay alongside a republished `/workflow`.
 >

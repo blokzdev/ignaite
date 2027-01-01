@@ -35,7 +35,7 @@ export async function generateMetadata({ searchParams }: PageProps): Promise<Met
     title: "Compare AI Apps Side by Side: Pricing, Features & Specs",
     absoluteTitle: true,
     description:
-      "Compare up to 4 AI apps side by side — pricing, free plans, license, hosting, platforms and sourced specs, from Ignaite's continuously verified directory.",
+      "Compare up to 4 AI apps side by side — pricing, free plans, license, hosting, platforms and sourced specs, from the Ignaite directory.",
     path: "/compare",
     ogImage: "/opengraph-image",
   });
@@ -143,8 +143,8 @@ export default async function ComparePage({ searchParams }: PageProps) {
             <CompareTable apps={apps} groups={buildCompareGroups(apps)} removeHref={removeHref} />
             <p className="mt-4 text-xs text-[var(--color-ink-dim)]">
               ✓ marks the better value where it&apos;s objective (lower price, more languages, has
-              the feature). &ldquo;Not published&rdquo; means we couldn&apos;t verify it from a
-              source yet.{" "}
+              the feature). &ldquo;Not verified yet&rdquo; means we haven&apos;t confirmed it from a
+              source.{" "}
               <Link href="/methodology" className="underline underline-offset-2">
                 How we verify
               </Link>

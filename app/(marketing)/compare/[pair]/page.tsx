@@ -181,7 +181,7 @@ export default async function ComparePage({ params }: PageProps) {
           <p className="mt-4 max-w-[68ch] text-base leading-relaxed text-[var(--color-ink-soft)] sm:text-lg">
             A side-by-side comparison of {a.name} and {b.name}
             {sameCat ? `, two ${CATEGORY_LABEL[a.category]} tools` : ""}, drawn from Ignaite&apos;s
-            continuously-verified listings.
+            listings.
           </p>
           {summary.pricesAsOf ? (
             <p className="mt-3 font-mono text-[11px] tracking-[0.08em] text-[var(--color-ink-dim)] uppercase">

@@ -8,7 +8,7 @@ export function ScrollCue() {
   const lineControls = useAnimationControls();
 
   const scrollToNext = () => {
-    const target = document.getElementById("now-next");
+    const target = document.getElementById("how-we-work");
     if (target) {
       target.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
     } else {

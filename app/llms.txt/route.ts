@@ -53,7 +53,7 @@ ${brand.positioning}
 
 Every listing is a structured record: category, pricing, license signal, platforms,
 deployment, model support, task capabilities, an honest pros/cons brief, and a dated
-change history — re-verified on a weekly audit cycle.
+change history. A weekly audit re-checks the oldest listings first.
 
 ## Categories
 
