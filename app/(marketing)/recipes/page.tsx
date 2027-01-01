@@ -18,7 +18,7 @@ import type { Recipe } from "@/types/recipe";
 export const metadata: Metadata = buildMetadata({
   title: "Recipes",
   description:
-    "Curated, step-by-step workflows over Ignaite's directory of AI apps — ordered chains of listed apps, each grounded in independent sources and kept current by Claude Code.",
+    "Curated, step-by-step workflows over Ignaite's directory of AI apps — ordered chains of listed apps, each grounded in independent sources.",
   path: "/recipes",
   ogImage: "/opengraph-image",
 });
@@ -114,11 +114,10 @@ export default function RecipesHubPage() {
           <p className="mt-4 max-w-[68ch] text-base leading-relaxed text-[var(--color-ink-soft)] sm:text-lg">
             Step-by-step workflows that chain listed apps into a complete job — from raw input to
             finished output. Each step is a real app with a proven role, grounded in independent
-            sources. No wishful integrations.
+            sources.
           </p>
           <p className="mt-3 font-mono text-[11px] tracking-[0.08em] text-[var(--color-ink-dim)] uppercase">
-            {count.toLocaleString()} recipe{count === 1 ? "" : "s"} · researched &amp; kept current
-            by Claude Code
+            {count.toLocaleString()} recipe{count === 1 ? "" : "s"}
           </p>
         </div>
 

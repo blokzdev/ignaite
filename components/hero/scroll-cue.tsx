@@ -48,7 +48,9 @@ export function ScrollCue() {
         animate={{ opacity: 1 }}
         transition={{ delay: reduced ? 0 : 1.7, duration: 0.6 }}
       >
-        <span className="rotate-[-90deg] font-mono text-[10px] tracking-[0.4em] uppercase">
+        {/* Label + line need ~130px of clear space below the hero buttons, which
+            laptop-height viewports don't have: there, only the chevron shows. */}
+        <span className="hidden rotate-[-90deg] font-mono text-[10px] tracking-[0.4em] uppercase [@media(min-height:1000px)]:block">
           scroll
         </span>
 
@@ -56,7 +58,7 @@ export function ScrollCue() {
             gradient, plus an opacity/brightness burst layer that owns the
             click emphasis. Stacking keeps the infinite pulse from being
             interrupted. */}
-        <span className="relative mt-1 block h-12 w-px">
+        <span className="relative mt-1 hidden h-12 w-px [@media(min-height:1000px)]:block">
           <motion.span
             aria-hidden
             className="absolute inset-0 bg-gradient-to-b from-transparent via-[var(--color-accent)] to-transparent"

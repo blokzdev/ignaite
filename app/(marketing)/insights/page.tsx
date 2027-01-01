@@ -311,13 +311,12 @@ export default function InsightsPage() {
         ) : null}
 
         <p className="mt-12 max-w-[68ch] text-sm leading-relaxed text-[var(--color-ink-dim)]">
-          Every figure here is recomputed from the live directory on each deploy and researched
-          &amp; kept current by Claude Code — no hand-maintained numbers, no estimates.{" "}
+          Every figure is computed from the live directory.{" "}
           <Link
-            href="/about"
+            href="/methodology"
             className="rounded text-[var(--color-accent)] underline-offset-4 hover:underline focus-visible:ring-2 focus-visible:ring-[var(--color-accent-hot)] focus-visible:outline-none"
           >
-            How we keep it current →
+            How we verify →
           </Link>
         </p>
       </div>

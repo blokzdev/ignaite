@@ -5,7 +5,7 @@ export const brand = {
   tagline:
     "An AI-managed directory of AI apps — researched, written, and kept current by Claude Code.",
   positioning:
-    "Ignaite is an AI-managed directory of the AI apps, agents, and tooling worth knowing — every listing researched, written, and continuously audited by Claude Code, each carrying a one-line fact worth knowing. Built and operated by Ignaite Labs.",
+    "Ignaite is an AI-managed directory of AI apps, agents, and tooling. Claude Code researches and writes every listing. Built and operated by Ignaite Labs.",
   headline: {
     eyebrow: "IGNAITE.APP // AI-MANAGED DIRECTORY",
     title: "The AI apps directory,",

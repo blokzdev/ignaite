@@ -12,7 +12,7 @@ import { categoryHref } from "@/lib/tools/facet-links";
 export const metadata: Metadata = buildMetadata({
   title: "Browse by Category",
   description:
-    "Every category in the Ignaite AI apps directory — developer tooling, media generation, work copilots, vertical AI, and the frontier, each researched and kept current by Claude Code.",
+    "Every category in the Ignaite AI apps directory — developer tooling, media generation, work copilots, vertical AI, and the frontier.",
   path: "/categories",
   ogImage: "/opengraph-image",
 });
