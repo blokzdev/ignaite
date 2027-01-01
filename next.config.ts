@@ -156,6 +156,8 @@ const nextConfig: NextConfig = {
       { source: "/apps/rosebud", destination: "/apps/rosebud-ai", permanent: true },
       // Mistral renamed Le Chat to Vibe, which already had its own listing.
       { source: "/apps/le-chat", destination: "/apps/mistral-vibe", permanent: true },
+      // Podcastle rebranded to Async, which already had its own listing.
+      { source: "/apps/podcastle", destination: "/apps/async", permanent: true },
     ];
   },
 };
