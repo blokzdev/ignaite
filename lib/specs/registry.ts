@@ -16,12 +16,12 @@
 //   core     — every category (only `api`; pricing lives in the separate `plans`).
 //   business — SSO / SOC 2 / HIPAA / GDPR DPA; only where the category sets
 //              `business: true` (B2B buyers check these; consumer categories
-//              would just render a column of "Not published").
+//              would just render a column of "Not verified yet").
 //   category — opted into per category via `attributes`.
 //
 // Data rules (enforced by velite's complete() + the authoring routines):
 //   - Every fact cites a source (`src` → the listing's `sources[].id`) with an
-//     ISO `asOf`. Omit > fabricate: an absent fact renders "Not published".
+//     ISO `asOf`. Omit > fabricate: an absent fact renders "Not verified yet".
 //   - Record a negative (false / "none") ONLY when a source states it; absence
 //     of evidence is an omitted fact, never `false`.
 //

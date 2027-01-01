@@ -26,7 +26,7 @@ export function NowNextBand() {
           <p className="text-base text-[var(--color-ink-dim)]">
             {liveCount.toLocaleString("en-US")} AI apps, agents, and tooling — every listing
             researched, written, and given a one-line insight by Claude Code. Curated by an agent,
-            reviewed by humans.
+            to rules set by people.
           </p>
           <p className="text-sm text-[var(--color-ink-dim)]">
             The name is <span className="text-[var(--color-ink)]">ignite + AI</span>:{" "}
@@ -39,12 +39,13 @@ export function NowNextBand() {
         <div className="flex flex-col gap-4 bg-[var(--color-canvas)]/85 p-8 sm:p-10">
           <p className="text-eyebrow text-[var(--color-violet)]">{"// How it stays current"}</p>
           <h2 className="text-3xl sm:text-4xl">
-            <span className="text-display text-[var(--color-ink)]">Always growing,</span>{" "}
-            <span className="text-display text-[var(--color-violet)]">always verified.</span>
+            <span className="text-display text-[var(--color-ink)]">Re-checked weekly,</span>{" "}
+            <span className="text-display text-[var(--color-violet)]">dated openly.</span>
           </h2>
           <p className="text-base text-[var(--color-ink-dim)]">
-            Scheduled Claude Code routines discover net-new apps and re-audit existing ones every
-            week — links, pricing, licenses, and insights kept honest, never left to rot.
+            A scheduled Claude Code audit re-checks a batch of listings every week, oldest first:
+            links, pricing, licenses, and insights. Every listing shows when it was last verified,
+            and what changed.
           </p>
           <Link
             href="#how-we-work"

@@ -124,7 +124,7 @@ export const referenceSchema = z.object({
 // `references` (independent coverage). Each fact in `plans`/`specs` points at
 // one via `src`, so a re-verification is per-source: re-fetch, re-check every
 // fact citing it, bump that source's `asOf`. Omit > fabricate: an unsourced
-// fact is never written; absence renders "Not published".
+// fact is never written; absence renders "Not verified yet".
 const SOURCE_ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 export const sourceSchema = z.object({

@@ -37,7 +37,7 @@ export const principles: ReadonlyArray<Principle> = [
   {
     id: "always-current",
     number: "05",
-    title: "Always current.",
-    body: "An AI directory that goes stale is worse than none. Scheduled routines re-audit the catalog every week so it stays alive.",
+    title: "Dated, not assumed.",
+    body: "An AI directory that goes stale is worse than none. A weekly audit re-checks the oldest listings first, and every entry shows its last check.",
   },
 ];

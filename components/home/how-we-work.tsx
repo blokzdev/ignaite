@@ -10,12 +10,12 @@ const pillars: ReadonlyArray<{ label: string; body: string }> = [
     body: "Claude Code reads each app's own site and docs, then writes the listing and its insight.",
   },
   {
-    label: "Human-reviewed",
-    body: "Every entry lands as a pull request a human approves before it goes live.",
+    label: "Checked before it ships",
+    body: "Automated checks gate every change, and facts we can't confirm are left out. People set the rules and handle corrections.",
   },
   {
-    label: "Always current",
-    body: "Weekly routines re-verify links, pricing, and licenses so listings don't rot.",
+    label: "Dated and re-checked",
+    body: "A weekly audit re-checks listings oldest-first, and each one shows the date it was last verified.",
   },
 ];
 
@@ -29,12 +29,14 @@ export function HowWeWork() {
           <p className="text-eyebrow text-[var(--color-accent)]">{"// How it's managed"}</p>
           <h2 className="mt-4 text-3xl sm:text-4xl md:text-5xl">
             <span className="text-display text-[var(--color-ink)]">Researched by AI.</span>{" "}
-            <span className="text-display text-[var(--color-accent)]">Reviewed by humans.</span>
+            <span className="text-display text-[var(--color-accent)]">
+              Checked against the source.
+            </span>
           </h2>
           <p className="mt-6 text-base text-[var(--color-ink-dim)] sm:text-lg">
             Every listing is researched, written, and audited by Claude Code against each app&apos;s
-            official source — then a human reviews the pull request before it ships. No fabrication,
-            no pay-to-list, no crowd-sourced noise.
+            official source, and every change has to pass automated checks before it ships. No
+            fabrication, no pay-to-list, no crowd-sourced noise.
           </p>
         </header>
 

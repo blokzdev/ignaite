@@ -18,7 +18,7 @@ contradicts the coarse `pricing` tier.
 
 This is a **finite campaign**: one category per run, and it **no-ops once every modelled category is
 covered**. Afterwards `/add-app` authors spec data at creation and `/audit-directory` re-verifies it.
-**Never fabricate. Omit > guess.** An absent fact renders "Not published"; a wrong fact is a
+**Never fabricate. Omit > guess.** An absent fact renders "Not verified yet"; a wrong fact is a
 credibility bug on a page that claims to be verified.
 
 Scope: **$ARGUMENTS**
