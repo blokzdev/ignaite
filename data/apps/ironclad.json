@@ -1,5 +1,8 @@
 {
   "slug": "ironclad",
+  "featured": true,
+  "featuredAt": "2027-01-01",
+  "accentColor": "#2563EB",
   "insight": "Founded in 2014 by an ex-lawyer and an ex-Palantir engineer via Y Combinator; valued at $3.2B in 2022 and past $200M ARR in 2025.",
   "name": "Ironclad",
   "tagline": "AI-native contract lifecycle management used by legal teams at OpenAI, L'Oréal, and the AP.",

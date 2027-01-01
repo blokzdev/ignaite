@@ -1,5 +1,7 @@
 {
   "slug": "comfyui",
+  "featured": true,
+  "featuredAt": "2027-01-01",
   "insight": "Built in early 2023 by a solo dev ('comfyanonymous') with no prior ML experience; Comfy Org later raised ~$48M.",
   "name": "ComfyUI",
   "tagline": "Node-based visual AI — wire up image, video, and audio diffusion pipelines.",

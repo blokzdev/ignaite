@@ -1,5 +1,8 @@
 {
   "slug": "figma-ai",
+  "featured": true,
+  "featuredAt": "2027-01-01",
+  "accentColor": "#A259FF",
   "insight": "Adobe's $20B deal to buy Figma collapsed in Dec 2023 over regulators, forcing a $1B breakup fee; Figma IPO'd in 2025.",
   "name": "Figma AI",
   "tagline": "AI design and prompt-to-code built into Figma.",

@@ -1,5 +1,8 @@
 {
   "slug": "undermind",
+  "featured": true,
+  "featuredAt": "2027-01-01",
+  "accentColor": "#14B8A6",
   "insight": "Founded by two MIT quantum-physics PhDs (YC S24); co-founder Tom Hartke’s thesis was a top-4 APS atomic-physics thesis of 2022.",
   "name": "Undermind",
   "tagline": "AI deep-research agent that finds every relevant paper on a scientific question.",

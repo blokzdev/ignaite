@@ -1,5 +1,7 @@
 {
   "slug": "heygen",
+  "featured": true,
+  "featuredAt": "2027-01-01",
   "insight": "Began in Shenzhen 2020 as ‘Surreal,’ then ‘Movio,’ rebranded HeyGen in 2023 and relocated to the US amid China-ties scrutiny.",
   "name": "HeyGen",
   "tagline": "Avatar video at scale. Talking-head clips from a script.",

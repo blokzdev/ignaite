@@ -1,5 +1,8 @@
 {
   "slug": "github-copilot",
+  "featured": true,
+  "featuredAt": "2027-01-01",
+  "accentColor": "#8B5CF6",
   "insight": "The first mainstream AI pair programmer, launched in June 2021 powered by OpenAI's Codex model.",
   "name": "GitHub Copilot",
   "tagline": "AI pair programmer in your editor — completions, chat, and agents.",

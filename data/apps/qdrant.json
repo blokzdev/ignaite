@@ -1,5 +1,7 @@
 {
   "slug": "qdrant",
+  "featured": true,
+  "featuredAt": "2027-01-01",
   "insight": "Berlin-based, founded 2021; raised a $50M Series B led by Advance Venture Partners in March 2026 (~$88M total).",
   "name": "Qdrant",
   "tagline": "Open-source, Rust-based vector DB. Fast, predictable, self-hostable.",

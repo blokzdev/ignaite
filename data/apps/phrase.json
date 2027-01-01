@@ -1,5 +1,8 @@
 {
   "slug": "phrase",
+  "featured": true,
+  "featuredAt": "2027-01-01",
+  "accentColor": "#0EA5E9",
   "insight": "Formed when Czech TMS Memsource acquired German rival Phrase (ex-PhraseApp) in 2021 and took its name in a 2022 rebrand.",
   "name": "Phrase",
   "tagline": "AI-powered localization platform unifying TMS, software strings, and machine translation.",
