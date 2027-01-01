@@ -1,0 +1,135 @@
+{
+  "slug": "colossyan",
+  "name": "Colossyan",
+  "insight": "Raised a $22M Series A led by Lakestar in February 2024; the company runs offices in Budapest, London and New York.",
+  "tagline": "AI avatar videos and interactive courses for workplace training.",
+  "description": "Training-video platform that turns PDFs, slide decks, documents, URLs or a script into presenter-led videos with 300+ stock AI avatars, custom avatars and cloned voices. Its Cora agent drafts the storyboard for review, and the same workspace adds quizzes and branching scenarios, translates videos and exports SCORM packages to an LMS.",
+  "category": "video",
+  "pricing": "freemium",
+  "deployment": "cloud",
+  "vendor": "Colossyan Inc.",
+  "platforms": ["web", "api"],
+  "modelSupport": {
+    "kind": "single-model",
+    "notes": "Proprietary NEO / NEO2 avatar video generation models."
+  },
+  "tags": ["avatars", "training-video", "l-and-d", "scorm", "localization"],
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://www.colossyan.com",
+      "primary": true
+    },
+    {
+      "kind": "pricing",
+      "url": "https://www.colossyan.com/pricing/"
+    },
+    {
+      "kind": "docs",
+      "url": "https://docs.colossyan.com/"
+    }
+  ],
+  "addedAt": "2027-01-01",
+  "addedSeq": 1058,
+  "lastVerifiedAt": "2027-01-01",
+  "edge": "Built for L&D rather than marketing: quizzes, branching scenarios and SCORM export ship alongside the avatar video editor.",
+  "pros": [
+    "Builds videos from PDFs, decks, docs and URLs",
+    "Quizzes, branching and software simulations",
+    "SCORM export to your LMS",
+    "Custom avatars and cloned voices",
+    "Permanent free Starter plan"
+  ],
+  "cons": [
+    "4K output is Enterprise-only",
+    "Free exports carry Colossyan branding",
+    "API access starts on paid plans",
+    "NEO2 minutes are scarce below Enterprise"
+  ],
+  "bestFor": [
+    "Corporate L&D teams",
+    "Compliance trainers",
+    "Enablement teams",
+    "Instructional designers"
+  ],
+  "alternatives": ["synthesia", "heygen", "tavus", "hedra"],
+  "capabilities": [
+    { "id": "avatar-generation", "level": "primary" },
+    { "id": "text-to-video", "level": "primary" },
+    { "id": "text-to-speech", "level": "secondary" },
+    { "id": "voice-cloning", "level": "secondary" },
+    { "id": "dubbing", "level": "secondary" },
+    { "id": "subtitle-generation", "level": "secondary" }
+  ],
+  "references": [
+    {
+      "title": "Colossyan raises $22M to grow its AI-powered corporate training video platform",
+      "url": "https://siliconangle.com/?p=645161",
+      "source": "SiliconANGLE"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.colossyan.com/pricing/",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "home",
+      "url": "https://www.colossyan.com/",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.colossyan.com/",
+      "asOf": "2027-01-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Starter: 20 video min/mo, 1 editor"
+    },
+    "startingPrice": {
+      "amount": 89,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Professional (1 editor; $59/mo billed yearly)"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "input-types": {
+      "v": ["text", "document", "url", "video", "image"],
+      "src": "pricing",
+      "note": "PDF, PowerPoint, Word, script, URL or video; custom avatar from a photo"
+    },
+    "max-video-res": {
+      "v": "1080p",
+      "src": "pricing",
+      "note": "Self-serve plans; 4K on Enterprise"
+    },
+    "max-duration": {
+      "v": 3000,
+      "src": "pricing",
+      "note": "Professional yearly, per video (monthly: 30 min)"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "home",
+      "note": "Avatar narration with AI or cloned voices"
+    },
+    "free-watermark": {
+      "v": "yes",
+      "src": "pricing",
+      "note": "Branded overlay; removal on Professional+"
+    },
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "REST API; 360 min/yr on Professional"
+    }
+  }
+}

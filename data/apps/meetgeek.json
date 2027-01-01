@@ -1,0 +1,166 @@
+{
+  "slug": "meetgeek",
+  "insight": "Built in Romania by three former Ericsson colleagues; raised a €1.6M round led by Early Game Ventures in September 2025.",
+  "name": "MeetGeek",
+  "tagline": "AI meeting recorder that transcribes, summarizes, and syncs call notes to your tools.",
+  "description": "MeetGeek records Zoom, Google Meet, and Microsoft Teams calls with a notetaker bot or bot-free through its Chrome extension and desktop recorder, then transcribes them in 100+ languages and generates summaries and highlights. Mobile apps capture in-person conversations, and transcripts and highlights sync to CRMs such as HubSpot, Salesforce, and Pipedrive. A REST/webhook API and an MCP server expose meeting data to other tools and AI assistants.",
+  "category": "meeting",
+  "pricing": "freemium",
+  "deployment": "cloud",
+  "vendor": "MeetGeek",
+  "platforms": ["web", "ios", "android", "macos", "windows", "browser-extension"],
+  "tags": ["meeting-notes", "transcription", "summaries", "crm", "mcp"],
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://meetgeek.ai",
+      "primary": true
+    },
+    {
+      "kind": "pricing",
+      "url": "https://meetgeek.ai/pricing"
+    },
+    {
+      "kind": "docs",
+      "url": "https://docs.meetgeek.ai/mcp/cloud-mcp/introduction"
+    }
+  ],
+  "addedAt": "2027-01-01",
+  "addedSeq": 1059,
+  "lastVerifiedAt": "2027-01-01",
+  "edge": "Exposes meeting data through an MCP server plus a REST/webhook API, so transcripts reach AI assistants and CRMs without manual export.",
+  "pros": [
+    "Bot or bot-free capture",
+    "Syncs to seven named CRMs",
+    "Desktop, mobile and Chrome apps"
+  ],
+  "cons": [
+    "Free plan capped at 3 transcription hours/mo",
+    "SSO and SCIM are Enterprise-only",
+    "HIPAA BAA only on annual plans"
+  ],
+  "bestFor": ["Sales teams", "Remote teams", "Consultants"],
+  "alternatives": ["fireflies", "otter-ai", "tldv", "fathom"],
+  "capabilities": [
+    {
+      "id": "meeting-notes",
+      "level": "primary"
+    },
+    {
+      "id": "speech-to-text",
+      "level": "primary"
+    },
+    {
+      "id": "summarization",
+      "level": "secondary"
+    },
+    {
+      "id": "crm-automation",
+      "level": "secondary"
+    }
+  ],
+  "references": [
+    {
+      "title": "Meetgeek secures €1.6M",
+      "url": "https://vestbee.com/blog/articles/meetgeek-secures-1-6-m",
+      "source": "Vestbee"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://meetgeek.ai/pricing",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "home",
+      "url": "https://meetgeek.ai",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "integrations",
+      "url": "https://meetgeek.ai/integrations",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.meetgeek.ai/mcp/cloud-mcp/introduction",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "dpa",
+      "url": "https://meetgeek.ai/data-processing-agreement",
+      "asOf": "2027-01-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Basic: 3 hours of transcription/month, 2-hour recording cap"
+    },
+    "startingPrice": {
+      "amount": 15.99,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro; $9.99 billed yearly"
+    },
+    "models": ["seat", "usage", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "home",
+      "note": "REST and Webhook API, every plan"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO and SCIM are Enterprise only"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "pricing",
+      "note": "BAA on annual plans"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "capture-method": {
+      "v": "both",
+      "src": "pricing",
+      "note": "Bot, or bot-free via Chrome extension / desktop recorder"
+    },
+    "languages": {
+      "v": 100,
+      "src": "pricing",
+      "note": "Transcription in over 100 languages"
+    },
+    "crm-integrations": {
+      "v": ["salesforce", "hubspot", "pipedrive", "zoho", "attio", "close", "affinity"],
+      "src": "integrations"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Cloud (OAuth) and local MCP servers"
+    },
+    "in-person-capture": {
+      "v": true,
+      "src": "home",
+      "note": "iOS/Android app; Wave hardware recorder"
+    },
+    "meeting-platforms": {
+      "v": ["zoom", "google-meet", "teams", "webex"],
+      "src": "pricing",
+      "note": "Webex via the Chrome extension"
+    }
+  }
+}

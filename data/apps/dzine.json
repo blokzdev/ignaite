@@ -1,0 +1,150 @@
+{
+  "slug": "dzine",
+  "name": "Dzine",
+  "tagline": "Browser-based AI studio for generating, editing, and animating images and video.",
+  "description": "Dzine is a web workspace that pairs a multi-model image generator with layered AI editing tools — a chat editor, generative fill, magic eraser, text replacement in images, style transfer, and consistent characters. The same canvas extends into image-to-video, lip-sync, and image-to-3D, and a pay-as-you-go API exposes text-to-image, image-to-image, face swap, and upscaling.",
+  "category": "image-gen",
+  "pricing": "freemium",
+  "deployment": "cloud",
+  "vendor": "Dzine",
+  "platforms": ["web", "api"],
+  "insight": "Launched as Stylar AI and renamed Dzine in July 2024; the team says the new name is a play on the word \"Design.\"",
+  "modelSupport": {
+    "kind": "multi-model",
+    "models": ["Nano Banana", "Seedream", "Flux", "GPT Image", "Midjourney", "Qwen Image"],
+    "notes": "Third-party image and video models selectable in-product."
+  },
+  "tags": ["image-editing", "image-generation", "consistent-characters", "image-to-video"],
+  "accentColor": "#7B5CFF",
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://www.dzine.ai",
+      "primary": true
+    },
+    {
+      "kind": "pricing",
+      "url": "https://www.dzine.ai/pricing/"
+    },
+    {
+      "kind": "docs",
+      "url": "https://www.dzine.ai/api/"
+    }
+  ],
+  "addedAt": "2027-01-01",
+  "addedSeq": 1061,
+  "lastVerifiedAt": "2027-01-01",
+  "edge": "Combines a model picker with layered, design-style editing on one canvas, so a generated image can be retouched and animated without leaving the tool.",
+  "pros": [
+    "Many third-party image models in one place",
+    "Layer-style editing with generative fill",
+    "Consistent Character tool on paid plans",
+    "Image, video, and 3D tools share one canvas"
+  ],
+  "cons": [
+    "Free plan output is non-commercial and public",
+    "Free credits are a one-time sign-up grant",
+    "Dense toolset can overwhelm new users",
+    "No native mobile app found"
+  ],
+  "bestFor": ["E-commerce sellers", "Social media creators", "Designers"],
+  "alternatives": ["openart", "krea", "leonardo-ai", "seaart"],
+  "capabilities": [
+    {
+      "id": "image-editing",
+      "level": "primary"
+    },
+    {
+      "id": "text-to-image",
+      "level": "primary"
+    },
+    {
+      "id": "image-to-video",
+      "level": "secondary"
+    },
+    {
+      "id": "image-upscaling",
+      "level": "secondary"
+    },
+    {
+      "id": "lip-sync",
+      "level": "secondary"
+    },
+    {
+      "id": "image-to-3d",
+      "level": "secondary"
+    }
+  ],
+  "references": [
+    {
+      "title": "Dzine AI Review: Cut Down Your Design Work with AI by 10X",
+      "url": "https://www.unite.ai/dzine-review/",
+      "source": "Unite.AI",
+      "kind": "review"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.dzine.ai/pricing/",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "faq",
+      "url": "https://www.dzine.ai/faq/",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "image-generator",
+      "url": "https://www.dzine.ai/tools/ai-image-generator/",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "api",
+      "url": "https://www.dzine.ai/api/",
+      "asOf": "2027-01-01"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 8.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Basic"
+    },
+    "models": ["flat", "credits", "seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Pay-as-you-go token API; plan credits don't carry over"
+    },
+    "models": {
+      "v": [
+        "Midjourney",
+        "Gemini",
+        "Seedream",
+        "Imagen",
+        "Grok",
+        "Flux",
+        "GPT Image",
+        "Qwen",
+        "Z-Image"
+      ],
+      "src": "image-generator",
+      "note": "Nano Banana = Gemini"
+    },
+    "max-image-res": {
+      "v": "8k",
+      "src": "faq",
+      "note": "Chat Editor with Nano Banana 3, paid plans"
+    },
+    "input-types": {
+      "v": ["text", "image", "sketch"],
+      "src": "image-generator"
+    }
+  }
+}

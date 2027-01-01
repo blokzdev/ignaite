@@ -1,0 +1,120 @@
+{
+  "slug": "tamarind-bio",
+  "name": "Tamarind Bio",
+  "tagline": "No-code web and API platform for running computational biology and molecular design models.",
+  "description": "Tamarind Bio gives scientists one interface to hundreds of published computational biology tools — AlphaFold, RFdiffusion, ProteinMPNN, BindCraft, Boltz, GROMACS and more — with the GPU compute, parallelization and orchestration handled for them. It covers antibody, peptide, enzyme and small-molecule workflows, from structure prediction and de novo binder design to docking and molecular dynamics, and every tool runs through the web app or a REST API, scaling to batches of hundreds of thousands of inputs.",
+  "insight": "Began when Stanford lab mates kept asking co-founder Deniz Kavi to run AlphaFold; YC W24, then a $13.6M Series A led by Dimension.",
+  "category": "science",
+  "pricing": "freemium",
+  "deployment": "cloud",
+  "vendor": "Tamarind Bio, Inc.",
+  "platforms": ["web", "api"],
+  "tags": ["protein-design", "alphafold", "drug-discovery", "no-code", "bioinformatics"],
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://www.tamarind.bio",
+      "primary": true
+    },
+    {
+      "kind": "pricing",
+      "url": "https://www.tamarind.bio/pricing"
+    },
+    {
+      "kind": "docs",
+      "url": "https://app.tamarind.bio/api-docs"
+    },
+    {
+      "kind": "twitter",
+      "url": "https://x.com/tamarindbio"
+    }
+  ],
+  "addedAt": "2027-01-01",
+  "addedSeq": 1060,
+  "lastVerifiedAt": "2027-01-01",
+  "edge": "Wraps a broad catalogue of open academic models behind one no-code UI and API, so wet-lab scientists skip the GPU setup and DevOps each tool would need.",
+  "pros": [
+    "SOC 2 cloud; users own inputs and outputs",
+    "No-code web UI plus REST API",
+    "Free plan for trying every model",
+    "Batch runs with managed GPU compute"
+  ],
+  "cons": [
+    "Free plan capped at 10 jobs per month",
+    "Paid plans require booking a meeting",
+    "Mostly hosts third-party models, not its own",
+    "Free tier not meant for proprietary data"
+  ],
+  "bestFor": ["Wet-lab biologists", "Biotech R&D teams", "Academic labs"],
+  "alternatives": ["bionemo", "chai-discovery", "evolutionaryscale", "cradle"],
+  "references": [
+    {
+      "title": "Tamarind Bio Secures $13.6M Series A to Make AI More Accessible for Biology",
+      "url": "https://www.genengnews.com/topics/artificial-intelligence/tamarind-bio-secures-13-6m-series-a-to-make-ai-more-accessible-for-biology/",
+      "source": "GEN",
+      "kind": "analysis"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "protein-structure-prediction",
+      "level": "primary"
+    },
+    {
+      "id": "protein-design",
+      "level": "primary"
+    },
+    {
+      "id": "antibody-design",
+      "level": "secondary"
+    },
+    {
+      "id": "molecular-design",
+      "level": "secondary"
+    }
+  ],
+  "accentColor": "#7A4B2A",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.tamarind.bio",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "pricing",
+      "url": "https://www.tamarind.bio/pricing",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://app.tamarind.bio/api-docs",
+      "asOf": "2027-01-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: 10 jobs per month, access to all models"
+    },
+    "models": ["enterprise-quote"],
+    "enterpriseOnly": true,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "REST API with x-api-key auth (submit-job, submit-batch, jobs, files)"
+    },
+    "science-domain": {
+      "v": ["biologics", "small-molecules"],
+      "src": "home",
+      "note": "Antibody, peptide, enzyme and small-molecule use cases"
+    },
+    "availability": {
+      "v": "self-serve",
+      "src": "pricing",
+      "note": "Free plan sign-up; Premium/Enterprise via meeting"
+    }
+  }
+}
