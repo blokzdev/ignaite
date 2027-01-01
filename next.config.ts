@@ -154,6 +154,8 @@ const nextConfig: NextConfig = {
       { source: "/apps/napkin", destination: "/apps/napkin-ai", permanent: true },
       { source: "/apps/relay", destination: "/apps/relay-app", permanent: true },
       { source: "/apps/rosebud", destination: "/apps/rosebud-ai", permanent: true },
+      // Mistral renamed Le Chat to Vibe, which already had its own listing.
+      { source: "/apps/le-chat", destination: "/apps/mistral-vibe", permanent: true },
     ];
   },
 };

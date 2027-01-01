@@ -132,11 +132,12 @@ Create these scheduled routines and paste them as their prompts:
 
 - **Weekly — audit existing listings** (fire-and-forget — lands automatically)
 
-  > Run `/audit-directory` on the oldest-verified batch. Re-verify links, pricing, platforms, and
+  > Run `/audit-directory` on the **50** oldest-verified listings, in groups of about 10, pushing after
+  > each group. Re-verify links, pricing, platforms, and
   > status; fix drift (changing a field only when the source contradicts it, with a cited `changelog`
   > entry per substantive change); curate `secondaryCategories` (add a genuine second home, drop one
   > that no longer fits); re-check `plans`/`specs` against their `sources` and update or remove what
-  > changed; archive anything discontinued; bump `lastVerifiedAt`; and open a PR. Then
+  > changed; archive anything discontinued; bump `lastVerifiedAt`; and open a PR, confirming it exists. Then
   > **enable squash auto-merge and END the run** — do NOT subscribe to the PR, wait for CI, sleep, or
   > schedule a check-in. GitHub merges it server-side once CI is green; if CI fails it stays open for
   > the next run. Leave any genuinely ambiguous call unchanged and flag it in the PR. If nothing
