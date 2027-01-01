@@ -132,8 +132,7 @@ export default async function CategoryPage({ params }: PageProps) {
             {CATEGORY_DESCRIPTION[slug]}
           </p>
           <p className="mt-3 font-mono text-[11px] tracking-[0.08em] text-[var(--color-ink-dim)] uppercase">
-            {apps.length} {apps.length === 1 ? "app" : "apps"} · researched &amp; kept current by
-            Claude Code
+            {apps.length} {apps.length === 1 ? "app" : "apps"}
             {pricesAsOf ? (
               <> · prices verified {monthYear(pricesAsOf)}</>
             ) : (

@@ -21,9 +21,8 @@ export function AccuracyNote({ appName }: Readonly<{ appName: string }>) {
       </div>
 
       <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[var(--color-ink-soft)]">
-        Every listing here is researched and written by Claude Code, then re-audited periodically.
-        Details like pricing, features, and availability can change between audits — and AI research
-        can occasionally get something wrong. Spotted something off?{" "}
+        Listings are researched and written by Claude Code. Pricing and features can change between
+        checks, and AI research can get things wrong. Spotted something off?{" "}
         <Link
           href={`/contact?subject=${encodeURIComponent(`Update for ${appName}`)}&type=correction`}
           className="text-[var(--color-accent)] underline decoration-[var(--color-accent)]/40 underline-offset-4 transition-opacity hover:opacity-75 focus-visible:ring-2 focus-visible:ring-[var(--color-accent-hot)] focus-visible:outline-none"

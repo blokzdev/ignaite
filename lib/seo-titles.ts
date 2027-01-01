@@ -94,7 +94,7 @@ export function homeTitle(count: number): string {
 
 export function homeDescription(count: number, categories: number): string {
   return clampDescription(
-    `An AI-managed directory of ${count.toLocaleString("en-US")} AI apps across ${categories} categories — every listing researched, verified and kept current by Claude Code.`,
+    `An AI-managed directory of ${count.toLocaleString("en-US")} AI apps across ${categories} categories — researched and written by Claude Code, with sourced pricing and specs.`,
   );
 }
 
