@@ -12,8 +12,7 @@ Scope: **$ARGUMENTS**
 
 - No args → review the entries with the **oldest `lastVerifiedAt`** first (grep `data/apps/*.json`
   for `lastVerifiedAt`, sort oldest-first). **Then apply the freshness floor:** drop any entry whose
-  `lastVerifiedAt` is **within the last `--min-age` days (default 14)** and take a manageable batch from
-  what remains — e.g. 10–15, not all 125 at once. The floor avoids needlessly re-checking still-fresh
+  `lastVerifiedAt` is **within the last `--min-age` days (default 14)** and take a batch from what remains — **10–15** in an interactive run, **50** in the scheduled weekly run (see "Scheduled / unattended mode"). The floor avoids needlessly re-checking still-fresh
   entries and stops two overlapping/too-frequent runs from both grabbing the same stale tail (the second
   run finds the first's just-stamped entries inside the floor). If **every** remaining entry is inside
   the floor (the directory is fresh), the batch is empty → **do nothing** (no PR).
@@ -159,10 +158,19 @@ oldest-`lastVerifiedAt` batch **past the 14-day freshness floor**, then:
 - The floor is what makes back-to-back scheduled runs safe: a second run fired in the same window finds
   the first run's just-stamped entries inside the floor and **no-ops cleanly** rather than re-verifying
   fresh data. If the whole directory is within the floor, do nothing.
+- **Batch size: 50**, worked in groups of about 10. Research the groups in parallel with subagents where
+  the session has them (each returns, per listing: what was checked, the page it was read from, and a
+  verbatim quote for every proposed change). The main run opens the source behind each proposed change
+  itself before applying it.
+- **Commit and push after each group**, so an interrupted run never loses finished work. Depth beats
+  count: if the run can't properly verify all 50, publish the groups that are done and leave the rest
+  for next week. Never bump `lastVerifiedAt` on a listing whose pages weren't actually read.
 - Apply the verified fixes and bump `lastVerifiedAt` as above.
-- If anything changed: create a branch (e.g. `claude/audit-directory-<date>`), commit, push, and open
-  a PR into `main` summarizing the diff + any "needs human decision" items. Then **enable squash
-  auto-merge and END the run** — do **not** subscribe to the PR, watch CI, sleep, or schedule a
+- If anything changed: open a PR into `main` from the branch (e.g. `claude/audit-directory-<date>`)
+  summarizing the diff + any "needs human decision" items. **Confirm the PR exists before ending** — a
+  pushed branch without one never goes live (this stranded the 2026-12-27 run). If the session has no
+  GitHub tools, use `gh api` (REST); `gh pr` may be refused. Then **enable squash auto-merge and END the
+  run** — do **not** subscribe to the PR, watch CI, sleep, or schedule a
   check-in. You already passed every CI gate locally and auto-merge fires only on green, so GitHub
   merges it server-side once CI passes and deletes the branch (the repo has auto-merge +
   delete-head-branch on); if CI ever fails the PR just stays open for the next run or a human. Because
@@ -172,5 +180,4 @@ oldest-`lastVerifiedAt` batch **past the 14-day freshness floor**, then:
   the exception: leave that entry unchanged and call it out in the PR body rather than guessing.)
 - If nothing changed: **do nothing** — no branch, no empty PR. Briefly state the batch was clean.
 
-Cadence: run ~weekly (or before a release), cycling oldest-`lastVerifiedAt` entries first so the whole
-directory rotates through verification over time.
+Cadence: run ~weekly (or before a release), cycling oldest-`lastVerifiedAt` entries first. At 50 a week the whole directory (~1,030 listings) is re-verified about every five months.
