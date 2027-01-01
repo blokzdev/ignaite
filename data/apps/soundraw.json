@@ -59,21 +59,6 @@
       "id": "api",
       "url": "https://soundraw.io/api",
       "asOf": "2026-12-15"
-    },
-    {
-      "id": "help-length",
-      "url": "https://docs.channel.io/soundraw-faq/en/articles/Can-I-make-a-song-longer-than-5-minutes-1e787a47",
-      "asOf": "2026-12-15"
-    },
-    {
-      "id": "help-formats",
-      "url": "https://docs.channel.io/soundraw-faq/en/categories/Downloads-and-Formats-bb5deab7",
-      "asOf": "2026-12-15"
-    },
-    {
-      "id": "help-features",
-      "url": "https://docs.channel.io/soundraw-faq/en/categories/Features-ced55f63",
-      "asOf": "2026-12-15"
     }
   ],
   "plans": {
@@ -93,24 +78,10 @@
       "src": "api",
       "note": "Music API from $29.99/mo (API Starter)"
     },
-    "vocals": {
-      "v": false,
-      "src": "help-features",
-      "note": "instrumental tracks only"
-    },
     "max-stems": {
       "v": 5,
       "src": "home",
       "note": "drums, bass, melody, vocals (if any), FX; Artist Pro+"
-    },
-    "max-duration": {
-      "v": 300,
-      "src": "help-length"
-    },
-    "export-formats": {
-      "v": ["mp3", "wav"],
-      "src": "help-formats",
-      "note": "WAV/stems on Artist Pro+; no MIDI"
     }
   }
 }

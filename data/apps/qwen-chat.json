@@ -84,11 +84,6 @@
       "asOf": "2026-12-02"
     },
     {
-      "id": "chat",
-      "url": "https://chat.qwen.ai/",
-      "asOf": "2026-12-02"
-    },
-    {
       "id": "api",
       "url": "https://www.alibabacloud.com/help/en/model-studio/what-is-model-studio",
       "asOf": "2026-12-02"
@@ -106,10 +101,6 @@
       "v": true,
       "src": "api",
       "note": "Qwen models via Alibaba Cloud Model Studio (separate service)"
-    },
-    "models": {
-      "v": ["Qwen"],
-      "src": "chat"
     },
     "web-search": {
       "v": true,

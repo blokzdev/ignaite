@@ -56,5 +56,42 @@
       "id": "lesson-planning",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.amiralearning.com/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "suite",
+      "url": "https://www.amiralearning.com/amira-reading-suite",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "assess",
+      "url": "https://www.amiralearning.com/amira-isip-assess",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "home"
+  },
+  "specs": {
+    "edu-audience": {
+      "v": ["students", "teachers", "admins"],
+      "src": "assess"
+    },
+    "grade-levels": {
+      "v": ["elementary", "middle"],
+      "src": "suite",
+      "note": "PreK-8"
+    },
+    "edu-subjects": {
+      "v": ["reading"],
+      "src": "suite"
+    }
+  }
 }

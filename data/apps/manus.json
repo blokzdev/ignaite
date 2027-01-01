@@ -65,5 +65,64 @@
       "id": "app-builder",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "plans-docs",
+      "url": "https://manus.im/docs/introduction/plans",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "team",
+      "url": "https://manus.im/team",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://manus.im/docs/integrations/manus-api",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "flex-docs",
+      "url": "https://manus.im/docs/models/manus-flex",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp-docs",
+      "url": "https://manus.im/docs/integrations/custom-mcp",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: limited monthly credits"
+    },
+    "models": ["credits", "seat"],
+    "src": "plans-docs"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "team",
+      "note": "Team plan; $150 add-on under 30 seats, free at 30+"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "team"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp-docs"
+    },
+    "byok": {
+      "v": true,
+      "src": "flex-docs",
+      "note": "Manus Flex (beta)"
+    }
+  }
 }

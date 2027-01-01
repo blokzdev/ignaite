@@ -111,6 +111,16 @@
       "id": "enterprise-doc",
       "url": "https://docs.cline.bot/enterprise-solutions/overview.md",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "replit",
+      "url": "https://docs.cline.bot/joining-replit",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs-mcp",
+      "url": "https://docs.cline.bot/mcp/mcp-overview",
+      "asOf": "2026-12-30"
     }
   ],
   "plans": {
@@ -164,6 +174,15 @@
     "sso": {
       "v": "enterprise",
       "src": "pricing"
+    },
+    "deployment-options": {
+      "v": ["local"],
+      "src": "replit",
+      "note": "VS Code/JetBrains extension, CLI and desktop app run on your computer"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "docs-mcp"
     }
   }
 }

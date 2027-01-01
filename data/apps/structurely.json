@@ -69,5 +69,44 @@
       "id": "crm-automation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.21xai.com/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "product",
+      "url": "https://www.21xai.com/product",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "product",
+      "note": "21X Developer Platform APIs; APIs & webhooks on Large Team and up"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO/SAML in Enterprise / Build Your Own"
+    },
+    "channels": {
+      "v": ["voice", "sms", "email", "web-chat"],
+      "src": "product",
+      "note": "Also RCS"
+    },
+    "crm-integrations": {
+      "v": ["salesforce"],
+      "src": "pricing",
+      "note": "Salesforce-native AI Power Dialer writes outcomes back"
+    }
+  }
 }

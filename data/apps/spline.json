@@ -50,5 +50,63 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-09-21"
+  "featuredAt": "2026-09-21",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://spline.design/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "ai-generate",
+      "url": "https://spline.design/ai-generate",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "code-api",
+      "url": "https://docs.spline.design/exporting-your-scene/web/code-api-for-web",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "export-gltf",
+      "url": "https://docs.spline.design/exporting-your-scene/files/exporting-as-gtlf-glb",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: limited personal files, watermarked web exports, no AI credits"
+    },
+    "startingPrice": {
+      "amount": 12,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "annual",
+      "note": "Hobby"
+    },
+    "models": ["seat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "code-api",
+      "note": "Code API (runtime SDK) for scenes; also a Spline MCP server"
+    },
+    "input-types": {
+      "v": ["text", "image", "sketch"],
+      "src": "ai-generate"
+    },
+    "export-formats": {
+      "v": ["jpg", "png", "glb", "usdz", "stl", "code"],
+      "src": "export-gltf",
+      "note": "Also GLTF; USDZ/STL/code on Pro+; video export format unstated"
+    },
+    "pbr-textures": {
+      "v": true,
+      "src": "ai-generate",
+      "note": "AI 3D Generation (paid plans)"
+    }
+  }
 }

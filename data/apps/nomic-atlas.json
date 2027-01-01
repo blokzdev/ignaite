@@ -76,5 +76,59 @@
       "id": "data-analysis",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "api-docs",
+      "url": "https://docs.nomic.ai/api/getting-started/getting-started",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "extraction",
+      "url": "https://docs.nomic.ai/atlas/files/extraction/overview/overview",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "upload",
+      "url": "https://docs.nomic.ai/atlas/datasets/prepare-data-for-atlas",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "security",
+      "url": "https://www.nomic.ai/security",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "api-docs"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "extraction"
+    },
+    "data-types": {
+      "v": ["document", "image", "text"],
+      "src": "extraction"
+    },
+    "data-connectors": {
+      "v": ["csv-excel"],
+      "src": "upload",
+      "note": "file upload (CSV/TSV/JSON/JSONL)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security",
+      "note": "company-wide Nomic attestation"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    }
+  }
 }

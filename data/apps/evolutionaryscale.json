@@ -53,5 +53,64 @@
       "id": "model-inference",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.evolutionaryscale.ai/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "esm3-release",
+      "url": "https://www.evolutionaryscale.ai/blog/esm3-release",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "credits",
+      "url": "https://biohub.ai/api-access/credits",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.biohub.ai/api/overview",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "faq",
+      "url": "https://docs.biohub.ai/learn/faq",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free Biohub.ai account, 100 credits daily"
+    },
+    "src": "credits"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "Biohub Platform API + esm Python SDK"
+    },
+    "science-domain": {
+      "v": ["biologics"],
+      "src": "home"
+    },
+    "availability": {
+      "v": "self-serve",
+      "src": "faq"
+    },
+    "open-weights": {
+      "v": true,
+      "src": "faq",
+      "note": "ESMC, ESMFold2, ESM3-open under MIT"
+    },
+    "tech-paper": {
+      "v": true,
+      "src": "esm3-release",
+      "note": "ESM3 published in Science"
+    }
+  }
 }

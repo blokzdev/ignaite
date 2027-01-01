@@ -48,5 +48,52 @@
       "id": "video-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://docs.platform.decart.ai/getting-started/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.platform.decart.ai/getting-started/overview",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "video-models",
+      "url": "https://docs.platform.decart.ai/models/video/overview",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "oasis",
+      "url": "https://decart.ai/oasis",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Realtime + Queue APIs; JS, Python, Swift, Android SDKs"
+    },
+    "input-types": {
+      "v": ["text", "image", "video"],
+      "src": "video-models",
+      "note": "One reference image per request"
+    },
+    "max-video-res": {
+      "v": "720p",
+      "src": "video-models"
+    },
+    "custom-training": {
+      "v": "enterprise",
+      "src": "oasis",
+      "note": "Oasis 3 adapted to your data via sales contact"
+    }
+  }
 }

@@ -53,5 +53,76 @@
   ],
   "accentColor": "#2DD4BF",
   "featured": false,
-  "featuredAt": "2026-09-21"
+  "featuredAt": "2026-09-21",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.prefect.io/pricing?product=horizon",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "home",
+      "url": "https://gofastmcp.com",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "product",
+      "url": "https://www.prefect.io/fastmcp",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "running",
+      "url": "https://gofastmcp.com/docs/deployment/running-server",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "FastMCP Gateway Personal: 1 developer, 200 MCP servers; framework is open source"
+    },
+    "startingPrice": {
+      "amount": 35,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "FastMCP Gateway Developer ($35/developer/mo + usage)"
+    },
+    "models": ["seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "FastMCP Gateway Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "product"
+    },
+    "mcp-role": {
+      "v": ["framework", "client", "hosting", "registry", "gateway"],
+      "src": "home",
+      "note": "Framework + Python client; FastMCP Gateway hosting/registry/unified endpoint"
+    },
+    "mcp-transports": {
+      "v": ["stdio", "streamable-http", "sse"],
+      "src": "running",
+      "note": "SSE is legacy, kept for backward compatibility"
+    },
+    "mcp-oauth": {
+      "v": true,
+      "src": "home"
+    },
+    "deployment-options": {
+      "v": ["library", "cloud"],
+      "src": "product"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "home",
+      "note": "Apache-2.0"
+    }
+  }
 }

@@ -64,5 +64,97 @@
       "id": "agent-memory",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://honcho.dev",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api",
+      "url": "https://honcho.dev/docs/v3/api-reference/introduction",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "rep",
+      "url": "https://honcho.dev/docs/v3/documentation/core-concepts/representation",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "cfg",
+      "url": "https://honcho.dev/docs/v3/contributing/configuration",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "quick",
+      "url": "https://honcho.dev/docs/v3/documentation/introduction/quickstart",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://honcho.dev/docs/v3/guides/integrations/mcp",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "sdk",
+      "url": "https://honcho.dev/docs/v3/documentation/reference/sdk",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "license",
+      "url": "https://honcho.dev/docs/v3/contributing/license",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "$5 free credit monthly (card on file); open-source self-host"
+    },
+    "models": ["usage", "enterprise-quote"],
+    "src": "home"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "storage-model": {
+      "v": ["profile", "vector"],
+      "src": "rep",
+      "note": "Peer representations; Postgres + pgvector"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "local"],
+      "src": "quick"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "sdk"
+    },
+    "license": {
+      "v": "agpl",
+      "src": "license"
+    },
+    "local-models": {
+      "v": true,
+      "src": "cfg",
+      "note": "Self-hosted via vLLM/Ollama OpenAI-compatible endpoints"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini"],
+      "src": "cfg",
+      "note": "Self-hosted config; any OpenAI-compatible provider"
+    },
+    "byok": {
+      "v": true,
+      "src": "cfg",
+      "note": "Self-hosted Honcho runs on your own provider keys"
+    }
+  }
 }

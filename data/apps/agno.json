@@ -72,5 +72,113 @@
       "id": "app-deployment",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.agno.com/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.agno.com/features/api",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sdk-docs",
+      "url": "https://docs.agno.com/features/sdk/overview",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "durable",
+      "url": "https://docs.agno.com/agent-os/background-execution/durable-queue",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.agno.com/agent-os/mcp/tools",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "models",
+      "url": "https://docs.agno.com/models/providers/model-index",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "trace",
+      "url": "https://docs.agno.com/tracing/overview",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: open-source runtime + local control plane"
+    },
+    "models": ["flat", "seat", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML SSO included on Enterprise; $300/mo add-on on Pro"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "Data processing agreement listed on Enterprise"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "sdk-docs"
+    },
+    "build-interface": {
+      "v": ["code", "visual"],
+      "src": "sdk-docs",
+      "note": "Python SDK; AgentOS Studio canvas in the control plane"
+    },
+    "deployment-options": {
+      "v": ["self-host", "local", "library"],
+      "src": "pricing",
+      "note": "Runtime runs in your cloud/VPC; self-hosted control plane on Enterprise"
+    },
+    "durable-execution": {
+      "v": true,
+      "src": "durable",
+      "note": "Durable queue + tool-batch checkpoints"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp"
+    },
+    "byok": {
+      "v": true,
+      "src": "trace",
+      "note": "Framework calls providers with your own API keys"
+    },
+    "models": {
+      "v": [
+        "Claude",
+        "Command",
+        "Qwen",
+        "DeepSeek",
+        "Gemini",
+        "Mercury",
+        "Llama",
+        "MiniMax",
+        "Mistral",
+        "GPT",
+        "Sonar",
+        "Grok"
+      ],
+      "src": "models",
+      "note": "any provider"
+    }
+  }
 }

@@ -56,5 +56,23 @@
       "id": "physics-simulation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://cusp.ai/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "science-domain": {
+      "v": ["materials"],
+      "src": "home"
+    },
+    "availability": {
+      "v": "limited",
+      "src": "home",
+      "note": "Apply to join the AI Materials Foundry partner network"
+    }
+  }
 }

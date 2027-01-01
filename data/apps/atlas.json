@@ -66,5 +66,81 @@
       "id": "image-to-3d",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://atlas.design/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.atlas.design",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "input-nodes",
+      "url": "https://docs.atlas.design/atlas-ai-studio-overview/node-index/input-nodes",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mesh-nodes",
+      "url": "https://docs.atlas.design/atlas-ai-studio-overview/node-index/mesh-nodes",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api-nodes",
+      "url": "https://docs.atlas.design/atlas-ai-studio-overview/node-index/api-nodes",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 50,
+      "currency": "EUR",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (5,000 credits/mo; PAYG 15 € per 1,000 credits, no monthly fee)"
+    },
+    "models": ["usage", "credits", "flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-nodes",
+      "note": "Workflows publish as versioned REST endpoints; on every plan"
+    },
+    "game-content": {
+      "v": ["3d-assets", "2d-art", "animation", "video", "audio"],
+      "src": "docs"
+    },
+    "game-engines": {
+      "v": ["unreal", "unity", "roblox", "web"],
+      "src": "pricing",
+      "note": "Unreal/Unity plugins; Roblox UGC and WebGL GLB workflows"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "sketch", "document"],
+      "src": "input-nodes"
+    },
+    "export-formats": {
+      "v": ["glb", "fbx", "usdz", "obj"],
+      "src": "pricing"
+    },
+    "pbr-textures": {
+      "v": true,
+      "src": "mesh-nodes"
+    },
+    "auto-rigging": {
+      "v": true,
+      "src": "mesh-nodes",
+      "note": "Rig Humanoid Mesh node (humanoids in T/A-pose)"
+    },
+    "quad-mesh": {
+      "v": true,
+      "src": "mesh-nodes",
+      "note": "Remesh topology option: Quad for modeling workflows"
+    }
+  }
 }

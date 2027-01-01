@@ -99,11 +99,6 @@
       "id": "chrome-extension",
       "url": "https://www.apollo.io/product/chrome-extension",
       "asOf": "2026-12-11"
-    },
-    {
-      "id": "salesforce",
-      "url": "https://www.apollo.io/product/integrations/partner/salesforce",
-      "asOf": "2026-12-11"
     }
   ],
   "plans": {
@@ -136,10 +131,6 @@
       "v": ["email"],
       "src": "api",
       "note": "automated email sequences; calls/LinkedIn steps are rep-run"
-    },
-    "crm-integrations": {
-      "v": ["salesforce", "hubspot", "pipedrive"],
-      "src": "salesforce"
     },
     "people-database": {
       "v": 240000000,

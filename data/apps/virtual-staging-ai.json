@@ -82,5 +82,35 @@
       "id": "image-editing",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.virtualstagingai.app/prices",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "api",
+      "url": "https://www.virtualstagingai.app/our-api",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 16,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Basic (6 photos/month), billed yearly"
+    },
+    "models": ["flat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "REST API with API key; included in the Enterprise plan"
+    }
+  }
 }

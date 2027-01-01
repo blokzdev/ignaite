@@ -70,5 +70,45 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pypi",
+      "url": "https://pypi.org/project/txtai/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "neuml",
+      "url": "https://neuml.com/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Apache 2.0 open-source framework"
+    },
+    "src": "pypi"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "neuml",
+      "note": "Built-in web API and MCP API"
+    },
+    "deployment-options": {
+      "v": ["library", "local", "self-host"],
+      "src": "pypi"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "java", "rust", "go"],
+      "src": "pypi",
+      "note": "Python framework; JavaScript binding mapped to typescript"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "pypi",
+      "note": "Apache 2.0"
+    }
+  }
 }

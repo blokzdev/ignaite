@@ -11,14 +11,30 @@
   "vendor": "NVIDIA",
   "platforms": ["cli", "api"],
   "capabilities": [
-    { "id": "sim-to-real", "level": "primary" },
-    { "id": "physics-simulation", "level": "primary" },
-    { "id": "imitation-learning", "level": "secondary" }
+    {
+      "id": "sim-to-real",
+      "level": "primary"
+    },
+    {
+      "id": "physics-simulation",
+      "level": "primary"
+    },
+    {
+      "id": "imitation-learning",
+      "level": "secondary"
+    }
   ],
   "tags": ["robotics", "reinforcement-learning", "simulation", "gpu", "open-source"],
   "links": [
-    { "kind": "website", "url": "https://isaac-sim.github.io/IsaacLab/", "primary": true },
-    { "kind": "github", "url": "https://github.com/isaac-sim/IsaacLab" }
+    {
+      "kind": "website",
+      "url": "https://isaac-sim.github.io/IsaacLab/",
+      "primary": true
+    },
+    {
+      "kind": "github",
+      "url": "https://github.com/isaac-sim/IsaacLab"
+    }
   ],
   "addedAt": "2026-11-30",
   "addedSeq": 1039,
@@ -36,5 +52,41 @@
     "Some Isaac Sim components carry proprietary terms"
   ],
   "bestFor": ["Robotics researchers", "RL engineers", "Humanoid developers"],
-  "alternatives": ["genesis", "lerobot"]
+  "alternatives": ["genesis", "lerobot"],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://isaac-sim.github.io/IsaacLab/main/index.html",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api-ref",
+      "url": "https://isaac-sim.github.io/IsaacLab/main/source/api/index.html",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Open source (BSD-3-Clause, parts Apache-2.0)"
+    },
+    "src": "docs"
+  },
+  "specs": {
+    "robotics-offering": {
+      "v": ["dev-framework", "simulation"],
+      "src": "docs",
+      "note": "Robot-learning framework with GPU-accelerated physics simulation"
+    },
+    "availability": {
+      "v": "self-serve",
+      "src": "docs",
+      "note": "Open source; install via uv / published wheel"
+    },
+    "api": {
+      "v": true,
+      "src": "api-ref",
+      "note": "Python API reference for Isaac Lab extensions"
+    }
+  }
 }

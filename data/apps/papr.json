@@ -14,10 +14,22 @@
     "kind": "model-agnostic"
   },
   "capabilities": [
-    { "id": "agent-memory", "level": "primary" },
-    { "id": "knowledge-graph", "level": "primary" },
-    { "id": "vector-search", "level": "secondary" },
-    { "id": "rag-pipeline", "level": "secondary" }
+    {
+      "id": "agent-memory",
+      "level": "primary"
+    },
+    {
+      "id": "knowledge-graph",
+      "level": "primary"
+    },
+    {
+      "id": "vector-search",
+      "level": "secondary"
+    },
+    {
+      "id": "rag-pipeline",
+      "level": "secondary"
+    }
   ],
   "tags": ["memory", "agent-memory", "knowledge-graph", "rag", "open-source"],
   "links": [
@@ -39,5 +51,74 @@
   ],
   "cons": ["Newer, smaller ecosystem", "Memory-only scope", "AGPL may deter some commercial use"],
   "bestFor": ["AI agent builders", "RAG and memory teams"],
-  "alternatives": ["mem0", "zep", "supermemory", "graphlit"]
+  "alternatives": ["mem0", "zep", "supermemory", "graphlit"],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://platform.papr.ai/overview",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api-ref",
+      "url": "https://platform.papr.ai/apis",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "self-host",
+      "url": "https://platform.papr.ai/deployment/self-hosted",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://platform.papr.ai/integrations/mcp-server",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "trust",
+      "url": "https://app.secureframe.com/ext/trust-center/papr-inc.html",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "graph",
+      "url": "https://www.papr.ai/graph",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-ref"
+    },
+    "soc2": {
+      "v": "type-1",
+      "src": "trust"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "graph",
+      "note": "Custom DPAs for enterprise teams"
+    },
+    "storage-model": {
+      "v": ["knowledge-graph", "vector"],
+      "src": "self-host",
+      "note": "Qdrant vectors + Neo4j knowledge graph"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host"],
+      "src": "docs"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "docs"
+    },
+    "license": {
+      "v": "agpl",
+      "src": "self-host",
+      "note": "AGPL-3.0 (memory-opensource)"
+    }
+  }
 }

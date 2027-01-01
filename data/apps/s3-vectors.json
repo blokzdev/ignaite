@@ -60,5 +60,56 @@
       "id": "vector-search",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "features",
+      "url": "https://aws.amazon.com/s3/features/vectors/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors.html",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api-ref",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/API/API_S3VectorBuckets_PutVectors.html",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "gdpr",
+      "url": "https://aws.amazon.com/compliance/gdpr-center/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "models": ["usage"],
+    "src": "docs"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "features"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "gdpr",
+      "note": "AWS-wide GDPR DPA via the AWS Service Terms"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "features"
+    },
+    "hybrid-search": {
+      "v": true,
+      "src": "docs",
+      "note": "BM25 full-text + vector similarity in one query"
+    },
+    "sdk-languages": {
+      "v": ["csharp", "cpp", "go", "java", "typescript", "kotlin", "php", "python", "ruby"],
+      "src": "api-ref",
+      "note": "AWS SDKs (JavaScript V3 mapped to typescript)"
+    }
+  }
 }

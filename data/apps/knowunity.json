@@ -63,5 +63,46 @@
   ],
   "featured": false,
   "featuredAt": "2026-07-07",
-  "accentColor": "#2563EB"
+  "accentColor": "#2563EB",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://knowunity.com",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "billing-help",
+      "url": "https://knowunity.com/help/subscriptions-and-billing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "privacy",
+      "url": "https://knowunity.com/legal/privacy",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan; paid tier is Knowunity Pro"
+    },
+    "models": ["flat"],
+    "src": "billing-help"
+  },
+  "specs": {
+    "edu-audience": {
+      "v": ["students"],
+      "src": "home"
+    },
+    "edu-subjects": {
+      "v": ["math", "science", "languages", "social-studies", "coding"],
+      "src": "home",
+      "note": "from the subject list; Computer Science mapped to coding"
+    },
+    "student-privacy": {
+      "v": ["coppa"],
+      "src": "privacy",
+      "note": "Privacy policy §14 'Children's Privacy and COPPA Compliance'"
+    }
+  }
 }

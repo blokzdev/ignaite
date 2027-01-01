@@ -47,5 +47,23 @@
       "id": "property-data-api",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "faq",
+      "url": "https://restb.ai/company/faq/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "models": ["flat", "usage"],
+    "src": "faq"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "faq",
+      "note": "Cloud RESTful API returning JSON per image/property"
+    }
+  }
 }

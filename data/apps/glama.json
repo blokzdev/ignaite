@@ -47,5 +47,51 @@
       "id": "mcp-gateway",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://glama.ai/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "gateway",
+      "url": "https://glama.ai/mcp/gateway",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "hosting",
+      "url": "https://glama.ai/mcp/hosting",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://glama.ai/mcp/reference",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "MCP Directory API (REST)"
+    },
+    "mcp-role": {
+      "v": ["registry", "gateway", "hosting", "client"],
+      "src": "home"
+    },
+    "mcp-transports": {
+      "v": ["streamable-http"],
+      "src": "hosting",
+      "note": "stdio-only servers wrapped by mcp-proxy"
+    },
+    "mcp-oauth": {
+      "v": true,
+      "src": "gateway"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "hosting"
+    }
+  }
 }

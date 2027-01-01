@@ -65,5 +65,112 @@
       "id": "tool-calling",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://n8n.io/pricing/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "home",
+      "url": "https://n8n.io/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://n8n.io/enterprise/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "legal",
+      "url": "https://n8n.io/legal/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.n8n.io/connect/n8n-api",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "sdk",
+      "url": "https://docs.n8n.io/connect/workflow-sdk",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "otel",
+      "url": "https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/trace-executions-with-opentelemetry",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Community edition (self-hosted, no license key)"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "EUR",
+      "per": "month",
+      "billing": "annual",
+      "note": "Starter (n8n Cloud, 2.5K executions/mo)"
+    },
+    "models": ["flat", "usage", "credits", "enterprise-quote"],
+    "trialDays": 14,
+    "enterpriseOnly": false,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SSO and LDAP on self-serve Business (self-hosted) and Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "legal"
+    },
+    "sdk-languages": {
+      "v": ["typescript"],
+      "src": "sdk",
+      "note": "Workflow SDK (@n8n/workflow-sdk on npm)"
+    },
+    "build-interface": {
+      "v": ["visual", "code"],
+      "src": "home",
+      "note": "code via the TypeScript Workflow SDK"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped"],
+      "src": "enterprise"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otel",
+      "note": "Preview, self-hosted"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Built-in instance-level MCP server"
+    },
+    "code-steps": {
+      "v": true,
+      "src": "pricing",
+      "note": "JS/Python code steps"
+    }
+  }
 }

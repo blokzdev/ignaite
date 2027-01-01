@@ -63,5 +63,111 @@
       "id": "app-deployment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.beam.cloud/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "security",
+      "url": "https://docs.beam.cloud/v2/security/security",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "install",
+      "url": "https://docs.beam.cloud/v2/getting-started/installation",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.beam.cloud/v2/operations/mcp",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.beam.cloud/v2/reference/platform-api",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "intro",
+      "url": "https://docs.beam.cloud/v2/getting-started/introduction",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Developer (includes $20 of usage every month)"
+    },
+    "models": ["flat", "seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security",
+      "note": "BAA for Enterprise customers under an Order Form"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc"],
+      "src": "pricing"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "install"
+    },
+    "billing-increment": {
+      "v": "per-ms",
+      "src": "pricing",
+      "note": "Serverless GPUs; VMs billed per second"
+    },
+    "gpu-types": {
+      "v": [
+        "rtx-4090",
+        "h100",
+        "h200",
+        "b200",
+        "b300",
+        "rtx-pro-6000",
+        "a100",
+        "l40s",
+        "l4",
+        "other"
+      ],
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "pricing-units": {
+      "v": ["compute-time"],
+      "src": "pricing"
+    },
+    "openai-compatible": {
+      "v": true,
+      "src": "intro"
+    },
+    "custom-model-deploy": {
+      "v": true,
+      "src": "intro"
+    }
+  }
 }

@@ -77,5 +77,130 @@
       "id": "guardrails",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.salesforce.com/agentforce/pricing/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "help-agent",
+      "url": "https://www.salesforce.com/news/stories/agentforce-help-agent-announcement/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "channels",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-help-agent/choose-a-channel-and-deploy-your-agent",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "slack",
+      "url": "https://www.salesforce.com/slack/agentforce-in-slack/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "compliance",
+      "url": "https://compliance.salesforce.com/en/services/agentforce-einstein-platform",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "compliance-cats",
+      "url": "https://compliance.salesforce.com/en/categories",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "baa",
+      "url": "https://www.salesforce.com/company/legal/business-associate-addendum/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.salesforce.com/company/legal/privacy/privacy-overview/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "hyperforce",
+      "url": "https://www.salesforce.com/platform/public-cloud-infrastructure/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "models",
+      "url": "https://www.salesforce.com/news/stories/fy26-q3-highlights/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "byollm",
+      "url": "https://www.salesforce.com/blog/open-platform-strategy-for-ai/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.salesforce.com/blog/connect-agentforce-external-mcp-servers/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "headless",
+      "url": "https://www.salesforce.com/news/stories/salesforce-headless-360-announcement/",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "models": ["credits", "usage", "seat"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "headless",
+      "note": "Salesforce Headless 360: platform exposed as API/MCP/CLI"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "compliance-cats"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "baa"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "compliance"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini"],
+      "src": "models"
+    },
+    "byok": {
+      "v": true,
+      "src": "byollm",
+      "note": "BYOLLM via Model Builder (OpenAI, Azure OpenAI, Google, Amazon)"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp"
+    },
+    "channels": {
+      "v": ["web-chat", "whatsapp", "sms", "voice"],
+      "src": "channels"
+    },
+    "outcome-pricing": {
+      "v": true,
+      "src": "help-agent",
+      "note": "Help Agent pay-per-resolution (from July '26)"
+    },
+    "data-residency": {
+      "v": ["us", "uk", "eu", "in", "jp"],
+      "src": "hyperforce",
+      "note": "Hyperforce org regions; per-service availability varies"
+    },
+    "works-inside": {
+      "v": ["slack", "ms-teams"],
+      "src": "slack"
+    }
+  }
 }

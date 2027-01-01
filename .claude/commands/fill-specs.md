@@ -97,6 +97,9 @@ contract, per listing:
      challenge, 429 checkpoint), record nothing from it and flag it — no reader proxies, archives,
      caches, alternate fetchers or other workarounds. A fact whose source blocks the verifier's
      re-fetch is dropped, even if the researcher could read it.
+   - **Fetch honestly.** Researcher and verifier scripts use the HTTP client's default user agent. Never
+     send a browser user agent or other headers that disguise the client; a page that only loads that
+     way counts as blocked.
    - **Record only vendor-stated figures.** Never count rows, sum tiers or compute a number yourself
      (e.g. "74 languages" tallied from a locale table is not a fact).
    - **One-time credits are not a free tier.** Signup credits, a one-time allowance or "free to start"

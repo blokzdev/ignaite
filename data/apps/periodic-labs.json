@@ -53,5 +53,19 @@
       "id": "materials-discovery",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://periodic.com/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "science-domain": {
+      "v": ["materials"],
+      "src": "home",
+      "note": "Physical sciences: superconductors, magnets, materials design"
+    }
+  }
 }

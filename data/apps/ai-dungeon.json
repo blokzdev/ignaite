@@ -52,5 +52,40 @@
       "id": "roleplay-characters",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://aidungeon.com",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "memberships",
+      "url": "https://help.voyage.io/memberships-benefits",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free account: starter AI models, up to 4k context"
+    },
+    "startingPrice": {
+      "amount": 14.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Journey (discounts for 6- or 12-month subscriptions)"
+    },
+    "models": ["flat", "credits"],
+    "trialDays": 7,
+    "src": "memberships"
+  },
+  "specs": {
+    "game-content": {
+      "v": ["story", "2d-art", "audio"],
+      "src": "home",
+      "note": "Audio = experimental AI-voice narration (Credits)"
+    }
+  }
 }

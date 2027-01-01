@@ -48,5 +48,29 @@
       "id": "roleplay-characters",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "faq",
+      "url": "https://www.hiddendoor.co/help/faq",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "terms",
+      "url": "https://www.hiddendoor.co/legal/terms",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "game-content": {
+      "v": ["story", "npc"],
+      "src": "faq",
+      "note": "AI-assembled story text + character chat; art is hand-drawn"
+    },
+    "commercial-free": {
+      "v": false,
+      "src": "terms",
+      "note": "Playing others' worlds: personal, non-commercial use only"
+    }
+  }
 }

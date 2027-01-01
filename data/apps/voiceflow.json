@@ -102,6 +102,51 @@
       "id": "gdpr",
       "url": "https://www.voiceflow.com/compliance/gdpr",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "model-compat",
+      "url": "https://www.voiceflow.com/docs/documentation/build/model-compatibility",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "security",
+      "url": "https://www.voiceflow.com/security",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "hosting",
+      "url": "https://www.voiceflow.com/docs/platform/hosting",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp-tool",
+      "url": "https://www.voiceflow.com/docs/documentation/build/tools/mcp-tool",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "data-use",
+      "url": "https://www.voiceflow.com/docs/documentation/deploy/model-provider-data-use",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "web-chat",
+      "url": "https://www.voiceflow.com/docs/guides/channels/website-chat",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "handoff",
+      "url": "https://www.voiceflow.com/docs/documentation/handoff/overview",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "billing",
+      "url": "https://www.voiceflow.com/docs/documentation/account-management/billing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "iso",
+      "url": "https://www.voiceflow.com/compliance/iso-27001",
+      "asOf": "2026-12-30"
     }
   ],
   "plans": {
@@ -134,6 +179,49 @@
       "v": true,
       "src": "voice-api",
       "note": "Socket.IO streaming voice client API"
+    },
+    "models": {
+      "v": ["Voiceflow", "Claude", "Gemini", "GPT"],
+      "src": "model-compat",
+      "note": "Agent picker; subject to the organization's model access"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc"],
+      "src": "hosting",
+      "note": "private cloud and own-cloud on Enterprise, arranged with Voiceflow"
+    },
+    "data-residency": {
+      "v": ["us", "eu"],
+      "src": "security",
+      "note": "separate US and EU public clouds"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp-tool"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "data-use"
+    },
+    "channels": {
+      "v": ["web-chat", "voice", "sms"],
+      "src": "web-chat",
+      "note": "managed channels; WhatsApp, Messenger, email via developer-hosted relays"
+    },
+    "helpdesk-integrations": {
+      "v": ["zendesk", "kustomer"],
+      "src": "handoff",
+      "note": "native hand-off connections (also Genesys, UJET, Dixa)"
+    },
+    "outcome-pricing": {
+      "v": false,
+      "src": "billing",
+      "note": "usage balance in credits or dollars"
+    },
+    "iso-27001": {
+      "v": true,
+      "src": "iso",
+      "note": "ISO/IEC 27001:2022"
     }
   }
 }

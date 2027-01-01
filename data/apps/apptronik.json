@@ -51,5 +51,34 @@
       "id": "bipedal-locomotion",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "apollo",
+      "url": "https://apptronik.com/apollo/apollo-2",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "contact",
+      "url": "https://apptronik.com/contact",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "contact"
+  },
+  "specs": {
+    "robotics-offering": {
+      "v": ["hardware", "foundation-model"],
+      "src": "apollo",
+      "note": "Apollo 2 humanoid + Artemis autonomy stack"
+    },
+    "availability": {
+      "v": "sales",
+      "src": "contact",
+      "note": "Contact form; no online purchase"
+    }
+  }
 }

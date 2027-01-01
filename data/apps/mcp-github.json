@@ -60,5 +60,43 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs-setup",
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "docs-use",
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/copilot-for-common-tasks/use-the-github-mcp-server",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Available to all GitHub users; some tools need paid GitHub/Copilot features"
+    },
+    "src": "docs-use"
+  },
+  "specs": {
+    "mcp-role": {
+      "v": ["server"],
+      "src": "docs-use"
+    },
+    "mcp-transports": {
+      "v": ["streamable-http"],
+      "src": "docs-setup",
+      "note": "remote server at api.githubcopilot.com/mcp/; local transport not stated in docs"
+    },
+    "mcp-oauth": {
+      "v": true,
+      "src": "docs-setup"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local"],
+      "src": "docs-setup"
+    }
+  }
 }

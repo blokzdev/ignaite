@@ -60,5 +60,93 @@
       "id": "rag-pipeline",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://upstash.com/pricing/vector",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "vector",
+      "url": "https://upstash.com/vector",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://upstash.com/enterprise",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "compliance",
+      "url": "https://upstash.com/docs/common/help/compliance",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "privacy",
+      "url": "https://upstash.com/trust/privacy",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "algorithm",
+      "url": "https://upstash.com/docs/vector/features/algorithm",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "hybrid",
+      "url": "https://upstash.com/docs/vector/features/hybridindexes",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 10K daily queries/updates, 1 GB data"
+    },
+    "startingPrice": {
+      "amount": 60,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Fixed plan; Pay as You Go is $0.4 per 100K requests"
+    },
+    "models": ["usage", "flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "vector"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "enterprise",
+      "note": "SAML SSO listed as an Upstash Enterprise feature"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "compliance"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "privacy"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "vector"
+    },
+    "index-types": {
+      "v": ["diskann"],
+      "src": "algorithm",
+      "note": "Based on DiskANN and FreshDiskANN"
+    },
+    "hybrid-search": {
+      "v": true,
+      "src": "hybrid"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "go", "php"],
+      "src": "pricing"
+    }
+  }
 }

@@ -70,5 +70,81 @@
       "id": "multi-model-access",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://www.langchain.com/langchain",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.langchain.com/oss/python/langchain/overview",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "install",
+      "url": "https://docs.langchain.com/oss/python/langchain/install",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "quickstart",
+      "url": "https://docs.langchain.com/oss/python/langchain/quickstart",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.langchain.com/oss/python/langchain/mcp",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "otel",
+      "url": "https://docs.langchain.com/langsmith/trace-with-opentelemetry",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "MIT-licensed open-source library, free to use"
+    },
+    "src": "product"
+  },
+  "specs": {
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "install"
+    },
+    "build-interface": {
+      "v": ["code"],
+      "src": "docs"
+    },
+    "deployment-options": {
+      "v": ["library"],
+      "src": "product"
+    },
+    "durable-execution": {
+      "v": true,
+      "src": "product",
+      "note": "Runs on LangGraph's durable runtime (checkpointing)"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otel",
+      "note": "Via official langsmith[otel] package"
+    },
+    "models": {
+      "v": ["GPT", "Gemini", "Claude"],
+      "src": "docs",
+      "note": "any provider"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp"
+    },
+    "byok": {
+      "v": true,
+      "src": "quickstart"
+    }
+  }
 }

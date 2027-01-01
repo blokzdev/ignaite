@@ -69,5 +69,81 @@
   ],
   "featured": false,
   "featuredAt": "2026-07-07",
-  "accentColor": "#00B7C3"
+  "accentColor": "#00B7C3",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://zilliz.com/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "soc2",
+      "url": "https://zilliz.com/trust-center/soc-2",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "hipaa",
+      "url": "https://zilliz.com/trust-center/hipaa",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "autoindex",
+      "url": "https://docs.zilliz.com/docs/autoindex-explained",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "hybrid",
+      "url": "https://docs.zilliz.com/docs/hybrid-search",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: 5 GB storage, 2.5M vCUs/month, up to 5 collections"
+    },
+    "models": ["usage", "enterprise-quote"],
+    "trialDays": 30,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SAML SSO on the Enterprise plan (from $197/mo Dedicated); not Standard"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "soc2"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "hipaa",
+      "note": "BAA for eligible customers; Business Critical is 'HIPAA-eligible'"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc"],
+      "src": "pricing",
+      "note": "Serverless/shared, Dedicated clusters, BYOC in customer VPC"
+    },
+    "hybrid-search": {
+      "v": true,
+      "src": "hybrid",
+      "note": "hybrid_search() over dense + sparse/BM25 fields, server-side rerank"
+    },
+    "sdk-languages": {
+      "v": ["python", "java", "go", "typescript"],
+      "src": "pricing",
+      "note": "Node.js SDK mapped to typescript"
+    },
+    "quantization": {
+      "v": true,
+      "src": "autoindex",
+      "note": "AUTOINDEX dynamic quantization in in-memory mode"
+    }
+  }
 }

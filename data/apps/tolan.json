@@ -47,5 +47,42 @@
       "id": "companion-chat",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "faq",
+      "url": "https://www.tolans.com/faq",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "terms",
+      "url": "https://www.tolans.com/terms-of-service",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "family-faq",
+      "url": "https://www.tolans.com/family-plan-trust-safety-faq",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free access with limits; full access needs a subscription"
+    },
+    "models": ["flat"],
+    "src": "faq"
+  },
+  "specs": {
+    "min-age": {
+      "v": 18,
+      "src": "terms",
+      "note": "Minors (incl. under-13) may use only with guardian consent"
+    },
+    "memory": {
+      "v": true,
+      "src": "family-faq",
+      "note": "Conversations logged to build the Tolan's memory"
+    }
+  }
 }

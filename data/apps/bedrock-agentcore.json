@@ -69,5 +69,75 @@
       "id": "llm-observability",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://aws.amazon.com/bedrock/agentcore/pricing/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "faq",
+      "url": "https://aws.amazon.com/bedrock/agentcore/faqs/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "interfaces",
+      "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/develop-agents.html",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "gdpr",
+      "url": "https://aws.amazon.com/compliance/gdpr-center/",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "models": ["usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "interfaces",
+      "note": "AgentCore control-plane and data-plane APIs via AWS SDK/CLI"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "faq",
+      "note": "HIPAA eligible under the standard AWS BAA"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "gdpr"
+    },
+    "models": {
+      "v": ["GPT", "Gemini", "Claude", "Nova", "Llama", "Mistral"],
+      "src": "faq",
+      "note": "any provider (in or outside Bedrock)"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc"],
+      "src": "faq",
+      "note": "Serverless microVMs, or AWS-managed EC2 instances in your account"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "faq",
+      "note": "AgentCore Gateway connects agents to existing MCP servers"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "rust"],
+      "src": "interfaces"
+    },
+    "billing-increment": {
+      "v": "per-second",
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "faq",
+      "note": "Open-source AgentCore MCP Server for coding assistants"
+    }
+  }
 }

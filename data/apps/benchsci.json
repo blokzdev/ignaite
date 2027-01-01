@@ -71,5 +71,29 @@
       "id": "agent-orchestration",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.benchsci.com/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "platform",
+      "url": "https://www.benchsci.com/platform",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "science-domain": {
+      "v": ["biology", "small-molecules", "biologics"],
+      "src": "platform",
+      "note": "Discovery biology, small-molecule and large-molecule/biologics workflows"
+    }
+  }
 }

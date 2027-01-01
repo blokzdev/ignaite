@@ -58,5 +58,60 @@
       "id": "agent-memory",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.aperturedata.io/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "home",
+      "url": "https://www.aperturedata.io/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "product",
+      "url": "https://www.aperturedata.io/product",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "rest",
+      "url": "https://docs.aperturedata.io/Setup/client/rest",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "indexes",
+      "url": "https://docs.aperturedata.io/query-reference/data-model/descriptor-indexes",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "rest"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host", "local"],
+      "src": "product"
+    },
+    "index-types": {
+      "v": ["flat", "ivf", "hnsw"],
+      "src": "indexes",
+      "note": "ACORN filtered engine also offered"
+    },
+    "hybrid-search": {
+      "v": true,
+      "src": "home"
+    },
+    "sdk-languages": {
+      "v": ["python", "cpp"],
+      "src": "product"
+    }
+  }
 }

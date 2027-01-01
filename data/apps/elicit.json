@@ -79,5 +79,66 @@
   ],
   "accentColor": "#6366F1",
   "featured": false,
-  "featuredAt": "2026-09-07"
+  "featuredAt": "2026-09-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://elicit.com/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://docs.elicit.com/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "agent",
+      "url": "https://elicit.com/solutions/research-agent",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "library",
+      "url": "https://elicit.com/solutions/library",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Basic"
+    },
+    "startingPrice": {
+      "amount": 49,
+      "currency": "USD",
+      "per": "user-month",
+      "billing": "annual",
+      "note": "Pro (industry pricing; billed $588 annually)"
+    },
+    "models": ["seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "API access requires Pro or above"
+    },
+    "paper-corpus": {
+      "v": 138000000,
+      "src": "pricing"
+    },
+    "searches-over": {
+      "v": ["academic", "files", "web"],
+      "src": "agent"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "agent",
+      "note": "Research Agent and Research Reports"
+    },
+    "reference-export": {
+      "v": ["zotero", "endnote", "mendeley", "ris", "bibtex"],
+      "src": "library"
+    }
+  }
 }

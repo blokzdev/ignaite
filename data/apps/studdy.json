@@ -51,5 +51,39 @@
       "id": "ocr-extraction",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://studdyai.com/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "partnerships",
+      "url": "https://studdyai.com/partnerships",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "2 lessons per day, no card"
+    },
+    "src": "home"
+  },
+  "specs": {
+    "edu-subjects": {
+      "v": ["all-subjects"],
+      "src": "home"
+    },
+    "grade-levels": {
+      "v": ["high", "college"],
+      "src": "home"
+    },
+    "edu-audience": {
+      "v": ["students", "admins"],
+      "src": "partnerships",
+      "note": "school/LMS/tutoring-center partnerships via sales"
+    }
+  }
 }

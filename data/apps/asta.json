@@ -72,5 +72,67 @@
       "id": "eval-suite",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "agents",
+      "url": "https://allenai.org/asta/agents",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://allenai.org/asta/resources/mcp",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "blog",
+      "url": "https://allenai.org/blog/asta",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "astabrief",
+      "url": "https://allenai.org/blog/astabrief",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "paper",
+      "url": "https://arxiv.org/abs/2510.21652",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "mcp",
+      "note": "Asta Scientific Corpus Tool via MCP endpoint, API key"
+    },
+    "science-domain": {
+      "v": ["general"],
+      "src": "blog"
+    },
+    "availability": {
+      "v": "self-serve",
+      "src": "blog",
+      "note": "Free web app; agents open-source"
+    },
+    "open-weights": {
+      "v": true,
+      "src": "astabrief",
+      "note": "AstaBrief 8B report model on Hugging Face"
+    },
+    "tech-paper": {
+      "v": true,
+      "src": "paper",
+      "note": "AstaBench (ICLR 2026) incl. Asta agents"
+    },
+    "searches-over": {
+      "v": ["academic"],
+      "src": "agents"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "astabrief",
+      "note": "Generate a report (multi-step ScholarQA pipeline)"
+    }
+  }
 }

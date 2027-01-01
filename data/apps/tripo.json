@@ -48,5 +48,30 @@
       "id": "image-to-3d",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "developers",
+      "url": "https://developers.tripo3d.ai/en",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "developers"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "developers"
+    },
+    "input-types": {
+      "v": ["text", "image", "multi-image", "sketch"],
+      "src": "developers"
+    },
+    "pbr-textures": {
+      "v": true,
+      "src": "developers"
+    }
+  }
 }

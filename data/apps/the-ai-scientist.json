@@ -9,11 +9,23 @@
   "deployment": "self-host",
   "vendor": "Sakana AI",
   "platforms": ["cli"],
-  "capabilities": [{ "id": "autonomous-research", "level": "primary" }],
+  "capabilities": [
+    {
+      "id": "autonomous-research",
+      "level": "primary"
+    }
+  ],
   "tags": ["automated-research", "ai-scientist", "paper-generation", "sakana-ai", "research-agent"],
   "links": [
-    { "kind": "website", "url": "https://sakana.ai/ai-scientist/", "primary": true },
-    { "kind": "github", "url": "https://github.com/SakanaAI/AI-Scientist" }
+    {
+      "kind": "website",
+      "url": "https://sakana.ai/ai-scientist/",
+      "primary": true
+    },
+    {
+      "kind": "github",
+      "url": "https://github.com/SakanaAI/AI-Scientist"
+    }
   ],
   "addedAt": "2026-11-30",
   "addedSeq": 1041,
@@ -32,5 +44,24 @@
     "Output can contain flawed baselines or implementations"
   ],
   "bestFor": ["ML researchers", "Automated-science experiments"],
-  "alternatives": ["futurehouse", "asta"]
+  "alternatives": ["futurehouse", "asta"],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://sakana.ai/ai-scientist/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "availability": {
+      "v": "self-serve",
+      "src": "home",
+      "note": "Open-source code released on GitHub; run with your own LLM keys"
+    },
+    "tech-paper": {
+      "v": true,
+      "src": "home",
+      "note": "Paper/report: The AI Scientist (Sakana, Oxford FLAIR, UBC)"
+    }
+  }
 }

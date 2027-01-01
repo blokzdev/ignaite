@@ -80,5 +80,45 @@
       "id": "report-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "kosmos-teams-post",
+      "url": "https://edisonscientific.com/news/building-ai-native-biopharma-announcing-our-partnership-with-incyte-corporation-and-kosmos-for-r-d-teams",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "client-docs",
+      "url": "https://docs.edisonscientific.com/edison-client",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "agents-docs",
+      "url": "https://docs.edisonscientific.com/agents",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "10 free credits/month for Literature, Analysis, Precedent agents"
+    },
+    "src": "kosmos-teams-post"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "client-docs",
+      "note": "edison-client Python SDK with API key"
+    },
+    "searches-over": {
+      "v": ["academic"],
+      "src": "agents-docs"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "agents-docs",
+      "note": "Kosmos and Literature agents produce cited reports"
+    }
+  }
 }

@@ -73,5 +73,80 @@
       "id": "web-research-agent",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://tabstack.ai/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "docs-pricing",
+      "url": "https://docs.tabstack.ai/pricing/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "home",
+      "url": "https://tabstack.ai",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.tabstack.ai",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "pilo",
+      "url": "https://docs.tabstack.ai/guides/pilo/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sdk-py",
+      "url": "https://docs.tabstack.ai/sdks/python/quickstart/",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 10,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter (100,000 credits included)"
+    },
+    "models": ["flat", "credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "sdk-py"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local"],
+      "src": "pilo",
+      "note": "local = open-source Pilo automation engine (CLI/JS library)"
+    },
+    "data-types": {
+      "v": ["web"],
+      "src": "docs-pricing"
+    },
+    "pricing-units": {
+      "v": ["request"],
+      "src": "docs-pricing",
+      "note": "Credits per API call/action"
+    },
+    "structured-extraction": {
+      "v": true,
+      "src": "docs-pricing"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "home"
+    }
+  }
 }

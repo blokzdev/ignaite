@@ -106,6 +106,16 @@
       "id": "context",
       "url": "https://docs.devin.ai/desktop/context-awareness/windsurf-overview",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "deploy",
+      "url": "https://docs.devin.ai/enterprise/deployment/overview",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.devin.ai/work-with-devin/mcp",
+      "asOf": "2026-12-30"
     }
   ],
   "plans": {
@@ -163,6 +173,15 @@
       "v": "opt-out",
       "src": "security",
       "note": "Opt-out only on paid plans; never on Enterprise without consent"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "local"],
+      "src": "deploy",
+      "note": "Enterprise Cloud, Customer Dedicated single-tenant VPC, Desktop/CLI"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp"
     }
   }
 }

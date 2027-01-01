@@ -72,5 +72,73 @@
       "id": "etl-pipeline",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://kestra.io/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "security",
+      "url": "https://kestra.io/security",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sdks",
+      "url": "https://kestra.io/docs/api-reference/kestra-sdk",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "otel",
+      "url": "https://kestra.io/docs/administrator-guide/open-telemetry",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Kestra Core (Apache 2.0 open source, self-hosted)"
+    },
+    "models": ["usage", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "sdks"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SSO (OIDC) on Cloud and Enterprise; not in open-source Core"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security",
+      "note": "Kestra Cloud DPA is public"
+    },
+    "sdk-languages": {
+      "v": ["java", "python", "typescript", "go"],
+      "src": "sdks"
+    },
+    "build-interface": {
+      "v": ["declarative", "visual"],
+      "src": "pricing",
+      "note": "YAML flows plus a synced no-code form editor"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped"],
+      "src": "pricing"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otel"
+    }
+  }
 }

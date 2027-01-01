@@ -57,5 +57,101 @@
       "id": "report-generation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://querio.ai/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "integrations",
+      "url": "https://querio.ai/integrations",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "security",
+      "url": "https://querio.ai/security",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "terms",
+      "url": "https://querio.ai/security/terms-of-service",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.querio.ai/reference/api",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "context",
+      "url": "https://docs.querio.ai/understand/context",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free Forever: unlimited users, 500 AI credits/month"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SSO login and group sync on Core (cheapest paid plan); OIDC"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "terms",
+      "note": "BAA executed before PHI is submitted"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "terms"
+    },
+    "data-connectors": {
+      "v": [
+        "postgres",
+        "redshift",
+        "sql-server",
+        "clickhouse",
+        "bigquery",
+        "mysql",
+        "snowflake",
+        "databricks",
+        "csv-excel"
+      ],
+      "src": "integrations"
+    },
+    "semantic-layer": {
+      "v": true,
+      "src": "context",
+      "note": "Context files define metrics; syncs dbt model and metric YAML"
+    },
+    "code-languages": {
+      "v": ["sql", "python"],
+      "src": "pricing"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "self-host"],
+      "src": "pricing",
+      "note": "On-prem is an Enterprise add-on"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "pricing"
+    }
+  }
 }

@@ -78,5 +78,76 @@
       "id": "browser-automation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.openhands.dev/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs-cloud-api",
+      "url": "https://docs.openhands.dev/openhands/usage/cloud/cloud-api",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs-mcp",
+      "url": "https://docs.openhands.dev/overview/model-context-protocol",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs-llms",
+      "url": "https://docs.openhands.dev/openhands/usage/llms/llms",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.openhands.dev/privacy",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Open Source (MIT), free to self-host"
+    },
+    "models": ["flat", "seat", "enterprise-quote"],
+    "trialDays": 30,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs-cloud-api",
+      "note": "OpenHands Cloud REST API"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SSO / SAML on Teams ($500/mo) and Enterprise"
+    },
+    "models": {
+      "v": ["Claude", "GPT", "Gemini", "GLM", "MiniMax", "Kimi", "Qwen"],
+      "src": "docs-llms",
+      "note": "any provider (any LiteLLM-supported LLM)"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "local", "library"],
+      "src": "pricing",
+      "note": "Cloud SaaS; self-hosted OSS/Teams/Enterprise; Agent Canvas local; Python SDK"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "docs-mcp"
+    },
+    "byok": {
+      "v": true,
+      "src": "pricing"
+    },
+    "trains-on-data": {
+      "v": "yes",
+      "src": "privacy",
+      "note": "Privacy Policy: content may be used to train OpenHands models; no opt-out"
+    }
+  }
 }

@@ -67,5 +67,86 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://hindsight.ai/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "home",
+      "url": "https://hindsight.ai/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "ent",
+      "url": "https://hindsight.ai/oss/cloud-enterprise/enterprise",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "storage",
+      "url": "https://hindsight.ai/oss/developer/storage",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "dpa",
+      "url": "https://hindsight.ai/vectorize-products-dpa",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "faq",
+      "url": "https://hindsight.ai/oss/faq",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Self-hosted open source (MIT); Cloud is pay-as-you-go with $5 signup credit"
+    },
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "pricing",
+      "note": "REST API on self-hosted, Cloud and Enterprise"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "storage-model": {
+      "v": ["vector", "knowledge-graph"],
+      "src": "storage"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc", "self-host", "air-gapped", "local"],
+      "src": "ent"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "pricing"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "go"],
+      "src": "home"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "pricing",
+      "note": "MIT"
+    },
+    "local-models": {
+      "v": true,
+      "src": "faq",
+      "note": "Ollama, LM Studio, llama.cpp providers"
+    }
+  }
 }

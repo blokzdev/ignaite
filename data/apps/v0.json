@@ -62,5 +62,118 @@
       "id": "app-deployment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing-docs",
+      "url": "https://v0.app/docs/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://v0.app/docs/api/v2",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "teams-docs",
+      "url": "https://v0.app/docs/teams",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "security-docs",
+      "url": "https://v0.app/docs/security",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "dpa",
+      "url": "https://vercel.com/legal/dpa",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "model-picker",
+      "url": "https://v0.app/docs/model-picker",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "faqs",
+      "url": "https://v0.app/docs/faqs",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp-docs",
+      "url": "https://v0.app/docs/MCP",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "ai-policy",
+      "url": "https://v0.app/policy",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "screenshots-docs",
+      "url": "https://v0.app/docs/screenshots",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "design-systems",
+      "url": "https://v0.app/docs/design-systems-2",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "models": ["seat", "credits", "enterprise-quote"],
+    "src": "pricing-docs"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "teams-docs"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security-docs",
+      "note": "covered by Vercel's SOC 2 Type 2 attestation"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa",
+      "note": "Vercel DPA, for Pro and Enterprise customers"
+    },
+    "models": {
+      "v": ["v0", "GPT"],
+      "src": "model-picker",
+      "note": "GPT via connected ChatGPT plan; Enterprise adds AI Gateway models"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "faqs",
+      "note": "hosted web app at v0.app on Vercel infrastructure"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp-docs"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "ai-policy",
+      "note": "Business opted out by default; Enterprise data never used"
+    },
+    "input-types": {
+      "v": ["text", "image"],
+      "src": "screenshots-docs"
+    },
+    "export-formats": {
+      "v": ["code"],
+      "src": "faqs"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "design-systems",
+      "note": "Design Systems 2.0: saved design-system skill (components, tokens)"
+    }
+  }
 }

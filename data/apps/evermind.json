@@ -60,5 +60,89 @@
       "id": "rag-pipeline",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://evermind.ai/everos-pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.evermind.ai/api-reference/introduction",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "oss",
+      "url": "https://docs.evermind.ai/open-source/overview",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "ossq",
+      "url": "https://docs.evermind.ai/open-source/quickstart",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "cvo",
+      "url": "https://docs.evermind.ai/comparisons/cloud-vs-opensource",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.evermind.ai/cloud/mcp",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "cq",
+      "url": "https://docs.evermind.ai/cloud/quickstart",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "EverOS Cloud Free: 3 memory spaces, 50,000 MCU/month (also free self-hosted OSS)"
+    },
+    "startingPrice": {
+      "amount": 24.99,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "EverOS Cloud Pro"
+    },
+    "models": ["flat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api"
+    },
+    "storage-model": {
+      "v": ["files", "vector", "profile"],
+      "src": "oss"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "local"],
+      "src": "cvo"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "sdk-languages": {
+      "v": ["python"],
+      "src": "cq"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "pricing",
+      "note": "Apache 2.0 (EverOS)"
+    },
+    "local-models": {
+      "v": true,
+      "src": "ossq",
+      "note": "OpenAI-compatible endpoints incl. vLLM, Ollama"
+    }
+  }
 }

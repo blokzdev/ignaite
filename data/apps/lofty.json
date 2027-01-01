@@ -55,5 +55,56 @@
       "id": "lead-enrichment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://lofty.com/price-packages",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "dev",
+      "url": "https://developer.lofty.com/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://lofty.com/lofty-mcp",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "sales-agent",
+      "url": "https://lofty.com/ai/sales-agent",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "idx",
+      "url": "https://lofty.com/feature/idx-site",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "dev"
+    },
+    "channels": {
+      "v": ["sms", "email", "web-chat", "voice"],
+      "src": "sales-agent",
+      "note": "AI Sales Agent (add-on): text, email, web chat, outbound AI calls"
+    },
+    "mls-integration": {
+      "v": true,
+      "src": "idx"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

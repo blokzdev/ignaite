@@ -74,5 +74,95 @@
       "id": "automation-trigger",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://browser-use.com/pricing",
+      "asOf": "2026-12-31"
+    },
+    {
+      "id": "home",
+      "url": "https://browser-use.com/",
+      "asOf": "2026-12-31"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.browser-use.com/cloud/agent/quickstart",
+      "asOf": "2026-12-31"
+    },
+    {
+      "id": "hipaa",
+      "url": "https://docs.browser-use.com/cloud/hipaa",
+      "asOf": "2026-12-31"
+    },
+    {
+      "id": "privacy",
+      "url": "https://browser-use.com/legal/privacy",
+      "asOf": "2026-12-31"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.browser-use.com/open-source/mcp",
+      "asOf": "2026-12-31"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Open-source (MIT) library and Browser Harness; cloud is pay-as-you-go"
+    },
+    "models": ["usage", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "V4 REST API with Python and TypeScript SDKs"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "hipaa",
+      "note": "Free self-serve BAA on every plan, US region only"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA covers every customer from sign-up"
+    },
+    "models": {
+      "v": ["BU", "GPT", "Claude", "GLM", "Grok", "Kimi", "Gemini"],
+      "src": "pricing",
+      "note": "Cloud list; Gemini via the open-source library"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "local", "library"],
+      "src": "pricing",
+      "note": "On-prem for enterprise via sales; US or EU cloud"
+    },
+    "byok": {
+      "v": true,
+      "src": "pricing",
+      "note": "Provider cost + 20% on cloud; not for BU 4.0 models"
+    },
+    "trains-on-data": {
+      "v": "yes",
+      "src": "privacy",
+      "note": "Privacy policy; no training opt-out stated"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "home"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Local CLI MCP server plus a hosted (legacy V3) server"
+    }
+  }
 }

@@ -83,5 +83,68 @@
       "id": "unified-search",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://dust.tt/home/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs-tools",
+      "url": "https://docs.dust.tt/docs/user-documentation/agents/tools/index",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs-dev",
+      "url": "https://docs.dust.tt/docs/developer-platform/overview/developer-platform",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 30,
+      "currency": "EUR",
+      "per": "user-month",
+      "billing": "monthly",
+      "note": "Pro seat (24€/mo billed yearly); excl. VAT"
+    },
+    "models": ["seat", "credits", "usage", "enterprise-quote"],
+    "enterpriseOnly": false,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs-dev",
+      "note": "Dust API, JavaScript SDK and CLI"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "Business: on demand with 5+ seats; included on Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA in Enterprise custom legal terms"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini", "Mistral", "DeepSeek"],
+      "src": "pricing"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant"],
+      "src": "pricing",
+      "note": "hosted on Google Cloud; single-tenant on Enterprise"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "docs-tools"
+    }
+  }
 }

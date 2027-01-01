@@ -67,5 +67,69 @@
       "id": "app-deployment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "plans-docs",
+      "url": "https://docs.zerve.ai/zerve-docs/administration/plans-credits-and-billing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "credits",
+      "url": "https://docs.zerve.ai/zerve-docs/administration/how-credits-are-used",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "deployment",
+      "url": "https://docs.zerve.ai/zerve-docs/self-hosting/self-hosting",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "connections",
+      "url": "https://docs.zerve.ai/zerve-docs/data-and-assets/connections",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "languages",
+      "url": "https://docs.zerve.ai/zerve-docs/notebooks/language-interoperability",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://docs.zerve.ai/zerve-docs/superagents/use-zerve-from-your-ai-tools",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: 50 credits a month"
+    },
+    "models": ["credits", "enterprise-quote"],
+    "src": "plans-docs"
+  },
+  "specs": {
+    "data-connectors": {
+      "v": ["postgres", "mysql", "snowflake", "databricks", "bigquery"],
+      "src": "connections"
+    },
+    "code-languages": {
+      "v": ["python", "r", "sql"],
+      "src": "languages"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant", "byoc", "self-host", "air-gapped"],
+      "src": "deployment",
+      "note": "Isolated managed cloud; BYOC on AWS/GCP/Azure; self-managed on Kubernetes"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    },
+    "pricing-units": {
+      "v": ["token", "compute-time"],
+      "src": "credits",
+      "note": "Credits (~$0.10): model tokens at provider price +20%; compute per second"
+    }
+  }
 }

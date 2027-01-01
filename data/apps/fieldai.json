@@ -71,5 +71,29 @@
       "id": "autonomous-navigation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "solutions",
+      "url": "https://www.fieldai.com/solutions",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "solutions"
+  },
+  "specs": {
+    "robotics-offering": {
+      "v": ["foundation-model"],
+      "src": "solutions",
+      "note": "Field Foundation Models: hardware-agnostic autonomy software"
+    },
+    "availability": {
+      "v": "sales",
+      "src": "solutions",
+      "note": "Demo request / contact form only"
+    }
+  }
 }

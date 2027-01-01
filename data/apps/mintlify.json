@@ -71,5 +71,77 @@
       "id": "document-qa",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.mintlify.com/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://www.mintlify.com/docs/api/introduction",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp-docs",
+      "url": "https://www.mintlify.com/docs/ai/mintlify-mcp",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "slack-docs",
+      "url": "https://www.mintlify.com/docs/agent/slack",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.mintlify.com/legal/privacy",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: up to 5 editors, forever"
+    },
+    "startingPrice": {
+      "amount": 180,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Starter ($150/month billed annually)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "platform REST API requires Pro or Enterprise"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "dashboard SSO"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host"],
+      "src": "pricing",
+      "note": "self-hosting available on Enterprise"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp-docs",
+      "note": "Mintlify MCP (admin/write) plus per-site docs MCP"
+    },
+    "works-inside": {
+      "v": ["slack", "ms-teams"],
+      "src": "slack-docs"
+    },
+    "trains-on-data": {
+      "v": "no",
+      "src": "privacy"
+    }
+  }
 }

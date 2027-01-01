@@ -56,5 +56,49 @@
       "id": "roleplay-characters",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://replika.com/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "terms",
+      "url": "https://replika.com/legal/terms/en",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 79.99,
+      "currency": "USD",
+      "per": "year",
+      "billing": "annual",
+      "note": "Replika Plus (US; yearly plans only in app)"
+    },
+    "models": ["flat", "credits"],
+    "src": "pricing"
+  },
+  "specs": {
+    "min-age": {
+      "v": 18,
+      "src": "terms"
+    },
+    "voice-mode": {
+      "v": true,
+      "src": "pricing",
+      "note": "Voice/video calls; 10 or 30 min/day on Plus/Max"
+    },
+    "memory": {
+      "v": true,
+      "src": "pricing",
+      "note": "Full memory on paid plans; limited on free start"
+    },
+    "image-generation": {
+      "v": true,
+      "src": "pricing",
+      "note": "Rep selfies/pictures; 10 or 50 a week on Plus/Max"
+    }
+  }
 }

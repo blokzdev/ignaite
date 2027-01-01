@@ -62,5 +62,48 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-08-21"
+  "featuredAt": "2026-08-21",
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://unsloth.ai/docs",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "api",
+      "url": "https://unsloth.ai/docs/basics/api",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "ft-guide",
+      "url": "https://unsloth.ai/docs/get-started/fine-tuning-llms-guide",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Local OpenAI- and Anthropic-compatible API endpoint"
+    },
+    "tuning-methods": {
+      "v": ["full", "lora", "qlora", "preference", "rl"],
+      "src": "docs"
+    },
+    "models": {
+      "v": ["Qwen", "Kimi", "MiniMax", "Muse", "DeepSeek", "Gemma", "GLM"],
+      "src": "docs",
+      "note": "500+ supported models"
+    },
+    "deployment-options": {
+      "v": ["local"],
+      "src": "docs",
+      "note": "Desktop app (Mac/Windows/Linux) or local install"
+    },
+    "weights-export": {
+      "v": true,
+      "src": "ft-guide",
+      "note": "Save LoRA adapters/merged models; GGUF export"
+    }
+  }
 }

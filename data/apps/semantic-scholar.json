@@ -65,5 +65,50 @@
       "id": "recommendation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.semanticscholar.org/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "api",
+      "url": "https://www.semanticscholar.org/product/api",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "faq",
+      "url": "https://www.semanticscholar.org/faq",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "about",
+      "url": "https://www.semanticscholar.org/about",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free research tool by Ai2"
+    },
+    "src": "home"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Academic Graph, Recommendations, Datasets APIs; most endpoints keyless"
+    },
+    "searches-over": {
+      "v": ["academic"],
+      "src": "about"
+    },
+    "reference-export": {
+      "v": ["bibtex", "endnote", "zotero", "mendeley"],
+      "src": "faq",
+      "note": "Cite: BibTeX/EndNote .enw; Zotero Connector & Mendeley Web Importer"
+    }
+  }
 }

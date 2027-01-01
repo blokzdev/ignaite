@@ -76,5 +76,36 @@
       "asOf": "2026-07-16",
       "source": "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "plans-help",
+      "url": "https://support.google.com/gemininotebook/answer/16213268?hl=en",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "sources-help",
+      "url": "https://support.google.com/gemininotebook/answer/16215270?hl=en",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Gemini Notebook without an AI plan (standard limits, 50 sources/notebook)"
+    },
+    "src": "plans-help"
+  },
+  "specs": {
+    "searches-over": {
+      "v": ["files", "web", "apps"],
+      "src": "sources-help",
+      "note": "uploads; web and Google Drive via Fast/Deep Research"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "sources-help",
+      "note": "Gemini Deep Research inside Gemini Notebook"
+    }
+  }
 }

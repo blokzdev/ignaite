@@ -72,5 +72,100 @@
       "id": "mcp-server",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.hyperbrowser.ai/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "pricing-docs",
+      "url": "https://www.hyperbrowser.ai/docs/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "docs",
+      "url": "https://www.hyperbrowser.ai/docs/home",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.hyperbrowser.ai/docs/mcp/overview",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "sdks",
+      "url": "https://www.hyperbrowser.ai/docs/sdks/introduction",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "security",
+      "url": "https://www.hyperbrowser.ai/security",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "agents",
+      "url": "https://www.hyperbrowser.ai/docs/agents/overview",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "hyperagent-mcp",
+      "url": "https://www.hyperbrowser.ai/docs/hyperagent/mcp",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 30,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Startup ($30 usage included each month)"
+    },
+    "models": ["flat", "credits", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "sdk-languages": {
+      "v": ["typescript", "python"],
+      "src": "sdks"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "billing-increment": {
+      "v": "per-ms",
+      "src": "pricing-docs",
+      "note": "browser sessions"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "hosted OAuth MCP server (hbmcp)"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "hyperagent-mcp",
+      "note": "HyperAgent OSS SDK"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "docs"
+    },
+    "models": {
+      "v": ["Claude", "GPT", "Gemini", "Muse", "Grok"],
+      "src": "agents",
+      "note": "hosted browser agents"
+    },
+    "byok": {
+      "v": true,
+      "src": "agents"
+    }
+  }
 }

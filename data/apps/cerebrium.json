@@ -72,5 +72,65 @@
       "id": "model-inference",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.cerebrium.ai/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "security",
+      "url": "https://cerebrium.ai/docs/security",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api-docs",
+      "url": "https://cerebrium.ai/docs/api-reference/builds/list-builds",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 100,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Standard ($100 + compute / month)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-docs",
+      "note": "REST API at rest.cerebrium.ai"
+    },
+    "soc2": {
+      "v": "type-1",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "pricing"
+    },
+    "billing-increment": {
+      "v": "per-second",
+      "src": "pricing"
+    },
+    "gpu-types": {
+      "v": ["b200", "h200", "h100", "rtx-pro-6000", "a100", "l40s", "l4", "other"],
+      "src": "pricing",
+      "note": "Also A10, T4 (other)"
+    }
+  }
 }

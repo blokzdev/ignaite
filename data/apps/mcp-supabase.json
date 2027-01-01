@@ -52,5 +52,32 @@
       "id": "app-deployment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://supabase.com/docs/guides/ai-tools/mcp",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "specs": {
+    "mcp-role": {
+      "v": ["server"],
+      "src": "docs"
+    },
+    "mcp-transports": {
+      "v": ["streamable-http"],
+      "src": "docs",
+      "note": "hosted at mcp.supabase.com/mcp; CLI local at localhost:54321/mcp"
+    },
+    "mcp-oauth": {
+      "v": true,
+      "src": "docs",
+      "note": "hosted server only; self-hosted has no OAuth 2.1"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "local"],
+      "src": "docs"
+    }
+  }
 }

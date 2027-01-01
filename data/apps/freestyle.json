@@ -59,5 +59,77 @@
       "id": "app-builder",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.freestyle.sh/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "docs",
+      "url": "https://www.freestyle.sh/docs/quickstart",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "pricing-docs",
+      "url": "https://www.freestyle.sh/docs/vms/pricing-and-limits",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "privacy",
+      "url": "https://www.freestyle.sh/privacy",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "metal",
+      "url": "https://www.freestyle.sh/metal",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free: up to 10 concurrent VMs"
+    },
+    "startingPrice": {
+      "amount": 50,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Hobby ($50/mo fee is a usage credit)"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "sdk-languages": {
+      "v": ["typescript"],
+      "src": "docs",
+      "note": "freestyle npm package"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "billing-increment": {
+      "v": "per-second",
+      "src": "pricing-docs",
+      "note": "metered per second, priced per hour"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "privacy",
+      "note": "first-party MCP integration for AI assistants"
+    },
+    "deployment-options": {
+      "v": ["cloud", "single-tenant"],
+      "src": "metal",
+      "note": "single-tenant = Freestyle Metal dedicated servers"
+    }
+  }
 }

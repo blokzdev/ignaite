@@ -63,5 +63,49 @@
   ],
   "accentColor": "#8B5CF6",
   "featured": false,
-  "featuredAt": "2026-08-07"
+  "featuredAt": "2026-08-07",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.recursion.com/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "partners",
+      "url": "https://www.recursion.com/partners",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "science",
+      "url": "https://www.recursion.com/scientificmaterials",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "openphenom",
+      "url": "https://www.rxrx.ai/phenom",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "science-domain": {
+      "v": ["small-molecules", "biology"],
+      "src": "home",
+      "note": "Disease biology mapping + small-molecule design"
+    },
+    "availability": {
+      "v": "limited",
+      "src": "partners",
+      "note": "Recursion OS via pharma/tech partnerships; internal pipeline"
+    },
+    "open-weights": {
+      "v": true,
+      "src": "openphenom",
+      "note": "OpenPhenom-S/16 on Hugging Face, non-commercial use"
+    },
+    "tech-paper": {
+      "v": true,
+      "src": "science",
+      "note": "e.g. MolE (Nature Communications), Boltz-2 preprint"
+    }
+  }
 }

@@ -61,5 +61,29 @@
       "id": "data-analysis",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://vanna.ai",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "configure",
+      "url": "https://vanna.ai/docs/configure",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "specs": {
+    "data-connectors": {
+      "v": ["postgres", "mysql", "sql-server", "snowflake", "bigquery"],
+      "src": "configure",
+      "note": "Open-source framework database runners"
+    },
+    "deployment-options": {
+      "v": ["library"],
+      "src": "home",
+      "note": "Hosted services shut down; open-source library only"
+    }
+  }
 }

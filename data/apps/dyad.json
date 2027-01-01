@@ -80,6 +80,16 @@
       "id": "privacy",
       "url": "https://www.dyad.sh/docs/policies/privacy-policy",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "faq",
+      "url": "https://www.dyad.sh/docs/faq",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp-blog",
+      "url": "https://www.dyad.sh/blog/extend-dyad-with-mcp-servers",
+      "asOf": "2026-12-30"
     }
   ],
   "plans": {
@@ -124,6 +134,16 @@
       "v": "no",
       "src": "privacy",
       "note": "Some provider models flagged in UI may allow provider training"
+    },
+    "deployment-options": {
+      "v": ["local"],
+      "src": "faq",
+      "note": "Desktop app (macOS, Windows, Linux)"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp-blog",
+      "note": "Dyad Hub one-click installs or manual custom servers (HTTP + stdio)"
     }
   }
 }

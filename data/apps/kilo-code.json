@@ -109,6 +109,21 @@
       "id": "docs-providers",
       "url": "https://kilo.ai/docs/ai-providers",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "home",
+      "url": "https://kilo.ai/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp-docs",
+      "url": "https://kilo.ai/docs/automate/mcp/using-in-kilo-code",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "telemetry-docs",
+      "url": "https://kilo.ai/docs/getting-started/settings/product-telemetry",
+      "asOf": "2026-12-30"
     }
   ],
   "plans": {
@@ -171,6 +186,20 @@
       "v": true,
       "src": "trust",
       "note": "no data retention on paid plans"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local"],
+      "src": "home",
+      "note": "IDE extensions, CLI, desktop app; Cloud Agents in hosted containers"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp-docs"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "telemetry-docs",
+      "note": "optional OTLP export of logs and traces"
     }
   }
 }

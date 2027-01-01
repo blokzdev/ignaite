@@ -53,5 +53,44 @@
       "id": "imitation-learning",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "ai",
+      "url": "https://standardbots.com/ai",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "thor",
+      "url": "https://standardbots.com/products/thor",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "order",
+      "url": "https://standardbots.com/order",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["one-time"],
+    "src": "order"
+  },
+  "specs": {
+    "robotics-offering": {
+      "v": ["hardware"],
+      "src": "ai",
+      "note": "Spark/Core/Thor cobot arms (Bolt in private beta), with on-robot AI skills"
+    },
+    "availability": {
+      "v": "sales",
+      "src": "order",
+      "note": "'Get your robot' request form + intro call; prices published but no checkout"
+    },
+    "payload-kg": {
+      "v": 30,
+      "src": "thor",
+      "note": "Thor (largest model); Spark 7 kg, Core 18 kg"
+    }
+  }
 }

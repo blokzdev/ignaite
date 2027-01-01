@@ -48,5 +48,85 @@
       "id": "image-to-3d",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs-faq",
+      "url": "https://docs.kaedim3d.com/welcome/faq",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "input",
+      "url": "https://docs.kaedim3d.com/creating-assets/input-guidelines",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "game-ready",
+      "url": "https://docs.kaedim3d.com/creating-assets/game-ready-assets",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "custom-styles",
+      "url": "https://docs.kaedim3d.com/enterprise-features/custom-styles",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "apis",
+      "url": "https://docs.kaedim3d.com/enterprise-features/custom-integrations/apis",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "integrations",
+      "url": "https://docs.kaedim3d.com/enterprise-features/custom-integrations",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote", "credits"],
+    "src": "docs-faq"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "apis",
+      "note": "Web API + webhooks for enterprise customers"
+    },
+    "input-types": {
+      "v": ["image", "multi-image", "sketch"],
+      "src": "input"
+    },
+    "export-formats": {
+      "v": ["obj", "fbx", "glb"],
+      "src": "docs-faq",
+      "note": "Also .gltf, .usd, .mtl; custom plans only (no self-serve)"
+    },
+    "pbr-textures": {
+      "v": true,
+      "src": "game-ready",
+      "note": "Game-ready pipeline texturing stage"
+    },
+    "auto-rigging": {
+      "v": true,
+      "src": "game-ready",
+      "note": "'Game-ready with Rig' asset type; AI + artist QC pipeline"
+    },
+    "quad-mesh": {
+      "v": true,
+      "src": "game-ready"
+    },
+    "game-content": {
+      "v": ["3d-assets"],
+      "src": "docs-faq"
+    },
+    "game-engines": {
+      "v": ["unity", "unreal"],
+      "src": "integrations",
+      "note": "Plugins listed under Enterprise Features"
+    },
+    "custom-training": {
+      "v": "enterprise",
+      "src": "custom-styles"
+    }
+  }
 }

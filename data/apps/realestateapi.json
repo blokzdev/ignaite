@@ -55,5 +55,64 @@
       "id": "lead-enrichment",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.realestateapi.com/pricing/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "help",
+      "url": "https://www.realestateapi.com/help-center/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "home",
+      "url": "https://www.realestateapi.com/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs",
+      "url": "https://developer.realestateapi.com/reference/welcome-to-realestateapi",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp",
+      "url": "https://developer.realestateapi.com/reference/mcp",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 599,
+      "currency": "USD",
+      "per": "month",
+      "billing": "annual",
+      "note": "Starter (30,000 credits); annual subscription billed monthly"
+    },
+    "models": ["credits", "usage", "enterprise-quote"],
+    "trialDays": 14,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "properties-covered": {
+      "v": 159000000,
+      "src": "home"
+    },
+    "mls-integration": {
+      "v": true,
+      "src": "help",
+      "note": "MLS Search/Detail APIs; MLS data from participating boards"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp",
+      "note": "Hosted live-data server mcp.realestateapi.com (API key) + docs server"
+    }
+  }
 }

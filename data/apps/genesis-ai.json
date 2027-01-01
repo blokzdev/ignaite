@@ -15,10 +15,22 @@
     "notes": "Proprietary general-purpose robotics foundation model."
   },
   "capabilities": [
-    { "id": "robot-foundation-model", "level": "primary" },
-    { "id": "dexterous-manipulation", "level": "secondary" },
-    { "id": "physics-simulation", "level": "secondary" },
-    { "id": "sim-to-real", "level": "secondary" }
+    {
+      "id": "robot-foundation-model",
+      "level": "primary"
+    },
+    {
+      "id": "dexterous-manipulation",
+      "level": "secondary"
+    },
+    {
+      "id": "physics-simulation",
+      "level": "secondary"
+    },
+    {
+      "id": "sim-to-real",
+      "level": "secondary"
+    }
   ],
   "tags": ["robot-foundation-model", "humanoid", "embodied-ai", "manipulation"],
   "links": [
@@ -60,5 +72,19 @@
       "source": "Robotics 24/7",
       "kind": "analysis"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.genesis.ai/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "specs": {
+    "availability": {
+      "v": "limited",
+      "src": "home",
+      "note": "Eno waitlist; targeted customer deployments planned end of 2026"
+    }
+  }
 }

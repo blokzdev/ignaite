@@ -64,5 +64,114 @@
       "id": "crm-automation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "plans-docs",
+      "url": "https://viktor.com/docs/plans-and-credits",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs",
+      "url": "https://viktor.com/docs",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "mcp-server-docs",
+      "url": "https://viktor.com/docs/mcp-server",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "sso-docs",
+      "url": "https://viktor.com/docs/enterprise-sso",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://viktor.com/enterprise",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "privacy",
+      "url": "https://viktor.com/legal/privacy",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "product",
+      "url": "https://viktor.com/product",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "download",
+      "url": "https://viktor.com/download",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "custom-integrations",
+      "url": "https://viktor.com/docs/custom-integrations",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "integrations",
+      "url": "https://viktor.com/integrations",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "screen-docs",
+      "url": "https://viktor.com/docs/viktors-screen",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "plans-docs"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs",
+      "note": "Public API plus OpenAI- and Anthropic-compatible API"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp-server-docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "sso-docs"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "enterprise"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "privacy",
+      "note": "internal quality models (e.g. router); no foundation-model training"
+    },
+    "models": {
+      "v": ["Claude"],
+      "src": "product",
+      "note": "Claude presets named; admins can also pick OpenAI and Google models"
+    },
+    "deployment-options": {
+      "v": ["cloud"],
+      "src": "download",
+      "note": "agent runs on its own cloud computer; desktop/mobile apps are clients"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "custom-integrations",
+      "note": "remote (HTTPS) MCP servers only"
+    },
+    "integrations": {
+      "v": 27,
+      "src": "integrations",
+      "note": "native; plus 9,800+ tools via managed connectors"
+    },
+    "browser-automation": {
+      "v": true,
+      "src": "screen-docs"
+    }
+  }
 }

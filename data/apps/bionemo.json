@@ -70,5 +70,65 @@
       "id": "model-inference",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "overview",
+      "url": "https://docs.nvidia.com/bionemo-framework/latest/main/about/overview/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.nvidia.com/bionemo-framework/latest/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "platform",
+      "url": "https://www.nvidia.com/en-us/industries/healthcare-life-sciences/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "esm2",
+      "url": "https://docs.nvidia.com/bionemo-framework/latest/models/ESM-2/pre-training/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "paper",
+      "url": "https://arxiv.org/abs/2411.10548",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "BioNeMo Framework is free to use"
+    },
+    "src": "overview"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "overview",
+      "note": "BioNeMo NIM microservices with API endpoints"
+    },
+    "science-domain": {
+      "v": ["small-molecules", "biologics", "genomics"],
+      "src": "platform"
+    },
+    "availability": {
+      "v": "self-serve",
+      "src": "docs",
+      "note": "Free framework download; enterprise license optional"
+    },
+    "open-weights": {
+      "v": true,
+      "src": "esm2",
+      "note": "Pre-trained ESM-2 / Evo2 checkpoints downloadable via NGC"
+    },
+    "tech-paper": {
+      "v": true,
+      "src": "paper",
+      "note": "BioNeMo Framework arXiv paper"
+    }
+  }
 }

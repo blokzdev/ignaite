@@ -62,5 +62,52 @@
       "id": "text-to-speech",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://aistudio.google.com/docs/pricing.md",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "libraries",
+      "url": "https://aistudio.google.com/docs/libraries.md",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "deep-research",
+      "url": "https://aistudio.google.com/docs/deep-research.md",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "search-grounding",
+      "url": "https://aistudio.google.com/docs/google-search.md",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free tier: AI Studio access, free input & output tokens on some models"
+    },
+    "models": ["usage"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "libraries",
+      "note": "Gemini API; official Google GenAI SDKs"
+    },
+    "searches-over": {
+      "v": ["web", "files"],
+      "src": "search-grounding",
+      "note": "Grounding with Google Search; File Search tool"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "deep-research",
+      "note": "Gemini Deep Research agent via the Interactions API"
+    }
+  }
 }

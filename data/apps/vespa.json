@@ -65,5 +65,90 @@
       "id": "recommendation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://vespa.ai/pricing/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.vespa.ai/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "document-api",
+      "url": "https://docs.vespa.ai/en/reference/api/document-v1.html",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "ann",
+      "url": "https://docs.vespa.ai/en/querying/approximate-nn-hnsw.html",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "nns",
+      "url": "https://docs.vespa.ai/en/querying/nearest-neighbor-search.html",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "quantization",
+      "url": "https://docs.vespa.ai/en/rag/vector-quantization.html",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Apache 2.0 open-source engine, self-managed"
+    },
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "document-api"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO/SAML with Premium support plan ($20k/month minimum)"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "pricing",
+      "note": "Cloud, Enclave and Enterprise; not Open Source"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc", "self-host", "air-gapped"],
+      "src": "pricing",
+      "note": "Cloud, Enclave (your cloud), Enterprise/Open Source self-hosted"
+    },
+    "index-types": {
+      "v": ["hnsw", "flat"],
+      "src": "ann",
+      "note": "Modified HNSW + exact nearest neighbor search"
+    },
+    "hybrid-search": {
+      "v": true,
+      "src": "nns"
+    },
+    "sdk-languages": {
+      "v": ["python", "java"],
+      "src": "docs",
+      "note": "pyVespa client; Java feed client library"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "pricing",
+      "note": "Apache 2.0"
+    },
+    "quantization": {
+      "v": true,
+      "src": "quantization",
+      "note": "1-4 bits per dimension"
+    }
+  }
 }

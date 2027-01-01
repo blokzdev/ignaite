@@ -68,5 +68,99 @@
       "id": "workflow-orchestration",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://hermesagent.com/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs",
+      "url": "https://hermesagent.com/docs",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "business",
+      "url": "https://hermesagent.com/business",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "faq",
+      "url": "https://hermesagent.com/docs/reference/faq",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "local-models",
+      "url": "https://hermesagent.com/docs/user-guide/local-models",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "api-server",
+      "url": "https://hermesagent.com/docs/user-guide/features/api-server",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "memory",
+      "url": "https://hermesagent.com/docs/user-guide/features/memory",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free plan: free models only, pay as you go"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Plus (Nous Portal subscription)"
+    },
+    "models": ["flat", "credits"],
+    "src": "home"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api-server",
+      "note": "OpenAI-compatible API server"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "business"
+    },
+    "models": {
+      "v": ["GPT", "Claude", "Gemini", "GLM", "Kimi", "MiniMax"],
+      "src": "faq",
+      "note": "any provider (any OpenAI-compatible API)"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "local"],
+      "src": "home"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "docs"
+    },
+    "byok": {
+      "v": true,
+      "src": "business"
+    },
+    "storage-model": {
+      "v": ["files", "profile"],
+      "src": "memory",
+      "note": "MEMORY.md notes + USER.md user profile"
+    },
+    "license": {
+      "v": "permissive",
+      "src": "home",
+      "note": "MIT"
+    },
+    "local-models": {
+      "v": true,
+      "src": "local-models"
+    }
+  }
 }

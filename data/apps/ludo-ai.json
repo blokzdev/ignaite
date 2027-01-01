@@ -55,5 +55,50 @@
       "id": "text-to-video",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "account",
+      "url": "https://ludo.ai/docs/account",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs",
+      "url": "https://ludo.ai/docs",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "api",
+      "url": "https://ludo.ai/developers/api",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Indie (400 credits/mo); $180/yr billed yearly"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "account"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "REST API, MCP and CLI on Pro and Studio plans"
+    },
+    "game-content": {
+      "v": ["2d-art", "animation", "3d-assets", "audio", "video", "code"],
+      "src": "docs",
+      "note": "Code = step-by-step engine tutorials; no playable games"
+    },
+    "game-engines": {
+      "v": ["unity", "godot", "unreal", "web"],
+      "src": "docs",
+      "note": "Unity Editor plugin; GLB/sprite exports; Phaser/PixiJS atlases"
+    }
+  }
 }

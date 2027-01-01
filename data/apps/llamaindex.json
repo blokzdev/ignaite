@@ -72,5 +72,76 @@
       "id": "document-qa",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://developers.llamaindex.ai/python/framework/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "install",
+      "url": "https://developers.llamaindex.ai/python/framework/getting_started/installation/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "mcp",
+      "url": "https://developers.llamaindex.ai/python/framework/module_guides/mcp/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "otel",
+      "url": "https://developers.llamaindex.ai/python/framework/module_guides/observability/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "durable",
+      "url": "https://developers.llamaindex.ai/python/llamaagents/workflows/durable_workflows/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Open-source MIT framework"
+    },
+    "src": "docs"
+  },
+  "specs": {
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "docs"
+    },
+    "build-interface": {
+      "v": ["code"],
+      "src": "docs"
+    },
+    "deployment-options": {
+      "v": ["library"],
+      "src": "install"
+    },
+    "durable-execution": {
+      "v": true,
+      "src": "durable",
+      "note": "Workflow context checkpoint/resume; DBOS integration"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otel",
+      "note": "Official llama-index-observability-otel package"
+    },
+    "models": {
+      "v": ["Claude", "DeepSeek", "Gemini", "Grok", "Mistral", "GPT"],
+      "src": "docs",
+      "note": "any provider"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp"
+    },
+    "byok": {
+      "v": true,
+      "src": "install"
+    }
+  }
 }

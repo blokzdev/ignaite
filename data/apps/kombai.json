@@ -11,10 +11,22 @@
   "vendor": "Kombai",
   "platforms": ["web", "vscode-extension"],
   "capabilities": [
-    { "id": "ui-design", "level": "primary" },
-    { "id": "code-generation", "level": "primary" },
-    { "id": "agentic-coding", "level": "secondary" },
-    { "id": "ide-integration", "level": "secondary" }
+    {
+      "id": "ui-design",
+      "level": "primary"
+    },
+    {
+      "id": "code-generation",
+      "level": "primary"
+    },
+    {
+      "id": "agentic-coding",
+      "level": "secondary"
+    },
+    {
+      "id": "ide-integration",
+      "level": "secondary"
+    }
   ],
   "tags": ["frontend", "design-to-code", "react", "figma", "coding-agent"],
   "links": [
@@ -40,5 +52,77 @@
   ],
   "cons": ["Frontend-only scope", "Credit-based usage limits", "Newer, smaller ecosystem"],
   "bestFor": ["Frontend developers", "Design engineers", "Product teams"],
-  "alternatives": ["v0", "lovable", "cursor"]
+  "alternatives": ["v0", "lovable", "cursor"],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://kombai.com/pricing/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "home",
+      "url": "https://kombai.com/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs-mcp",
+      "url": "https://docs.kombai.com/features/mcp/connect-other-products-to-kombai",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs-mentions",
+      "url": "https://docs.kombai.com/context/mentions",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs-design-system",
+      "url": "https://docs.kombai.com/design/design-system/overview",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "docs-canvas",
+      "url": "https://docs.kombai.com/design/canvas",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "300 credits/month (50 daily)"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro (2,000 credits/month)"
+    },
+    "models": ["flat", "credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "models": {
+      "v": ["Claude", "GPT", "Grok", "Kimi", "Veo", "Seedance", "Gemini", "GPT Image"],
+      "src": "home",
+      "note": "50+ models; named families only"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "docs-mcp"
+    },
+    "input-types": {
+      "v": ["text", "image", "url"],
+      "src": "docs-mentions"
+    },
+    "export-formats": {
+      "v": ["png", "code", "figma"],
+      "src": "docs-canvas",
+      "note": "Save as PNG/HTML, Copy to Figma"
+    },
+    "brand-kit": {
+      "v": true,
+      "src": "docs-design-system",
+      "note": "Design Systems (palette, typography, tokens) applied to generations"
+    }
+  }
 }

@@ -63,5 +63,41 @@
       "id": "schema-extraction",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://scispace.com/pricing",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "enterprise",
+      "url": "https://scispace.com/enterprise",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "lit-review",
+      "url": "https://scispace.com/search",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "models": ["credits", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "searches-over": {
+      "v": ["academic", "files"],
+      "src": "enterprise"
+    },
+    "deep-research": {
+      "v": true,
+      "src": "lit-review",
+      "note": "Deep Review multi-step agentic search; SciSpace Agent SLR workflows"
+    },
+    "reference-export": {
+      "v": ["bibtex"],
+      "src": "lit-review"
+    }
+  }
 }

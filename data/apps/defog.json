@@ -52,5 +52,60 @@
       "id": "data-analysis",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://defog.ai/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "product",
+      "url": "https://defog.ai/product",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.defog.ai/api-access",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "REST API and Python client"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA available on Enterprise"
+    },
+    "data-connectors": {
+      "v": [
+        "snowflake",
+        "postgres",
+        "sql-server",
+        "mysql",
+        "bigquery",
+        "databricks",
+        "redshift",
+        "csv-excel"
+      ],
+      "src": "product"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "air-gapped", "local"],
+      "src": "pricing"
+    }
+  }
 }

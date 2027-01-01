@@ -47,5 +47,30 @@
       "id": "property-data-api",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.archistar.ai/pricing/",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 95,
+      "currency": "AUD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Basic (Property Platform, one state; Australia datasets only)"
+    },
+    "models": ["flat", "seat", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing",
+      "note": "SSO listed with quoted enterprise/government pricing"
+    }
+  }
 }

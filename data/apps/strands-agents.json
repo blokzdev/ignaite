@@ -69,5 +69,83 @@
       "id": "llm-observability",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "versioning",
+      "url": "https://strandsagents.com/docs/user-guide/sdk/versioning-and-support/",
+      "asOf": "2026-12-31"
+    },
+    {
+      "id": "quickstart",
+      "url": "https://strandsagents.com/docs/user-guide/sdk/quickstart/overview/",
+      "asOf": "2026-12-31"
+    },
+    {
+      "id": "faq",
+      "url": "https://strandsagents.com/faq/",
+      "asOf": "2026-12-31"
+    },
+    {
+      "id": "mcp",
+      "url": "https://strandsagents.com/docs/user-guide/sdk/tools/mcp-tools/",
+      "asOf": "2026-12-31"
+    },
+    {
+      "id": "traces",
+      "url": "https://strandsagents.com/docs/user-guide/sdk/observability-evaluation/traces/",
+      "asOf": "2026-12-31"
+    },
+    {
+      "id": "sessions",
+      "url": "https://strandsagents.com/docs/user-guide/sdk/agents/session-management/",
+      "asOf": "2026-12-31"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "open-source SDK (Strands Harness SDK)"
+    },
+    "src": "versioning"
+  },
+  "specs": {
+    "models": {
+      "v": ["Claude", "GPT", "Gemini", "Nova"],
+      "src": "quickstart",
+      "note": "any provider (Bedrock, Anthropic, OpenAI, Google, Ollama, LiteLLM, custom)"
+    },
+    "deployment-options": {
+      "v": ["library"],
+      "src": "quickstart",
+      "note": "runs in your application process; no hosted control plane"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp"
+    },
+    "byok": {
+      "v": true,
+      "src": "quickstart"
+    },
+    "sdk-languages": {
+      "v": ["python", "typescript", "rust"],
+      "src": "faq",
+      "note": "Rust SDK v0.1.0 developer preview"
+    },
+    "build-interface": {
+      "v": ["code", "declarative"],
+      "src": "faq",
+      "note": "declarative = experimental JSON Agent Configuration (Python only)"
+    },
+    "durable-execution": {
+      "v": true,
+      "src": "sessions",
+      "note": "session managers persist agent/multi-agent state to resume after restarts"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "traces"
+    }
+  }
 }

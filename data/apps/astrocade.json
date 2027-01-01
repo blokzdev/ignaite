@@ -66,5 +66,46 @@
       "id": "sound-effects",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "create",
+      "url": "https://www.astrocade.com/create",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "terms",
+      "url": "https://www.astrocade.com/terms-of-service",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "academy-7",
+      "url": "https://www.astrocade.com/create/academy/lesson-7",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free to play and to make games"
+    },
+    "src": "create"
+  },
+  "specs": {
+    "game-content": {
+      "v": ["playable-game", "2d-art"],
+      "src": "terms",
+      "note": "Games and graphics generated from text prompts ('wishes')"
+    },
+    "game-engines": {
+      "v": ["web"],
+      "src": "academy-7",
+      "note": "Builds web-based games played in the browser/app"
+    },
+    "commercial-free": {
+      "v": false,
+      "src": "terms",
+      "note": "ToS: personal, non-commercial use only; output licensed for on-platform use"
+    }
+  }
 }

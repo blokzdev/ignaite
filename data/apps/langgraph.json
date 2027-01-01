@@ -62,5 +62,73 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-09-21"
+  "featuredAt": "2026-09-21",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://www.langchain.com/langgraph",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "persistence",
+      "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "quickstart",
+      "url": "https://docs.langchain.com/oss/python/langgraph/quickstart",
+      "asOf": "2026-12-28"
+    },
+    {
+      "id": "otel",
+      "url": "https://docs.langchain.com/langsmith/trace-with-opentelemetry",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "MIT-licensed open-source library, free to use"
+    },
+    "src": "product"
+  },
+  "specs": {
+    "sdk-languages": {
+      "v": ["python", "typescript"],
+      "src": "docs"
+    },
+    "build-interface": {
+      "v": ["code"],
+      "src": "docs"
+    },
+    "deployment-options": {
+      "v": ["library", "cloud", "byoc", "self-host"],
+      "src": "product",
+      "note": "Hosted options via LangSmith Agent Server (Plus/Enterprise plans)"
+    },
+    "durable-execution": {
+      "v": true,
+      "src": "persistence",
+      "note": "Checkpointers persist graph state"
+    },
+    "opentelemetry": {
+      "v": true,
+      "src": "otel",
+      "note": "Via official langsmith[otel] package"
+    },
+    "models": {
+      "v": ["Gemini", "Claude", "GPT"],
+      "src": "quickstart",
+      "note": "any provider"
+    },
+    "byok": {
+      "v": true,
+      "src": "quickstart"
+    }
+  }
 }

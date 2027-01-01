@@ -54,5 +54,81 @@
       "id": "browser-automation",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://www.daytona.io/pricing",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "home",
+      "url": "https://www.daytona.io/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "docs",
+      "url": "https://www.daytona.io/docs/en/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "mcp",
+      "url": "https://www.daytona.io/docs/en/mcp/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "dpa",
+      "url": "https://www.daytona.io/dpa",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "models": ["usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "docs"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    },
+    "deployment-options": {
+      "v": ["cloud", "byoc"],
+      "src": "home",
+      "note": "BYOC (customer-managed compute) on Enterprise"
+    },
+    "sdk-languages": {
+      "v": ["typescript", "python", "ruby", "go", "java"],
+      "src": "docs"
+    },
+    "billing-increment": {
+      "v": "per-second",
+      "src": "pricing"
+    },
+    "gpu-types": {
+      "v": [
+        "b300",
+        "b200",
+        "amd-instinct",
+        "h200",
+        "h100",
+        "rtx-pro-6000",
+        "l40s",
+        "rtx-5090",
+        "rtx-4090"
+      ],
+      "src": "pricing"
+    },
+    "mcp-server": {
+      "v": true,
+      "src": "mcp"
+    }
+  }
 }

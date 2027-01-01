@@ -61,5 +61,29 @@
       "id": "dexterous-manipulation",
       "level": "primary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "proxie",
+      "url": "https://www.co.bot/proxie",
+      "asOf": "2026-12-28"
+    }
+  ],
+  "plans": {
+    "enterpriseOnly": true,
+    "models": ["enterprise-quote"],
+    "src": "proxie"
+  },
+  "specs": {
+    "robotics-offering": {
+      "v": ["hardware"],
+      "src": "proxie",
+      "note": "Proxie mobile manipulator robot"
+    },
+    "availability": {
+      "v": "sales",
+      "src": "proxie",
+      "note": "Reserve fleet / pricing via contact"
+    }
+  }
 }

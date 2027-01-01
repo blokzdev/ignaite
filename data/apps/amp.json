@@ -100,6 +100,11 @@
       "id": "sdk",
       "url": "https://ampcode.com/docs/sdk",
       "asOf": "2026-12-01"
+    },
+    {
+      "id": "mcp",
+      "url": "https://ampcode.com/docs/customize/mcp",
+      "asOf": "2026-12-30"
     }
   ],
   "plans": {
@@ -153,6 +158,19 @@
       "v": "no",
       "src": "security",
       "note": "Opt-in only; can never be enabled on Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "security"
+    },
+    "deployment-options": {
+      "v": ["cloud", "local"],
+      "src": "security",
+      "note": "Server is cloud-only; orbs and thread storage can be self-hosted"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "mcp"
     }
   }
 }

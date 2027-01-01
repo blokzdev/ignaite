@@ -64,5 +64,76 @@
       "id": "agentic-coding",
       "level": "secondary"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://kortix.com/pricing",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "compliance",
+      "url": "https://kortix.com/compliance",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "guide",
+      "url": "https://kortix.com/docs/guide",
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "developers",
+      "url": "https://kortix.com/docs/developers",
+      "asOf": "2026-12-30"
+    }
+  ],
+  "plans": {
+    "startingPrice": {
+      "amount": 50,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Credits (5,000 credits/month)"
+    },
+    "models": ["credits", "enterprise-quote"],
+    "trialDays": 7,
+    "src": "pricing"
+  },
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "developers",
+      "note": "REST API + @kortix/sdk"
+    },
+    "sso": {
+      "v": "enterprise",
+      "src": "pricing"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "compliance"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "pricing",
+      "note": "DPA signable on every plan"
+    },
+    "models": {
+      "v": ["DeepSeek", "GLM", "Claude", "GPT"],
+      "src": "pricing",
+      "note": "any provider (own keys); managed lineup DeepSeek, GLM"
+    },
+    "deployment-options": {
+      "v": ["cloud", "self-host", "byoc"],
+      "src": "compliance"
+    },
+    "mcp-client": {
+      "v": true,
+      "src": "guide"
+    },
+    "byok": {
+      "v": true,
+      "src": "guide"
+    }
+  }
 }

@@ -58,5 +58,40 @@
   ],
   "accentColor": "#58CC02",
   "featured": false,
-  "featuredAt": "2026-09-21"
+  "featuredAt": "2026-09-21",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.duolingo.com/nojs/splash",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "blog",
+      "url": "https://blog.duolingo.com/",
+      "asOf": "2026-12-27"
+    },
+    {
+      "id": "schools",
+      "url": "https://blog.duolingo.com/introducing-duolingo-for-schools-the-ultimate-partner-for-language-teachers/",
+      "asOf": "2026-12-27"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Free language learning"
+    },
+    "src": "home"
+  },
+  "specs": {
+    "edu-audience": {
+      "v": ["students", "teachers"],
+      "src": "schools"
+    },
+    "edu-subjects": {
+      "v": ["languages", "math"],
+      "src": "blog",
+      "note": "vendor also lists chess and music"
+    }
+  }
 }
