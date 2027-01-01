@@ -1,5 +1,7 @@
 {
   "slug": "openrouter",
+  "featured": true,
+  "featuredAt": "2027-01-01",
   "insight": "Founded by OpenSea co-founder Alex Atallah; hit unicorn status in 2026 with a $113M Series B led by Alphabet's CapitalG.",
   "name": "OpenRouter",
   "tagline": "One OpenAI-compatible API in front of models from every provider.",

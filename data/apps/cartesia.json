@@ -1,5 +1,7 @@
 {
   "slug": "cartesia",
+  "featured": true,
+  "featuredAt": "2027-01-01",
   "insight": "Founded in 2023 by the Stanford AI Lab team behind state-space models and Mamba, incl. Albert Gu and Karan Goel.",
   "name": "Cartesia",
   "tagline": "Low-latency streaming text-to-speech for real-time voice.",

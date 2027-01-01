@@ -1,6 +1,6 @@
 {
   "slug": "docling",
-  "featured": true,
+  "featured": false,
   "featuredAt": "2026-11-21",
   "accentColor": "#2563EB",
   "insight": "Built at IBM Research Zurich and donated to the LF AI & Data Foundation in April 2025.",

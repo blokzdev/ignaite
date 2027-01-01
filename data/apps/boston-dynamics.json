@@ -1,5 +1,8 @@
 {
   "slug": "boston-dynamics",
+  "featured": true,
+  "featuredAt": "2027-01-01",
+  "accentColor": "#F59E0B",
   "insight": "Passed from Google to SoftBank to Hyundai (majority owner since 2021); its electric Atlas won Best Robot in CNET's Best of CES 2026.",
   "name": "Boston Dynamics",
   "tagline": "Atlas humanoid, Spot quadruped, and Stretch logistics robots from the dynamics pioneer.",

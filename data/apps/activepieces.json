@@ -1,5 +1,8 @@
 {
   "slug": "activepieces",
+  "featured": true,
+  "featuredAt": "2027-01-01",
+  "accentColor": "#8142E3",
   "insight": "A Y Combinator S22 company founded by an ex-Google engineer; raised a $1.55M seed in late 2024.",
   "name": "Activepieces",
   "tagline": "Open-source, AI-first workflow automation — a self-hostable Zapier alternative.",

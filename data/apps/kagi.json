@@ -1,5 +1,8 @@
 {
   "slug": "kagi",
+  "featured": true,
+  "featuredAt": "2027-01-01",
+  "accentColor": "#FFB319",
   "insight": "Bootstrapped on the founder's own ~$3M, later funded by ~93 community angels; became a Public Benefit Corporation in 2024.",
   "name": "Kagi",
   "tagline": "Paid, ad-free search engine with a built-in multi-model AI assistant.",

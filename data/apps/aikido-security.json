@@ -1,5 +1,8 @@
 {
   "slug": "aikido-security",
+  "featured": true,
+  "featuredAt": "2027-01-01",
+  "accentColor": "#6551F3",
   "insight": "Raised a $60M Series B at a $1B valuation in February 2026, becoming Europe's fastest-growing cybersecurity unicorn.",
   "name": "Aikido Security",
   "tagline": "All-in-one AppSec that finds and fixes vulnerabilities across code, cloud, and runtime.",

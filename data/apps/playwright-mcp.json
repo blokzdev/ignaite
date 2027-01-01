@@ -1,6 +1,6 @@
 {
   "slug": "playwright-mcp",
-  "featured": true,
+  "featured": false,
   "featuredAt": "2026-11-21",
   "accentColor": "#2EAD33",
   "insight": "Maintained by Microsoft's own Playwright team, it's one of the most-starred MCP servers on GitHub (~33k stars).",

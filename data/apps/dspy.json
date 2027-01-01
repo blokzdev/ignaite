@@ -1,6 +1,6 @@
 {
   "slug": "dspy",
-  "featured": true,
+  "featured": false,
   "featuredAt": "2026-11-21",
   "accentColor": "#E11D48",
   "insight": "Created in the Stanford NLP group; the name stands for \"Declarative Self-improving Python.\"",

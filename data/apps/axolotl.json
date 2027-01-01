@@ -1,6 +1,6 @@
 {
   "slug": "axolotl",
-  "featured": true,
+  "featured": false,
   "featuredAt": "2026-11-21",
   "accentColor": "#EC4899",
   "insight": "Created by Wing Lian under the OpenAccess AI Collective; the community integrated QLoRA within seven days of the paper's release.",
