@@ -62,6 +62,18 @@ For each entry in scope:
   - **`references` resolve** — if present, link-check each third-party reference URL (an anti-bot
     `403`/`429`/`503` on a live source is OK; 404/dead → drop or replace). Confirm an `edge`/`cons` claim hasn't gone stale (a gap the app has
     since closed, a differentiator a competitor matched).
+  - **Spec data still true** — if the entry has `plans`/`specs`, re-read the pages in its `sources[]`
+    (at minimum the `plans.src` pricing page, which you are opening anyway):
+    - A value changed → update it. Every fact still cites the page that states it, so set that source's
+      `asOf` to today **only if you re-checked every fact citing it**.
+    - The page is gone, no longer states the fact, or refuses automated access → re-source the fact to
+      another vendor page that loads normally, or remove it (and any `sources[]` entry left uncited).
+    - The vendor states two different values → remove the fact and flag it.
+    - `plans` must agree with `pricing`: fix the tier and the plans together, or velite fails.
+
+    The bar, the honest-fetch rule and the value definitions are in `fill-specs.md`. An entry with no
+    spec data is `/fill-specs`' job — don't start a fill here.
+
 - **Backfill:** if an entry is missing `openSource`/`deployment` and the value is verifiable, add it
   (this is how full coverage of those facets completes itself over the weekly cycle). Leave
   `deployment` unset for pure libraries/SDKs/extensions. Likewise, if an entry has no `insight` and a
@@ -111,6 +123,9 @@ one — e.g. moving the primary `category`, or removing/swapping a secondary tha
   "source": "https://…"
 }
 ```
+
+A changed plan price or free tier counts as substantive (log it as `updated`). Re-dating a source,
+re-sourcing an unchanged fact, or removing a fact you can no longer verify does not.
 
 - **`kind`** — `updated` (the app itself changed upstream) · `fixed` (our data was wrong and you
   corrected it) · `archived` (discontinued/sunset) · `relisted` (brought back after archival).

@@ -125,6 +125,11 @@ Conventions (match existing entries):
   - **`references`** (≤4) — `{ title (≤80), url, source? (≤40), kind? }` (kind ∈ review|guide|benchmark|comparison|interview|analysis).
     **Third-party** coverage independent of the vendor (NOT its own site/docs). **Only real URLs you
     actually fetched — never construct a plausible link.** Omit if none verifiable.
+- **Spec data (optional): `sources`, `plans`, `specs`** — the sourced, dated facts behind the pricing
+  block, category tables and `/compare`. You are already reading the pricing page, so record `plans`
+  when it states them plainly, and any `specs` you can quote. Vocabulary and definitions:
+  `lib/specs/registry.ts`; rules (quote for every fact, honest fetch, omit > guess): `fill-specs.md`.
+  Skip it when unsure — a later `/fill-specs <category>` run picks up listings without spec data.
 - **No cross-field redundancy** — each distinctive point gets ONE home. The `tagline` _describes_
   what the app is/does; it does **not** sell (no stats, superlatives, or comparative claims — those
   are `edge`/`pros`, and a headline stat belongs in `description`). A distinctive stat/phrase (e.g.

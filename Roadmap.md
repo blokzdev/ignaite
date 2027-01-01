@@ -289,7 +289,7 @@ path: BACKLOG → Future scope.
 
 ---
 
-## Iteration 13 — Spec data, Compare & search visibility 🟦 in progress
+## Iteration 13 — Spec data, Compare & search visibility ✅ complete
 
 **Why (2026-12):** Google barely indexed the site, AI Overviews didn't cite it, and "ignaite" was
 autocorrected to "ignite". 74% of the sitemap was ~3.2k thin, templated `/compare/a-vs-b` pages;
@@ -314,13 +314,18 @@ public methodology.
   research agents (each spot-checking 3+ real vendor pages per category), merged (shared ids such as
   `deployment-options`, `mcp-server`, `languages`, `iso-27001`) and put through an adversarial review
   (14 must / 35 should fixes applied). Every category is now modelled.
-- **E — Scale**: per-category `/fill-specs` runs, one PR each.
-- **F — Long tail**: gated `/apps/<slug>/alternatives`, an AI App Pricing Index on `/insights`,
+- **E — Scale** ✅: per-category `/fill-specs` runs, one PR each, across all 43 categories (last: agent,
+  #464). #465 then removed 96 facts from sites that refuse automated access, plus 3 their pages no
+  longer state. 896 of 1,046 listings carry spec data; most of the rest shut down, changed product or
+  block automated access.
+- **F — Long tail** ✅: gated `/apps/<slug>/alternatives`, an AI App Pricing Index on `/insights`,
   llms/feed enrichment, routine updates. Shipped: the Pricing Index (#430), dated pricing sentences
   in llms-full.txt + feed.json (#431), and the **alternatives pages** — an app qualifies when ≥4 of
   its undirected `alternatives`-graph neighbours pass the same data gate as a pair page (55 apps at
   launch; the set grows with every `/fill-specs` PR). Own typed sitemap (`/sitemaps/alternatives.xml`),
-  ItemList + BreadcrumbList JSON-LD, linked from the app page's "Compare with" row.
+  ItemList + BreadcrumbList JSON-LD, linked from the app page's "Compare with" row. Routine updates:
+  `/audit-directory` keeps spec data in step and `/add-app` can author it. What's left is upkeep
+  (listing drift, the 8-week indexing checkpoint, pair waves) — tracked in `BACKLOG.md`.
 
 ---
 

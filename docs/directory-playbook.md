@@ -13,6 +13,7 @@ the human overview; the executable routines live as Claude Code commands.
 | **`/audit-directory [--category c] [--stale-since date] [slug…]`** | manual or scheduled             | Re-verifies existing listings (links, pricing, platforms, model support, still-alive), fixes drift, curates `secondaryCategories`, archives discontinued apps, bumps `lastVerifiedAt`; **opens a PR + enables auto-merge** when run unattended (lands on green CI).                                                                                                                                                                                                                                                                                                         |
 | **`/rotate-featured [count \| cluster]`**                          | autonomous (good for schedules) | Refreshes the homepage **Featured carousel** so it never goes stale: features one strong active app across ~14 random categories (biased away from recently-featured via `featuredAt`), rotates the prior set out, and **opens a PR (auto-merges on green CI)**. Touches only `featured`/`featuredAt`/`accentColor` — never `changelog` (rotation is curation, not a listing change; its audit trail is `featuredAt` + the PR itself).                                                                                                                                      |
 | **`/level-capabilities [category]`**                               | autonomous (good for schedules) | **Finite campaign** (Chunk AF-2): backfills each capability's **`level`** (`primary` = the 1–2 headline jobs the app is built around, `secondary` = supporting) across one **category** per run, fanning out web-verified leveling agents + an adversarial primary-inflation audit, then **opens a PR (auto-merges on green CI)**. Enrichment-only — touches only `capabilities[].level` (+ rare web-confirmed cap adds), never `lastVerifiedAt`/`changelog`. **No-ops once every active listing is leveled** (then `/add-app` + `/audit-directory` keep the axis leveled). |
+| **`/fill-specs [category] [--refresh]`**                           | manual, one category per run    | Fills sourced, dated **spec data** (`sources` + `plans` + `specs`) for one category: research agents return a verbatim quote per fact, a verifier re-fetches every source and drops what doesn't match, then it **opens a PR (auto-merges on green CI)**. Enrichment-only — never `lastVerifiedAt`/`changelog`. The first pass over all 43 categories finished in Dec 2026; run it for a category after adding a batch of apps there.                                                                                                                                       |
 
 These commands are defined in `.claude/commands/` and committed to the repo, so anyone running Claude
 Code here can invoke them. They encode the same flow we run manually. (The recipe routines
@@ -46,6 +47,10 @@ Code here can invoke them. They encode the same flow we run manually. (The recip
   "Alternatives to <name>" rail), and third-party `references` (independent coverage — verify-or-omit,
   never the vendor's own pages). Same no-fabrication bar — `capabilities` ids only for _confirmed
   shipping features_; `/audit-directory` backfills + re-verifies all of these over the cycle.
+- **Spec data is sourced, dated and kept in step.** Every `plans`/`specs` fact cites a vendor page in
+  `sources[]` with the date it was read. `/audit-directory` re-reads those pages when it re-verifies a
+  listing, and updates or removes what changed. A page that refuses automated access is not a source:
+  routines fetch with the default user agent and record nothing from a site that blocks them.
 - **One home per point — no cross-field redundancy.** The `tagline` _describes_ what the app is/does;
   it doesn't sell (no stats, superlatives, or comparison — those are `edge`/`pros`). A distinctive
   stat/phrase appears in `description` once + at most one of {`edge`, `pros`}, never stacked across
@@ -130,7 +135,8 @@ Create these scheduled routines and paste them as their prompts:
   > Run `/audit-directory` on the oldest-verified batch. Re-verify links, pricing, platforms, and
   > status; fix drift (changing a field only when the source contradicts it, with a cited `changelog`
   > entry per substantive change); curate `secondaryCategories` (add a genuine second home, drop one
-  > that no longer fits); archive anything discontinued; bump `lastVerifiedAt`; and open a PR. Then
+  > that no longer fits); re-check `plans`/`specs` against their `sources` and update or remove what
+  > changed; archive anything discontinued; bump `lastVerifiedAt`; and open a PR. Then
   > **enable squash auto-merge and END the run** — do NOT subscribe to the PR, wait for CI, sleep, or
   > schedule a check-in. GitHub merges it server-side once CI is green; if CI fails it stays open for
   > the next run. Leave any genuinely ambiguous call unchanged and flag it in the PR. If nothing
