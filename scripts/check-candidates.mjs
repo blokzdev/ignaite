@@ -36,7 +36,7 @@ function formerNames(app) {
   const text = [app.tagline, app.description, app.insight].filter(Boolean).join(" ");
   const word = "[A-Z0-9][\\w+-]*(?:\\.\\w+)*";
   const re = new RegExp(
-    "\\b(?:[Ff]ormerly|[Pp]reviously|[Oo]riginally|[Rr]enamed from|[Rr]ebranded from|once called)" +
+    "\\b(?:[Ff]ormerly|[Pp]reviously|[Oo]riginally|[Rr]enamed from|[Rr]ebranded from|[Rr]ebrand of|[Ll]aunched as|[Ss]tarted as|[Bb]egan as|known as|once called)" +
       `\\s+(?:known as\\s+|called\\s+|named\\s+)?(${word}(?:\\s+${word})*)`,
     "g",
   );
