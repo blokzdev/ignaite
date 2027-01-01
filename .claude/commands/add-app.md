@@ -18,32 +18,20 @@ Work through this flow for each app:
 
 ## 1. Dedup (by slug **and** name **and** primary domain)
 
-The trap is a **slug variant**: the same app re-added under a different slug (e.g. `bland` beside
-`bland-ai`, `leonardo` beside `leonardo-ai`) — a slug-only check sails right past it. So check **all
-three** signals against every existing listing (and open discovery PRs):
-
-- **Normalized name** — lowercase + strip non-alphanumerics (`"Bland AI"` → `blandai`).
-- **Primary-link domain** — the host of the candidate's primary URL, `www.`-stripped (`bland.ai`).
-- **Slug** — the filename.
-
-Run this candidate checker over `data/apps/*.json` (edit the `cands` list to your candidates):
+The traps are a **slug variant** (`bland` beside `bland-ai`) and a **renamed product** (Cursor is now
+listed as "Grok Build", Le Chat as "Vibe"). A slug-only check misses both. Run the checker with your
+`"Name|primaryUrl"` pairs, and check open discovery PRs too:
 
 ```bash
-node -e '
-const fs=require("fs"),p="data/apps";
-const norm=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,"");
-const host=u=>{try{return new URL(u).host.replace(/^www\./,"").toLowerCase()}catch{return""}};
-const idx=fs.readdirSync(p).filter(f=>f.endsWith(".json")).map(f=>{const a=JSON.parse(fs.readFileSync(p+"/"+f,"utf8"));return{slug:a.slug,n:norm(a.name),h:host((a.links.find(l=>l.primary)||a.links[0]).url)};});
-const cands=[["EXAMPLE NAME","https://example.com"]]; // ← your [name, primaryUrl] pairs
-for(const [name,url] of cands){const n=norm(name),h=host(url);const hit=idx.filter(e=>e.n===n||e.h===h);
-console.log(hit.length?("DUP  "+name+"  ->  "+hit.map(e=>e.slug+" ["+[e.n===n?"name":"",e.h===h?"domain":""].filter(Boolean).join("+")+"]").join(", ")):("ok   "+name));}'
+node scripts/check-candidates.mjs "Bland AI|https://bland.ai" "Cursor|https://cursor.com"
 ```
 
-- A **name OR domain** hit means it's almost certainly already listed → **stop** and tell the user
-  (offer `/audit-directory <slug>` to refresh it instead).
-- A **domain** hit with a genuinely **different product name** can be a legitimate sibling on a shared
-  company domain (e.g. `langchain`/`langgraph`, `adobe-express`/`adobe-firefly`) — allowed, but only
-  when it's truly a distinct product, not the same app.
+- A `name`, `former` or `retired slug` hit means it's already listed → **stop** and tell the user (offer
+  `/audit-directory <slug>` to refresh it instead).
+- An `archived` hit for an app that is back → relist it through `/audit-directory <slug>`, never re-add it.
+- A **domain**-only hit with a genuinely different product can be a legitimate sibling on a shared
+  company domain (`langchain`/`langgraph`, `adobe-express`/`adobe-firefly`). Allowed only when it's truly
+  a distinct product.
 - Backstop: `velite build --strict` now **hard-fails** on a duplicate (same normalized name + primary
   domain), so a missed dup fails CI — but catch it here first to avoid wasted authoring.
 
@@ -125,11 +113,13 @@ Conventions (match existing entries):
   - **`references`** (≤4) — `{ title (≤80), url, source? (≤40), kind? }` (kind ∈ review|guide|benchmark|comparison|interview|analysis).
     **Third-party** coverage independent of the vendor (NOT its own site/docs). **Only real URLs you
     actually fetched — never construct a plausible link.** Omit if none verifiable.
-- **Spec data (optional): `sources`, `plans`, `specs`** — the sourced, dated facts behind the pricing
+- **Spec data (expected whenever a page states it): `sources`, `plans`, `specs`** — the sourced, dated facts behind the pricing
   block, category tables and `/compare`. You are already reading the pricing page, so record `plans`
   when it states them plainly, and any `specs` you can quote. Vocabulary and definitions:
   `lib/specs/registry.ts`; rules (quote for every fact, honest fetch, omit > guess): `fill-specs.md`.
-  Skip it when unsure — a later `/fill-specs <category>` run picks up listings without spec data.
+  Aim for `plans` plus the category's own attributes: without them the app shows as "Not verified yet"
+  in its category table and in Compare, and gets no head-to-head pages. Leave out any fact you can't
+  quote; `/fill-specs <category>` can add more later.
 - **No cross-field redundancy** — each distinctive point gets ONE home. The `tagline` _describes_
   what the app is/does; it does **not** sell (no stats, superlatives, or comparative claims — those
   are `edge`/`pros`, and a headline stat belongs in `description`). A distinctive stat/phrase (e.g.

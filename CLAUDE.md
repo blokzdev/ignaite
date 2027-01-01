@@ -250,6 +250,7 @@ docs/
 scripts/
   indexnow.mjs                    # IndexNow ping (changed URLs → Bing et al.); run by .github/workflows/indexnow.yml
                                   #   after each production deploy; `--all` for a one-off full submission. Key: public/<hex>.txt
+  check-candidates.mjs            # is an app already listed? matches names, former names, domains, retired slugs
 
 CLAUDE.md  README.md  Roadmap.md  BACKLOG.md  LICENSE
 .nvmrc  .npmrc  next.config.ts  tsconfig.json  eslint.config.mjs  prettier.config.mjs
@@ -450,20 +451,21 @@ The `/` directory is the product — keep it comprehensive + current. Committed 
 encode the flow (see `docs/directory-playbook.md`):
 
 - **`/add-app <name | url | list>`** — research + author new `App` listings as `data/apps/<slug>.json`
-  (dedup by **slug + name + primary domain** → web-verify → schema-valid entry → `pnpm velite`, which
+  (dedup with `scripts/check-candidates.mjs` → web-verify → schema-valid entry → `pnpm velite`, which
   runs `--strict` and hard-fails on a bad/duplicate entry). No fabrication; author a verifiable
   `insight`; `addedAt`/`lastVerifiedAt` = today; `featured` sparingly.
 - **`/discover-apps [focus]`** — autonomous counterpart to `/add-app`: finds net-new apps not yet
-  listed (dedups by **slug + name + primary domain** against `main` and open discovery PRs) and opens a
-  PR. Built for unattended/scheduled runs.
+  listed (well-known missing names first, then launches; dedups with `scripts/check-candidates.mjs`, which
+  also catches renames), authors them with spec data, and opens a PR + **squash auto-merge**. Built for
+  unattended/scheduled runs.
 - **`/audit-directory [--category c] [--stale-since date]`** — re-verify existing listings (links,
   pricing, platforms, model support, still-alive), fix drift, archive discontinued apps, bump
   `lastVerifiedAt`, and **append a `changelog` entry on every substantive change** (the visible audit
   trail rendered on `/apps/<slug>` by `components/tools/change-history.tsx`). Run ~weekly, oldest-verified
   first (skips entries verified in the last ~14 days — `--min-age`, default 14 — so overlapping runs no-op).
 - **`/rotate-featured [count | cluster]`** — refresh the homepage **Featured carousel** so it never goes
-  stale: pick ~14 random categories (biased away from those featured in the last ~2 cycles via
-  `featuredAt`), feature one strong active app in each (set `featured`+`accentColor`+`featuredAt`), rotate
+  stale: take the 14 categories featured longest ago (by `featuredAt`), feature one strong, recently
+  checked app in each (set `featured`+`accentColor`+`featuredAt`), rotate
   the prior set out, and open a PR. Touches only `featured`/`featuredAt`/`accentColor` — never factual
   fields and **never `changelog`** (rotation is curation, not a listing change — logging it would flood
   every Change history; its audit trail is `featuredAt` + the rotation PR itself). Run ~biweekly.

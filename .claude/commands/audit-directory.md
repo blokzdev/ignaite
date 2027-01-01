@@ -25,6 +25,10 @@ Scope: **$ARGUMENTS**
 - explicit `slug`s → just those, **regardless of freshness** (naming a slug forces a re-verify; the
   floor is skipped for them).
 
+**Read the known problems first.** `BACKLOG.md` holds open notes on hundreds of listings (renames,
+acquisitions, shutdowns, pricing-tier changes) found while collecting spec data. Search it for each slug
+in the batch, check what the note says, and remove the slug from the note once the listing is right.
+
 For each entry in scope:
 
 ## 1. Verify it's alive + correct (web)
@@ -165,7 +169,9 @@ oldest-`lastVerifiedAt` batch **past the 14-day freshness floor**, then:
 - **Commit and push after each group**, so an interrupted run never loses finished work. Depth beats
   count: if the run can't properly verify all 50, publish the groups that are done and leave the rest
   for next week. Never bump `lastVerifiedAt` on a listing whose pages weren't actually read.
-- Apply the verified fixes and bump `lastVerifiedAt` as above.
+- Apply the verified fixes and bump `lastVerifiedAt` as above. Change a field only when the official
+  source contradicts it, and cite that source in the PR. A batch that only needs date bumps is a good
+  run; never invent edits to look productive, and don't polish wording.
 - If anything changed: open a PR into `main` from the branch (e.g. `claude/audit-directory-<date>`)
   summarizing the diff + any "needs human decision" items. **Confirm the PR exists before ending** — a
   pushed branch without one never goes live (this stranded the 2026-12-27 run). If the session has no

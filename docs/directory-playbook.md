@@ -8,10 +8,10 @@ the human overview; the executable routines live as Claude Code commands.
 
 | Command                                                            | Driven by                       | What it does                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | ------------------------------------------------------------------ | ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **`/add-app <name \| url \| list>`**                               | a human supplies names          | Dedup (slug + name + primary domain) → web-research → author a schema-valid `App` entry → validate → report.                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| **`/discover-apps [focus]`**                                       | autonomous (good for schedules) | Finds net-new apps not yet listed (dedups by **slug + name + primary domain** against `main` **and** open discovery PRs; biases toward the thinnest under-covered categories, never padding sparse ones), authors the worthy ones, and **opens a PR**. The unattended counterpart to `/add-app`. Run manually it just opens the PR; the **scheduled routine is fire-and-forget — it enables auto-merge and ends, and GitHub lands the PR server-side once CI is green** (see [Scheduling](#scheduling-claude-code-routines)).                                               |
+| **`/add-app <name \| url \| list>`**                               | a human supplies names          | Dedup (`scripts/check-candidates.mjs`) → web-research → author a schema-valid `App` entry → validate → report.                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| **`/discover-apps [focus]`**                                       | autonomous (good for schedules) | Finds net-new apps not yet listed (well-known names still missing first, then new launches; never pads a thin category), checks them with `scripts/check-candidates.mjs`, authors the worthy ones **with spec data**, **opens a PR and enables auto-merge**. The unattended counterpart to `/add-app` (see [Scheduling](#scheduling-claude-code-routines)).                                                                                                                                                                                                                 |
 | **`/audit-directory [--category c] [--stale-since date] [slug…]`** | manual or scheduled             | Re-verifies existing listings (links, pricing, platforms, model support, still-alive), fixes drift, curates `secondaryCategories`, archives discontinued apps, bumps `lastVerifiedAt`; **opens a PR + enables auto-merge** when run unattended (lands on green CI).                                                                                                                                                                                                                                                                                                         |
-| **`/rotate-featured [count \| cluster]`**                          | autonomous (good for schedules) | Refreshes the homepage **Featured carousel** so it never goes stale: features one strong active app across ~14 random categories (biased away from recently-featured via `featuredAt`), rotates the prior set out, and **opens a PR (auto-merges on green CI)**. Touches only `featured`/`featuredAt`/`accentColor` — never `changelog` (rotation is curation, not a listing change; its audit trail is `featuredAt` + the PR itself).                                                                                                                                      |
+| **`/rotate-featured [count \| cluster]`**                          | autonomous (good for schedules) | Refreshes the homepage **Featured carousel** so it never goes stale: features one strong app in each of the 14 categories featured longest ago, after checking each pick is still accurate, rotates the prior set out, and **opens a PR (auto-merges on green CI)**. Touches only `featured`/`featuredAt`/`accentColor` — never `changelog` (rotation is curation, not a listing change; its audit trail is `featuredAt` + the PR itself).                                                                                                                                  |
 | **`/level-capabilities [category]`**                               | autonomous (good for schedules) | **Finite campaign** (Chunk AF-2): backfills each capability's **`level`** (`primary` = the 1–2 headline jobs the app is built around, `secondary` = supporting) across one **category** per run, fanning out web-verified leveling agents + an adversarial primary-inflation audit, then **opens a PR (auto-merges on green CI)**. Enrichment-only — touches only `capabilities[].level` (+ rare web-confirmed cap adds), never `lastVerifiedAt`/`changelog`. **No-ops once every active listing is leveled** (then `/add-app` + `/audit-directory` keep the axis leveled). |
 | **`/fill-specs [category] [--refresh]`**                           | manual, one category per run    | Fills sourced, dated **spec data** (`sources` + `plans` + `specs`) for one category: research agents return a verbatim quote per fact, a verifier re-fetches every source and drops what doesn't match, then it **opens a PR (auto-merges on green CI)**. Enrichment-only — never `lastVerifiedAt`/`changelog`. The first pass over all 43 categories finished in Dec 2026; run it for a category after adding a batch of apps there.                                                                                                                                       |
 
@@ -75,9 +75,8 @@ Code here can invoke them. They encode the same flow we run manually. (The recip
 - **Archive, don't delete.** Discontinued apps get `status: "archived"` (kept as record, hidden from
   the default browse).
 - **No duplicates — match by name + domain, not just slug.** Before authoring, `/add-app` and
-  `/discover-apps` scan each candidate's **normalized name** and **primary-link domain** against the
-  whole directory (and open discovery PRs), because the same app re-added under a different slug
-  (`bland` vs `bland-ai`) defeats a slug-only check. A name **or** domain hit means it's already listed
+  `/discover-apps` run `scripts/check-candidates.mjs`, which matches names, **former names**, every website domain and retired slugs, because the same app under a different slug (`bland` vs `bland-ai`) or an old name (Le Chat vs Vibe) defeats a
+  slug-only check. A hit means it's already listed
   (a domain hit with a genuinely different product name can be a legitimate sibling on a shared company
   domain — `langchain`/`langgraph`). Backstop: `velite build --strict` **hard-fails** on a duplicate
   listing (same normalized name + primary domain), so a missed dup fails CI. To merge a confirmed
@@ -103,52 +102,56 @@ Code here can invoke them. They encode the same flow we run manually. (The recip
 
 The recurring routines run via Claude Code's **Routines** feature (scheduled cloud sessions).
 
-> **You set these up — an agent can't.** Routines are **account-owned, not repo-owned**, so they
-> can't be committed here or created from inside a session. Create them yourself at
-> **[claude.ai/code/routines](https://claude.ai/code/routines)** (or run **`/schedule`**), pointed at
-> this repo. Min interval is 1 hour; pick the cadence to match the seeding stage (see _Suggested
-> cadence_). **All three scheduled routines run fire-and-forget:** each validates locally (the strict
-> velite gate + typecheck + lint + build — the same checks CI runs), opens a PR, **enables squash
-> auto-merge, and ends** — none stays online to watch CI or confirm the merge. GitHub merges
-> server-side the moment CI is green and deletes the branch (the repo has auto-merge +
-> delete-head-branch enabled), so the local gate + CI are the guard rather than a pre-merge human
-> review; if CI ever fails, auto-merge simply doesn't fire and the PR sits open for the next run or a
-> human. `/discover-apps` is purely additive and `/rotate-featured` is reversible curation, so this is
-> low-risk; `/audit-directory` edits trusted factual data, so its guard is the routine's
-> change-only-when-the-source-contradicts discipline + a cited `changelog` entry per change + `git
-revert` (it still leaves genuinely ambiguous calls unchanged and flags them in the PR rather than
-> guessing).
+> **The command files are the spec.** Each scheduled prompt below only says which command to run, so
+> changing a routine means changing its file in `.claude/commands/` through a PR, never the prompt. Older
+> prompts carried their own copy of the rules, which went stale as the site changed.
+>
+> Routines are **account-owned, not repo-owned**, so they can't be committed here. Create them at
+> **[claude.ai/code/routines](https://claude.ai/code/routines)**, or ask Claude to. Claude can edit only
+> the routines it created.
 
-Create these scheduled routines and paste them as their prompts:
+All of them run **fire-and-forget**: validate locally (the same checks CI runs), open a PR, confirm it
+exists, enable squash auto-merge, and end. GitHub merges once CI is green. If CI fails, the PR stays open
+for the next run or a human. `/discover-apps` only adds and `/rotate-featured` is reversible, so the risk
+is low. `/audit-directory` edits trusted facts, so it changes a field only when the official source
+contradicts it, logs a cited `changelog` entry, and flags anything ambiguous instead of guessing.
 
-- **Discover new apps** (fire-and-forget — lands automatically; interval to taste, see _Suggested cadence_)
+Their prompts:
 
-  > Run `/discover-apps`. Find notable AI apps not yet in the directory, author the genuinely
-  > directory-worthy ones per the playbook, validate locally (`pnpm velite` + `typecheck` + `lint` +
-  > `build` — the same gates CI runs), and open a PR. Then **enable squash auto-merge and END the run**
-  > — do NOT subscribe to the PR, wait for CI, sleep, or schedule a check-in. GitHub merges it
-  > server-side once CI is green; if CI fails the PR just stays open for the next run. If nothing is
-  > worth adding, do nothing.
+- **Discover new apps** — twice a week
 
-- **Weekly — audit existing listings** (fire-and-forget — lands automatically)
+  > Run `/discover-apps` for this repo in scheduled mode. `.claude/commands/discover-apps.md` is the
+  > full spec: read it first and follow it exactly. Add 3 to 8 notable apps that are missing, each
+  > with sourced spec data.
+  >
+  > Work unattended. Never fabricate: leave out anything you can't confirm from a source you opened. Run
+  > every local check in the spec, open one PR, confirm it exists, turn on squash auto-merge, then end
+  > the run without waiting for CI. If there is nothing worth changing, open no PR and say so. If you
+  > can't finish or can't open the PR, say exactly what is missing in your final message. Stop any timers
+  > or background tasks you started.
 
-  > Run `/audit-directory` on the **50** oldest-verified listings, in groups of about 10, pushing after
-  > each group. Re-verify links, pricing, platforms, and
-  > status; fix drift (changing a field only when the source contradicts it, with a cited `changelog`
-  > entry per substantive change); curate `secondaryCategories` (add a genuine second home, drop one
-  > that no longer fits); re-check `plans`/`specs` against their `sources` and update or remove what
-  > changed; archive anything discontinued; bump `lastVerifiedAt`; and open a PR, confirming it exists. Then
-  > **enable squash auto-merge and END the run** — do NOT subscribe to the PR, wait for CI, sleep, or
-  > schedule a check-in. GitHub merges it server-side once CI is green; if CI fails it stays open for
-  > the next run. Leave any genuinely ambiguous call unchanged and flag it in the PR. If nothing
-  > changed, do nothing.
+- **Audit existing listings** — weekly
 
-- **Biweekly — rotate the Featured set** (fire-and-forget — lands automatically)
+  > Run `/audit-directory` for this repo in scheduled mode. `.claude/commands/audit-directory.md` is the
+  > full spec: read it first and follow it exactly. Cover the 50 listings verified longest ago.
+  >
+  > Work unattended. Never fabricate: leave out anything you can't confirm from a source you opened. Run
+  > every local check in the spec, open one PR, confirm it exists, turn on squash auto-merge, then end
+  > the run without waiting for CI. If there is nothing worth changing, open no PR and say so. If you
+  > can't finish or can't open the PR, say exactly what is missing in your final message. Stop any timers
+  > or background tasks you started.
 
-  > Run `/rotate-featured`. Refresh the homepage Featured carousel: feature one strong active app
-  > across ~14 random categories (biased away from recently-featured), rotate the prior set out, and
-  > open a PR. Then **enable squash auto-merge and END the run** — do NOT wait for CI or schedule a
-  > check-in. GitHub merges it once CI is green. If the set is already fresh, do nothing.
+- **Rotate the Featured set** — twice a month
+
+  > Run `/rotate-featured` for this repo in scheduled mode. `.claude/commands/rotate-featured.md` is the
+  > full spec: read it first and follow it exactly. Feature 14 apps, and check each one is still
+  > accurate first.
+  >
+  > Work unattended. Never fabricate: leave out anything you can't confirm from a source you opened. Run
+  > every local check in the spec, open one PR, confirm it exists, turn on squash auto-merge, then end
+  > the run without waiting for CI. If there is nothing worth changing, open no PR and say so. If you
+  > can't finish or can't open the PR, say exactly what is missing in your final message. Stop any timers
+  > or background tasks you started.
 
 - **Capability-leveling campaign** (Chunk AF-2 — finite; retire the schedule once it drains)
   > Run `/level-capabilities`. Pick the category with the most unleveled capabilities, fan out

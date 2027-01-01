@@ -1,9 +1,9 @@
 {
   "slug": "podcastle",
-  "insight": "Backed by Andrew Ng's AI Fund; in 2025 launched its own Asyncflow v1.0 text-to-speech model with more than 450 AI voices.",
+  "insight": "Podcastle rebranded to Async in January 2026, and podcastle.ai now redirects to async.com.",
   "name": "Podcastle",
-  "tagline": "AI-powered studio for recording, editing, and producing audio and video.",
-  "description": "Podcastle is a browser-based content-creation platform for podcasters and video creators: multi-track remote recording, AI text-to-speech and voice cloning, transcription, and one-click audio and video editing with noise removal and leveling. It bundles studio capture, AI voices, and editing into a single workflow so creators don't need a separate DAW or video editor.",
+  "tagline": "Podcast and video recording studio, now called Async.",
+  "description": "Podcastle was the original name of this browser-based podcast and video studio, which is now called Async. See the Async listing for current plans and features.",
   "category": "audio",
   "secondaryCategories": ["voice"],
   "pricing": "freemium",
@@ -24,8 +24,7 @@
   ],
   "addedAt": "2026-06-20",
   "addedSeq": 963,
-  "lastVerifiedAt": "2026-06-20",
-  "edge": "All-in-one browser studio that combines remote recording, AI voices, transcription, and audio + video editing without a separate DAW.",
+  "lastVerifiedAt": "2027-01-01",
   "pros": [
     "Recording + AI voices + editing in one app",
     "Voice cloning and transcription built in",
@@ -67,6 +66,15 @@
     {
       "id": "audio-cleanup",
       "level": "secondary"
+    }
+  ],
+  "status": "archived",
+  "changelog": [
+    {
+      "date": "2027-01-01",
+      "kind": "archived",
+      "summary": "Podcastle is now Async, which has its own listing. Archived as a duplicate.",
+      "source": "https://async.com"
     }
   ]
 }
