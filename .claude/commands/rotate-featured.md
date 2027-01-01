@@ -46,8 +46,9 @@ fills its **primary** `category`'s slot — ignore `secondaryCategories` for sel
 - **Check each pick before featuring it.** This is the first thing visitors see, and products get renamed,
   sold and shut down. Read any open `BACKLOG.md` note naming the app, then open its official site and
   confirm it is still running, under the same name, doing what the listing says, at the listed pricing
-  tier. If anything has drifted, pick another app and list the drifted one in the PR under "Needs an
-  audit". Don't fix it here.
+  tier. If anything has drifted, pick another app. Don't fix the drifted one here: list it in the PR under
+  "Needs an audit" **and** add it to that category's listings note in `BACKLOG.md` (slug, what you saw,
+  source URL). The weekly audit reads that file, not PR bodies.
 - Quality bar is absolute: a fresh, diverse, genuinely-strong 14 beats hitting the number. If you can
   only fill, say, 11 well this cycle, feature 11 and note why — **never pad**.
 
