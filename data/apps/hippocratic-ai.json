@@ -1,6 +1,6 @@
 {
   "slug": "hippocratic-ai",
-  "insight": "Nvidia-backed unicorn: raised a $141M Series B in 2024, reaching a $1.64B valuation.",
+  "insight": "Nvidia-backed; raised a $126M Series C in late 2025 at a $3.5B valuation, bringing total funding to $404M.",
   "name": "Hippocratic AI",
   "tagline": "Safety-focused generative AI healthcare agents for patient-facing, non-diagnostic tasks.",
   "description": "Hippocratic AI builds voice-based generative AI 'healthcare agents' for health systems, payors, and pharma to handle patient-facing tasks like post-discharge check-ins and chronic-care follow-up. By design its agents do not diagnose or prescribe, and it targets enterprise healthcare deployments rather than consumers.",
@@ -20,7 +20,16 @@
   ],
   "addedAt": "2026-06-09",
   "addedSeq": 364,
-  "lastVerifiedAt": "2026-06-09",
+  "lastVerifiedAt": "2026-12-27",
+  "changelog": [
+    {
+      "date": "2026-12-27",
+      "kind": "updated",
+      "summary": "Valuation updated — raised a $126M Series C (Nov 2025) led by Avenir Growth at a $3.5B valuation; prior insight cited the $1.64B Series B.",
+      "asOf": "2025-11-03",
+      "source": "https://siliconangle.com/2025/11/03/hippocratic-ais-valuation-soars-3-5b-raising-126m-new-funding/"
+    }
+  ],
   "edge": "Constrains agents to non-diagnostic tasks and supervises a talker model with 20+ safety models validated by clinicians.",
   "pros": [
     "Safety-first, no diagnosis/prescribing",

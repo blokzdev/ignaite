@@ -3,9 +3,9 @@
   "insight": "Founded in June 2023 by Jerry Meng, a Stanford computer-science dropout.",
   "name": "Kindroid",
   "tagline": "Deeply customizable AI companions with long-term memory, voice, and video calls.",
-  "description": "Kindroid lets you build AI companions with custom appearance, personality, and backstory, backed by a long-term memory system and an auto-updating Shared Journal. Paid tiers add voice and video calls, AI selfies, and multiple companions; a free Lite tier offers unlimited basic chat.",
+  "description": "Kindroid lets you build AI companions with custom appearance, personality, and backstory, backed by a long-term memory system and an auto-updating Shared Journal. Paid tiers add voice and video calls, AI selfies, and multiple companions; new accounts get a limited free preview before a subscription is required.",
   "category": "companion",
-  "pricing": "freemium",
+  "pricing": "paid",
   "deployment": "cloud",
   "vendor": "Kindroid AI",
   "platforms": ["web", "ios", "android"],
@@ -19,12 +19,20 @@
   ],
   "addedAt": "2026-06-09",
   "addedSeq": 367,
-  "lastVerifiedAt": "2026-06-09",
+  "lastVerifiedAt": "2026-12-27",
+  "changelog": [
+    {
+      "date": "2026-12-27",
+      "kind": "updated",
+      "summary": "Dropped the ongoing free tier — now a one-time 50-message preview + 3-day trial, then read-only; pricing moved freemium → paid.",
+      "source": "https://kindroid.ai/v2/docs/subscriptions/"
+    }
+  ],
   "edge": "Memory-first companion: pin thousands of tokens of Key Memories plus an auto-updating Shared Journal the AI maintains.",
   "pros": [
     "Deep customization of look, personality, backstory",
     "Voice and video calls plus AI selfies",
-    "Free Lite tier with unlimited basic chat"
+    "Available on web, iOS, and Android"
   ],
   "cons": [
     "Best features locked behind paid tiers",
