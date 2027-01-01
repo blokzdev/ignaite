@@ -81,7 +81,7 @@ app/                              # Next App Router
     layout.tsx                    #   sets <SiteNav/> + <SiteFooter/>
     page.tsx                      #   / — AI-apps DIRECTORY (data/apps/*.json via Velite; filter+search+sort, ~1,020 entries across 43 categories)
     about/
-      page.tsx                    #   /about — operator identity (Hero, Now/Next, manifesto, How we work)
+      page.tsx                    #   /about — operator identity (Hero, How it works, manifesto)
       opengraph-image.tsx         #   per-route OG
     apps/
       [slug]/page.tsx             #   /apps/<slug> — directory-app detail (SSG; renders components/tools/app-detail)
@@ -144,7 +144,7 @@ components/
     hero-copy.tsx                 # headline overlay (eyebrow, title, CTAs)
     hero-fallback.tsx             # reduced-motion / no-WebGL fallback
     scroll-cue.tsx
-  home/{now-next-band, how-we-work}.tsx   # /about bands: Now/Next + "How we work" (#how-we-work anchor)
+  home/how-we-work.tsx                # /about band: "How it works" (#how-we-work anchor)
   manifesto/{manifesto, principle-card}.tsx
   tools/                          # ── DIRECTORY (App) ──
     tools-browser.tsx             #   client orchestrator: filter state, infinite scroll, sponsored interleave

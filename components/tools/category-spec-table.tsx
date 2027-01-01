@@ -72,8 +72,8 @@ export function CategorySpecTable({
       </table>
       <p className="mt-3 text-xs text-[var(--color-ink-dim)]">
         {table.pricesAsOf ? `Prices verified ${monthYear(table.pricesAsOf)}. ` : ""}
-        &ldquo;—&rdquo; means not verified yet, not that the app lacks it. Every fact&apos;s source
-        and date is on the app&apos;s page.{" "}
+        &ldquo;—&rdquo; means not verified yet. Every fact&apos;s source and date is on the
+        app&apos;s page.{" "}
         <Link href="/methodology" className="underline underline-offset-2">
           How we verify
         </Link>

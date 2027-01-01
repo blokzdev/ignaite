@@ -18,7 +18,7 @@ import { directoryStats, PRICE_INDEX_MIN_PRICED } from "@/lib/stats";
 export const metadata: Metadata = buildMetadata({
   title: "Directory insights",
   description:
-    "Live data on the AI-app landscape, drawn from Ignaite's continuously-verified directory: pricing mix, category coverage, platform reach, license and model-support breakdowns. Regenerated every build.",
+    "Live data on the AI-app landscape, drawn from the Ignaite directory: pricing mix, category coverage, platform reach, license and model-support breakdowns.",
   path: "/insights",
   ogImage: "/opengraph-image",
 });
@@ -119,10 +119,9 @@ export default function InsightsPage() {
             Directory <span className="text-[var(--color-accent)]">insights</span>
           </h1>
           <p className="mt-4 max-w-[68ch] text-base leading-relaxed text-[var(--color-ink-soft)] sm:text-lg">
-            A live read on the AI-app landscape — pricing, categories, platforms, licensing, and
-            model support — computed straight from Ignaite&apos;s continuously-verified listings.
-            Regenerated on every build, so it&apos;s never stale; every number links back to the
-            grid it came from.
+            Pricing, categories, platforms, licensing, and model support across the AI-app
+            landscape, computed from Ignaite&apos;s listings. Every number links back to the
+            listings behind it.
           </p>
           <p className="mt-3 font-mono text-[11px] tracking-[0.08em] text-[var(--color-ink-dim)] uppercase">
             Data as of <time dateTime={s.generatedAt}>{s.generatedAt}</time> ·{" "}
@@ -329,7 +328,7 @@ export default function InsightsPage() {
           "@type": "Dataset",
           name: "Ignaite AI-app directory insights",
           description:
-            "Aggregate statistics on the AI-app landscape — an AI app pricing index (median starting price and free-plan share by category, from sourced vendor pricing), pricing, category, platform, license, and model-support distributions — derived from Ignaite's continuously-verified directory.",
+            "Aggregate statistics on the AI-app landscape — an AI app pricing index (median starting price and free-plan share by category, from sourced vendor pricing), pricing, category, platform, license, and model-support distributions — derived from the Ignaite directory.",
           url: `${siteUrl}/insights`,
           isAccessibleForFree: true,
           creator: { "@type": "Organization", name: "Ignaite", url: siteUrl },

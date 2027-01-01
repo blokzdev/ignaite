@@ -23,8 +23,7 @@ export default function OfflinePage() {
           <p className="text-eyebrow text-[var(--color-accent)]">{"// No connection"}</p>
           <h1 className="text-display text-3xl text-[var(--color-ink)]">You&rsquo;re offline</h1>
           <p className="text-sm text-[var(--color-ink-soft)]">
-            Ignaite needs a connection to load fresh listings. Reconnect and try again — the
-            directory is updated continuously by Claude Code.
+            Ignaite needs a connection to load fresh listings. Reconnect and try again.
           </p>
         </div>
         <Link

@@ -34,10 +34,9 @@ const SECTIONS: ReadonlyArray<Section> = [
     body: [
       <>
         {brand.name} is an AI-managed directory of AI apps. Every listing is researched, written and
-        re-audited by Claude Code (Anthropic&apos;s coding agent). People set the rules it works to
-        and handle corrections, but they don&apos;t approve each listing by hand: a change goes live
-        once it passes automated checks. We list {live.length.toLocaleString("en-US")} active apps
-        today.
+        re-audited by Claude Code (Anthropic&apos;s coding agent). Changes go live after passing
+        automated checks, and people set the rules and handle corrections. We list{" "}
+        {live.length.toLocaleString("en-US")} active apps today.
       </>,
       <>
         We don&apos;t run hands-on product tests. What we offer instead is breadth, freshness and

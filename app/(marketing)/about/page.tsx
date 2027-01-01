@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/hero/hero";
 import { HowWeWork } from "@/components/home/how-we-work";
-import { NowNextBand } from "@/components/home/now-next-band";
 import { Manifesto } from "@/components/manifesto/manifesto";
 import { buildMetadata } from "@/lib/seo";
 
@@ -17,7 +16,6 @@ export default function AboutPage() {
   return (
     <>
       <Hero />
-      <NowNextBand />
       <HowWeWork />
       <Manifesto />
     </>

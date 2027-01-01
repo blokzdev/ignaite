@@ -102,8 +102,7 @@ const FIELD_COPY: Record<string, FieldCopy> = {
   },
   correction: {
     title: "Spotted something off?",
-    description:
-      "The directory is audited continuously, but things drift. Tell us what's stale and the right info if you have it.",
+    description: "Tell us what's out of date, and the right info if you have it.",
     label: "What needs fixing?",
     placeholder:
       "Which listing, what's out of date or incorrect — and the right info if you have it.",
