@@ -1,0 +1,124 @@
+{
+  "slug": "d-id",
+  "insight": "A 2017 YC startup whose first product de-identified faces to shield photos and videos from facial recognition, before pivoting to avatars.",
+  "name": "D-ID",
+  "tagline": "Talking-avatar videos and real-time visual AI agents from a photo or script.",
+  "description": "Digital-human platform for turning a photo, a premade presenter or a short video into a lip-synced talking avatar driven by a text script or uploaded audio. Creative Reality Studio covers self-serve video creation and Video Translate, while the API adds streaming, interactive Visual AI Agents that can be embedded in sites and apps. Videos and real-time interactions are supported in 120+ languages.",
+  "category": "video",
+  "pricing": "paid",
+  "deployment": "cloud",
+  "vendor": "D-ID",
+  "platforms": ["web", "api"],
+  "modelSupport": {
+    "kind": "single-model",
+    "notes": "Proprietary avatar models (V2 photo avatars, V3 Pro/Instant, V4 Expressive)."
+  },
+  "accentColor": "#CC0037",
+  "tags": ["avatars", "talking-head", "visual-agents", "video-translation"],
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://www.d-id.com",
+      "primary": true
+    },
+    {
+      "kind": "docs",
+      "url": "https://docs.d-id.com/reference/get-started"
+    },
+    {
+      "kind": "pricing",
+      "url": "https://www.d-id.com/pricing/studio/"
+    }
+  ],
+  "addedAt": "2027-01-01",
+  "addedSeq": 1057,
+  "lastVerifiedAt": "2027-01-01",
+  "edge": "Pairs prerecorded avatar video with streaming, embeddable visual agents under one API, so the same presenter can both narrate and converse live.",
+  "pros": [
+    "Animates a single still photo into a presenter",
+    "Real-time streaming visual agents via API",
+    "Video Translate with voice cloning and lip-sync",
+    "Script or uploaded audio can drive the avatar"
+  ],
+  "cons": [
+    "Videos capped at 5 minutes",
+    "Full-screen watermark on trial videos",
+    "Usage rounded up to 15-second blocks"
+  ],
+  "bestFor": ["Marketing teams", "Developers", "Customer-experience teams"],
+  "alternatives": ["heygen", "synthesia", "hedra", "tavus"],
+  "capabilities": [
+    {
+      "id": "avatar-generation",
+      "level": "primary"
+    },
+    {
+      "id": "lip-sync",
+      "level": "secondary"
+    },
+    {
+      "id": "image-to-video",
+      "level": "secondary"
+    },
+    {
+      "id": "dubbing",
+      "level": "secondary"
+    },
+    {
+      "id": "voice-cloning",
+      "level": "secondary"
+    }
+  ],
+  "references": [
+    {
+      "title": "Who is in that video? D-ID and the AI-powered journey into synthetic media",
+      "url": "https://d3.harvard.edu/platform-digit/submission/who-is-in-that-video-d-id-and-the-ai-powered-journey-into-synthetic-media/index.html",
+      "source": "Harvard D^3 Digital Innovation",
+      "kind": "analysis"
+    }
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.d-id.com/",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.d-id.com/reference/get-started",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "api-talks",
+      "url": "https://docs.d-id.com/reference/createtalk",
+      "asOf": "2027-01-01"
+    }
+  ],
+  "specs": {
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "REST API: agents, V2–V4 avatars, Video Translate"
+    },
+    "input-types": {
+      "v": ["text", "image", "audio"],
+      "src": "api-talks",
+      "note": "Source image plus a text or audio script"
+    },
+    "max-video-res": {
+      "v": "1080p",
+      "src": "home",
+      "note": "Premium (HQ) presenters on Trial/Pro/Advanced/Enterprise"
+    },
+    "max-duration": {
+      "v": 300,
+      "src": "home",
+      "note": "Studio and API video length limit"
+    },
+    "native-audio": {
+      "v": true,
+      "src": "api-talks",
+      "note": "Talking-avatar video with synthesized speech from a text script"
+    }
+  }
+}
