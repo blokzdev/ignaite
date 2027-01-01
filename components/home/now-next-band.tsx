@@ -39,7 +39,7 @@ export function NowNextBand() {
         <div className="flex flex-col gap-4 bg-[var(--color-canvas)]/85 p-8 sm:p-10">
           <p className="text-eyebrow text-[var(--color-violet)]">{"// How it stays current"}</p>
           <h2 className="text-3xl sm:text-4xl">
-            <span className="text-display text-[var(--color-ink)]">Re-checked weekly,</span>{" "}
+            <span className="text-display text-[var(--color-ink)]">Oldest checked first,</span>{" "}
             <span className="text-display text-[var(--color-violet)]">dated openly.</span>
           </h2>
           <p className="text-base text-[var(--color-ink-dim)]">
