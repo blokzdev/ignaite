@@ -128,7 +128,7 @@ export default async function ComparePage({ searchParams }: PageProps) {
           </h1>
           <p className="mt-4 max-w-[68ch] text-base leading-relaxed text-[var(--color-ink-soft)] sm:text-lg">
             {apps.length >= 2
-              ? `${joinNames(apps.map((a) => a.name))} side by side — pricing, plans, license, hosting and sourced specs, from listings Claude Code keeps verified.`
+              ? `${joinNames(apps.map((a) => a.name))} side by side — pricing, plans, license, hosting and sourced specs.`
               : apps.length === 1
                 ? `Add up to ${COMPARE_MAX - 1} more apps to compare with ${apps[0].name}.`
                 : `Pick up to ${COMPARE_MAX} apps and see them side by side — pricing, free plans, license, hosting and sourced specs. Every fact links to its source and date.`}

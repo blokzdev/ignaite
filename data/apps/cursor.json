@@ -150,7 +150,7 @@
       "currency": "USD",
       "per": "month",
       "billing": "monthly",
-      "note": "Plus; third-party models need Premium ($30)"
+      "note": "Plus plan (first-party models)"
     },
     "models": ["flat", "seat", "usage", "enterprise-quote"],
     "src": "pricing"
