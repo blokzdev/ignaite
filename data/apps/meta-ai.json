@@ -39,7 +39,7 @@
     "Limited availability in some regions"
   ],
   "bestFor": ["Meta ecosystem users", "Everyday consumers", "Ray-Ban Meta owners"],
-  "alternatives": ["chatgpt", "gemini", "grok", "le-chat"],
+  "alternatives": ["chatgpt", "gemini", "grok", "mistral-vibe"],
   "references": [
     {
       "title": "Meta launches standalone AI chat app on Llama 4",

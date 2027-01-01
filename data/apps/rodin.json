@@ -34,7 +34,7 @@
   ],
   "cons": ["Single proprietary model", "Web-only workflow", "Credit costs for high-res exports"],
   "bestFor": ["Game artists", "Film/VFX artists", "3D modelers"],
-  "alternatives": ["meshy", "tripo", "marble"],
+  "alternatives": ["meshy", "tripo"],
   "capabilities": [
     {
       "id": "image-to-3d",

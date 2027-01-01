@@ -38,7 +38,7 @@
     "Heavy scenes can tax browsers"
   ],
   "bestFor": ["Web designers", "3D designers", "Product/design teams"],
-  "alternatives": ["meshy", "rodin", "tripo", "marble"],
+  "alternatives": ["meshy", "rodin", "tripo"],
   "capabilities": [
     {
       "id": "text-to-3d",

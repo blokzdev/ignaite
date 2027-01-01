@@ -39,7 +39,7 @@
     "Credit-based freemium"
   ],
   "bestFor": ["Game developers", "3D artists", "Indie devs"],
-  "alternatives": ["tripo", "rodin", "marble", "spline"],
+  "alternatives": ["tripo", "rodin", "spline"],
   "capabilities": [
     {
       "id": "text-to-3d",

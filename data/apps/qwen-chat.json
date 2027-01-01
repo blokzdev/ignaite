@@ -46,7 +46,7 @@
     "Less third-party tooling than US rivals"
   ],
   "bestFor": ["General consumers", "Multilingual users", "Qwen-model users"],
-  "alternatives": ["deepseek", "kimi", "grok", "le-chat"],
+  "alternatives": ["deepseek", "kimi", "grok", "mistral-vibe"],
   "references": [
     {
       "title": "Alibaba Turns Qwen From Chatbot to AI Task Performer",

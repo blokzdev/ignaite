@@ -38,7 +38,7 @@
     "Proprietary, closed models"
   ],
   "bestFor": ["Indie game devs", "3D artists", "Solo creators", "AR/VR builders"],
-  "alternatives": ["meshy", "rodin", "spline", "marble"],
+  "alternatives": ["meshy", "rodin", "spline"],
   "capabilities": [
     {
       "id": "text-to-3d",

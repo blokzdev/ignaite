@@ -1,16 +1,16 @@
 {
   "slug": "cline",
-  "insight": "Built by Saoud Rizwan and renamed from 'Claude Dev' in Oct 2024; Cline Bot raised $32M in seed + Series A in 2025.",
+  "insight": "Cline is joining Replit: its accounts and credits end January 15, 2027, while the open-source apps keep working.",
   "name": "Cline",
-  "tagline": "Open-source autonomous coding agent in VS Code. BYO key.",
-  "description": "Community-maintained VS Code extension that turns the editor into an agent surface — reads the repo, runs commands, edits files, and verifies its work. Pairs naturally with Claude. Formerly known as Claude Dev.",
+  "tagline": "Open-source coding agent for your editor and terminal. BYO key.",
+  "description": "Open-source coding agent that reads your repo, edits files, runs commands, and checks its work, asking for approval at each step. It runs as a VS Code extension, JetBrains plugin, CLI, or desktop app with any model provider you connect, including local models. Formerly known as Claude Dev.",
   "category": "agent",
   "secondaryCategories": ["ide"],
   "pricing": "byo-key",
   "openSource": true,
   "deployment": "local",
   "vendor": "Cline Bot Inc.",
-  "platforms": ["vscode-extension", "cli"],
+  "platforms": ["vscode-extension", "cli", "macos", "windows"],
   "modelSupport": {
     "kind": "byo-key",
     "models": ["Claude", "GPT", "Gemini", "DeepSeek", "Local (Ollama)"]
@@ -34,16 +34,23 @@
   ],
   "addedAt": "2026-05-13",
   "addedSeq": 13,
-  "lastVerifiedAt": "2026-09-13",
+  "lastVerifiedAt": "2027-01-01",
   "changelog": [
     {
       "date": "2026-09-13",
       "kind": "updated",
       "summary": "Added CLI as a supported surface — Cline now ships a terminal CLI (interactive + headless) alongside the VS Code extension.",
       "source": "https://docs.cline.bot"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "updated",
+      "summary": "Joining Replit: new sign-ups are closed, and Cline credits, ClinePass, and accounts end January 15, 2027. The open-source apps continue.",
+      "asOf": "2026-12-16",
+      "source": "https://docs.cline.bot/joining-replit"
     }
   ],
-  "edge": "BYO-key VS Code agent that shows and asks approval for every edit and command — no markup, no lock-in.",
+  "edge": "BYO-key agent that shows and asks approval for every edit and command, with no account needed and no markup on tokens.",
   "pros": [
     "No vendor markup on token costs",
     "Approves every edit/command before running",
@@ -52,9 +59,8 @@
   ],
   "cons": [
     "BYO-key means you pay provider token costs",
-    "VS Code only, no standalone IDE",
-    "Slower than Cursor on equivalent tasks",
-    "No codebase indexing or background agents"
+    "Cline accounts and credits end January 15, 2027",
+    "No codebase indexing"
   ],
   "bestFor": ["VS Code users", "BYO-key teams", "Engineering teams"],
   "alternatives": ["cursor", "continue", "coderabbit", "devin"],
@@ -88,74 +94,66 @@
   ],
   "sources": [
     {
-      "id": "pricing",
-      "url": "https://cline.bot/pricing",
-      "asOf": "2026-12-01"
+      "id": "replit",
+      "url": "https://docs.cline.bot/joining-replit",
+      "asOf": "2027-01-01"
     },
     {
-      "id": "ide",
-      "url": "https://cline.bot/ide",
-      "asOf": "2026-12-01"
+      "id": "overview",
+      "url": "https://docs.cline.bot/cline-overview",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "providers",
+      "url": "https://docs.cline.bot/getting-started/authorizing-with-cline",
+      "asOf": "2027-01-01"
     },
     {
       "id": "sdk",
-      "url": "https://cline.bot/sdk",
-      "asOf": "2026-12-01"
+      "url": "https://docs.cline.bot/sdk/overview",
+      "asOf": "2027-01-01"
     },
     {
       "id": "local",
-      "url": "https://docs.cline.bot/running-models-locally/overview.md",
-      "asOf": "2026-12-01"
+      "url": "https://docs.cline.bot/running-models-locally/overview",
+      "asOf": "2027-01-01"
     },
     {
       "id": "enterprise-doc",
-      "url": "https://docs.cline.bot/enterprise-solutions/overview.md",
-      "asOf": "2026-12-01"
-    },
-    {
-      "id": "replit",
-      "url": "https://docs.cline.bot/joining-replit",
-      "asOf": "2026-12-30"
+      "url": "https://docs.cline.bot/enterprise-solutions/overview",
+      "asOf": "2027-01-01"
     },
     {
       "id": "docs-mcp",
       "url": "https://docs.cline.bot/mcp/mcp-overview",
-      "asOf": "2026-12-30"
+      "asOf": "2027-01-01"
     }
   ],
   "plans": {
     "freeTier": {
       "available": true,
-      "note": "Open-source extension free; pay for inference or bring your own keys"
+      "note": "Open source; connect your own provider key or run local models"
     },
-    "startingPrice": {
-      "amount": 9.99,
-      "currency": "USD",
-      "per": "month",
-      "billing": "monthly",
-      "note": "ClinePass (open-weight models; standard rate after promo)"
-    },
-    "models": ["usage", "credits", "flat", "enterprise-quote"],
-    "src": "pricing"
+    "src": "replit"
   },
   "specs": {
     "form-factor": {
-      "v": ["vscode-extension", "jetbrains-plugin", "terminal", "web"],
-      "src": "ide",
-      "note": "Also a desktop app (beta); JetBrains is Early Access"
+      "v": ["vscode-extension", "jetbrains-plugin", "terminal"],
+      "src": "replit",
+      "note": "Also a desktop app"
     },
     "agent-mode": {
       "v": true,
-      "src": "ide"
+      "src": "overview"
     },
     "models": {
-      "v": ["Claude", "GPT", "Gemini", "DeepSeek", "GLM", "Kimi", "Qwen", "MiniMax"],
-      "src": "pricing",
-      "note": "Model-agnostic; any supported provider"
+      "v": ["Claude", "GPT", "Gemini", "DeepSeek"],
+      "src": "providers",
+      "note": "Any supported provider you connect"
     },
     "byok": {
       "v": true,
-      "src": "pricing"
+      "src": "replit"
     },
     "local-models": {
       "v": true,
@@ -170,10 +168,6 @@
       "v": true,
       "src": "sdk",
       "note": "Open-source TypeScript SDK (@cline/sdk)"
-    },
-    "sso": {
-      "v": "enterprise",
-      "src": "pricing"
     },
     "deployment-options": {
       "v": ["local"],

@@ -1,9 +1,9 @@
 {
   "slug": "windsurf",
-  "insight": "OpenAI’s ~$3B deal to buy it collapsed July 2025; Google licensed the tech for $2.4B and hired the CEO, and Cognition bought the rest.",
-  "name": "Windsurf",
-  "tagline": "Agent-first IDE with the Cascade planning agent.",
-  "description": "Agent-first IDE that pairs autocomplete with Cascade, a planning-then-acting agent. Strong terminal integration; good when the diff spans many files.",
+  "insight": "OpenAI's ~$3B deal for Windsurf collapsed in July 2025. Google licensed its tech for $2.4B, and Cognition bought the rest.",
+  "name": "Devin Desktop",
+  "tagline": "Code editor and command center for coding agents. Formerly Windsurf.",
+  "description": "Devin Desktop is the AI code editor previously known as Windsurf, renamed on June 2, 2026 when Cognition moved its products under the Devin brand. The full editor is still there, now alongside an Agent Command Center for managing local and cloud agents. Devin Local has replaced Cascade as the built-in agent, and other agents can plug in through the Agent Client Protocol.",
   "category": "ide",
   "pricing": "freemium",
   "deployment": "local",
@@ -11,45 +11,56 @@
   "platforms": ["macos", "windows", "linux"],
   "modelSupport": {
     "kind": "multi-model",
-    "models": ["Claude", "GPT", "Gemini"],
-    "notes": "Bundled subscription includes the model spend."
+    "models": ["Claude", "GPT", "Gemini", "Grok", "SWE"],
+    "notes": "Plans include a usage quota; extra usage bills at API pricing."
   },
   "accentColor": "#A78BFA",
-  "tags": ["ide", "agentic", "cascade"],
+  "tags": ["ide", "agentic", "multi-agent", "windsurf"],
   "links": [
     {
       "kind": "website",
-      "url": "https://windsurf.com",
+      "url": "https://devin.ai/desktop",
       "primary": true
     },
     {
       "kind": "pricing",
-      "url": "https://windsurf.com/pricing"
+      "url": "https://devin.ai/pricing"
+    },
+    {
+      "kind": "docs",
+      "url": "https://docs.devin.ai/desktop/getting-started"
     }
   ],
   "addedAt": "2026-05-13",
   "addedSeq": 48,
-  "lastVerifiedAt": "2026-06-21",
+  "lastVerifiedAt": "2027-01-01",
   "changelog": [
     {
       "date": "2026-06-21",
       "kind": "updated",
       "summary": "Vendor corrected Codeium → Cognition: windsurf.com now permanently redirects to devin.ai/desktop, where the product is rebranded 'Devin Desktop' under Cognition.",
       "source": "https://devin.ai/desktop"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "updated",
+      "summary": "Renamed from Windsurf to Devin Desktop. Devin Local replaced Cascade as the built-in agent; updated links, plans, and models.",
+      "asOf": "2026-06-02",
+      "source": "https://docs.devin.ai/desktop/devin-desktop-faq"
     }
   ],
-  "edge": "Cascade plans before it edits, paying off on multi-file changes — with a cleaner, less busy UX than rivals.",
+  "edge": "Manages local and cloud agents from one command center, and can run other vendors' agents through the Agent Client Protocol.",
   "pros": [
-    "Cascade agent plans then acts",
-    "Strong multi-file change handling",
-    "Good terminal integration",
-    "Bundled model spend in subscription"
+    "Unlimited Tab and inline edits on the free plan",
+    "Runs any agent that supports ACP",
+    "Cloud agents included from Pro up",
+    "Teams is a flat $80/mo for up to 100 members"
   ],
   "cons": [
     "Closed source",
-    "Ownership upheaval (acquisition saga)",
-    "Usage limits on lower tiers",
-    "Smaller extension base than VS Code"
+    "Individual plans jump from $20 to $200/mo",
+    "May train on your data unless you opt out on a paid plan",
+    "Legacy JetBrains plugin is in maintenance mode"
   ],
   "bestFor": ["Professional software engineers", "IDE-centric devs", "Teams scaling agents"],
   "alternatives": ["cursor", "github-copilot", "trae", "zed"],
@@ -76,5 +87,109 @@
     }
   ],
   "featured": false,
-  "featuredAt": "2026-09-07"
+  "featuredAt": "2026-09-07",
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://devin.ai/pricing",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "product",
+      "url": "https://devin.ai/desktop",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "faq",
+      "url": "https://docs.devin.ai/desktop/devin-desktop-faq",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "local",
+      "url": "https://docs.devin.ai/desktop/devin-local/overview",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "context",
+      "url": "https://docs.devin.ai/desktop/context-awareness/windsurf-overview",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "security",
+      "url": "https://docs.devin.ai/admin/security",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "dpa",
+      "url": "https://cognition.com/legal/data-processing-statement",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.devin.ai/desktop/accounts/api-reference/api-introduction",
+      "asOf": "2027-01-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Light quota and limited models; unlimited Tab and inline edits"
+    },
+    "startingPrice": {
+      "amount": 20,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Pro"
+    },
+    "models": ["flat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "form-factor": {
+      "v": ["editor"],
+      "src": "faq",
+      "note": "Legacy JetBrains plugin is in maintenance mode"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "local"
+    },
+    "models": {
+      "v": ["Claude", "GPT", "Gemini", "Grok", "SWE"],
+      "src": "product"
+    },
+    "codebase-indexing": {
+      "v": true,
+      "src": "context"
+    },
+    "privacy-mode": {
+      "v": true,
+      "src": "security",
+      "note": "Opting out of training enables zero data retention"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "security",
+      "note": "Opt-out needs a paid plan; never on Enterprise without consent"
+    },
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Usage analytics and configuration; Enterprise only"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "pricing",
+      "note": "SAML/OIDC on Teams ($80/mo) and Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    }
+  }
 }

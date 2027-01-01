@@ -43,7 +43,7 @@
     "Tighter free-tier usage caps"
   ],
   "bestFor": ["Writers", "Developers", "Long-context users"],
-  "alternatives": ["chatgpt", "gemini", "grok", "le-chat"],
+  "alternatives": ["chatgpt", "gemini", "grok", "mistral-vibe"],
   "featured": false,
   "featuredAt": "2026-06-21",
   "capabilities": [

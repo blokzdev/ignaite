@@ -44,7 +44,7 @@
     "Fewer integrations than big assistants"
   ],
   "bestFor": ["Privacy-conscious users", "Proton ecosystem users", "Individuals"],
-  "alternatives": ["le-chat", "jan", "claude", "chatgpt"],
+  "alternatives": ["mistral-vibe", "jan", "claude", "chatgpt"],
   "references": [
     {
       "title": "I tried Proton's privacy-focused AI and the results were disappointing",

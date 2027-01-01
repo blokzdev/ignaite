@@ -103,8 +103,8 @@ export function AppDetail({ app }: Readonly<Props>): ReactElement {
           <Archive aria-hidden className="mt-0.5 h-4 w-4 shrink-0 text-[var(--color-warn)]" />
           <p className="text-sm leading-relaxed text-[var(--color-ink-soft)]">
             This listing is <span className="font-medium text-[var(--color-ink)]">archived</span> —
-            the app was discontinued or sunset. Its links may no longer resolve; it&apos;s kept as a
-            historical record.
+            the app was discontinued or folded into another product. Its links may no longer
+            resolve; it&apos;s kept as a historical record.
           </p>
         </div>
       )}
