@@ -1,50 +1,60 @@
 {
   "slug": "cursor",
-  "insight": "Maker Anysphere, founded by four MIT grads in 2022, hit a $29B valuation in 2025 on explosive ARR growth.",
-  "name": "Cursor",
-  "tagline": "AI-first code editor. Multi-model, tab-completion native.",
-  "description": "Fork of VS Code with deep model integration — multi-line tab completion, agent mode, chat with codebase context. Strong for fast iteration on existing repos.",
+  "insight": "SpaceX completed its purchase of Cursor in August 2026, then renamed the product Grok Build that November.",
+  "name": "Grok Build",
+  "tagline": "AI coding app with an editor, terminal, and cloud agents. Formerly Cursor.",
+  "description": "Grok Build is the AI coding app previously known as Cursor, renamed on November 30, 2026. It pairs a full code editor with an Agents Window for running many agents in parallel, a terminal app, and cloud agents you can use from the browser. Grok and Composer models come with every plan; Claude, GPT, Gemini, and open-weight models need Premium or above.",
   "category": "ide",
   "pricing": "freemium",
   "deployment": "local",
   "featured": false,
-  "vendor": "Anysphere",
-  "platforms": ["macos", "windows", "linux"],
+  "vendor": "SpaceX",
+  "platforms": ["macos", "windows", "linux", "web", "cli"],
   "modelSupport": {
     "kind": "multi-model",
-    "models": ["Claude", "GPT-5", "Gemini", "DeepSeek"],
-    "notes": "Bundled plan covers all providers; BYO key also supported."
+    "models": ["Grok", "Composer", "Claude", "GPT", "Gemini"],
+    "notes": "Free and Plus run first-party models only. Third-party models need Premium or above and bill at API list price."
   },
   "accentColor": "#37F3FF",
-  "tags": ["ide", "multi-model", "vscode-fork"],
+  "tags": ["ide", "multi-model", "coding-agent", "cursor"],
   "links": [
     {
       "kind": "website",
-      "url": "https://cursor.com",
+      "url": "https://grok.com/product/build",
       "primary": true
     },
     {
       "kind": "pricing",
-      "url": "https://cursor.com/pricing"
+      "url": "https://grok.com/pricing"
+    },
+    {
+      "kind": "docs",
+      "url": "https://docs.grok.com/build"
+    },
+    {
+      "kind": "website",
+      "url": "https://cursor.com",
+      "label": "Former site"
     }
   ],
-  "edge": "Pioneered agentic, multi-file editing in a familiar VS Code fork — frontier models bundled, no API key wrangling.",
+  "edge": "One subscription covers the editor, terminal app, and Grok chat, with its own Grok and Composer models alongside Claude, GPT, and Gemini.",
   "pros": [
-    "Inherits the VS Code extension ecosystem",
-    "Frontier models bundled in one plan",
-    "Strong multi-file agent + tab completion",
-    "BYO key supported"
+    "Editor, terminal app, and cloud agents in one plan",
+    "First-party models included on every plan",
+    "Runs many agents in parallel",
+    "BYO key supported on Premium and above"
   ],
   "cons": [
-    "Closed source (the editor itself)",
-    "Heavier on usage limits at higher tiers",
-    "No first-party Linux/mobile parity gaps"
+    "Closed source",
+    "Third-party models need Premium ($30/mo) and bill separately",
+    "Cloud agents start at Premium",
+    "Free plan has limited agent requests"
   ],
-  "bestFor": ["Existing VS Code users", "Professional developers", "Engineering teams"],
+  "bestFor": ["Professional developers", "Engineering teams", "Former Cursor users"],
   "alternatives": ["windsurf", "github-copilot", "zed"],
   "addedAt": "2026-05-13",
   "addedSeq": 64,
-  "lastVerifiedAt": "2026-06-21",
+  "lastVerifiedAt": "2027-01-01",
   "featuredAt": "2026-06-21",
   "capabilities": [
     {
@@ -66,6 +76,150 @@
     {
       "id": "code-review",
       "level": "secondary"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://grok.com/pricing",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "launch",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "product",
+      "url": "https://grok.com/product/build",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "agent",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/agent",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "byok",
+      "url": "https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "search",
+      "url": "https://docs.grok.com/build/agents-window/agent/tools/search",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "data-use",
+      "url": "https://cursor.com/data-use",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.grok.com/build/agents-window/api",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "sso",
+      "url": "https://docs.grok.com/build/agents-window/account/teams/sso",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "security",
+      "url": "https://cursor.com/security",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "baa",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/baa",
+      "asOf": "2027-01-01"
+    },
+    {
+      "id": "dpa",
+      "url": "https://cursor.com/terms/dpa",
+      "asOf": "2027-01-01"
+    }
+  ],
+  "plans": {
+    "freeTier": {
+      "available": true,
+      "note": "Limited agent requests; first-party models only"
+    },
+    "startingPrice": {
+      "amount": 8,
+      "currency": "USD",
+      "per": "month",
+      "billing": "monthly",
+      "note": "Plus; third-party models need Premium ($30)"
+    },
+    "models": ["flat", "seat", "usage", "enterprise-quote"],
+    "src": "pricing"
+  },
+  "specs": {
+    "form-factor": {
+      "v": ["editor", "terminal", "web"],
+      "src": "launch",
+      "note": "JetBrains IDEs via Agent Client Protocol"
+    },
+    "agent-mode": {
+      "v": true,
+      "src": "agent"
+    },
+    "models": {
+      "v": ["Grok", "Claude", "GPT", "Gemini", "Kimi", "DeepSeek", "Qwen"],
+      "src": "product",
+      "note": "Third-party models need Premium or above"
+    },
+    "byok": {
+      "v": true,
+      "src": "byok",
+      "note": "Chat models only; Tab completion uses built-in models"
+    },
+    "codebase-indexing": {
+      "v": true,
+      "src": "search",
+      "note": "Search index is built and kept on your machine"
+    },
+    "privacy-mode": {
+      "v": true,
+      "src": "data-use"
+    },
+    "trains-on-data": {
+      "v": "opt-out",
+      "src": "data-use",
+      "note": "No training when Privacy Mode is on"
+    },
+    "api": {
+      "v": true,
+      "src": "api",
+      "note": "Cloud Agents API in beta; admin APIs need Enterprise"
+    },
+    "sso": {
+      "v": "paid-plans",
+      "src": "sso",
+      "note": "SAML on Teams and Enterprise"
+    },
+    "soc2": {
+      "v": "type-2",
+      "src": "security"
+    },
+    "hipaa": {
+      "v": true,
+      "src": "baa",
+      "note": "BAA on Enterprise"
+    },
+    "gdpr-dpa": {
+      "v": true,
+      "src": "dpa"
+    }
+  },
+  "changelog": [
+    {
+      "date": "2027-01-01",
+      "kind": "updated",
+      "summary": "Renamed from Cursor to Grok Build after SpaceX's acquisition. Updated the vendor, links, plans, and models.",
+      "asOf": "2026-11-30",
+      "source": "https://grok.com/news/cursor-is-now-grok-build"
     }
   ]
 }

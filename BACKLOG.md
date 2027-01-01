@@ -53,6 +53,10 @@ Anything in this section is explicitly safe to defer to after v2 goes live.
 
 ### Spec data, Compare & search visibility (Iteration 13)
 
+- [ ] **[user]** **Redirect `/apps/le-chat` → `/apps/mistral-vibe`** — Mistral renamed Le Chat to Vibe and both were listed, so `le-chat` is archived as a duplicate (2027-01-01). A permanent redirect would pass its search value to the live page, but it needs a `next.config.ts` entry, which needs the user's OK.
+- [ ] **[polish]** **Former-name field for renamed apps** — `cursor` is now "Grok Build" and `windsurf` is now "Devin Desktop" (slugs kept). The old names live in `tagline` + `tags` so search still finds them, but page titles ("Grok Build vs Devin Desktop") drop the name most people search for. Consider an optional `formerly` field that titles, search and JSON-LD `alternateName` can read.
+- [ ] **[debt]** **`grok` vendor** — still "xAI"; grok.com's footer now reads "SpaceX Super Intelligence LLC", and Grok, Grok Build and Grok Bot share one subscription. Re-verify with `/audit-directory grok`.
+- [ ] **[verify]** **Audit routine can finish without opening its PR** — the 2026-12-27 run pushed `claude/audit-directory-2026-12-27` but opened no PR, so its fixes sat unpublished until #467. Check after the 2027-01-03 run; if it repeats, have the routine confirm the PR exists before it ends.
 - [ ] **[debt]** **Analytics listings left out of / flagged by the spec fill** (analytics spec PR) — `/audit-directory --category analytics`: **no facts** — `definite` (every page returns Vercel 402 DEPLOYMENT_DISABLED → liveness check / archive), `fabi` ("Fabi.ai is joining Omni!"; /pricing + /blog 404 → likely wind-down), `julius` (Cloudflare challenge; now "Your AI Workspace" incl. slides/sites/images/video → re-describe). **Pivots / renames:** `akkio` ("AI agents for media teams"; /pricing → demo), `nomic-atlas` (Nomic now an AEC-firm workspace; Atlas = "Nomic Developer Platform"), `paradigm` ("knowledge layer for financial firms"), `zerve` ("Superagents … for Investment Research"), `zenlytic` ("Zenlytic by Chord" → vendor), `databricks-genie` (Genie Spaces → "Genie Agents"), `powerdrill` ("Powerdrill Bloom"), `vanna` (hosted services shut down; OSS library remains → tier/description). **Tier drift:** `golden-analytics` + `paradigm` (listed freemium; no free plan → `paid`), `defog` (enterprise-only pricing vs free API key in docs; © 2024 footers), `zerve` (pricing page vs docs conflict). Dropped on review: Basedash price (billing unstated), PostHog retention (logs vs events). Querio's Core plan states two different prices on one page.
 - [ ] **[debt]** **Vector-DB listings left out of / flagged by the spec fill** (vector-db spec PR) — `/audit-directory --category vector-db`:
   - **Skipped:** `marqo` (pivoted to e-commerce search; the "Marqo Classic" vector engine is deprecated → archive or re-point), `pgvector` (its only official page is on GitHub, not fetchable this session).
@@ -69,7 +73,6 @@ Anything in this section is explicitly safe to defer to after v2 goes live.
 - [ ] **[polish]** **`/fill-specs` never reaches its stop condition** — with no argument it picks the category with the fewest listings at ≥70% coverage, but many listings can't get there because their vendors don't publish enough, so it would keep re-researching them. Run it with an explicit category, and don't schedule it, until the picker only counts listings that have no spec data at all (`.claude/commands/fill-specs.md` §1).
 - [ ] **[polish]** **Pair waves** (C2b): `/compare/<a>-vs-<b>` pages now exist only for alternatives-graph pairs passing the spec gate (`PAIR_MIN_FEATURE_COVERAGE` 0.6, `PAIR_MIN_SHARED_FACTS` 8) — 75 at launch, all in the pilot categories — capped at `PAIR_WAVE_CAP` 150 by demand (`lib/tools/comparisons.ts`). As `/fill-specs` covers more categories more pairs qualify automatically; once the cap binds, raising it is the next-wave decision (use the 8-week GSC data). The other ~3,100 graph pairs 307 into `/compare?apps=a,b` (temporary on purpose — they re-qualify as data fills in).
 - [ ] **[debt]** **3D listings left out of / flagged by the spec fill** (3d spec PR) — `/audit-directory --category 3d`:
-  - **Shutdown:** `marble` — World Labs is discontinuing Marble + API on 2027-01-08. New accounts and purchases have already stopped, and files are deleted after 2027-02-28. The successor is Atlas, a separate product. AMD completed its acquisition of World Labs on 2026-11-16. → archive.
   - **Blocked:** `meshy` (Cloudflare 403).
   - **Tier drift:** `cartwheel` is listed freemium, but its entry tier is Pay As You Go with a 100-credit lifetime cap, and there is no free plan → `paid`.
   - **Positioning:**
@@ -140,11 +143,9 @@ Anything in this section is explicitly safe to defer to after v2 goes live.
     - `dataing` added Meets, Calendar and a public API.
   - **Dropped on review:** `tolan` trains-on-data (its FAQ and privacy policy conflict).
 - [ ] **[debt]** **Agent listings left out of / flagged by the spec fill** (agent spec PR) — `/audit-directory --category agent`:
-  - **Shutdown:** `jules` — Google's "Jules Turndown" changelog entry says it winds down on 2026-12-31 and has been read-only since 2026-11-11. → archive. The facts already on file predate the shutdown.
   - **Identity drift:** `roo-code` — roocode.com now redirects to roomote.dev ("Roomote", by the creators of Roo Code). → re-point or archive.
   - **Blocked:** `genspark` (Cloudflare 403).
   - **Acquired / joining another company:**
-    - `cline` is joining Replit. Signups closed on 2026-12-16, and credits, ClinePass and accounts end on 2027-01-15. The open-source extension continues. The `plans`, `sso` and `api` facts already on file are likely stale.
     - `conductor` is joining Meta and now leads with cloud agents.
     - `kilo-code` was acquired by Anaconda → vendor.
     - `openhands` is joining micro1 (2026-12-21).
@@ -491,6 +492,8 @@ to-text`/`summarization`/`document-qa`/`eval-suite` (axes already covered by exi
 ---
 
 ## Resolved (rolling archive)
+
+- [x] **[debt]** Vendor changes, 2027-01-01: `cursor` → Grok Build, `windsurf` → Devin Desktop, `cline` joining Replit, `jules` + `marble` shut down (archived), `le-chat` archived as a duplicate of `mistral-vibe`. The outbound recipe dropped its Lavender step.
 
 Iteration 12 — User layer (shelved 2026-12; dropped, not done)
 

@@ -3,7 +3,7 @@
   "name": "Jules",
   "tagline": "Async coding agent that clones your repo and ships PRs.",
   "description": "Jules is Google's asynchronous coding agent. It clones your GitHub repository into a secure Google Cloud VM, understands the full project context, then writes tests, fixes bugs, and makes multi-file changes in the background before opening a pull request. A Jules Tools CLI and a Jules API extend it into your own workflows.",
-  "insight": "First revealed as a Google Labs project in December 2024, Jules reached general availability on August 6, 2025.",
+  "insight": "Google wound Jules down on December 31, 2026, saying its lessons now shape Antigravity, its agent-first platform.",
   "category": "agent",
   "secondaryCategories": ["ide"],
   "pricing": "freemium",
@@ -29,13 +29,20 @@
   ],
   "addedAt": "2026-06-07",
   "addedSeq": 150,
-  "lastVerifiedAt": "2026-09-27",
+  "lastVerifiedAt": "2027-01-01",
   "changelog": [
     {
       "date": "2026-09-27",
       "kind": "updated",
       "summary": "Model updated from Gemini 2.5 Pro to Gemini 3 Pro for Google AI Pro/Ultra subscribers.",
       "source": "https://developers.googleblog.com/jules-gemini-3/"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "archived",
+      "summary": "Google shut Jules down on December 31, 2026 after a read-only period that began November 11. Archived.",
+      "asOf": "2026-12-31",
+      "source": "https://jules.google/docs/changelog/#jules-turndown"
     }
   ],
   "edge": "Async agent that works in a cloud VM and hands back a PR — complete with an audio changelog of what it changed.",
@@ -94,21 +101,6 @@
       "asOf": "2026-12-01"
     }
   ],
-  "plans": {
-    "freeTier": {
-      "available": true,
-      "note": "Jules (15 tasks/day, 3 concurrent)"
-    },
-    "startingPrice": {
-      "amount": 19.99,
-      "currency": "USD",
-      "per": "month",
-      "billing": "monthly",
-      "note": "Google AI Pro (includes Jules in Pro)"
-    },
-    "models": ["flat"],
-    "src": "pricing"
-  },
   "specs": {
     "api": {
       "v": true,
@@ -127,5 +119,7 @@
       "v": ["Gemini"],
       "src": "docs-limits"
     }
-  }
+  },
+  "status": "archived",
+  "featured": false
 }

@@ -44,7 +44,7 @@
     "Reliability varies on complex tickets"
   ],
   "bestFor": ["Engineering teams", "Hands-off delegators", "Platform teams"],
-  "alternatives": ["factory-ai", "cline", "openhands", "jules"],
+  "alternatives": ["factory-ai", "cline", "openhands"],
   "capabilities": [
     {
       "id": "agentic-coding",

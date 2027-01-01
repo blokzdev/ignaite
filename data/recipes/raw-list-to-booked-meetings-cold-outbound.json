@@ -3,20 +3,14 @@
   "title": "Run cold outbound from a raw list to booked meetings",
   "goal": "Turn a raw prospect list into enriched, personalized cold outreach that books sales meetings.",
   "audience": "founders, SDRs/BDRs, and early-stage GTM teams",
-  "summary": "Chain an enrichment engine, a real-time email coach, a deliverability-first sender, and a meeting scheduler to take a raw list from messy rows to booked calls — each tool owning one stage of the funnel instead of one all-in-one doing all of them poorly.",
-  "longSummary": "The all-in-one outbound platforms tend to be mediocre at every stage; this recipe stacks a specialist for each one. You start in Clay, where waterfall enrichment across many providers verifies emails and fills firmographics, and Claygent research agents pull the per-prospect detail that makes a line feel hand-written — the output is a clean, personalization-ready table, not a raw list. The order of the next two steps is the gotcha most teams get wrong: coach the copy in Lavender BEFORE it goes into the sequence, not after. Lavender scores each draft 0–100 and rewrites weak sections in your inbox, so you only ever load verified-good copy into the sender; coaching after the sequence is already running is too late to save those sends. Smartlead then receives the enriched rows (the Clay→Smartlead handoff is a native integration push into a campaign) and runs the multi-step sequence from auto-warmed, rotated mailboxes so the emails actually land in the primary inbox, with all replies unified in one master inbox. When a prospect engages, Apollo's Meeting Scheduler closes the loop: a self-schedule link plus an inbound router books the slot against your calendar without the back-and-forth. It breaks down if you skip deliverability setup (SPF/DKIM/DMARC and warmup are non-negotiable — great copy in the spam folder books nothing) and on tiny lists where Clay's per-row credit cost outweighs manual research.",
+  "summary": "Chain an enrichment engine, a deliverability-first sender, and a meeting scheduler to take a raw list from messy rows to booked calls — each tool owning one stage of the funnel instead of one all-in-one doing all of them poorly.",
+  "longSummary": "The all-in-one outbound platforms tend to be mediocre at every stage; this recipe stacks a specialist for each one. You start in Clay, where waterfall enrichment across many providers verifies emails and fills firmographics, and Claygent research agents pull the per-prospect detail that makes a line feel hand-written — the output is a clean, personalization-ready table, not a raw list. Draft the personalized lines in Clay too, then check them BEFORE they go into the sequence: AI-written fields can invent job titles and company details, so flag suspiciously short outputs and read a sample of rows (the Automations Guide below uses 5%) before you export. Fixing copy after the sequence is running is too late to save those sends. Smartlead then receives the enriched rows (the Clay→Smartlead handoff is a native integration push into a campaign) and runs the multi-step sequence from auto-warmed, rotated mailboxes so the emails actually land in the primary inbox, with all replies unified in one master inbox. When a prospect engages, Apollo's Meeting Scheduler closes the loop: a self-schedule link plus an inbound router books the slot against your calendar without the back-and-forth. It breaks down if you skip deliverability setup (SPF/DKIM/DMARC and warmup are non-negotiable — great copy in the spam folder books nothing) and on tiny lists where Clay's per-row credit cost outweighs manual research.",
   "steps": [
     {
       "appSlug": "clay",
       "capability": "lead-enrichment",
-      "action": "Import the raw list and run waterfall enrichment plus Claygent research to verify emails and add per-prospect personalization data.",
+      "action": "Import the raw list, run waterfall enrichment and Claygent research to verify emails, and draft a personalized line per prospect.",
       "rationale": "Waterfall enrichment across many providers maximizes match rates on a cold list, and Claygent agents pull the per-prospect detail that makes outreach feel hand-written, not generic."
-    },
-    {
-      "appSlug": "lavender",
-      "capability": "email-assistant",
-      "action": "Write and refine the sequence copy in your inbox, using Lavender's 0-100 score and rewrites to lift each message before it ships.",
-      "rationale": "Coaching the copy BEFORE it enters the sequence is the whole point — Lavender scores drafts against billions of emails, so you only ever load reply-worthy copy into the sender."
     },
     {
       "appSlug": "smartlead",
@@ -50,12 +44,21 @@
       "source": "The Automations Guide"
     },
     {
-      "title": "Send Clay-enriched leads into Smartlead (integration guide)",
-      "url": "https://www.clay.com/integrations/smartlead",
-      "source": "Clay"
+      "title": "Smartlead integration overview: add a lead to a campaign from Clay",
+      "url": "https://university.clay.com/docs/smartlead-integration-overview",
+      "source": "Clay University"
     }
   ],
   "addedSeq": 3,
   "addedAt": "2026-06-26",
-  "lastVerifiedAt": "2026-06-26"
+  "lastVerifiedAt": "2027-01-01",
+  "changelog": [
+    {
+      "date": "2027-01-01",
+      "kind": "restepped",
+      "summary": "Removed the Lavender step: ZoomInfo acquired it and retired the email coach on December 31, 2026. Copy drafting and checks now happen in Clay.",
+      "asOf": "2026-12-31",
+      "source": "https://thenextweb.com/news/zoominfo-acquires-lavender-ai-sales-email"
+    }
+  ]
 }

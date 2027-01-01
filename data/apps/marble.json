@@ -3,7 +3,7 @@
   "featured": false,
   "featuredAt": "2026-11-07",
   "accentColor": "#22D3EE",
-  "insight": "The first commercial product from World Labs, Fei-Fei Li's spatial-AI lab that hit unicorn status months after its 2024 founding.",
+  "insight": "World Labs ends Marble and its API on January 8, 2027. Its successor, Atlas, is a separate product.",
   "name": "Marble",
   "tagline": "Generate editable 3D worlds from text, images, or video.",
   "description": "A generative world model from World Labs that turns text prompts, photos, videos, panoramas, or 3D layouts into editable, downloadable 3D environments. Outputs can be refined and exported for use in game engines and 3D pipelines.",
@@ -31,7 +31,7 @@
   ],
   "addedAt": "2026-06-07",
   "addedSeq": 157,
-  "lastVerifiedAt": "2026-10-04",
+  "lastVerifiedAt": "2027-01-01",
   "edge": "Outputs persistent, editable, downloadable 3D worlds for game engines — not on-the-fly video-only scenes.",
   "pros": [
     "Exports to game engines and 3D pipelines",
@@ -59,6 +59,15 @@
     {
       "id": "image-to-3d",
       "level": "secondary"
+    }
+  ],
+  "status": "archived",
+  "changelog": [
+    {
+      "date": "2027-01-01",
+      "kind": "archived",
+      "summary": "World Labs discontinues Marble and its API on January 8, 2027, and new accounts are already closed. Archived.",
+      "source": "https://docs.worldlabs.ai/discontinuation"
     }
   ]
 }
